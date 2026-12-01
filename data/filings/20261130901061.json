@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130901061",
+ "rcept_dt": "20261130",
+ "corp_code": "00141246",
+ "corp_name": "SGC E&C",
+ "corp_name_eng": "SGC E&C Co., Ltd.",
+ "stock_code": "016250",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901061",
+ "summary": {
+  "headline": "SGC E&C amends polysilicon plant contract with OCI Tokuyama; total now KRW 128.8bn at 10.6% of sales",
+  "what_happened": "SGC E&C filed a corrected disclosure for a single supply contract to build a semiconductor-grade polysilicon production plant (OTSM OT1) for OCI TOKUYAMA SEMICONDUCTOR MATERIALS Sdn. Bhd. The company amended the contract amount, now stated as KRW 128,764,176,527, with the work to be performed by SGC E&C and its Malaysian subsidiary; the contract period runs from Aug 4, 2025 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount (corrected)",
+    "value": "KRW 128.8bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 101.4bn (parent company portion as originally stated in the correction table: KRW 101.4bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "10.6%"
+   },
+   {
+    "label": "Head office portion",
+    "value": "KRW 128.8bn"
+   },
+   {
+    "label": "Malaysian subsidiary portion",
+    "value": "KRW 189.5bn (MYR 579,751,957)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 4, 2025 to Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes in contract value or terms that companies are required to report to keep shareholders informed of material contract updates. Such amendments may affect the scale of expected future revenue from the contract, and the payment terms (advance, progress and final payments) and contract period are the key details investors usually review.",
+  "company_short": "SGC E&C"
+ }
+}

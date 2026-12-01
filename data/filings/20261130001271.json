@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001271",
+ "rcept_dt": "20261130",
+ "corp_code": "01189438",
+ "corp_name": "HLB바이오스텝",
+ "corp_name_eng": "HLB bioStep Co.,Ltd.",
+ "stock_code": "278650",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271",
+ "summary": {
+  "headline": "HLB bioStep to absorb wholly-owned unit HLB Biocode via small merger; KRW 614,360 new shares",
+  "what_happened": "HLB bioStep Co., Ltd. (KOSDAQ-listed) decided on Nov 30, 2026 to absorb its subsidiary HLB Biocode Co., Ltd. (unlisted) through a small-scale merger, with HLB bioStep surviving. The merger ratio is 1 : 0.4385700, with 614,360 new HLB bioStep common shares to be issued to the remaining shareholders of HLB Biocode, and the merger date is set for Feb 2, 2027.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "614,360 common shares"
+   },
+   {
+    "label": "Merger ratio",
+    "value": "1 : 0.4385700"
+   },
+   {
+    "label": "HLB bioStep reference price (per share)",
+    "value": "KRW 3,972"
+   },
+   {
+    "label": "HLB Biocode fair value (per share)",
+    "value": "KRW 1,742"
+   },
+   {
+    "label": "HLB bioStep ownership of HLB Biocode",
+    "value": "66.36% (2,868,338 shares)"
+   },
+   {
+    "label": "Scheduled merger date",
+    "value": "Feb 2, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger (under Commercial Act Article 527-3) is generally used when the issued shares are 10% or less of the surviving company's shares and no merger consideration is paid, so the surviving company's shareholders typically do not vote or receive appraisal rights; shareholders holding 20% or more may object within two weeks of notice, which would prevent the small-scale procedure. Such mergers commonly affect share count and ownership percentages of existing holders.",
+  "company_short": "HLB bioStep"
+ }
+}

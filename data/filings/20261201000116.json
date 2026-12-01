@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000116",
+ "rcept_dt": "20261201",
+ "corp_code": "00173698",
+ "corp_name": "신일전자",
+ "corp_name_eng": "SHINIL ELECTRONICS CO.,LTD",
+ "stock_code": "002700",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000116",
+ "summary": {
+  "headline": "Shinil Electronics to buy back up to KRW 1bn of its common shares via exchange purchases",
+  "what_happened": "On Dec 1, 2026, Shinil Electronics' board resolved to acquire 1,068,376 common shares for an expected amount of KRW 999,999,936, through on-exchange purchases with Korea Investment & Securities as the brokerage, during the period Dec 2, 2026 to Feb 26, 2027. The stated purpose is share price stabilization and shareholder value enhancement, and the expected amount is calculated at the prior day's closing price of KRW 936 and may vary with actual purchase prices.",
+  "key_numbers": [
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 999,999,936 (about KRW 1bn)"
+   },
+   {
+    "label": "Common shares to be acquired",
+    "value": "1,068,376"
+   },
+   {
+    "label": "Holdings before resolution (common shares)",
+    "value": "4,250,409 (6.20%)"
+   },
+   {
+    "label": "Daily buy order limit (common shares)",
+    "value": "106,837"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 2, 2026 to Feb 26, 2027"
+   }
+  ],
+  "why_it_matters": "A share buyback filing of this type means the company intends to repurchase its own shares from the market, which can reduce the number of shares outstanding and is often aimed at supporting the share price or returning value to shareholders. Shareholders should note that the filing states the amount is an estimate that may change with actual purchase prices, and that acquired shares may later be held as treasury stock or cancelled.",
+  "company_short": "Shinil Electronics"
+ }
+}

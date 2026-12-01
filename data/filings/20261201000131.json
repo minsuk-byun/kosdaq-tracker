@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000131",
+ "rcept_dt": "20261201",
+ "corp_code": "00218575",
+ "corp_name": "황금에스티",
+ "corp_name_eng": "Hwang Kum Steel & Technology Co., Ltd",
+ "stock_code": "032560",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000131",
+ "summary": {
+  "headline": "Hwang Kum Steel & Technology signs KRW 3bn share buyback trust contract, to Nov 30, 2027",
+  "what_happened": "On Dec 1, 2026, Hwang Kum Steel & Technology Co., Ltd's board resolved to enter a new trust contract for acquiring its own shares, with a contract amount of KRW 3bn, running from Dec 1, 2026 to Nov 30, 2027. The contract is with KB Securities Co., Ltd., and the stated purpose is to stabilize the share price and enhance shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Nov 30, 2027"
+   },
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "550,458 shares"
+   },
+   {
+    "label": "Planned acquisition price (common)",
+    "value": "KRW 5,450 per share"
+   },
+   {
+    "label": "Treasury shares held before contract (common)",
+    "value": "11,218 shares (0.07%)"
+   }
+  ],
+  "why_it_matters": "A share buyback trust contract means a company entrusts a securities firm to buy back its own shares on the market over a set period, which can reduce the number of shares outstanding and is often intended to support the share price. The actual number of shares acquired and the price paid may differ from the planned figures depending on market prices.",
+  "company_short": "Hwang Kum Steel & Technology"
+ }
+}

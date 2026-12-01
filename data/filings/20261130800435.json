@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800435",
+ "rcept_dt": "20261130",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800435",
+ "summary": {
+  "headline": "LIG Defense&Aerospace amends KRW 163.6bn supply contract with Korea's DAPA; end date extended to Feb 29, 2028",
+  "what_happened": "LIG Defense&Aerospace filed a corrected disclosure for its single supply contract with the Defense Acquisition Program Administration (DAPA) of South Korea for the mass production of the Maritime Surveillance Radar-II project and related work. The correction was made at the customer's request to change the delivery schedule, extending the contract period end date from Dec 17, 2027 to Feb 29, 2028. The contract, first disclosed on May 14, 2021, has a stated amount of KRW 163.6bn, equal to 10.22% of the company's 2020 consolidated revenue.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 163.6bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.22%"
+   },
+   {
+    "label": "Recent revenue (2020 consolidated)",
+    "value": "KRW 1.6tn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Feb 29, 2028 (previously Dec 17, 2027)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "May 14, 2021"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea are usually filed when terms such as delivery schedules or contract periods change, often at the customer's request. Such filings are generally intended to inform investors of changes to the timing or scope of previously disclosed contracts.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

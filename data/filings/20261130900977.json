@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900977",
+ "rcept_dt": "20261130",
+ "corp_code": "01211232",
+ "corp_name": "코윈로보틱스",
+ "corp_name_eng": "COWIN ROBOTICS Co., Ltd",
+ "stock_code": "282880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900977",
+ "summary": {
+  "headline": "COWIN ROBOTICS extends battery-automation supply contract to Dec 31, 2026; KRW 32.7bn value",
+  "what_happened": "COWIN ROBOTICS filed a corrected disclosure on Nov 30, 2026 for its supply contract for a secondary battery process automation system (Phase 2). The correction changes only the contract period end date, from Nov 30, 2026 to Dec 31, 2026, and the related disclosure-deferral deadline. The contract amount is KRW 32,711,087,744, equal to 16.26% of the company's recent revenue of KRW 201,154,916,332 (2022 consolidated).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, total)",
+    "value": "KRW 32.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.26%"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 201.2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2023 to Dec 31, 2026 (extended from Nov 30, 2026)"
+   },
+   {
+    "label": "Contract value in foreign currency",
+    "value": "USD 25,089,038.00"
+   }
+  ],
+  "why_it_matters": "A supply contract disclosure of this type reports a company's sales agreement and its size relative to recent revenue, and a correction to the contract period usually reflects a change in project timing rather than a change in the contract's value. Shareholders typically use such filings to understand a company's order pipeline and how dependent its revenue is on individual contracts.",
+  "company_short": "COWIN Robotics"
+ }
+}

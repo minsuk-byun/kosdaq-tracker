@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001064",
+ "rcept_dt": "20261130",
+ "corp_code": "00356839",
+ "corp_name": "메디콕스",
+ "corp_name_eng": "MEDICOX Co., Ltd.",
+ "stock_code": "054180",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001064",
+ "summary": {
+  "headline": "MEDICOX: third-party rights offering of 4,008,016 new shares, KRW 4.0bn for operating funds",
+  "what_happened": "On Nov 30, 2026, MEDICOX Co., Ltd.'s board resolved a third-party allotment rights offering of 4,008,016 common shares at an issue price of KRW 998 per share, with payment due Dec 8, 2026 and listing expected Dec 29, 2026. The shares are allotted to 씨오홀딩스투자조합 (C.O Holdings Investment Partnership) and are subject to a one-year lock-up; the filing states the largest shareholder is expected to change to this partnership upon payment. Trading in the company's shares has been suspended since Jul 3, 2025.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "4,008,016 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 998"
+   },
+   {
+    "label": "Appraised value per share (basis)",
+    "value": "KRW 1,108"
+   },
+   {
+    "label": "Discount to appraised value",
+    "value": "9.93%"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 4.0bn (KRW 3,999,999,968)"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings typically issue new shares to a specific investor rather than existing shareholders, which can dilute existing holders' stakes and may shift control if the new holder becomes the largest shareholder. Lock-up and listing timing terms in such filings determine when the new shares can be sold.",
+  "company_short": "MEDICOX"
+ }
+}

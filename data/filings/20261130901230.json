@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901230",
+ "rcept_dt": "20261130",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901230",
+ "summary": {
+  "headline": "VitzroSys: Largest shareholder changes to Woosujeonggi via convertible bond conversion, stake 33.13%",
+  "what_happened": "On Nov 27, 2026, the largest shareholder of VitzroSys changed from VH1 Co. (with a related party) to Woosujeonggi Co. (with a related party), following the conversion of the 13th series convertible bonds into shares. Woosujeonggi's ownership of the company's shares rose from 3,634,922 shares (28.88%) to 4,434,922 shares (33.13%) as stated in the filing; the change was confirmed on the same date.",
+  "key_numbers": [
+   {
+    "label": "Ownership before change",
+    "value": "28.88% (3,634,922 shares)"
+   },
+   {
+    "label": "Ownership after change",
+    "value": "33.13% (4,434,922 shares)"
+   },
+   {
+    "label": "Change date",
+    "value": "Nov 27, 2026"
+   },
+   {
+    "label": "Woosujeonggi shareholding after change",
+    "value": "19.11% (2,557,687 shares)"
+   },
+   {
+    "label": "Debt guarantee provided by VitzroSys to Woosujeonggi (current year)",
+    "value": "KRW 3.745bn"
+   }
+  ],
+  "why_it_matters": "A change in the largest shareholder can signal a shift in control or influence over a listed company, and shareholders in Korea often review the new controlling party's background, stated purpose of acquisition, and any planned changes to executive appointments. Filings of this type are typically triggered by share transfers or conversions of convertible bonds and are disclosed so investors can track changes in ownership structure.",
+  "company_short": "VitzroSys"
+ }
+}

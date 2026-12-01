@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000008",
+ "rcept_dt": "20261201",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000008",
+ "summary": {
+  "headline": "KwangjinInd announces KRW 3bn third-party rights offering, 2,502,090 new common shares at KRW 1,199",
+  "what_happened": "KwangjinInd's board approved on Jul 2, 2026 a third-party rights offering (제3자배정 유상증자) of 2,502,090 new common shares at KRW 1,199 per share, to be allotted to 에스앤와이지속성장2호조합 (S&YG Sustainable Growth No.2 Fund). The filing is a correction (정정) of the original report, with the payment date changed to Dec 28, 2026 and the new-share listing date changed to Jan 18, 2027; the filing notes it has been amended five or more times.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "2,502,090 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,199 (10% discount to reference price of KRW 1,331)"
+   },
+   {
+    "label": "Funds to be raised (operating expenses)",
+    "value": "KRW 3bn (KRW 3,000,005,910)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Listing date of new shares",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering issues new shares to a specific investor or group chosen by the company rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and may change the company's share count and capital structure. Shareholders in Korea typically review the issue price relative to the market price, the purpose of funds raised, and any lock-up on the new shares.",
+  "company_short": "KwangjinInd"
+ }
+}

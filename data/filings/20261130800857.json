@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130800857",
+ "rcept_dt": "20261130",
+ "corp_code": "00972503",
+ "corp_name": "일진하이솔루스",
+ "corp_name_eng": "ILJIN HYSOLUS Co., Ltd.",
+ "stock_code": "271940",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800857",
+ "summary": {
+  "headline": "ILJIN HYSOLUS signs supply deal for 420 bar hydrogen tube trailers with Lotte Air Liquide Energy High",
+  "what_happened": "On Nov 27, 2026, ILJIN HYSOLUS Co., Ltd. entered into a domestic supply contract to deliver 420 bar hydrogen tube trailers to Lotte Air Liquide Energy High Co., Ltd. The contract includes an advance payment and split payment terms, and the contract amount has been withheld as a trade secret.",
+  "key_numbers": [
+   {
+    "label": "Contract signing date",
+    "value": "Nov 27, 2026"
+   },
+   {
+    "label": "Recent revenue (2025, separate K-IFRS statements)",
+    "value": "KRW 81.6bn"
+   },
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed (withheld for business confidentiality)"
+   },
+   {
+    "label": "Disclosure deferral deadline",
+    "value": "Jul 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the company's order intake and can indicate future revenue from its product line, though the contract value is undisclosed and amounts may change as the project progresses. Shareholders typically monitor such filings to track the company's business pipeline.",
+  "company_short": "ILJIN HYSOLUS"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001804",
+ "rcept_dt": "20261201",
+ "corp_code": "01022902",
+ "corp_name": "애드바이오텍",
+ "corp_name_eng": "ADBIOTECH Co.,Ltd.",
+ "stock_code": "179530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001804",
+ "summary": {
+  "headline": "ADBIOTECH to issue KRW 11bn convertible bonds; maturity moved to Dec 8, 2029 in amendment",
+  "what_happened": "ADBIOTECH Co.,Ltd. filed a corrected material-event report on its convertible bond issuance decision, with the payment schedule amended (the company says this follows 11 corrections since the original board resolution on Jun 26, 2026). The amended filing sets the bond maturity at Dec 8, 2029 (previously Nov 30, 2029), with a new issue amount of KRW 11bn and a conversion period from Nov 30, 2027 to Oct 30, 2029 per the company's schedule.",
+  "key_numbers": [
+   {
+    "label": "Newly issued convertible bonds",
+    "value": "KRW 11bn"
+   },
+   {
+    "label": "Coupon (annual face rate)",
+    "value": "6.0%"
+   },
+   {
+    "label": "Call option cap per bondholder",
+    "value": "50% of issue amount"
+   },
+   {
+    "label": "Maximum call option purchase amount",
+    "value": "KRW 5.5bn"
+   },
+   {
+    "label": "Shares obtainable via call option conversion (initial conversion price)",
+    "value": "5,901,287 common shares (17.96% stake)"
+   },
+   {
+    "label": "Total shares potentially issuable after conversion (existing + new)",
+    "value": "17,972,017 shares; 66.69% of outstanding shares"
+   }
+  ],
+  "why_it_matters": "Convertible bond filings like this typically mean that existing shareholders may face dilution if bonds are converted into new shares, and that bondholders may have early redemption or call-option rights that affect the company's cash obligations and ownership structure. The schedule changes in corrected filings can signal shifts in the timing of funding and conversion for shareholders.",
+  "company_short": "ADBIOTECH"
+ }
+}

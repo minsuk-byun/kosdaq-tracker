@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001803",
+ "rcept_dt": "20261201",
+ "corp_code": "01022902",
+ "corp_name": "애드바이오텍",
+ "corp_name_eng": "ADBIOTECH Co.,Ltd.",
+ "stock_code": "179530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001803",
+ "summary": {
+  "headline": "ADBIOTECH issues KRW 2.3bn convertible bonds (10th series, private placement); payment completed Nov 30, 2026",
+  "what_happened": "On Nov 30, 2026, ADBIOTECH filed a corrected report on its convertible bond issuance decision, dated May 28, 2026. The filing changes the issuance method and the wording for principal and put-option amounts, and records that the bond payment (납입) was completed on Nov 30, 2026 after more than five corrections caused by payment-schedule changes. The bonds are a private placement, with conversion possible from Nov 30, 2027 to Oct 30, 2029.",
+  "key_numbers": [
+   {
+    "label": "Bond issue size (10th series)",
+    "value": "KRW 2.3bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "3.5% coupon / 5.0% maturity yield"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Nov 30, 2029"
+   },
+   {
+    "label": "Conversion price (initial)",
+    "value": "KRW 932 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,467,811 shares (11.14% of total shares)"
+   },
+   {
+    "label": "Redemption at maturity",
+    "value": "104.8442% of face value"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond issuances can dilute existing shareholders if the bonds are converted into new shares, and the conversion price can be adjusted if the share price falls. Put options and early-redemption terms give bondholders rights to demand repayment before maturity, which can affect the company's cash position.",
+  "company_short": "ADBIOTECH"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800451",
+ "rcept_dt": "20261130",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800451",
+ "summary": {
+  "headline": "Kolon Global amends GH Biz&Goyang contract, raising value to KRW 231.5bn (8.9% of sales)",
+  "what_happened": "Kolon Global Corporation filed a corrected disclosure of its single supply contract for the GH Biz&Goyang construction project with Gyeonggi Housing & Urban Corporation, a construction award. The contract amount was revised from KRW 230.2bn to KRW 231.5bn, the start date moved from Oct 1, 2025 to Nov 7, 2025, and the correction was made because of a contract change.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT included, company's 56% share)",
+    "value": "KRW 231.5bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 230.2bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "8.90%"
+   },
+   {
+    "label": "Total contract amount (100%)",
+    "value": "KRW 413.4bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 7, 2025 to Oct 31, 2029"
+   }
+  ],
+  "why_it_matters": "Corrections to large construction contract disclosures typically reflect changes in contract value or schedule agreed with the client, and they update investors on the size and timing of expected construction revenue. Contract amounts and construction periods may change with construction progress, as the filing itself notes.",
+  "company_short": "Kolon Global"
+ }
+}

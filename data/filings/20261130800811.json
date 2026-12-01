@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800811",
+ "rcept_dt": "20261130",
+ "corp_code": "00124197",
+ "corp_name": "세아제강지주",
+ "corp_name_eng": "SeAH Steel Holdings Corporation",
+ "stock_code": "003030",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800811",
+ "summary": {
+  "headline": "SeAH Steel Holdings: subsidiary signs KRW 98.1bn gas pipe supply deal with SeAH Steel America",
+  "what_happened": "SeAH Steel Holdings Corporation disclosed that its subsidiary SeAH Steel Co., Ltd. signed a supply contract for welded carbon steel pipes for a high-pressure natural gas pipeline project of about 230km in Canada, with the contract counterparty SeAH Steel America, an affiliate. The contract was signed on Dec 22, 2025, with a contract period from Dec 22, 2025 to Dec 31, 2026, and this correction amends the contract end date from Nov 30, 2026 to Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 98.1bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.4%"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated basis)",
+    "value": "KRW 1.81tn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 20 days after product delivery and submission of related documents"
+   },
+   {
+    "label": "Contract end date (as corrected)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea show the size of a company's or subsidiary's order relative to its recent revenue, along with the counterparty, period and payment terms. Such filings are typically made so shareholders can gauge the scale of new business, and corrections like this one usually update contract details such as end dates.",
+  "company_short": "SeAH Steel Holdings"
+ }
+}

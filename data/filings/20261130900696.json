@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900696",
+ "rcept_dt": "20261130",
+ "corp_code": "01063884",
+ "corp_name": "솔디펜스",
+ "corp_name_eng": "SolDefense Co., Ltd.",
+ "stock_code": "215090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900696",
+ "summary": {
+  "headline": "SolDefense amends KRW 2.26bn supply contract with Hanwha Aerospace for multiple rocket launchers",
+  "what_happened": "SolDefense Co., Ltd. filed a corrected disclosure for its single supply contract for multiple rocket launchers (NGU, GCU) with Hanwha Aerospace Co., Ltd., with the correction stated as a change in the delivery schedule. The contract period end date was revised from Nov 30, 2026 to Dec 31, 2027, and the contract was signed on Feb 3, 2026, with supply in Daejeon.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 2.26bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.38%"
+   },
+   {
+    "label": "SolDefense recent revenue (2024, separate statements)",
+    "value": "KRW 21.76bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 3, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Cash payment within 10 days after the end of the goods billing period; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when their value is significant relative to a company's revenue, and corrections to schedules or contract periods are usually disclosed so shareholders can track changes to expected delivery timing. Such filings generally indicate changes in contract terms rather than a change in the underlying business relationship.",
+  "company_short": "SolDefense"
+ }
+}

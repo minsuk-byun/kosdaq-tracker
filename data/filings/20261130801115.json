@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130801115",
+ "rcept_dt": "20261130",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801115",
+ "summary": {
+  "headline": "Samho Development amends Pyeongtaek-Osong double-track contract to KRW 87.93bn (28.59% of sales)",
+  "what_happened": "Samho Development filed a corrected disclosure for its supply contract on the Pyeongtaek-Osong 2nd Double-Track Construction Section 2, with the contract amount revised due to design changes. The contract amount was changed from KRW 87.02bn to KRW 87.93bn, and the contract is with SK Ecoplant Co., Ltd., running from Jun 12, 2023 to Jun 30, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 87.93bn (previously KRW 87.02bn)"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "28.59% (previously 28.30%)"
+   },
+   {
+    "label": "Recent sales (2022, K-IFRS consolidated)",
+    "value": "KRW 307.52bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 12, 2023 to Jun 30, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply-contract filings generally indicate that the value or terms of a previously disclosed major contract have changed, which can affect expectations about a company's future revenue. Such contracts are typically subject to adjustment during construction, so shareholders often look at the revised amount and timing together with the original disclosure.",
+  "company_short": "Samho Development"
+ }
+}

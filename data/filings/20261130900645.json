@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900645",
+ "rcept_dt": "20261130",
+ "corp_code": "01480708",
+ "corp_name": "HEM파마",
+ "corp_name_eng": "HEM Pharma Inc.",
+ "stock_code": "376270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900645",
+ "summary": {
+  "headline": "HEM Pharma signs KRW 4.63bn supply contract for new probiotic product with access business group",
+  "what_happened": "HEM Pharma Inc. filed a corrected disclosure of a single supply contract for a new probiotic product, with counterparty access business group, covering domestic and overseas supply. The corrected filing changes the confirmed contract amount from KRW 4,624,661,865 to KRW 4,625,840,915, which is 35.64% of recent revenue; the contract was signed on Jun 23, 2026 and runs to Feb 12, 2027.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 4.63bn (KRW 4,625,840,915)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 4.62bn (KRW 4,624,661,865)"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "35.64%"
+   },
+   {
+    "label": "Recent revenue (Dec 2025 consolidated)",
+    "value": "KRW 12.98bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 23, 2026 to Feb 12, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are typically reported when they reach a set share of a company's revenue, and a correction usually reflects updated contract values or terms rather than a new deal. Such filings give shareholders information on the size and timing of expected sales, though amounts and periods may change as the contract progresses.",
+  "company_short": "HEM Pharma"
+ }
+}

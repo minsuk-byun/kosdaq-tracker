@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130900378",
+ "rcept_dt": "20261130",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900378",
+ "summary": {
+  "headline": "SEBO M&E wins KRW 80bn Pyeongtaek pipe works contract (amended to KRW 80.02bn)",
+  "what_happened": "SEBO Manufacturing Engineering Corporation amended its earlier filing on a single supply contract for the \"Pyeongtaek Pipe Works 2\" project, changing the confirmed contract amount from KRW 80bn to KRW 80.021bn. The contract is with Samsung E&A, runs from May 26, 2026 to Dec 31, 2027, is for domestic delivery under a self-production method, and was signed on May 14, 2026, the date the company received the contract.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (excl. VAT)",
+    "value": "KRW 80.02bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 80bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "11.18%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 26, 2026 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures of this kind typically inform shareholders of a company's order backlog and the scale of a specific project relative to recent revenue. Amendments to contract amounts are usually disclosed so investors can track changes to previously announced orders.",
+  "company_short": "SEBO M&E"
+ }
+}

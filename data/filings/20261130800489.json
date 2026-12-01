@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800489",
+ "rcept_dt": "20261130",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800489",
+ "summary": {
+  "headline": "Kolon Corp. amends GH Biz&Goyang construction contract, value at KRW 231.5bn",
+  "what_happened": "Kolon Corporation filed a corrected disclosure of a single supply contract for the GH Biz&Goyang construction project in Goyang, Gyeonggi-do, which was amended by a change agreement. The contract is being carried out by its subsidiary Kolon Global Corp., with Gyeonggi Housing & Urban Corporation as the counterparty. The filing states the contract amount as KRW 231.5bn (including VAT, representing Kolon's 56% share) and a construction period of about 48 months from the start date of Nov 7, 2025 to Oct 31, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected, Kolon share 56%)",
+    "value": "KRW 231.5bn"
+   },
+   {
+    "label": "Total contract amount (corrected)",
+    "value": "KRW 413.4bn"
+   },
+   {
+    "label": "Share of recent revenue (subsidiary filing)",
+    "value": "8.90%"
+   },
+   {
+    "label": "Subsidiary's most recent revenue (as of end-2022)",
+    "value": "KRW 2,602.1bn"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 48 months (Nov 7, 2025 to Oct 31, 2029)"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts disclosed in Korea typically indicate a significant order for the contracting company and can affect its future revenue and project backlog. Amendments to such contracts are usually disclosed because changes to amounts or schedules can alter the expected timing and size of those revenues.",
+  "company_short": "Kolon Corp."
+ }
+}

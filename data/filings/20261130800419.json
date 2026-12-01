@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800419",
+ "rcept_dt": "20261130",
+ "corp_code": "00103662",
+ "corp_name": "광명전기",
+ "corp_name_eng": "KWANG MYUNG ELECTRIC CO.,LTD",
+ "stock_code": "017040",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]투자판단관련주요경영사항              (최대주주 변경을 수반하는 주식양수도계약 체결)",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800419",
+ "summary": {
+  "headline": "KWANG MYUNG ELECTRIC: Largest shareholder agrees to sell 19.57% stake to P&C Tech for KRW 30.5bn",
+  "what_happened": "KWANG MYUNG ELECTRIC's largest shareholder, Naban Holdings, signed an agreement on Oct 22, 2025 to transfer 8,483,144 common shares (19.57% stake) to P&C Tech Co., Ltd. The total transfer price is KRW 30.5bn, payable in installments, with the final payment scheduled for Mar 31, 2027. This amended filing, dated Nov 30, 2026, changes the schedule for the second interim payment (中道金 2nd installment) from Nov 30, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Shares transferred",
+    "value": "8,483,144 shares (19.57%)"
+   },
+   {
+    "label": "Total transfer price",
+    "value": "KRW 30.5bn"
+   },
+   {
+    "label": "Payment on contract date (Oct 22, 2025)",
+    "value": "KRW 4.575bn"
+   },
+   {
+    "label": "Second interim payment (revised date)",
+    "value": "KRW 5.387bn, due Mar 31, 2027"
+   },
+   {
+    "label": "Final payment (due Mar 31, 2027)",
+    "value": "KRW 2.25bn"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder through a share transfer agreement typically means control of a listed company may pass to a new party once the payments and share transfers are completed. Such filings are generally relevant to shareholders because they signal possible future changes in management and strategic direction, subject to the terms being carried out as agreed.",
+  "company_short": "KWANG MYUNG ELECTRIC"
+ }
+}

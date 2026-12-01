@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800490",
+ "rcept_dt": "20261130",
+ "corp_code": "00159209",
+ "corp_name": "한전기술",
+ "corp_name_eng": "KEPCO Engineering & Construction Company, Inc",
+ "stock_code": "052690",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800490",
+ "summary": {
+  "headline": "KEPCO E&C unit extends Saeul 3,4 nuclear design contract to Sep 30, 2027; value KRW 574.8bn",
+  "what_happened": "KEPCO Engineering & Construction (한전기술) filed a corrected disclosure for its single supply contract for comprehensive design services on Saeul Nuclear Power Plant Units 3 and 4 with Korea Hydro & Nuclear Power, a related company. The filing states the contract period was extended to Sep 30, 2027 from the previously stated Nov 30, 2026, and the contract amount was revised to KRW 574.8bn from KRW 565.3bn, with the increase reflected from a prior 14th amendment that did not meet the disclosure threshold.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (revised)",
+    "value": "KRW 574.8bn"
+   },
+   {
+    "label": "Contract amount (previous)",
+    "value": "KRW 565.3bn"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Sep 30, 2027"
+   },
+   {
+    "label": "Contract period end (previous)",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "117.25%"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically update the value or duration of a previously disclosed contract, giving shareholders a revised view of contract size and timing relative to recent revenue. Such amendments are often driven by changes in project scope or schedule.",
+  "company_short": "KEPCO E&C"
+ }
+}

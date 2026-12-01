@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130800560",
+ "rcept_dt": "20261130",
+ "corp_code": "00159218",
+ "corp_name": "한전KPS",
+ "corp_name_eng": "KEPCO Plant Service & Engineering Co., Ltd",
+ "stock_code": "051600",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800560",
+ "summary": {
+  "headline": "KEPCO Plant Service wins KRW 99.7bn CHP maintenance contract with Korea District Heating Corp",
+  "what_happened": "KEPCO Plant Service & Engineering disclosed a single supply contract for the 2025 mid-to-large CHP routine maintenance work, with Korea District Heating Corporation as the counterparty, covering power facilities at the Hwaseong combined heat and power plant and 7 other branch sites. The contract was signed on Nov 30, 2026, with a period from Dec 2, 2024 to Dec 1, 2027, and was disclosed because the amount after a third change contract reached the disclosure threshold; the original contract was first signed on Nov 29, 2024 and work is ongoing.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 99.66bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.58tn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "6.32%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2024 to Dec 1, 2027"
+   },
+   {
+    "label": "Contract / award date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Advance payment / down payment",
+    "value": "None"
+   }
+  ],
+  "why_it_matters": "For Korean-listed service and engineering companies, a single large contract disclosure typically signals a meaningful new or expanded order backlog that can support future revenue visibility for shareholders. Disclosures of this kind are also commonly triggered by change contracts that push an existing project over the reporting threshold, so the full history of the contract is often relevant.",
+  "company_short": "KEPCO Plant Service & Engineering"
+ }
+}

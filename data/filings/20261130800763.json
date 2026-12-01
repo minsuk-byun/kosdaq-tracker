@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800763",
+ "rcept_dt": "20261130",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800763",
+ "summary": {
+  "headline": "Kolon Global amends KRW 481.06bn Seoul Sewoon 4-district redevelopment contract, end date extended to Nov 26, 2027",
+  "what_happened": "Kolon Global Corporation filed a corrected disclosure on Nov 30, 2026 for its supply contract (construction works) for the Sewoon 4th District urban redevelopment project in Seoul. The correction changes the contract period end date from a blank entry to Nov 26, 2027, due to a change in contract period. The company states it is currently negotiating the construction period with the client, Seoul Housing & Communities Corporation, and will re-disclose once confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 481.06bn"
+   },
+   {
+    "label": "Recent revenue (end-2017, consolidated)",
+    "value": "KRW 3.65tn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "13.17%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 15, 2019"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Nov 26, 2027"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea inform shareholders of new or amended major orders that can affect a company's future revenue and backlog. Corrections to contract periods or amounts typically signal changes in project timing that shareholders may want to track through the company's follow-up disclosures.",
+  "company_short": "Kolon Global"
+ }
+}

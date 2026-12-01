@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901017",
+ "rcept_dt": "20261130",
+ "corp_code": "00963976",
+ "corp_name": "SG",
+ "corp_name_eng": "SG CO., LTD.",
+ "stock_code": "255220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901017",
+ "summary": {
+  "headline": "SG Co., Ltd. amends asphalt supply contract with Public Procurement Service to KRW 104.8bn on raw material costs",
+  "what_happened": "SG Co., Ltd. filed a corrected disclosure on Nov 30, 2026 for its single supply contract for asphalt concrete (ascon) delivery to the Public Procurement Service. The contract amount was increased from KRW 98.4bn to KRW 104.8bn due to raw material price changes, and the contract is price-linked, so the amount may change further. The contract period runs from Aug 1, 2026 to Jul 31, 2028, with products delivered to demand institutions in the Seoul metropolitan area.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 104.82bn (previously KRW 98.39bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "102.52% (previously 96.23%)"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 102.25bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 1, 2026 to Jul 31, 2028"
+   },
+   {
+    "label": "Contract date",
+    "value": "Aug 1, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contracts with public institutions are disclosed when they are large relative to a company's revenue, and amendments to contract amounts, especially price-linked adjustments, show changes in expected sales value that shareholders may want to monitor. Such filings do not by themselves indicate the financial outcome of the contract, which depends on actual deliveries and costs.",
+  "company_short": "SG Co., Ltd."
+ }
+}

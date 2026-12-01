@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001542",
+ "rcept_dt": "20261130",
+ "corp_code": "00116426",
+ "corp_name": "이렘",
+ "corp_name_eng": "IREM Co.,Ltd.",
+ "stock_code": "009730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001542",
+ "summary": {
+  "headline": "IREM Co.,Ltd. amends rights offering: 4,594,536 new shares at KRW 1,060, KRW 4.1bn for operations",
+  "what_happened": "IREM Co.,Ltd. filed a corrected major-matters report on Nov 30, 2026, amending its April 24, 2026 rights offering decision to reflect the payment results: the number of new common shares was revised from 4,800,000 to 4,594,536, and the operating funds allocation was revised from KRW 4,328,000,000 to KRW 4,110,208,160. The fixed issue price is KRW 1,060 per share, with payment scheduled for Nov 30, 2026 and listing expected on Dec 11, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "4,594,536 shares (previously 4,800,000)"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 1,060"
+   },
+   {
+    "label": "Operating funds (corrected)",
+    "value": "KRW 4.11bn (previously KRW 4.33bn)"
+   },
+   {
+    "label": "Facility funds",
+    "value": "KRW 760m"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "8,065,537 common shares"
+   }
+  ],
+  "why_it_matters": "Rights offerings give existing shareholders the first right to subscribe to new shares, usually at a discount to market price, and can dilute holdings of those who do not participate. Corrections like this one typically reflect the final subscription and payment results and change the number of shares issued and the amount of funds raised.",
+  "company_short": "IREM"
+ }
+}

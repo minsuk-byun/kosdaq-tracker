@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130901120",
+ "rcept_dt": "20261130",
+ "corp_code": "00308896",
+ "corp_name": "셀피글로벌",
+ "corp_name_eng": "Cellfie Global Co.,Ltd.",
+ "stock_code": "068940",
+ "corp_cls": "K",
+ "report_nm": "기타주요경영사항              (제12회차 전환사채권 발행결정 철회)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901120",
+ "summary": {
+  "headline": "Cellfie Global withdraws KRW 1bn 12th convertible bond issuance decision",
+  "what_happened": "Cellfie Global Co.,Ltd. withdrew its decision to issue its 12th series of convertible bonds, which had been planned for a total issuance amount of KRW 1bn with Sanok Korea Co., Ltd. as the allottee. The withdrawal, dated Nov 30, 2026, was made by mutual agreement after the subscriber requested it, and the scheduled payment date of Nov 30, 2026 was the same as the withdrawal date.",
+  "key_numbers": [
+   {
+    "label": "Total issuance amount (withdrawn)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Original initial filing date",
+    "value": "Apr 30, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Withdrawal date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "A withdrawal of a convertible bond issuance means the planned issuance will not proceed, so the potential future share dilution that the bonds could have caused will not occur through this issuance. Shareholders generally treat such withdrawals as a change to the company's planned financing, and the filing itself does not state the reasons beyond the mutual agreement.",
+  "company_short": "Cellfie Global"
+ }
+}

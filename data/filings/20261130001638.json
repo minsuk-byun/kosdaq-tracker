@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001638",
+ "rcept_dt": "20261130",
+ "corp_code": "00111838",
+ "corp_name": "대원",
+ "corp_name_eng": "DAEWON CO., LTD.",
+ "stock_code": "007680",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001638",
+ "summary": {
+  "headline": "Daewon Co., Ltd. decides KRW 2bn share buyback, 757,575 common shares, Dec 1, 2026 to Feb 23, 2027",
+  "what_happened": "Daewon Co., Ltd. resolved on Nov 30, 2026 to acquire up to 757,575 common shares on the KOSDAQ market through direct on-market purchases, with an expected acquisition amount of KRW 2bn. The acquisition period is expected to run from Dec 1, 2026 to Feb 23, 2027, and the stated purpose is share price stabilization and enhancing shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Expected shares to acquire",
+    "value": "757,575 common shares"
+   },
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 1, 2026 to Feb 23, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "75,757 common shares"
+   },
+   {
+    "label": "Acquisition amount limit (distributable profit basis)",
+    "value": "KRW 226bn"
+   }
+  ],
+  "why_it_matters": "A share buyback filing like this generally means a listed company plans to purchase its own shares on the open market, which can reduce the number of shares outstanding and is often undertaken to support the share price or return value to shareholders. The actual number of shares acquired may differ from the planned amount, depending on share price movements within the approved limit.",
+  "company_short": "Daewon Co., Ltd."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901281",
+ "rcept_dt": "20261130",
+ "corp_code": "01423837",
+ "corp_name": "모아데이타",
+ "corp_name_eng": "Moadata Co., Ltd.",
+ "stock_code": "288980",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901281",
+ "summary": {
+  "headline": "Moadata: Largest shareholder Lee Geon-woong pledges 103,488 shares as collateral (KRW 6bn)",
+  "what_happened": "Lee Geon-woong, the largest shareholder of Moadata Co., Ltd., entered into a share pledge agreement on Jul 28, 2026, in which 103,488 shares were pledged as collateral. The filing states the pledge relates to a joint guarantee (pledge creation) for the company's 11th convertible bond, and the pledged shares are held by QCP New Technology Investment Fund No. 28 as pledgee. The filing notes the pledged shares represent 1.38% of the company's shares as of the filing date, and that the total debt amount is KRW 3.54bn.",
+  "key_numbers": [
+   {
+    "label": "Shares pledged",
+    "value": "103,488 shares"
+   },
+   {
+    "label": "Ownership stake (as of filing date)",
+    "value": "1.38%"
+   },
+   {
+    "label": "Pledge amount (secured amount)",
+    "value": "KRW 6bn"
+   },
+   {
+    "label": "Total debt (borrowing) amount",
+    "value": "KRW 3.54bn"
+   },
+   {
+    "label": "Pledge agreement date",
+    "value": "Jul 28, 2026"
+   }
+  ],
+  "why_it_matters": "Share pledges by major shareholders are generally disclosed so investors can see that a controlling or largest shareholder's shares are encumbered by debt or guarantees. Depending on the terms, if the secured debt is not repaid or collateral ratios fall short, the pledged shares may be enforced, which can affect ownership and the shareholder structure.",
+  "company_short": "Moadata"
+ }
+}

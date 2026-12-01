@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901220",
+ "rcept_dt": "20261130",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901220",
+ "summary": {
+  "headline": "YEST Co.,Ltd. extends KRW 12.4bn semiconductor equipment supply contract with Samsung Electronics to Sep 2027",
+  "what_happened": "YEST Co.,Ltd. amended a previously filed single supply contract for semiconductor manufacturing equipment with Samsung Electronics Co., Ltd., at the customer's request. The contract period was changed from June 1, 2026 – Nov 30, 2026 to June 1, 2026 – Sep 30, 2027, while the confirmed contract amount is unchanged at KRW 12.38bn (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 12.38bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.22%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 87.06bn"
+   },
+   {
+    "label": "Amended contract end date",
+    "value": "Sep 30, 2027 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 1, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to supply contracts disclosed by listed companies typically reflect changes in delivery or performance schedules agreed with customers, and can affect the timing of expected revenue recognition for shareholders. Such filings are generally issued to keep the market informed of material changes to previously disclosed contract terms.",
+  "company_short": "YEST"
+ }
+}

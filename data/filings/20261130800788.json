@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800788",
+ "rcept_dt": "20261130",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800788",
+ "summary": {
+  "headline": "TY Holdings' subsidiary Taeyoung Construction approves KRW 38bn debt-to-equity rights offering at KRW 2,310/share",
+  "what_happened": "On Nov 30, 2026, the board of Taeyoung Construction Co., Ltd., a subsidiary of TY Holdings Co., Ltd., resolved a third-party allotment rights offering of 16,464,288 new common shares at KRW 2,310 per share, par value KRW 500. The offering is a debt-to-equity conversion of unsecured financial creditors' claims, carried out under a creditor council resolution dated Apr 30, 2024, with no cash inflow; payment is scheduled for Dec 8, 2026 and listing for Dec 22, 2026. The new shares will be held in custody with the Korea Securities Depository for one year, from Dec 22, 2026 to Dec 21, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "16,464,288"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,310"
+   },
+   {
+    "label": "Amount of debt converted (use of funds)",
+    "value": "KRW 38.03bn"
+   },
+   {
+    "label": "Common shares outstanding before offering",
+    "value": "341,356,672"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "Debt-to-equity conversions of this kind typically reduce a company's debt and increase its equity capital, but they also add new shares that can dilute existing shareholders' ownership and per-share value. Shareholders generally should check the issue price, the number of new shares relative to shares already outstanding, and any lock-up terms when assessing such filings.",
+  "company_short": "Taeyoung Construction (subsidiary of TY Holdings)"
+ }
+}

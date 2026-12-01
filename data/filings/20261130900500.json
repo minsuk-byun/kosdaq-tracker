@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130900500",
+ "rcept_dt": "20261130",
+ "corp_code": "01190124",
+ "corp_name": "미디어젠",
+ "corp_name_eng": "MediaZen, Inc.",
+ "stock_code": "279600",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900500",
+ "summary": {
+  "headline": "MediaZen amends voice recognition S/W supply contract; value raised to KRW 8.74bn",
+  "what_happened": "MediaZen, Inc. filed a corrected disclosure for its major supply contract for voice recognition software development, following a change agreement. The confirmed contract amount was revised from KRW 8.599bn to KRW 8.737bn, and the contract period end date was extended from Dec 31, 2026 to Jan 31, 2027, with a third interim payment and revised final payment terms.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 8.737bn (previously KRW 8.599bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "68.5% (previously 67.4%)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Jan 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Original contract date",
+    "value": "Jun 24, 2024"
+   }
+  ],
+  "why_it_matters": "In Korea, large single supply contract disclosures and their corrections give shareholders information on the size and timing of a company's major contracts, which are typically reported against recent revenue. Amendments to contract value or period are generally disclosed so investors can track changes to expected contract performance.",
+  "company_short": "MediaZen"
+ }
+}

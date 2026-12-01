@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900365",
+ "rcept_dt": "20261130",
+ "corp_code": "00761952",
+ "corp_name": "아나패스",
+ "corp_name_eng": "Anapass, Inc.",
+ "stock_code": "123860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900365",
+ "summary": {
+  "headline": "Anapass: Largest shareholder Lee Kyung-ho amends share pledge contracts; total secured debt KRW 32.6bn",
+  "what_happened": "On Nov 30, 2026, Anapass filed a corrected disclosure for a change-of-largest-shareholder share pledge agreement, stating that the reason was the extension of the pledge period for three existing contracts (Nos. 3, 4 and 5). The filing states that the largest shareholder, Lee Kyung-ho, holds 1,831,630 shares (15.11%) and that the total debt and secured amount under the pledge contracts is KRW 32,634,300,000.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's stake (as of filing date)",
+    "value": "1,831,630 shares (15.11%)"
+   },
+   {
+    "label": "Stake if all pledges are enforced",
+    "value": "189,461 shares (1.56%)"
+   },
+   {
+    "label": "Total debt / secured amount",
+    "value": "KRW 32.6bn"
+   },
+   {
+    "label": "Cumulative pledge contracts / shares pledged",
+    "value": "8 contracts / 1,642,169 shares"
+   },
+   {
+    "label": "Extended pledge period (Nos. 3–5)",
+    "value": "Nov 30, 2026 to May 30, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a share pledge by a largest shareholder is generally disclosed so that investors can see how much of the controlling stake is used as collateral for loans. If the borrower defaults or the loan terms are triggered, the pledged shares may be enforced, which can potentially change ownership and control of the company.",
+  "company_short": "Anapass"
+ }
+}

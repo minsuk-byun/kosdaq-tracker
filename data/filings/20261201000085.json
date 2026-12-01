@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201000085",
+ "rcept_dt": "20261201",
+ "corp_code": "00492894",
+ "corp_name": "젬백스",
+ "corp_name_eng": "GemVax & KAEL Co.,Ltd.",
+ "stock_code": "082270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(영업양도결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000085",
+ "summary": {
+  "headline": "GemVax & KAEL to transfer environmental pollution control unit for KRW 320bn",
+  "what_happened": "GemVax & KAEL Co., Ltd. decided to transfer its environmental pollution control business division (manufacture and sale of chemical filters for semiconductor and display processes) to Kael Co., Ltd. for a transfer price of KRW 320bn, with a fixed payment of KRW 320bn and a possible earn-out of up to KRW 20bn based on 2027–2029 combined EBITDA. The board approved the deal on Nov 30, 2026, and an extraordinary shareholders' meeting is scheduled for Jan 8, 2027, where a special resolution is required.",
+  "key_numbers": [
+   {
+    "label": "Transfer price",
+    "value": "KRW 320bn"
+   },
+   {
+    "label": "Possible earn-out (maximum)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Transfer division share of total assets (2025 year-end)",
+    "value": "43.91%"
+   },
+   {
+    "label": "Transfer division share of total sales",
+    "value": "85.89%"
+   },
+   {
+    "label": "Share purchase claim price limit before deal may be terminated",
+    "value": "KRW 64bn"
+   },
+   {
+    "label": "Expected shareholder meeting date",
+    "value": "Jan 8, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a business transfer of this size is a major corporate event that typically requires a shareholders' special resolution and can give dissenting shareholders the right to demand their shares be purchased by the company at a set price. Such transfers can significantly change a company's business scope and use of proceeds, and shareholders are generally informed of the planned use and any conditions that could lead to the deal being cancelled.",
+  "company_short": "GemVax & KAEL"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001751",
+ "rcept_dt": "20261130",
+ "corp_code": "00766106",
+ "corp_name": "엣지파운드리",
+ "corp_name_eng": "Edge Foundry Co.,Ltd",
+ "stock_code": "105550",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001751",
+ "summary": {
+  "headline": "Edge Foundry extends maturity of KRW 8bn convertible bond to Dec 18, 2026",
+  "what_happened": "Edge Foundry Co.,Ltd (formerly 트루윈 / Truwin) amended a convertible bond issued Aug 29, 2023, with KRW 8bn remaining outstanding after KRW 2bn was acquired early on Aug 28, 2026. With bondholder consent, the maturity of the remaining balance was extended from Nov 30, 2026 to Dec 18, 2026, with 5% interest on the extended period payable at maturity.",
+  "key_numbers": [
+   {
+    "label": "Original issue amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Outstanding balance before maturity",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Extended maturity date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Interest rate after extension",
+    "value": "5% per annum"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,953 per share"
+   }
+  ],
+  "why_it_matters": "Maturity extensions of convertible bonds generally mean the issuer obtains more time to repay or refinance the bond, while bondholders may receive additional interest; for shareholders, such amendments can affect the timing of possible dilution from conversions or repayment obligations. Conversion rights in such bonds are typically limited to a defined exercise window, and in this case the filing states those rights expired and were not extended.",
+  "company_short": "Edge Foundry"
+ }
+}

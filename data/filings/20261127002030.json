@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261127002030",
+ "rcept_dt": "20261130",
+ "corp_code": "01492688",
+ "corp_name": "드림인사이트",
+ "corp_name_eng": "DREAMINSIGHT Co., Ltd.",
+ "stock_code": "362990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002030",
+ "summary": {
+  "headline": "DREAMINSIGHT plans KRW 3bn third-party rights offering; key terms still undetermined",
+  "what_happened": "DREAMINSIGHT Co., Ltd. filed a corrected disclosure (dated Nov 27, 2026) for its rights offering decided on Nov 26, 2026, which is a third-party allotment of 2,398,080 common shares for funding through a small-scale public offering under Korean securities rules. The corrections state that the subscription date, payment date, subscription deposit handling bank and listing dates are now undetermined, and the issue price, base price and final allocations will be disclosed later once the schedule is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Planned funding amount (operating funds)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "New common shares (corrected filing)",
+    "value": "2,398,080 shares (previously stated as shares to be issued; now '-')"
+   },
+   {
+    "label": "Pre-offering common shares outstanding",
+    "value": "16,800,574 shares"
+   },
+   {
+    "label": "Discount rate applied to base price",
+    "value": "10%"
+   },
+   {
+    "label": "Price-related dates",
+    "value": "Subscription and payment dates: undetermined (previously Nov 30, 2026 and Dec 11, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering typically issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake if the shares are issued. Schedule changes and undetermined pricing mean the final terms, dilution level and allocations remain to be disclosed.",
+  "company_short": "DREAMINSIGHT"
+ }
+}

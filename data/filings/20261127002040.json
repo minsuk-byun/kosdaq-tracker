@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261127002040",
+ "rcept_dt": "20261130",
+ "corp_code": "00276083",
+ "corp_name": "피노",
+ "corp_name_eng": "FINO INC.",
+ "stock_code": "033790",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002040",
+ "summary": {
+  "headline": "FINO INC. plans KRW 18.85bn third-party rights offering of RCPS shares, KRW 6,828 per share",
+  "what_happened": "On Nov 27, 2026, FINO INC. resolved at its board meeting to issue 2,760,691 registered redeemable convertible preferred shares (RCPS) at KRW 6,828 per share through a third-party allotment to EKK Alpha Second Private Investment Limited Partnership. The proceeds are to be used for facility funds, specifically the production equipment build-out at its C&P Shinsoo Technology factory, with payment due on Dec 22, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total proceeds (facility funds)",
+    "value": "KRW 18.85bn"
+   },
+   {
+    "label": "Number of new shares",
+    "value": "2,760,691 RCPS"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 6,828"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "86,012,953"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 6,828"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings and convertible preferred share issues can dilute existing shareholders' ownership and may alter voting and dividend rights if the shares are converted into common stock. Shareholders typically review the issue price, conversion terms and intended use of funds in such filings.",
+  "company_short": "FINO"
+ }
+}

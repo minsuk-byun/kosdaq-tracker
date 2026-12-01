@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901042",
+ "rcept_dt": "20261130",
+ "corp_code": "00660033",
+ "corp_name": "씨엔플러스",
+ "corp_name_eng": "CNPLUS Co., Ltd.",
+ "stock_code": "115530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901042",
+ "summary": {
+  "headline": "CNPLUS amends wind turbine pre-assembly contract to KRW 34.09bn for Yeonggwang Nakwol offshore wind project",
+  "what_happened": "CNPLUS Co., Ltd. filed a corrected disclosure of a single supply contract for pre-assembly of wind turbines for the Yeonggwang Nakwol offshore wind power complex (364.8MW), with counterparty Samhae E&C Co., Ltd. The contract amount was revised from KRW 37.22bn to KRW 34.09bn, which the filing says is the amount already received or paid directly as of the contract end date (Nov 30, 2026); the filing states no change to the contract scope, and final progress payments and tax invoicing are expected upon settlement with the main contractor.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (confirmed)",
+    "value": "KRW 34.09bn"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 37.22bn"
+   },
+   {
+    "label": "Revised sales ratio (vs. 2024 consolidated revenue)",
+    "value": "71.78%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 28, 2025 to Nov 30, 2026"
+   },
+   {
+    "label": "Counterparty 2024 individual revenue",
+    "value": "KRW 239.24bn"
+   }
+  ],
+  "why_it_matters": "Contract amendments and corrections in Korean filings typically signal changes in the value or timing of expected revenue from a supply agreement, which shareholders may use to update their view of the company's order pipeline. Corrected filings are usually made to reflect final settlement amounts or scope adjustments agreed with the counterparty.",
+  "company_short": "CNPLUS"
+ }
+}

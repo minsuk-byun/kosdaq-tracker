@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900352",
+ "rcept_dt": "20261130",
+ "corp_code": "00624509",
+ "corp_name": "디바이스",
+ "corp_name_eng": "DEVICE CO.,Ltd",
+ "stock_code": "187870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900352",
+ "summary": {
+  "headline": "DEVICE CO.,Ltd amends semiconductor cleaning equipment supply deal with Samsung Electronics, KRW 3.0bn, end date moved to Dec 18, 2026",
+  "what_happened": "DEVICE CO.,Ltd filed a corrected disclosure for its supply contract for semiconductor cleaning equipment with Samsung Electronics Co., Ltd. The correction changes only the contract end date, from Nov 30, 2026 to Dec 18, 2026, and the stated reason is this change in the contract period. The contract, dated Feb 10, 2026, has a fixed contract amount of KRW 3.0bn (excluding VAT), with 90% payable after delivery and 10% after setup.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, total)",
+    "value": "KRW 3.02bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "6.4%"
+   },
+   {
+    "label": "Recent revenue (2024 standalone)",
+    "value": "KRW 47.16bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms, such as changes to end dates, are generally disclosed so shareholders can see updates to previously announced agreements, which can reflect shifts in customer schedules or inspection timing. Such filings are typically informational and do not by themselves indicate a change in the company's overall financial position.",
+  "company_short": "DEVICE"
+ }
+}

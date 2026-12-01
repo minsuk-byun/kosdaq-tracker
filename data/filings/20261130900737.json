@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130900737",
+ "rcept_dt": "20261130",
+ "corp_code": "01408999",
+ "corp_name": "웨이버스",
+ "corp_name_eng": "WAVUS Co.,Ltd",
+ "stock_code": "336060",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900737",
+ "summary": {
+  "headline": "WAVUS Co.,Ltd amends Ethiopia LIMS supply contract; end date set to TBD, KRW 14.44bn contract value",
+  "what_happened": "WAVUS Co.,Ltd filed a corrected disclosure on Nov 30, 2026 for its single supply contract for a Land Information Management System (LIMS) project with Ethiopia's Ministry of Urban and Infrastructure (MUI). The contract period end date has been changed to undetermined, as the company is negotiating a change agreement with the client, and the company says it will file another correction once that agreement is concluded. As of Nov 30, 2026, the filing states the project was 74.55% complete based on payments received.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 14.44bn"
+   },
+   {
+    "label": "Contract period start",
+    "value": "Nov 30, 2023"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Undetermined (under negotiation)"
+   },
+   {
+    "label": "Project progress (payment basis)",
+    "value": "74.55% as of Nov 30, 2026"
+   },
+   {
+    "label": "Share of contract attributed to company",
+    "value": "48.0%"
+   },
+   {
+    "label": "Contract sales as share of recent revenue",
+    "value": "35.61%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms, such as changes to the contract period, usually indicate that the schedule or terms of a previously disclosed contract are being revised and can affect the timing of revenue recognition for shareholders. Investors typically look to later correction filings to confirm the final terms once a change agreement is signed.",
+  "company_short": "WAVUS"
+ }
+}

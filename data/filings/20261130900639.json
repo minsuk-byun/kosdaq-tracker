@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900639",
+ "rcept_dt": "20261130",
+ "corp_code": "01309388",
+ "corp_name": "LS티라유텍",
+ "corp_name_eng": "LS THiRA-UTECH CO.,LTD",
+ "stock_code": "322180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900639",
+ "summary": {
+  "headline": "LS THiRA-UTECH signs KRW 5.69bn smart factory supply contract, term extended to Sep 30, 2027",
+  "what_happened": "LS THiRA-UTECH CO.,LTD filed a corrected disclosure for a single supply contract to build a pouch-type secondary battery smart factory for an unnamed South Korean battery manufacturer, with a contract value of KRW 5.69bn (KRW 5,686,100,000), signed on May 21, 2024. The correction, filed Nov 30, 2026, extends the contract period end date from Dec 31, 2026 to Sep 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract value",
+    "value": "KRW 5.69bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "10.46%"
+   },
+   {
+    "label": "Contract period (start)",
+    "value": "Mar 4, 2024"
+   },
+   {
+    "label": "Contract period (end, as corrected)",
+    "value": "Sep 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "May 21, 2024"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a contract's value relative to recent revenue and any changes to its terms, such as period extensions, which shareholders may use to track the company's order pipeline. Corrections of this kind are typically filed to update the terms previously disclosed.",
+  "company_short": "LS THiRA-UTECH"
+ }
+}

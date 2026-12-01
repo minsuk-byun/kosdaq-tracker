@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900323",
+ "rcept_dt": "20261130",
+ "corp_code": "00910840",
+ "corp_name": "윈하이텍",
+ "corp_name_eng": "WINHITECH CO., Ltd.",
+ "stock_code": "192390",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900323",
+ "summary": {
+  "headline": "WINHITECH signs KRW 9.1bn supply contract for Kairos FAB frame work with Samsung C&T",
+  "what_happened": "WINHITECH CO., Ltd. disclosed on Nov 30, 2026 a single supply contract for the Kairos FAB frame construction work with Samsung C&T Corporation (삼성물산 주식회사), a non-conditional contract, to be performed in Gyeonggi-do from Dec 1, 2026 to Jun 30, 2028. Payment is made as construction progresses, and the contract includes an advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 9.11bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.12%"
+   },
+   {
+    "label": "Company recent revenue (2025, consolidated)",
+    "value": "KRW 75.15bn"
+   },
+   {
+    "label": "Counterparty recent revenue (2025, separate)",
+    "value": "KRW 40,742.24bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Jun 30, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contracts of this kind show the size and timing of a company's order backlog, and their value relative to revenue indicates how significant the order is to the company's sales. The filing states that amounts and periods may change as construction progresses.",
+  "company_short": "WINHITECH"
+ }
+}

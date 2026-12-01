@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001452",
+ "rcept_dt": "20261130",
+ "corp_code": "00107677",
+ "corp_name": "비비안",
+ "corp_name_eng": "VIVIEN CORPORATION",
+ "stock_code": "002070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001452",
+ "summary": {
+  "headline": "VIVIEN CORPORATION amends third-party rights offering: KRW 5bn, new payment date Jan 29, 2027",
+  "what_happened": "VIVIEN CORPORATION filed a corrected notice for its third-party allotment rights offering, which raises funds for operating capital. The amendment moves the share payment date from Nov 30, 2026 to Jan 29, 2027, and the expected listing date of the new shares from Dec 21, 2026 to Feb 19, 2027. The filing also records that the offering was adjusted after a 100% bonus issue, which changed the issue price to KRW 3,110 and the number of new shares to 1,607,715.",
+  "key_numbers": [
+   {
+    "label": "Funds raised (operating capital)",
+    "value": "KRW 5bn (KRW 4,999,993,650)"
+   },
+   {
+    "label": "New issue price per share",
+    "value": "KRW 3,110"
+   },
+   {
+    "label": "New shares to be issued",
+    "value": "1,607,715"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Expected listing date (amended)",
+    "value": "Feb 19, 2027"
+   },
+   {
+    "label": "Pre-offering shares outstanding (amended)",
+    "value": "12,579,136"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to specific selected investors rather than all existing shareholders, so existing shareholders' ownership percentages can be diluted and the amount of new capital is disclosed for shareholders to review. Corrections to payment or listing dates are common in such filings and typically reflect changes in the timing of subscriber payments.",
+  "company_short": "VIVIEN"
+ }
+}

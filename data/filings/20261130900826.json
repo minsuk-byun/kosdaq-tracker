@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900826",
+ "rcept_dt": "20261130",
+ "corp_code": "00116408",
+ "corp_name": "동신건설",
+ "corp_name_eng": "DongshinEngineering&Construction",
+ "stock_code": "025950",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900826",
+ "summary": {
+  "headline": "Dongshin E&C amends KRW 99.6bn Pyeongtaek–Buyeo–Iksan highway contract after price adjustment",
+  "what_happened": "Dongshin Engineering & Construction filed a corrected disclosure for its supply contract on the Pyeongtaek–Buyeo–Iksan (Western Inland) expressway private investment construction project, with the contract amount revised from KRW 99,397,568,000 to KRW 99,645,130,077 due to price fluctuations. The company's stake in the total project cost is 4%, and the contract period runs from Dec 3, 2019 to Dec 9, 2034.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 99.65bn (previously KRW 99.40bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2019 – Dec 9, 2034"
+   },
+   {
+    "label": "Company stake in total project cost",
+    "value": "4%"
+   },
+   {
+    "label": "Total project construction cost (VAT incl.)",
+    "value": "KRW 2,740.24bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "367.87%"
+   }
+  ],
+  "why_it_matters": "Large single supply contract disclosures in Korea inform shareholders of the size of a company's major construction awards relative to its revenue. Corrections for price-fluctuation adjustments show how contract values can change over the contract's life.",
+  "company_short": "Dongshin Engineering & Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800369",
+ "rcept_dt": "20261130",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800369",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 157.1bn redevelopment contract in Daegu Suseong-gu",
+  "what_happened": "On Nov 27, 2026, Hanshin Construction signed a construction contract for the Suseong-gu 30-11 District redevelopment project in Beomeo-dong, Suseong-gu, Daegu Metropolitan City, with the Suseong-gu 30-11 District Redevelopment Association. The contract amount is KRW 157.1bn excluding VAT, and the filing states the contract period is 31 months from the actual construction start date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 157.1bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.15tn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "13.7%"
+   },
+   {
+    "label": "Contract period",
+    "value": "31 months from actual construction start"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Pay-on-delivery (분양불); no down payment or advance payment"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed in Korea are typically disclosed because they meet a materiality threshold relative to the company's revenue, and they indicate the project backlog that may contribute to future revenue. Under the terms stated, the contract amount and period may be revised as construction progresses.",
+  "company_short": "Hanshin Construction"
+ }
+}

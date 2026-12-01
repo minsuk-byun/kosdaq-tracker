@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800174",
+ "rcept_dt": "20261201",
+ "corp_code": "00648721",
+ "corp_name": "SNT에너지",
+ "corp_name_eng": "SNTEnergy Co.,Ltd.",
+ "stock_code": "100840",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800174",
+ "summary": {
+  "headline": "SNT Energy wins KRW 64.5bn LNG HRSG supply contract from Korea South-East Power",
+  "what_happened": "On Nov 30, 2026, SNT Energy signed a supply contract with Korea South-East Power Co., Ltd. (한국남부발전) for HRSG (heat recovery steam generator) equipment for the Goyang Changneung combined-cycle power plant project. The contract runs from Nov 30, 2026 to Dec 31, 2029, and includes an advance payment, with billing and payment made according to progress of the supply work.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 64.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Dec 31, 2029"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 606.1bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.64%"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed under Korean rules show a company's order backlog and can indicate future revenue visibility. The amounts and timing are subject to change as construction progresses, as the filing itself notes.",
+  "company_short": "SNT Energy"
+ }
+}

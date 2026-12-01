@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130000374",
+ "rcept_dt": "20261130",
+ "corp_code": "00909835",
+ "corp_name": "차이커뮤니케이션",
+ "corp_name_eng": "Chai Communication Co., LTD.",
+ "stock_code": "351870",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000374",
+ "summary": {
+  "headline": "Chai Communication signs KRW 500m share buyback trust contract for cancellation",
+  "what_happened": "On Nov 30, 2026, Chai Communication's board approved a trust contract with Korea Investment & Securities to acquire its own common shares, with the contract running from Nov 30, 2026 to May 31, 2027. The stated purpose is acquisition for cancellation to enhance shareholder value, with a contract amount of KRW 500m and a planned acquisition of 326,583 common shares at an expected price of KRW 1,531 per share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 500m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "326,583 common shares"
+   },
+   {
+    "label": "Expected acquisition price per share",
+    "value": "KRW 1,531"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "1,349 common shares (0.01%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract typically means the company has entrusted a securities firm to buy its own shares on the market, often with the aim of cancelling them, which can reduce the total number of shares outstanding. Shareholders should note that the actual number of shares acquired and the price may differ from the planned figures depending on market movements.",
+  "company_short": "Chai Communication"
+ }
+}

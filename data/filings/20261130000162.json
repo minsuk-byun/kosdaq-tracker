@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130000162",
+ "rcept_dt": "20261130",
+ "corp_code": "00892526",
+ "corp_name": "디케이앤디",
+ "corp_name_eng": "DK&D CO.,LTD",
+ "stock_code": "263020",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000162",
+ "summary": {
+  "headline": "DK&D to buy back KRW 1bn of its own shares via trust contract, then cancel them",
+  "what_happened": "DK&D's board resolved on Nov 30, 2026 to enter a trust contract with NH Investment & Securities to acquire its own common shares worth KRW 1bn, running from Nov 30, 2026 to May 31, 2027. The company plans to cancel the acquired shares after the trust contract ends, as part of its shareholder-return and corporate-value plan.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Expected shares to be acquired",
+    "value": "373,134 common shares"
+   },
+   {
+    "label": "Reference share price (prior-day close)",
+    "value": "KRW 2,680"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to May 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, share buybacks followed by cancellation generally reduce the number of shares outstanding, which can affect per-share value for remaining shareholders. Filings like this typically signal a company's intent to return value to shareholders, though the final number of shares acquired may change with share price movements.",
+  "company_short": "DK&D"
+ }
+}

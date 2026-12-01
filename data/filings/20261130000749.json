@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130000749",
+ "rcept_dt": "20261130",
+ "corp_code": "00111421",
+ "corp_name": "휴니드테크놀러지스",
+ "corp_name_eng": "HUNEED TECHNOLOGIES",
+ "stock_code": "005870",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000749",
+ "summary": {
+  "headline": "Huneed Technologies to buy back up to KRW 3bn of shares via trust contract, then cancel them",
+  "what_happened": "On Nov 30, 2026, Huneed Technologies' board resolved to enter into a new share buyback trust contract with KB Securities worth KRW 3bn, running from Dec 1, 2026 to May 31, 2027. The company plans to cancel all shares acquired under the contract after the purchase is completed, with the specific scale and timing to be disclosed later after further board resolutions.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "821,917 common shares"
+   },
+   {
+    "label": "Indicative purchase price",
+    "value": "KRW 3,650 per common share"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "1,004,137 common shares (7.11%)"
+   }
+  ],
+  "why_it_matters": "In Korea, trust-based share buybacks followed by cancellation generally reduce the number of shares outstanding and are commonly aimed at stabilising the share price and enhancing shareholder value. The planned number of shares is an estimate, and the actual volume acquired may differ depending on share price movements and how the trust is managed.",
+  "company_short": "Huneed Technologies"
+ }
+}

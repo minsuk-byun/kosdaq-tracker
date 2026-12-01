@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130801117",
+ "rcept_dt": "20261130",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801117",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends Janghang Line rail contract to KRW 111.8bn (6.60% of revenue)",
+  "what_happened": "HJ Shipbuilding & Construction filed a correction to its supply contract disclosure, reporting a change in the contract amount for the Janghang Line Phase 2, Section 2 subgrade facilities works, which was disclosed as amended by a change agreement. The contract counterparty is Korea Rail Network Authority, the work region is Chungcheongnam-do, and the contract period runs from Mar 31, 2022 to Nov 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 111.8bn (previously KRW 102.7bn)"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "6.60% (previously 6.06%)"
+   },
+   {
+    "label": "Recent revenue (basis: FY2020 consolidated)",
+    "value": "KRW 1.70tn"
+   },
+   {
+    "label": "Company stake applied",
+    "value": "70% of total project cost"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contract disclosures typically indicate that previously reported contract terms, such as amounts, have been changed by a formal amendment, which investors often review to update their understanding of a company's order backlog. The contract amounts in such filings may also be subject to further change under the terms of the construction agreement.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

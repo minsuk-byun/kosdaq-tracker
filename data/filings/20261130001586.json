@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001586",
+ "rcept_dt": "20261130",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001586",
+ "summary": {
+  "headline": "FreeT, Inc. issues KRW 5.1bn private convertible bonds; controlling holder to change to EMedison",
+  "what_happened": "FreeT, Inc. (프리티) filed a corrected disclosure for its KRW 5.1bn 39th private convertible bond issuance, with a board resolution date of Apr 3, 2026. The correction moves the maturity to Dec 15, 2029, changes the conversion period to Dec 15, 2027 through Nov 14, 2029, and sets the subscription date to Nov 30, 2026 and payment date to Dec 15, 2026. The filing states that the bonds are placed with 주식회사이메디슨 (EMedison), and that if converted, the company's largest shareholder will change from (주)케이에스인더스트리 to EMedison.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 5.1bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "2.0% coupon; 3.0% maturity yield"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,500 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,040,000 shares (6.90% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 15, 2029"
+   },
+   {
+    "label": "Share of existing + new bonds vs. issued shares",
+    "value": "29.71%"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to new shares being issued if holders convert, which may dilute existing shareholders' ownership, and changes in the largest shareholder or early-redemption (put) rights are typically matters shareholders may want to review in the full filing. Corrections to terms such as dates and conversion periods are usually disclosed so investors can rely on the revised schedule.",
+  "company_short": "FreeT"
+ }
+}

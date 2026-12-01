@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800899",
+ "rcept_dt": "20261130",
+ "corp_code": "01412822",
+ "corp_name": "솔루스첨단소재",
+ "corp_name_eng": "Solus Advanced Materials Co. Ltd.",
+ "stock_code": "336370",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800899",
+ "summary": {
+  "headline": "Solus Advanced Materials to acquire 59.55% stake in Volta Energy Solutions for KRW 78.35bn",
+  "what_happened": "Solus Advanced Materials Co. Ltd. filed a corrected disclosure on Nov 30, 2026 for its decision to acquire 3,490,000 shares of Volta Energy Solutions S.a r.l. for KRW 78,354,866,688 in cash, following the exercise of a put option by an investor, raising its stake to 59.55%. The filing states the scheduled acquisition date was changed and is now the final balance payment date, and the company is negotiating an extension of the payment deadline with the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 78.35bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "3,490,000 shares (5.24% of issued shares)"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "59.55% (39,657,685 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "8.29%"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Apr 7, 2026"
+   }
+  ],
+  "why_it_matters": "Share acquisitions of this type, particularly those made through exercising a put option, typically change the acquirer's control or ownership position in the target company and may require the buyer to commit significant cash, which can affect its financial position and investment plans. Shareholders generally monitor such filings for changes in payment timing and any further corrections, as these can signal shifts in deal terms.",
+  "company_short": "Solus Advanced Materials"
+ }
+}

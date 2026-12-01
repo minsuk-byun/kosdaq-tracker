@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130800844",
+ "rcept_dt": "20261130",
+ "corp_code": "00797364",
+ "corp_name": "KC코트렐",
+ "corp_name_eng": "KC Cottrell Co., Ltd.",
+ "stock_code": "119650",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800844",
+ "summary": {
+  "headline": "KC Cottrell signs KRW 6.14bn boiler upgrade contract with Korea Southern Power (Samcheok Unit 2)",
+  "what_happened": "KC Cottrell amended a previously disclosed single supply contract, changing the contract end date from Apr 30, 2027 to May 21, 2027. The contract is for a construction project at Samcheok Unit 2, covering installation of a boiler ash treatment capacity expansion under a conditional purchase arrangement with Korea Southern Power Co., Ltd., with a contract date of Oct 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 6.14bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 192.87bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.18%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 7, 2026 to May 21, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of new or amended order awards that may affect a company's future revenue. Amendments to contract end dates typically reflect changes in construction schedules, and the amounts are subject to change as work progresses.",
+  "company_short": "KC Cottrell"
+ }
+}

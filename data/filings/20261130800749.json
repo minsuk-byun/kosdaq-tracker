@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130800749",
+ "rcept_dt": "20261130",
+ "corp_code": "01325979",
+ "corp_name": "세아제강",
+ "corp_name_eng": "SeAH Steel Corporation",
+ "stock_code": "306200",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800749",
+ "summary": {
+  "headline": "SeAH Steel signs KRW 98bn pipe supply deal for Canadian gas pipeline with affiliate",
+  "what_happened": "SeAH Steel Corporation signed a supply contract on Dec 22, 2025 to supply welded carbon steel pipe to SeAH Steel America, an affiliated company, for a natural gas transmission pipeline project in Canada, roughly 230km long. The contract period runs from Dec 22, 2025 to Dec 31, 2026; this filing corrects the end date from Nov 30, 2026 to Dec 31, 2026 due to a change in the contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 98bn (KRW 98,139,021,628)"
+   },
+   {
+    "label": "Recent revenue (end-2024, consolidated)",
+    "value": "KRW 1.81tn"
+   },
+   {
+    "label": "Revenue ratio",
+    "value": "5.4%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2025 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 20 days after product delivery and submission of related documents; no advance payment"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,477.80 per USD"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant sales commitments, which can indicate order flow and revenue visibility. Corrections to contract terms, such as changes to the contract end date, are typically disclosed so investors can track updated timing and any changes in contract value, which the filing notes may vary with project progress.",
+  "company_short": "SeAH Steel"
+ }
+}

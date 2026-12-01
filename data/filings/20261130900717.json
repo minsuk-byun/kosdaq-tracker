@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900717",
+ "rcept_dt": "20261130",
+ "corp_code": "00144243",
+ "corp_name": "유니슨",
+ "corp_name_eng": "UNISON CO., LTD.",
+ "stock_code": "018000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900717",
+ "summary": {
+  "headline": "UNISON amends KRW 18.19bn Yeonggwang-Baeksu wind farm maintenance contract; end date extended to Jan 31, 2027",
+  "what_happened": "UNISON Co., Ltd. filed a corrected disclosure of a single supply contract for maintenance services at the Yeonggwang-Baeksu wind farm with Korea East-West Power Co., Ltd. The amendment, made at the client's request, extends the contract end date from Nov 30, 2026 to Jan 31, 2027 and raises the contract amount from KRW 17.90bn to KRW 18.19bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 18.19bn (previously KRW 17.90bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "44.6% (previously 43.9%)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 1, 2015"
+   },
+   {
+    "label": "Recent revenue used for ratio",
+    "value": "KRW 40.75bn (2013 consolidated basis)"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically reflect changes to contract value, timing, or terms agreed with the counterparty, and they give investors updated details on the scale and duration of a contract relative to the company's revenue. The significance of such changes depends on the company's overall financial position, which the filing itself does not discuss.",
+  "company_short": "UNISON"
+ }
+}

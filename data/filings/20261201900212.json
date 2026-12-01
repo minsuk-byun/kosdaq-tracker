@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900212",
+ "rcept_dt": "20261201",
+ "corp_code": "01627363",
+ "corp_name": "세미파이브",
+ "corp_name_eng": "SemiFive Inc.",
+ "stock_code": "490470",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900212",
+ "summary": {
+  "headline": "SemiFive signs KRW 28.7bn chip ASIC design contract, 23.69% of recent revenue",
+  "what_happened": "SemiFive Inc. disclosed a single supply contract for high-performance ASIC design and development for data center semiconductors, with a fixed contract amount of KRW 28,652,601,500. The contract was signed on Nov 30, 2026, with a period from Oct 15, 2026 to Nov 30, 2028, and the counterparty is a semiconductor fabless company whose identity was withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 28.65bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "23.69%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 120.95bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 15, 2026 to Nov 30, 2028"
+   },
+   {
+    "label": "Contract date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed in Korea are typically material to a company's revenue outlook, and shareholders often look at their size relative to recent sales and the payment schedule. The filing also notes that contract amounts and periods may change during design work, and any change would be corrected through a revised disclosure.",
+  "company_short": "SemiFive"
+ }
+}

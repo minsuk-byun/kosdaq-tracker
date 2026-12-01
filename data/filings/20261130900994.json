@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900994",
+ "rcept_dt": "20261130",
+ "corp_code": "00159731",
+ "corp_name": "글로본",
+ "corp_name_eng": "GLOBON CO., LTD.",
+ "stock_code": "019660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900994",
+ "summary": {
+  "headline": "GLOBON amends Philippine phosphoric acid and sulfuric acid supply deal, extends end date to Dec 4, 2026, KRW 2.72bn",
+  "what_happened": "GLOBON CO., LTD. filed a correction to its single-sales and supply contract with PHILIPPINE PHOSPHATE FERTILIZER CORPORATION, changing the contract period end date from Nov 30, 2026 to Dec 4, 2026, at the counterparty's request. The confirmed contract amount is KRW 2,723,533,117 (USD 1,811,462), covering phosphoric acid and sulfuric acid products for delivery to the Philippines, with a start date of May 25, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 2.72bn (USD 1,811,462)"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "21.03%"
+   },
+   {
+    "label": "Amount received Nov 24, 2026",
+    "value": "USD 1,040,000"
+   },
+   {
+    "label": "Remaining balance",
+    "value": "USD 771,462"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 4, 2026 (previously Nov 30, 2026)"
+   }
+  ],
+  "why_it_matters": "Amendments like this typically reflect a change in payment timing or contract schedule agreed between the parties, and the filing notes the end date reflects expected sales-proceeds receipt and may change by mutual agreement. For shareholders in Korea, such disclosures are generally a routine update to a previously reported supply contract.",
+  "company_short": "GLOBON"
+ }
+}

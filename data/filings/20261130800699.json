@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130800699",
+ "rcept_dt": "20261130",
+ "corp_code": "01510489",
+ "corp_name": "프레스티지바이오파마",
+ "corp_name_eng": "Prestige BioPharma Limited",
+ "stock_code": "950210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800699",
+ "summary": {
+  "headline": "Prestige BioPharma amends KRW 1.24bn Teva supply contract; payment deadline extended to May 27, 2027",
+  "what_happened": "Prestige BioPharma Limited filed a corrected disclosure for its single supply contract with Teva Pharmaceuticals International GmbH for pharmaceutical finished products supplied to Europe. The correction extended the contract end date from Nov 30, 2026 to May 27, 2027, and changed the payment condition so the remaining balance is payable by May 27, 2027, after delivery, due to a product launch adjustment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.24bn (KRW 1,238,117,864)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.64%"
+   },
+   {
+    "label": "Recent revenue",
+    "value": "KRW 14.33bn"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "May 27, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "20% of contract amount, received Apr 28, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korean filings usually indicate changes to timing or terms, such as delivery schedules or payment conditions, that companies must disclose so shareholders can track the expected revenue timing. Such filings are generally informational and do not by themselves indicate a change in the company's overall financial position.",
+  "company_short": "Prestige BioPharma"
+ }
+}

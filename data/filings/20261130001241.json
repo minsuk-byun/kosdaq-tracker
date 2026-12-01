@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001241",
+ "rcept_dt": "20261130",
+ "corp_code": "00526678",
+ "corp_name": "동방선기",
+ "corp_name_eng": "Dongbang Ship Machinery Co., Ltd",
+ "stock_code": "099410",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001241",
+ "summary": {
+  "headline": "Dongbang Ship Machinery plans KRW 3bn share buyback of 1,560,000 common shares",
+  "what_happened": "Dongbang Ship Machinery Co., Ltd. resolved on Nov 30, 2026 to acquire up to 1,560,000 common shares through on-exchange purchases via Mirae Asset Securities, with an estimated acquisition amount of KRW 3.003bn. The acquisition period runs from Dec 1, 2026 to Feb 26, 2027, and the stated purpose is stabilizing the share price and enhancing shareholder value. The company states its principle is to cancel the acquired shares, while possibly seeking shareholder approval at its regular meeting in March 2027 for a plan to hold or dispose of some of them.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 3.003bn"
+   },
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "1,560,000 shares"
+   },
+   {
+    "label": "Daily buy order limit (common)",
+    "value": "140,000 shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 1, 2026 to Feb 26, 2027"
+   },
+   {
+    "label": "Shares held before this decision",
+    "value": "53,945 shares"
+   },
+   {
+    "label": "Reference closing price (Nov 27, 2026)",
+    "value": "KRW 1,925 per common share"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback decision generally signals that a company intends to repurchase its own shares, which can reduce the number of shares outstanding if they are cancelled, or be held for later use such as employee compensation or other purposes subject to shareholder approval. The actual number of shares bought may differ from the planned figure because the amount is fixed and purchases depend on share price movements.",
+  "company_short": "Dongbang Ship Machinery"
+ }
+}

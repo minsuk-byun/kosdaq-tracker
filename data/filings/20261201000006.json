@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000006",
+ "rcept_dt": "20261201",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000006",
+ "summary": {
+  "headline": "KwangjinInd amends rights offering: 3,937,014 new shares to Suryin SO Partners at KRW 1,270, KRW 5bn raise",
+  "what_happened": "KwangjinInd Co., Ltd. filed a corrected material-matters report on a third-party allotment rights offering decided by its board on Jul 2, 2026. The amendment changes the allottee to Suryin SO Partners, the payment date to Dec 28, 2026, and the new share count to 3,937,014 common shares at an issue price of KRW 1,270 per share, with proceeds of about KRW 5bn for operating funds.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "3,937,014 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,270"
+   },
+   {
+    "label": "Operating funds to be raised",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "8,613,551 shares"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders, which can dilute existing holdings and change the company's share count and capital structure. Shareholders typically look at the issue price relative to the reference price, the allottee identity, and how the proceeds are to be used.",
+  "company_short": "KwangjinInd"
+ }
+}

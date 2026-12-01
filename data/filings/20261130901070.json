@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901070",
+ "rcept_dt": "20261130",
+ "corp_code": "01014055",
+ "corp_name": "에스트래픽",
+ "corp_name_eng": "STraffic Co.,Ltd.",
+ "stock_code": "234300",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901070",
+ "summary": {
+  "headline": "STraffic cancels 1,238,534 treasury shares worth KRW 4.41bn, effective Dec 15, 2026",
+  "what_happened": "On Nov 30, 2026, the board of STraffic Co.,Ltd. resolved to cancel 1,238,534 common shares that the company had already acquired as treasury stock. The expected cancellation amount is KRW 4.41bn, based on the book value of the shares as of the board resolution date, and the scheduled cancellation date is Dec 15, 2026, subject to change depending on coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,238,534"
+   },
+   {
+    "label": "Total issued common shares (as of Nov 30, 2026)",
+    "value": "27,207,780"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 4.41bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation of treasury stock reduces the total number of issued shares, so each remaining share represents a proportionally larger stake in the company, while share capital itself is not reduced. The filing states the company's stated purpose as enhancing shareholder value, using distributable profits.",
+  "company_short": "STraffic"
+ }
+}

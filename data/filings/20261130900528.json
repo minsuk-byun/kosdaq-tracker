@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900528",
+ "rcept_dt": "20261130",
+ "corp_code": "00318662",
+ "corp_name": "CNT85",
+ "corp_name_eng": "CNT85 Inc.",
+ "stock_code": "056730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900528",
+ "summary": {
+  "headline": "CNT85 amends KRW 6.9bn Ulsan incinerator flue-gas treatment supply contract (revised to completion-date amount)",
+  "what_happened": "CNT85 filed a corrected disclosure for its supply contract for the Ulsan Seongam incinerator Nos. 1 and 2 flue-gas treatment equipment, with GS E&C as the counterparty. The correction updates the reported amount to the value collected as of the contract end date (Nov 30, 2026), and the filing states that the actual contract amount is unchanged from the previously disclosed KRW 7.47bn. The filing also notes that acceptance inspection was completed on Nov 18, 2026, and that tax invoices are expected to be issued in December.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (as corrected)",
+    "value": "KRW 6.90bn"
+   },
+   {
+    "label": "Previously disclosed contract total",
+    "value": "KRW 7.47bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 27, 2024 to Nov 30, 2026"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.75%"
+   },
+   {
+    "label": "Recent revenue (2023 year-end, standalone)",
+    "value": "KRW 50.17bn"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections are typically made to inform shareholders of the size and timing of a company's contracts relative to its revenue, and corrections often reflect changes in how or when the amount is recognized. Investors usually compare the stated contract amount with the company's revenue and the terms of payment and completion to gauge the contract's significance.",
+  "company_short": "CNT85"
+ }
+}

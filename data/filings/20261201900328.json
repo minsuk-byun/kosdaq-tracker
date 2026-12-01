@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900328",
+ "rcept_dt": "20261201",
+ "corp_code": "01208751",
+ "corp_name": "아이에스티이",
+ "corp_name_eng": "ISTE Co.,Ltd.",
+ "stock_code": "212710",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900328",
+ "summary": {
+  "headline": "ISTE signs KRW 6.21bn supply contract with SK hynix for FOUP Cleaner equipment",
+  "what_happened": "ISTE Co.,Ltd. disclosed on Dec 1, 2026 a single supply contract to sell FOUP Cleaner equipment to SK hynix Inc. in South Korea. The contract period runs from Dec 1, 2026 to Mar 31, 2028, with payment of 90% after delivery and 10% after inspection, and no advance payment. The filing states the contract is not conditional and its amount is exclusive of VAT.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 6.21bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "19.27%"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 32.22bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Mar 31, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after inspection"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean rules are typically reported when their size relative to a company's recent revenue is significant, giving shareholders information on upcoming order volume and customer relationships. The contract amount and timing may change as the project progresses, and companies may file corrections if terms are revised.",
+  "company_short": "ISTE"
+ }
+}

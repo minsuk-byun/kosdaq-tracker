@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001691",
+ "rcept_dt": "20261130",
+ "corp_code": "00103130",
+ "corp_name": "MDS스피어",
+ "corp_name_eng": "MDSsphere Co., Ltd.",
+ "stock_code": "009810",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001691",
+ "summary": {
+  "headline": "MDSsphere to issue KRW 5bn private convertible bonds (Series 39), convertible at KRW 1,737 per share",
+  "what_happened": "On Nov 30, 2026, MDSsphere Co., Ltd.'s board approved a private issue of KRW 5bn unsecured, non-guaranteed convertible bonds (Series 39) maturing Dec 8, 2031, with a 5.0% coupon. The bonds are to be paid in on Dec 8, 2026, partly through offsetting KRW 3bn of maturing Series 36 convertible bonds held by POWERNET Co., Ltd. and partly in cash, and the proceeds are earmarked for KRW 4.5bn of debt repayment and KRW 500m of operating funds.",
+  "key_numbers": [
+   {
+    "label": "Bond issue size",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "5.0% / 5.0%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,737 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,878,526 common shares (14.14% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 8, 2031"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 4.5bn debt repayment; KRW 500m operating funds"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can dilute existing shareholders if converted into new shares, and the conversion price and any adjustment terms determine how much dilution may occur. Investors typically also weigh how the proceeds are used and whether early put or issuer call rights could change the timing of repayment or conversion.",
+  "company_short": "MDSsphere"
+ }
+}

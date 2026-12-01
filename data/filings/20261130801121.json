@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130801121",
+ "rcept_dt": "20261130",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801121",
+ "summary": {
+  "headline": "Samho Development revises Dongbuk Line contract to KRW 161bn, 44.16% of sales",
+  "what_happened": "Samho Development amended its disclosure on a supply contract for earthwork and reinforced concrete work on the Dongbuk Line urban railway private investment project in Nowon-gu, Seoul, with Kolon Global as the counterparty. The contract amount was revised from KRW 159.36bn to KRW 160.99bn due to a design change, and the contract period runs from Jan 25, 2021 to Nov 11, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 160.99bn (previously KRW 159.36bn)"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "44.16% (previously 43.71%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 25, 2021 to Nov 11, 2027"
+   },
+   {
+    "label": "Recent sales (2019 K-IFRS consolidated)",
+    "value": "KRW 364.58bn"
+   }
+  ],
+  "why_it_matters": "Large supply contract disclosures in Korea show the size of a company's order backlog relative to its recent revenue, and amendments reflect changes in contract value, often from design or scope changes. Such changes may affect expected revenue timing and the scale of project-related earnings for shareholders.",
+  "company_short": "Samho Development"
+ }
+}

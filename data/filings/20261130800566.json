@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800566",
+ "rcept_dt": "20261130",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800566",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends KRW 90.0bn 500kV substation contract, extends end date to Apr 30, 2027",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure on Nov 30, 2026 for a single supply contract with Korea Electric Power Corporation for the 500kV Singa-pyeong Converter Station civil works. The filing states the contract was amended by a change agreement, raising the contract amount from KRW 89,866,138,541 to KRW 90,022,338,541 and extending the contract end date from Dec 31, 2026 to Apr 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 90.02bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 89.87bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "5.03%"
+   },
+   {
+    "label": "Recent revenue (end-2022 consolidated basis)",
+    "value": "KRW 1.79tn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts typically reflect changes in contract value or schedule that shareholders may use to update their understanding of the company's order backlog and project timing. Contract amendments of this kind are commonly disclosed to keep the market informed of material changes to previously reported orders.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900807",
+ "rcept_dt": "20261130",
+ "corp_code": "01265251",
+ "corp_name": "츌립앤사이언스",
+ "corp_name_eng": "CHOOLIP & SCIENCES Inc",
+ "stock_code": "291650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900807",
+ "summary": {
+  "headline": "CHOOLIP & SCIENCES amends supply contract term to Nov 30, 2027; contract worth KRW 356m",
+  "what_happened": "CHOOLIP & SCIENCES Inc filed a corrected disclosure on Nov 30, 2026 for a single supply contract for analytical testing outsourcing with (주)TC Nova Bioscience, changing the contract end date from Nov 30, 2026 to Nov 30, 2027. The contract, dated Aug 20, 2025, has a confirmed contract amount of KRW 356m (excluding VAT), and the payment schedule's second installment is now marked as paid.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 356m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "32.87%"
+   },
+   {
+    "label": "Contract period (revised)",
+    "value": "Aug 20, 2025 to Nov 30, 2027"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Recent revenue (2024 audited)",
+    "value": "KRW 1.08bn"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically report changes to contract terms such as duration or payment schedules, which can affect the timing of expected revenue for the company. Shareholders generally use these filings to track how the contract's value and timing are being recognized over time.",
+  "company_short": "CHOOLIP & SCIENCES"
+ }
+}

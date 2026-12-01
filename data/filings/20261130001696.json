@@ -1,0 +1,33 @@
+{
+ "rcept_no": "20261130001696",
+ "rcept_dt": "20261130",
+ "corp_code": "00308896",
+ "corp_name": "셀피글로벌",
+ "corp_name_eng": "Cellfie Global Co.,Ltd.",
+ "stock_code": "068940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001696",
+ "summary": {
+  "headline": "Cellfie Global withdraws planned 12th convertible bond issuance by mutual agreement (Nov 30, 2026)",
+  "what_happened": "Cellfie Global Co.,Ltd. filed a corrected major matters report on Nov 30, 2026, amending its original report from Apr 30, 2026 on the convertible bond issuance decision. The correction states that the 12th-round convertible bond issuance has been withdrawn following mutual agreement with the subscriber, and all items of the original decision have been deleted.",
+  "key_numbers": [
+   {
+    "label": "Original filing date",
+    "value": "Apr 30, 2026"
+   },
+   {
+    "label": "Correction filing date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Total shares outstanding (issued)",
+    "value": "45,912,716 shares"
+   }
+  ],
+  "why_it_matters": "A withdrawal of a planned convertible bond issuance means the potential dilution from the conversion of those bonds into new shares will not occur as originally proposed. Shareholders generally monitor such corrections because they clarify whether previously announced financing and potential share issuance will proceed.",
+  "company_short": "Cellfie Global"
+ }
+}

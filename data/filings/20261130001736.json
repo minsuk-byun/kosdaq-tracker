@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001736",
+ "rcept_dt": "20261130",
+ "corp_code": "00442905",
+ "corp_name": "디에스엠",
+ "corp_name_eng": "DSM Corporation",
+ "stock_code": "104040",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001736",
+ "summary": {
+  "headline": "DSM Corporation issues KRW 10.5bn private convertible bonds (round 6)",
+  "what_happened": "DSM Corporation's board decided on Nov 30, 2026 to issue its 6th round of unsecured, private convertible bonds, with a total face value of KRW 10.5bn and a 0.0% coupon. The bonds mature on Dec 8, 2031, are payable in cash, and are convertible into 3,488,372 common shares at a conversion price of KRW 3,010 per share, with the subscription and payment dates both set for Dec 8, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 10.5bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 3,010 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,488,372 shares (11.51% of total shares)"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 2.5bn"
+   },
+   {
+    "label": "Funds for other purposes",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "110.4895% of face value"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances in Korea can lead to dilution of existing shareholders if the bonds are converted into new shares, and their terms (such as conversion price adjustments and early redemption or call rights) determine how much dilution may occur. Shareholders typically review the conversion terms, funding purposes, and the total share count the bonds could represent.",
+  "company_short": "DSM Corporation"
+ }
+}

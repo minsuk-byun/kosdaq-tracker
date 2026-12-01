@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900304",
+ "rcept_dt": "20261201",
+ "corp_code": "00204262",
+ "corp_name": "한컴",
+ "corp_name_eng": "HANCOM INC.",
+ "stock_code": "030520",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900304",
+ "summary": {
+  "headline": "Hancom declares KRW 600 cash dividend per common share, total KRW 14.26bn, record date Dec 31, 2026",
+  "what_happened": "On Dec 1, 2026, Hancom's board approved a year-end cash dividend of KRW 600 per common share for fiscal year 2026, subject to approval at the annual general meeting of shareholders. The total dividend amount is KRW 14,257,720,800, calculated on 23,762,868 shares after excluding treasury shares, and the record date is Dec 31, 2026. The company also decided on a share buyback trust contract worth KRW 20bn, and shares acquired under it before the record date will be excluded from the dividend, which may reduce the total amount.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 600"
+   },
+   {
+    "label": "Dividend yield (market-price basis)",
+    "value": "4.5%"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 14.26bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Share buyback trust contract amount",
+    "value": "KRW 20bn"
+   }
+  ],
+  "why_it_matters": "A cash dividend declared by the board is typically subject to shareholder approval at the general meeting, and shareholders on the record date generally receive the payment, so the timing and amount can change if the approval or share count changes. Buyback-related adjustments to the dividend pool are a common feature of Korean dividend filings and can alter the final total paid.",
+  "company_short": "Hancom"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900559",
+ "rcept_dt": "20261130",
+ "corp_code": "00144650",
+ "corp_name": "유신",
+ "corp_name_eng": "Yooshin Engineering Corporation",
+ "stock_code": "054930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900559",
+ "summary": {
+  "headline": "Yooshin Engineering amends KRW 40.0bn waste treatment facility contract; end date moved to Dec 30, 2026",
+  "what_happened": "Yooshin Engineering Corporation filed a corrected disclosure for its supply contract to build a waste treatment facility in Gyeongju, with the contract period end date changed from Nov 30, 2026 to Dec 30, 2026, due to delays in administrative procedures for final completion approval. Construction of the facility is reported as finished, but the completion certificate and final construction payment have not yet been received, and cumulative collections stand at KRW 36.3bn against a contract amount of KRW 40.0bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 40.0bn"
+   },
+   {
+    "label": "Cumulative collections",
+    "value": "KRW 36.3bn (about 90.65% of contract amount)"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Dec 30, 2026 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Apr 22, 2025"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "11.79% (based on latest revenue of KRW 339.6bn)"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically reflect changes to the contract period, payment schedule, or completion status, which can affect the timing of revenue recognition and cash collection for shareholders. Such amendments are generally disclosed to keep investors informed of schedule changes that may differ from earlier disclosures.",
+  "company_short": "Yooshin Engineering"
+ }
+}

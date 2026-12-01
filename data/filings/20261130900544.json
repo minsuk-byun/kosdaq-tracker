@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900544",
+ "rcept_dt": "20261130",
+ "corp_code": "01810477",
+ "corp_name": "노타",
+ "corp_name_eng": "Nota Inc.",
+ "stock_code": "486990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900544",
+ "summary": {
+  "headline": "Nota Inc. discloses KRW 1.47bn supply contract for industrial complex infrastructure project",
+  "what_happened": "Nota Inc. filed a corrected disclosure on Nov 30, 2026 for a single supply contract for an industrial complex infrastructure reinforcement project, with the signing date of Aug 24, 2026 and a contract period running from Aug 24, 2026 to Nov 30, 2026. The corrected filing changes the counterparty description from a domestic private company to a domestic AI solutions company, and the counterparty has requested non-disclosure of its identity as a trade secret.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.47bn"
+   },
+   {
+    "label": "Recent revenue (2025 year-end consolidated)",
+    "value": "KRW 13.1bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "11.20%"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 1.06bn"
+   },
+   {
+    "label": "Balance payment",
+    "value": "KRW 406m"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures of this kind let shareholders see the scale of a company's individual orders relative to its revenue, and the disclosure of a counterparty's identity is often limited when trade-secret protection is requested. Investors typically weigh such filings alongside the possibility that contracts may be changed or terminated.",
+  "company_short": "Nota"
+ }
+}

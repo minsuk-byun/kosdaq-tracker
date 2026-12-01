@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130801089",
+ "rcept_dt": "20261130",
+ "corp_code": "01649204",
+ "corp_name": "달바글로벌",
+ "corp_name_eng": "d'Alba Global Co., Ltd.",
+ "stock_code": "483650",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801089",
+ "summary": {
+  "headline": "d'Alba Global to cancel 227,701 treasury shares, worth KRW 39.8bn, on Nov 30, 2026",
+  "what_happened": "d'Alba Global's board resolved on Nov 23, 2026 to cancel 227,701 common shares held as treasury stock, with a scheduled cancellation date of Nov 30, 2026. The filing states the cancellation is at book value (KRW 39,762,093,427) and that total issued shares will fall from 12,538,165 to 12,310,464. The company says the cancellation reduces issued shares only and does not reduce capital, and that its stated purpose is to enhance shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Treasury shares to be cancelled",
+    "value": "227,701 common shares"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 39.76bn"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "12,538,165 shares"
+   },
+   {
+    "label": "Issued shares after cancellation",
+    "value": "12,310,464 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares, which can raise each remaining shareholder's proportional ownership, while typically leaving share capital unchanged. Such filings are generally made to report that previously repurchased shares are being retired rather than resold.",
+  "company_short": "d'Alba Global"
+ }
+}

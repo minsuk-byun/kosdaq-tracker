@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130800812",
+ "rcept_dt": "20261130",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800812",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon Global wins KRW 481.06bn Seun 4-district redevelopment construction contract",
+  "what_happened": "Kolon Global Corporation, a subsidiary of Kolon Corporation, disclosed a supply contract for the Seun 4-district urban environment redevelopment construction project in Jongno-gu, Seoul, with Seoul Housing & Communities Corporation as the counterparty. The contract amount is KRW 481,056,400,000 (including VAT), and the contract period runs from Jan 15, 2019 to Nov 26, 2027. The filing states that the contract amount and construction period may change depending on construction progress, and that the period end date and the construction schedule are still being discussed with the client and will be re-disclosed once confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 481.06bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "13.17%"
+   },
+   {
+    "label": "Latest revenue (end-2017, consolidated)",
+    "value": "KRW 3,653.61bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 15, 2019"
+   },
+   {
+    "label": "Contract end date (as amended)",
+    "value": "Nov 26, 2027"
+   }
+  ],
+  "why_it_matters": "For Korean listed companies, large construction contract disclosures typically indicate the size of new or ongoing project orders relative to recent revenue, which can affect expectations about future work backlog. Amendments to contract periods or amounts are usually disclosed because they can change the expected timing and scale of revenue recognition.",
+  "company_short": "Kolon"
+ }
+}

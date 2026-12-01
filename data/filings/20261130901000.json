@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901000",
+ "rcept_dt": "20261130",
+ "corp_code": "00925587",
+ "corp_name": "위드텍",
+ "corp_name_eng": "WITHTECH, Inc.",
+ "stock_code": "348350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901000",
+ "summary": {
+  "headline": "WITHTECH signs KRW 3.63bn semiconductor emissions monitoring supply contract (amended)",
+  "what_happened": "WITHTECH, Inc. filed a corrected disclosure for a single supply contract for TMS (emissions monitoring) equipment for the semiconductor industry with HLD&I Hanla, a Korean construction company. The contract period runs from Dec 1, 2025 to Dec 31, 2026, with the contract signed on Dec 24, 2025. The correction was made because the contract amount was changed, reducing the confirmed contract amount from KRW 3.68bn to KRW 3.63bn.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 3.63bn (previously KRW 3.68bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "8.32% (previously 8.44%)"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 43.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2025 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% after delivery (cash within 60 days)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies show the size of a single order relative to recent revenue, which helps shareholders gauge its significance to the business. Amendments to previously disclosed contract amounts are typically corrections to reflect updated pricing or scope.",
+  "company_short": "WITHTECH"
+ }
+}

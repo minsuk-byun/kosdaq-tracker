@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001259",
+ "rcept_dt": "20261130",
+ "corp_code": "00146427",
+ "corp_name": "한주에이알티",
+ "corp_name_eng": "HANJOO ART Co.,LTD.",
+ "stock_code": "058450",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001259",
+ "summary": {
+  "headline": "HANJOO ART to issue 573,065 new shares via third-party allotment for KRW 2.0bn; payment date moved to Feb 18, 2027",
+  "what_happened": "HANJOO ART Co.,LTD. filed a corrected material-event report on its rights offering decision (third-party allotment) approved by its board on Jul 30, 2026. The correction changes the payment date from Nov 30, 2026 to Feb 18, 2027, the new share dividend start date from Jan 1, 2026 to Jan 1, 2027, and the expected listing date of the new shares from Dec 18, 2026 to Mar 9, 2027. The new shares are allotted to Artemis No.2 Fund, with proceeds designated for operating funds.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "573,065 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,490 (10% discount to reference price of KRW 3,877)"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 2.0bn (KRW 1,999,996,850)"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Feb 18, 2027 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Expected listing date (corrected)",
+    "value": "Mar 9, 2027 (previously Dec 18, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment issues new shares to a specific investor rather than existing shareholders, which can dilute existing holdings in proportion to the new shares issued. Corrections to payment and listing dates typically shift when the new capital is received and when the new shares become tradable.",
+  "company_short": "HANJOO ART"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001701",
+ "rcept_dt": "20261130",
+ "corp_code": "00492894",
+ "corp_name": "젬백스",
+ "corp_name_eng": "GemVax & KAEL Co.,Ltd.",
+ "stock_code": "082270",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(영업양도결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001701",
+ "summary": {
+  "headline": "GemVax & KAEL to transfer its environmental pollution control unit for KRW 320bn",
+  "what_happened": "GemVax & KAEL Co.,Ltd. decided on Nov 30, 2026 to transfer its environmental pollution control business unit (chemical filter manufacturing and sales for semiconductor and display processes) to Kael Co., Ltd. for a fixed price of KRW 320bn, with the stated purposes of securing funds for clinical trials, acquiring new businesses and improving its financial structure. The transfer requires approval at an extraordinary shareholders' meeting scheduled for Jan 8, 2027, and shareholders who oppose it may exercise appraisal rights at a stated preliminary purchase price of KRW 8,664 per share.",
+  "key_numbers": [
+   {
+    "label": "Transfer price (fixed)",
+    "value": "KRW 320bn"
+   },
+   {
+    "label": "Possible additional earn-out payment (maximum)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Scheduled shareholders' meeting",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "Preliminary appraisal purchase price per share",
+    "value": "KRW 8,664"
+   },
+   {
+    "label": "Appraisal-rights cancellation threshold",
+    "value": "KRW 64bn total"
+   }
+  ],
+  "why_it_matters": "In Korea, a business transfer of this scale typically requires shareholder approval and can give dissenting shareholders the right to sell their shares back to the company at a court-or-negotiated price, which may affect share count and cash outflows. Such filings also commonly disclose how sale proceeds will be used, which shareholders can use to assess the company's future direction.",
+  "company_short": "GemVax & KAEL"
+ }
+}

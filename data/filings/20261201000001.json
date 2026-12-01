@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000001",
+ "rcept_dt": "20261201",
+ "corp_code": "00989664",
+ "corp_name": "코아스템켐온",
+ "corp_name_eng": "CORESTEMCHEMON Inc.",
+ "stock_code": "166480",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000001",
+ "summary": {
+  "headline": "CORESTEMCHEMON issues KRW 35bn private convertible bonds due 2030 (conversion price KRW 1,368)",
+  "what_happened": "On Nov 30, 2026, CORESTEMCHEMON Inc.'s board approved the issuance of its 5th series of unsecured, private convertible bonds, with a total face value of KRW 35bn, payable in cash on Jan 15, 2027 to Jay&W Holdings Investment Fund No. 3, whose sole member is listed as Lee Tae-gyu. The bonds carry a 0.0% coupon, mature on Jan 15, 2030 at 104.0% of face value, and are convertible into common shares from Jan 15, 2028 to Dec 15, 2029 at a conversion price of KRW 1,368 per share, which may be adjusted under the stated terms.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 35bn"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 25bn for acquisition of other company's securities; KRW 10bn for operating funds"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,368 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "25,584,795 common shares (48.4% of total shares outstanding per the filing)"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "104.0% of face value, due Jan 15, 2030"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution for existing shareholders if the bonds are converted into new shares, and the conversion price and share count determine the extent of that effect. Investors typically review the conversion terms, adjustment provisions, and the stated use of proceeds in such filings.",
+  "company_short": "CORESTEMCHEMON"
+ }
+}

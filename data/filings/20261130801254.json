@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130801254",
+ "rcept_dt": "20261130",
+ "corp_code": "00233653",
+ "corp_name": "한국토지신탁",
+ "corp_name_eng": "Korea Real Estate Investment & Trust Co., Ltd",
+ "stock_code": "034830",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801254",
+ "summary": {
+  "headline": "Korea Real Estate Investment & Trust acquires stake in K-One Gamman 1st REIT for KRW 69.1bn; timing revised to Apr 30, 2032",
+  "what_happened": "Korea Real Estate Investment & Trust Co., Ltd filed a corrected disclosure on Nov 30, 2026 for its acquisition of shares in (주)케이원감만1위탁관리부동산투자회사, a REIT that invests in public-support private rental housing, with the acquisition paid in cash. The expected acquisition date was revised from Nov 30, 2026 to Apr 30, 2032 due to a change in the project schedule, and the filing states that the investment will be made in two capital contributions, the first of KRW 34.4bn and the second of KRW 34.7bn, with the amounts subject to change after external audit.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 69.1bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "71,343,800 shares"
+   },
+   {
+    "label": "Shareholding after acquisition",
+    "value": "14.4%"
+   },
+   {
+    "label": "Expected acquisition date (revised)",
+    "value": "Apr 30, 2032"
+   },
+   {
+    "label": "Acquisition as % of total equity",
+    "value": "6.7%"
+   }
+  ],
+  "why_it_matters": "In Korea, disclosures of share acquisitions in other companies generally show a shareholder's capital commitment and can change its exposure to the investee's project and schedule. Timing revisions like this one generally indicate that the expected completion of the underlying investment has been moved.",
+  "company_short": "Korea Real Estate Investment & Trust"
+ }
+}

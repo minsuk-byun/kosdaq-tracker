@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900368",
+ "rcept_dt": "20261201",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900368",
+ "summary": {
+  "headline": "SEBO M&E wins KRW 71.5bn pipe construction contract in Pyeongtaek with Samsung E&A",
+  "what_happened": "SEBO Manufacturing Engineering Corporation amended its earlier disclosure of a single supply contract for pipe construction work in Pyeongtaek, South Korea. The amendment changed the contract amount from KRW 71.36bn to KRW 71.46bn, and the counterparty is Samsung E&A. The contract period runs from Oct 29, 2025 to Apr 30, 2027, and the company received the contract documents on Oct 31, 2025.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised, excl. VAT)",
+    "value": "KRW 71.46bn"
+   },
+   {
+    "label": "Previous contract amount (before amendment)",
+    "value": "KRW 71.36bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "9.06%"
+   },
+   {
+    "label": "Company recent revenue (2024 consolidated)",
+    "value": "KRW 788.79bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 29, 2025 to Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single large supply contracts disclosed under Korea's voluntary disclosure rules show a company's order backlog and can indicate expected future revenue over the contract period. Amendments to contract amounts are typically made to reflect changes in the confirmed value, and shareholders generally look at the size of the contract relative to the company's revenue.",
+  "company_short": "SEBO M&E"
+ }
+}

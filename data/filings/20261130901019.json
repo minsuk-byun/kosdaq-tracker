@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901019",
+ "rcept_dt": "20261130",
+ "corp_code": "00838005",
+ "corp_name": "서진시스템",
+ "corp_name_eng": "SEOJIN SYSTEM CO.,LTD",
+ "stock_code": "178320",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901019",
+ "summary": {
+  "headline": "Seojin System's subsidiary TEXON plans KRW 120bn rights offering to convert loans into equity",
+  "what_happened": "On Nov 30, 2026, the board of TEXON Co., Ltd., a subsidiary of Seojin System, resolved a rights offering of 3,924,775 common shares at KRW 30,575 per share, with a shareholder allocation record date and payment date of Nov 30, 2026. The filing states the offering converts KRW 119,999,995,625 that Seojin System had lent to TEXON into equity, and that it is intended to fund operating capital, including raw material purchases, as orders for semiconductor products increase.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "3,924,775 shares"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 30,575"
+   },
+   {
+    "label": "Amount converted from loans to equity",
+    "value": "KRW 120bn"
+   },
+   {
+    "label": "Shares before offering",
+    "value": "11,417,411 common shares"
+   },
+   {
+    "label": "TEXON total assets (2025 year-end)",
+    "value": "KRW 650.89bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering by a subsidiary generally gives existing shareholders the right to subscribe to new shares in proportion to their holdings, and a debt-to-equity conversion by a parent company typically increases the subsidiary's equity capital while reducing its liabilities to the parent. Such filings are often relevant to how the parent's investment in the subsidiary is reported.",
+  "company_short": "Seojin System"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001703",
+ "rcept_dt": "20261130",
+ "corp_code": "00141404",
+ "corp_name": "블루산업개발",
+ "corp_name_eng": "Blue Industrial Development Co., Ltd.",
+ "stock_code": "006740",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001703",
+ "summary": {
+  "headline": "Blue Industrial Development amends KRW 5bn convertible bond issue (8th series) terms, Dec 2026 correction",
+  "what_happened": "Blue Industrial Development Co., Ltd. filed a corrected disclosure (정정신고) on Nov 30, 2026 for its decision to issue the 8th series unregistered, non-guaranteed private convertible bonds with a total face value of KRW 5bn, first submitted on Jul 8, 2026. The correction changes the maturity date to Feb 3, 2030, the subscription and payment dates to Feb 3, 2027, the remaining issuable limit to KRW 156.5bn, and the put and call option schedules.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Conversion price (as stated in the filing)",
+    "value": "KRW 4,665 per share"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "1.0% / 2.0%"
+   },
+   {
+    "label": "Maturity date (as corrected)",
+    "value": "Feb 3, 2030"
+   },
+   {
+    "label": "Subscription and payment date (as corrected)",
+    "value": "Feb 3, 2027"
+   },
+   {
+    "label": "Shares issuable on conversion as % of total shares",
+    "value": "10.39%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected filings for convertible bond issues typically reflect changes to terms such as maturity, payment timing, or option schedules, which can affect the potential dilution and timing of conversion rights for existing shareholders. Such filings are generally made to update the public record of the bond's terms.",
+  "company_short": "Blue Industrial Development"
+ }
+}

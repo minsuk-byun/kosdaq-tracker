@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001806",
+ "rcept_dt": "20261201",
+ "corp_code": "01022902",
+ "corp_name": "애드바이오텍",
+ "corp_name_eng": "ADBIOTECH Co.,Ltd.",
+ "stock_code": "179530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001806",
+ "summary": {
+  "headline": "ADBIOTECH issues KRW 1.49bn convertible bonds (Round 12), 6.0% coupon, due Nov 30, 2029",
+  "what_happened": "ADBIOTECH Co., Ltd. decided on Oct 29, 2026 to issue its 12th series of unguaranteed, privately placed convertible bonds with a total face value of KRW 1.49bn, with proceeds designated for acquiring securities of another company. The bonds carry a 6.0% coupon and mature on Nov 30, 2029, with a conversion price of KRW 672 per share. This filing is an amended version (기재정정), correcting the wording of the interest and principal repayment methods and the put and call option descriptions from the original filing submitted on Oct 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 1.49bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "6.0%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 672 per share"
+   },
+   {
+    "label": "Maximum call option amount",
+    "value": "KRW 745m (50% of issue)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Nov 30, 2029"
+   }
+  ],
+  "why_it_matters": "Privately placed convertible bonds in Korea can lead to future dilution if bondholders convert into new shares, and put or call options can affect when and how much of the bonds are repaid or transferred to a designated third party. Shareholders typically review the conversion price, option terms, and any amendments to judge the potential impact on their holdings.",
+  "company_short": "ADBIOTECH"
+ }
+}

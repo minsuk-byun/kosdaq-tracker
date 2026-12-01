@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901266",
+ "rcept_dt": "20261130",
+ "corp_code": "01563922",
+ "corp_name": "엠오티",
+ "corp_name_eng": "MOT Co., Ltd.",
+ "stock_code": "413390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901266",
+ "summary": {
+  "headline": "MOT Co., Ltd. discloses KRW 7.99bn supply contract for secondary battery parts manufacturing equipment",
+  "what_happened": "MOT Co., Ltd. filed a corrected disclosure on Nov 30, 2026 regarding a single supply contract for secondary battery parts manufacturing equipment, with a fixed contract value of KRW 7.99bn (excluding VAT), equal to 10.59% of the company's 2025 consolidated revenue of KRW 75.45bn. The correction changed only the payment schedule: the down payment is now 20% (KRW 1.60bn) at signing, the interim payment 50% (KRW 4.00bn) on interim inspection approval, and the balance 30% (KRW 2.40bn) on final inspection approval, previously 30%/50%/20%. The contract period runs from Apr 22, 2026 to Apr 2, 2028, and the counterparty's identity is withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Contract value (fixed, excl. VAT)",
+    "value": "KRW 7.99bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "10.59%"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 75.45bn"
+   },
+   {
+    "label": "Down payment (corrected)",
+    "value": "20% / KRW 1.60bn at signing"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 22, 2026 to Apr 2, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, disclosures of single supply contracts are filed when a contract exceeds a set share of a company's revenue, and they give investors the contract size, duration, and payment terms. Corrections like this one typically clarify the terms without changing the contract's value.",
+  "company_short": "MOT Co., Ltd."
+ }
+}

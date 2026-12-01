@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900687",
+ "rcept_dt": "20261130",
+ "corp_code": "00874803",
+ "corp_name": "AP위성",
+ "corp_name_eng": "Asia Pacific Satellite lnc.",
+ "stock_code": "211270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900687",
+ "summary": {
+  "headline": "AP Satellite amends KPS navigation payload contract with KECR; end date extended to May 31, 2027 (KRW 6.99bn)",
+  "what_happened": "AP Satellite Inc. filed a corrected disclosure for its supply contract to develop the transmitter section of the navigation payload for the Korean Positioning System (KPS), with Electronics and Telecommunications Research Institute (ETRI) as counterparty. The correction changes the contract end date from Nov 30, 2026 to May 31, 2027, with the filing giving the reason as a change in the contract end date. The contract period began Sep 26, 2023, and the contract value is KRW 6.99bn excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 6.99bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.0%"
+   },
+   {
+    "label": "Recent revenue (2022 year-end, consolidated)",
+    "value": "KRW 53.6bn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "May 31, 2027 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Sep 26, 2023"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update terms such as contract periods or amounts after the original filing. For shareholders, they clarify the timing and scope of a company's existing contracts, which can affect expected revenue recognition schedules.",
+  "company_short": "AP Satellite"
+ }
+}

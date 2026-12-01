@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901003",
+ "rcept_dt": "20261130",
+ "corp_code": "01357765",
+ "corp_name": "큐라티스",
+ "corp_name_eng": "Quratis Inc.",
+ "stock_code": "348080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901003",
+ "summary": {
+  "headline": "Quratis Inc. amends drug development and manufacturing contract with ACCESS TO ADVANCED HEALTH INSTITUTE, KRW 1.04bn",
+  "what_happened": "Quratis Inc. filed a corrected disclosure on Nov 30, 2026 for a drug development and manufacturing contract signed with ACCESS TO ADVANCED HEALTH INSTITUTE, a vaccine technology developer. The contract end date was extended from Nov 30, 2026 to Jun 30, 2027, due to a change in raw material supply schedules for the contract-manufactured drug. The contract period runs from Dec 23, 2025 to Jun 30, 2027, with payment made by development stage.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.04bn (1,035,230,000 won)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "276.95%"
+   },
+   {
+    "label": "Recent revenue of Quratis (2024, standalone)",
+    "value": "KRW 374m (373,796,810 won)"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 27.2bn (27,213,855,601 won)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 30, 2027 (previously Nov 30, 2026)"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant contracts that may affect a company's revenue and operations, and corrections typically reflect changes to terms or schedules that investors should review in the original and revised filings. The size of a contract relative to recent revenue is one factor shareholders commonly consider when assessing such disclosures.",
+  "company_short": "Quratis"
+ }
+}

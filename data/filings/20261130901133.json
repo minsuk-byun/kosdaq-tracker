@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901133",
+ "rcept_dt": "20261130",
+ "corp_code": "01170865",
+ "corp_name": "네오셈",
+ "corp_name_eng": "Neosem Inc.",
+ "stock_code": "253590",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901133",
+ "summary": {
+  "headline": "Neosem Inc. amends end date of KRW 4.7bn GEN6 SSD tester supply contract with overseas unit",
+  "what_happened": "Neosem Inc. filed a corrected disclosure changing the contract end date for its supply contract for semiconductor test equipment (GEN6 SSD TESTER) with its subsidiary NEOSEM TECHNOLOGY INC. in the United States, from Nov 30, 2026 to Jan 31, 2027, citing a change agreed with the customer. The contract, originally signed on Apr 3, 2026, has a confirmed value of KRW 4.70bn, equal to 7.35% of the company's latest annual revenue.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 4.70bn (USD 3,092,355.35)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "7.35%"
+   },
+   {
+    "label": "Latest revenue (2025, consolidated)",
+    "value": "KRW 63.94bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 60 days after delivery; no advance payment"
+   }
+  ],
+  "why_it_matters": "Corrections to contract terms such as end dates are typically disclosed so shareholders can track changes to the timing of expected revenue from a supply contract. Such revisions are generally made by agreement with the counterparty and may affect when revenue is recognized.",
+  "company_short": "Neosem"
+ }
+}

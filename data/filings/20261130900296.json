@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900296",
+ "rcept_dt": "20261130",
+ "corp_code": "01569102",
+ "corp_name": "라이콤",
+ "corp_name_eng": "LiComm Co., Ltd.",
+ "stock_code": "388790",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900296",
+ "summary": {
+  "headline": "LiComm signs KRW 5.52bn supply contract for laser Block-I oscillator mass production",
+  "what_happened": "LiComm Co., Ltd. signed a single supply contract with LIG Defense & Aerospace Co., Ltd. for mass production of laser Block-I oscillators, with a fixed contract value of KRW 5.52bn (excluding VAT), equal to 31.23% of LiComm's recent revenue. The contract was signed on Nov 27, 2026 and runs until Apr 23, 2027, with domestic supply in South Korea.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 5.52bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "31.23%"
+   },
+   {
+    "label": "Recent revenue (2025, standalone)",
+    "value": "KRW 17.69bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 27, 2026 to Apr 23, 2027"
+   },
+   {
+    "label": "Warranty period",
+    "value": "4 years from transfer of ownership"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when they exceed a materiality threshold relative to a company's revenue, giving shareholders visibility into the size and timing of expected order-driven sales. Such filings are generally informational and do not by themselves indicate a company's overall profitability or financial outlook.",
+  "company_short": "LiComm"
+ }
+}

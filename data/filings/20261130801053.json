@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130801053",
+ "rcept_dt": "20261130",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801053",
+ "summary": {
+  "headline": "Dongbu Corporation amends GH Biz&Goyang supply contract to KRW 80.6bn (5.52% of revenue)",
+  "what_happened": "Dongbu Corporation filed a corrected disclosure for a construction contract won from Gyeonggi Housing & Urban Corporation for the GH Biz&Goyang project in Ilsan-dong, Goyang, Gyeonggi-do. The amendment follows a revised project agreement and changes the contract amount to KRW 80.60bn from KRW 80.18bn and the start date to Nov 7, 2025 from Oct 1, 2025.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 80.60bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 80.18bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.52%"
+   },
+   {
+    "label": "Dongbu share of total project cost",
+    "value": "19.5% of approx. KRW 413.3bn total"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 7, 2025 to Oct 31, 2029"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea inform shareholders of a company's order backlog and the scale of contracts relative to revenue, and amendments may signal changes in contract value or timing. The implications for any specific company depend on factors outside this filing.",
+  "company_short": "Dongbu Corporation"
+ }
+}

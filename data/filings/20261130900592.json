@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900592",
+ "rcept_dt": "20261130",
+ "corp_code": "01275665",
+ "corp_name": "리메드",
+ "corp_name_eng": "REMED CO.,LTD.",
+ "stock_code": "302550",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900592",
+ "summary": {
+  "headline": "REMED amends Cnergy supply contract to KRW 4.04bn, term extended to Nov 1, 2029",
+  "what_happened": "REMED CO.,LTD. filed a corrected disclosure on Nov 30, 2026 for a single supply contract for brain rehabilitation and chronic pain therapy devices, citing a contract change and extension. The confirmed contract amount was revised from KRW 3.64bn to KRW 4.04bn, and the contract end date was moved from Dec 11, 2026 to Nov 1, 2029, with the counterparty Cnergy Incorporation and delivery to India.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised)",
+    "value": "KRW 4.04bn"
+   },
+   {
+    "label": "Confirmed contract amount (previous)",
+    "value": "KRW 3.64bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "21.8%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Nov 1, 2029"
+   },
+   {
+    "label": "Recent revenue (as stated in filing)",
+    "value": "KRW 18.55bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size and duration of a company's sales agreements, and amendments like extensions or value changes can indicate shifts in expected revenue from a given customer. Shareholders typically use such filings to gauge the scale of contracted business relative to the company's sales.",
+  "company_short": "REMED"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900404",
+ "rcept_dt": "20261130",
+ "corp_code": "01586923",
+ "corp_name": "스카이랩스",
+ "corp_name_eng": "Sky Labs Inc.",
+ "stock_code": "386380",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900404",
+ "summary": {
+  "headline": "Sky Labs signs KRW 4.9bn CART O2 pill-oximeter supply deal with Daewoong Pharmaceutical",
+  "what_happened": "Sky Labs Inc. signed a new single supply contract to sell CART O2, a ring-type SpO2 oxygen saturation monitor, to Daewoong Pharmaceutical Co., Ltd. for delivery in South Korea, with the contract dated Sep 30, 2026 and running until Dec 28, 2026. This filing is a corrected version; the contract end date was changed from Nov 30, 2026 to Dec 28, 2026 due to the counterparty's request for additional services that adjusted the delivery schedule.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 4.9bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "61.74% (recent revenue KRW 7.94bn, FY2025 standalone)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 30, 2026 to Dec 28, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 30 days of invoice date; no advance payment"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 1.57tn (FY2025 consolidated)"
+   }
+  ],
+  "why_it_matters": "Single-supply contract disclosures in Korea inform shareholders of a company's sales agreements, and a contract's size relative to recent revenue helps indicate its potential significance to the business. Corrections to such filings typically reflect changes in contract terms, such as schedule or end-date adjustments.",
+  "company_short": "Sky Labs"
+ }
+}

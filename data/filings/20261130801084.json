@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130801084",
+ "rcept_dt": "20261130",
+ "corp_code": "00361488",
+ "corp_name": "텔코웨어",
+ "corp_name_eng": "TELCOWARE CO.,LTD.",
+ "stock_code": "078000",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801084",
+ "summary": {
+  "headline": "TELCOWARE signs KRW 4.3bn UDM Rebuilding service contract with SK Telecom",
+  "what_happened": "TELCOWARE CO.,LTD. disclosed on Nov 30, 2026 that it signed a single supply contract for UDM Rebuilding services with SK Telecom Co., Ltd., a domestic counterparty. The contract runs from Nov 30, 2026 to Mar 31, 2027, with payment at 100% upon delivery and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 4.30bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "11.2%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 38.35bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are reported when they meet a size threshold relative to recent revenue, so shareholders can see the scale of new business. Such filings are typically a routine update on a company's order flow rather than a change to its overall financial position.",
+  "company_short": "TELCOWARE"
+ }
+}

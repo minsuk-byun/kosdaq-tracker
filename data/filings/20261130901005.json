@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130901005",
+ "rcept_dt": "20261130",
+ "corp_code": "00131504",
+ "corp_name": "서한",
+ "corp_name_eng": "Seohan",
+ "stock_code": "011370",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901005",
+ "summary": {
+  "headline": "Seohan signs KRW 138.6bn apartment construction contract in Daegu, 21.48% of revenue",
+  "what_happened": "Seohan announced on Nov 30, 2026 a single supply contract for the construction of a residential apartment complex at Hyomok-dong 484-4, Dong-gu, Daegu. The counterparty is Korea Real Daegu Hyomok Apartment PFV Co., Ltd., and the contract period runs from Nov 30, 2026 to Oct 30, 2029, with payment made in cash monthly. The filing notes that the actual construction start date may change later.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (unconditional)",
+    "value": "KRW 138.6bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "21.48%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 645.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Oct 30, 2029"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed to the Korean exchange show the size of a company's new order backlog relative to its revenue, and they are typically disclosed because they are material to shareholders. Contract timing, payment terms and any changes to start dates can affect how revenue is recognized over the contract period.",
+  "company_short": "Seohan"
+ }
+}

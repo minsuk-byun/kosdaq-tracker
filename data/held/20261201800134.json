@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201800134",
+ "rcept_dt": "20261201",
+ "corp_code": "00182696",
+ "corp_name": "대한조선",
+ "corp_name_eng": "DAEHAN SHIPBUILDING Co., Ltd.",
+ "stock_code": "439260",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800134",
+ "text": "대한조선/단일판매ㆍ공급계약체결/(2026.12.01)단일판매ㆍ공급계약체결\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n원유운반선(157,000 DWT) 2척\n2. 계약내역\n계약금액(원)\n250,800,000,000\n최근매출액(원)\n1,228,100,000,000\n매출액대비(%)\n20.42\n대규모법인여부\n미해당\n3. 계약상대\n오세아니아 지역 선주\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n오세아니아 지역\n5. 계약기간\n시작일\n2026-11-30\n종료일\n2030-07-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n공사진척에 따른 수금\n7. 계약(수주)일자\n2026-11-30\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2항의 계약금액은 계약일의 최초 매매기준율(1,341.10원/$)을 적용하여 환산된\n기준이며, 계약금액과 최근매출액은 억원 미만에서 각각 반올림했습니다. - 상기 2항의 최근매출액은 2025년 연결재무제표 기준입니다. - 상기 5항의 계약기간 종료일은 인도일 기준이며, 공사진행 상황에 따라 변동될 수\n있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "DAEHAN SHIPBUILDING signs KRW 250.8bn contract for two crude oil carriers from Oceania owner",
+  "what_happened": "On Nov 30, 2026, DAEHAN SHIPBUILDING Co., Ltd. signed a construction contract to build two crude oil carriers (157,000 DWT each) for a shipowner in the Oceania region. The contract period runs from Nov 30, 2026 to Jul 31, 2030, with the end date based on delivery and subject to change depending on construction progress. Payment is collected in line with construction progress, and the contract includes a down payment or advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 250.8bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.2tn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "20.42%"
+   },
+   {
+    "label": "Contract period end (delivery basis)",
+    "value": "Jul 31, 2030"
+   },
+   {
+    "label": "Vessels",
+    "value": "2 crude oil carriers (157,000 DWT)"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures show shareholders the size of a company's newly secured orders relative to its recent revenue, which helps indicate future work volume. Such contracts are typically long-term, and their revenue is usually recognized over the construction period as work progresses.",
+  "company_short": "DAEHAN SHIPBUILDING"
+ },
+ "held_reasons": [
+  "number not in source: 1.2tn"
+ ]
+}

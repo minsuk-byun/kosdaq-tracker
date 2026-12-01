@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130901140",
+ "rcept_dt": "20261130",
+ "corp_code": "00100601",
+ "corp_name": "강원에너지",
+ "corp_name_eng": "KANGWON ENERGY Co., Ltd.",
+ "stock_code": "114190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901140",
+ "summary": {
+  "headline": "KANGWON ENERGY amends POSCO Future M supply contract, raising value to KRW 23.84bn",
+  "what_happened": "KANGWON ENERGY filed a corrected disclosure for its single supply contract with POSCO Future M Co., Ltd. for water treatment equipment for the Gwangyang cathode materials stage 5 project, located in Pohang, Gyeongsangbuk-do. The corrected filing raised the contract amount from KRW 23.77bn to KRW 23.84bn and extended the contract end date from Nov 30, 2026 to Dec 31, 2026. The contract was signed on Feb 20, 2024, with a contract period starting Feb 6, 2024.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected)",
+    "value": "KRW 23.84bn (KRW 23,835,955,072)"
+   },
+   {
+    "label": "Contract amount (previous)",
+    "value": "KRW 23.77bn (KRW 23,769,000,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "33.4% (based on recent revenue of KRW 71.38bn)"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Dec 31, 2026 (previously Nov 30, 2026)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under this category show the size of a company's individual orders relative to its revenue, and corrections to amounts or periods can signal changes in contract scope or options being exercised. Shareholders typically use such filings to track order backlog and revenue visibility.",
+  "company_short": "KANGWON ENERGY"
+ }
+}

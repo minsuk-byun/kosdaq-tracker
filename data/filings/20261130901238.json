@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261130901238",
+ "rcept_dt": "20261130",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901238",
+ "summary": {
+  "headline": "VitzroSys: Largest-shareholder share pledge released Nov 30, 2026; KRW 1.82bn pledge cleared",
+  "what_happened": "On Nov 30, 2026, VitzroSys disclosed the release of one share pledge agreement (1,877,235 shares, 14.02% stake held by the largest shareholder VH1) with Sangsangin Savings Bank and Sangsangin Plus Savings Bank as pledgees. The filing states the release was due to the public-disclosure obligation triggered by the change of largest shareholder, and that the underlying debt was not actually repaid.",
+  "key_numbers": [
+   {
+    "label": "Pledged shares released",
+    "value": "1,877,235 shares"
+   },
+   {
+    "label": "Pledge amount released",
+    "value": "KRW 1.82bn"
+   },
+   {
+    "label": "Largest shareholder stake (as of filing)",
+    "value": "14.02%"
+   },
+   {
+    "label": "Release date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share pledge release disclosure generally indicates that an encumbrance on a major shareholder's stake has been lifted or reorganized, which can affect how shares may be transferred or used as collateral. Such filings are often connected to changes in control and do not by themselves signal whether the underlying loan has been repaid.",
+  "company_short": "VitzroSys"
+ }
+}

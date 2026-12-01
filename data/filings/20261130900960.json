@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900960",
+ "rcept_dt": "20261130",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900960",
+ "summary": {
+  "headline": "TSI Co., Ltd. amends KRW 15.66bn battery mixing system supply contract with end date extended to Oct 31, 2027",
+  "what_happened": "TSI Co., Ltd. filed a corrected disclosure on Nov 30, 2026 for a single supply contract for battery mixing systems with a domestic secondary battery company, with shipments to the United States. The filing changes the contract period end date from Nov 30, 2026 to Oct 31, 2027, with the filing stating the correction was made due to a change in the contract period end date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 15.66bn"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated, as stated)",
+    "value": "KRW 67.32bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "23.25%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 3, 2023 to Oct 31, 2027"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Oct 31, 2027 (previously Nov 30, 2026)"
+   }
+  ],
+  "why_it_matters": "Contract amendments such as end-date extensions in Korean filings typically indicate changes in the timing of performance or delivery under an existing supply agreement, and filings of this kind are generally used by shareholders to track the expected timing of revenue recognition. The filing also notes that the end date may change depending on construction schedules and that the counterparty requested confidentiality for certain terms.",
+  "company_short": "TSI Co., Ltd."
+ }
+}

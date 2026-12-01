@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900425",
+ "rcept_dt": "20261130",
+ "corp_code": "00576798",
+ "corp_name": "디아이티",
+ "corp_name_eng": "DIT Corp.",
+ "stock_code": "110990",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900425",
+ "summary": {
+  "headline": "DIT Corp. signs KRW 15.96bn semiconductor equipment supply deal with SK hynix",
+  "what_happened": "DIT Corp. signed a single supply contract to provide semiconductor manufacturing equipment to SK hynix Inc., with a fixed contract value of KRW 15.96bn excluding VAT and no conditional portion. The contract period runs from Nov 29, 2026 to Jul 1, 2027, with the end date reflecting a payment claim period after equipment delivery and subject to change by mutual agreement. The contract was won on Nov 29, 2026 and the filing states the contract amount equals 14.79% of DIT Corp.'s recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 15.96bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.79%"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 107.91bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 29, 2026 to Jul 1, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery (within 30 days), 10% after inspection (within 30 days); no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed in Korea because they can indicate changes in a company's order book and revenue outlook. Investors typically look at the contract size relative to recent sales and the payment terms when assessing their likely effect.",
+  "company_short": "DIT Corp."
+ }
+}

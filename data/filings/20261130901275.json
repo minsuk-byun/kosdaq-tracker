@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901275",
+ "rcept_dt": "20261130",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901275",
+ "summary": {
+  "headline": "VitzroSys cuts Seohae Line platform screen door contract to KRW 5.2bn after completion settlement",
+  "what_happened": "VitzroSys., Co. LTD amended a single supply contract for manufacturing and installing platform screen doors on the Seohae Line, reducing the confirmed contract amount from KRW 5,791,543,133 to KRW 5,198,675,542 due to completion settlement. The counterparty is Korea Rail Network Authority (국가철도공단), and the contract period runs from Aug 20, 2025 to Nov 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount (excl. VAT)",
+    "value": "KRW 5.2bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 5.79bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "20.27%"
+   },
+   {
+    "label": "Company's stake in total construction contract",
+    "value": "82.27%"
+   },
+   {
+    "label": "Total construction contract amount (excl. VAT), per the filing's latest note",
+    "value": "KRW 7.04bn"
+   }
+  ],
+  "why_it_matters": "Amendments to supply contracts after completion settlement typically indicate that the final contract value differs from the originally disclosed figure, which can affect expected revenue recognized from the project. Contract amounts and periods in such filings are noted as subject to change depending on project progress.",
+  "company_short": "VitzroSys"
+ }
+}

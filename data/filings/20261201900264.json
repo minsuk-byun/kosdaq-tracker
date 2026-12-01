@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201900264",
+ "rcept_dt": "20261201",
+ "corp_code": "00991191",
+ "corp_name": "앱클론",
+ "corp_name_eng": "AbClon Inc.",
+ "stock_code": "174900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900264",
+ "summary": {
+  "headline": "AbClon amends supply contract with Korea's food safety evaluation agency; KRW 356m deal, end date moved to Dec 1, 2026",
+  "what_happened": "AbClon Inc. filed a corrected disclosure on Dec 1, 2026 for a single supply contract with the Ministry of Food and Drug Safety's Korea Food and Drug Administration Evaluation Institute for reagents and lab equipment, won through a public procurement bid. The correction changes the contract end date from Dec 31, 2026 to Dec 1, 2026, which the company attributes to completion of contract performance. The contract was signed on Apr 16, 2026 and carries a fixed contract amount of KRW 356m excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 356m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "7.5%"
+   },
+   {
+    "label": "Recent revenue (2025 audited, standalone)",
+    "value": "KRW 4.71bn"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Dec 1, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of this kind typically update the timing or terms of a previously reported supply contract, often to reflect actual completion, and they help shareholders track whether reported orders are being delivered as described. Public-sector procurement contracts in Korea are usually awarded through competitive bids and are paid on delivery.",
+  "company_short": "AbClon"
+ }
+}

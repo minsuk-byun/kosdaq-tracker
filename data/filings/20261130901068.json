@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901068",
+ "rcept_dt": "20261130",
+ "corp_code": "01109539",
+ "corp_name": "와이씨",
+ "corp_name_eng": "YC Corporation",
+ "stock_code": "232140",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901068",
+ "summary": {
+  "headline": "YC Corp signs KRW 93bn semiconductor test equipment supply deal with Samsung Electronics; end date extended to Feb 28, 2027",
+  "what_happened": "YC Corporation amended a filing on Nov 30, 2026 regarding its single supply contract for semiconductor test equipment with Samsung Electronics, with a contract amount of KRW 93bn (excluding VAT), signed on May 29, 2026. At the customer's request, the contract period end date was changed from Nov 30, 2026 to Feb 28, 2027, and the filing states that about 28% of the equipment has been delivered while about 72% is scheduled for delivery by Feb 28, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 93bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "34.11%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 29, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Delivered to date",
+    "value": "About 28% of contract value"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after set-up; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of the size of a company's major orders relative to its recent revenue and of contract timing and changes, which can indicate the expected pace of revenue recognition. Amendments to contract periods are typically disclosed to correct previously filed terms.",
+  "company_short": "YC Corp"
+ }
+}

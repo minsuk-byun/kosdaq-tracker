@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900732",
+ "rcept_dt": "20261130",
+ "corp_code": "00540447",
+ "corp_name": "유니테스트",
+ "corp_name_eng": "UniTestInc.",
+ "stock_code": "086390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900732",
+ "summary": {
+  "headline": "UniTestInc. amends solar plant construction contract; value cut to KRW 9.03bn, end date extended to Dec 31, 2027",
+  "what_happened": "UniTestInc. filed a corrected disclosure on Nov 30, 2026 for its single supply contract for solar power plant construction, originally disclosed on Jul 25, 2025. The contract amount was reduced from KRW 26.87bn to KRW 9.03bn, and the contract period end date was extended from Dec 31, 2026 to Dec 31, 2027. The company attributed the changes to circumstances on the客户 side, including the lessor's requirements for safe truck operations, structural site constraints, and difficulties in obtaining permits.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 9.03bn (previously KRW 26.87bn)"
+   },
+   {
+    "label": "Revised amount as % of recent revenue",
+    "value": "9.77% (previously 29.07%)"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 92.43bn"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jul 25, 2025"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea typically indicate that the value or timing of previously disclosed orders has changed, which can affect expected revenue and project schedules for shareholders. Contract amendments of this kind are often driven by changes on the client side or by permitting and site issues.",
+  "company_short": "UniTest"
+ }
+}

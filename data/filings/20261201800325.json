@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800325",
+ "rcept_dt": "20261201",
+ "corp_code": "00173698",
+ "corp_name": "신일전자",
+ "corp_name_eng": "SHINIL ELECTRONICS CO.,LTD",
+ "stock_code": "002700",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800325",
+ "summary": {
+  "headline": "Shinil Electronics to cancel 3,000,000 treasury common shares, worth KRW 3.26bn, on Dec 8, 2026",
+  "what_happened": "On Dec 1, 2026, Shinil Electronics' board resolved to cancel 3,000,000 common shares that the company already holds as treasury stock, with a scheduled cancellation date of Dec 8, 2026. The filing states the cancellation is funded from distributable retained earnings and that issued common shares will decrease while share capital will not. The scheduled amount of KRW 3.26bn is based on book value as of the board date, and the cancellation date may change following consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled",
+    "value": "3,000,000 common shares"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "68,547,521 common shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 3.26bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of issued shares outstanding, while share capital is typically unchanged when funded from retained earnings, so the change mainly affects the share count rather than the company's paid-in capital. Cancellations of this kind are often disclosed as part of capital management, and the scheduled date can be adjusted depending on regulatory coordination.",
+  "company_short": "Shinil Electronics"
+ }
+}

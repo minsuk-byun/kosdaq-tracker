@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000094",
+ "rcept_dt": "20261201",
+ "corp_code": "00204262",
+ "corp_name": "한컴",
+ "corp_name_eng": "HANCOM INC.",
+ "stock_code": "030520",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000094",
+ "summary": {
+  "headline": "Hancom sets KRW 20bn share buyback trust, Dec 1, 2026 to May 31, 2027, shares to be cancelled",
+  "what_happened": "On Dec 1, 2026, Hancom's board resolved to enter into a share buyback trust contract with Shinhan Securities, with a contract amount of KRW 20bn and a contract period from Dec 1, 2026 to May 31, 2027. The stated purpose is to enhance shareholder value, and the company plans to cancel all shares acquired through the trust after the contract ends.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Planned shares to be acquired",
+    "value": "1,428,571 common shares"
+   },
+   {
+    "label": "Indicative acquisition price",
+    "value": "KRW 14,000 per common share"
+   },
+   {
+    "label": "Common shares held before the contract",
+    "value": "416,876 shares (1.72%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust typically means the company entrusts a securities firm to buy its own shares in the market over a set period, and shares bought are often cancelled, which can reduce the total number of shares outstanding. The actual amount and number of shares acquired may differ from the planned figures depending on share price movements.",
+  "company_short": "Hancom"
+ }
+}

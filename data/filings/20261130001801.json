@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001801",
+ "rcept_dt": "20261201",
+ "corp_code": "00367695",
+ "corp_name": "에이전트AI",
+ "corp_name_eng": "Agent AI Co.,Ltd.",
+ "stock_code": "060900",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001801",
+ "summary": {
+  "headline": "Agent AI Co.,Ltd. Issues KRW 5bn Convertible Bonds (37th Series) Privately Placed",
+  "what_happened": "On Nov 30, 2026, Agent AI Co.,Ltd. (에이전트에이아이) decided to issue its 37th series of unregistered, unguaranteed private convertible bonds with a total face value of KRW 5bn, payable in cash on Dec 28, 2026. The bonds carry a 4% coupon, mature on Dec 28, 2029, and are convertible into common shares at KRW 1,293 per share from Dec 28, 2027 to Nov 28, 2029, with a stated number of shares of 3,866,976 (37.14% of total shares).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,293 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,866,976 shares (37.14% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4% / 4%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 5bn for acquisition of securities of other companies"
+   }
+  ],
+  "why_it_matters": "Convertible bonds give holders the right to exchange debt for new shares at a set price, so conversion can increase the number of outstanding shares and dilute existing shareholders if exercised. Terms such as conversion price adjustments, put and call options, and the share count relative to total shares are typically the key items for shareholders to review.",
+  "company_short": "Agent AI"
+ }
+}

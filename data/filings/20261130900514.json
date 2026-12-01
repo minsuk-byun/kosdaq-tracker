@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900514",
+ "rcept_dt": "20261130",
+ "corp_code": "01686427",
+ "corp_name": "에스오에스랩",
+ "corp_name_eng": "SOS LAB Co., Ltd.",
+ "stock_code": "464080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900514",
+ "summary": {
+  "headline": "SOS LAB amends supply contract end date to Jan 31, 2027; contract value KRW 714m",
+  "what_happened": "SOS LAB Co., Ltd. filed a corrected disclosure on Nov 30, 2026 for its single supply contract for the ML-U190+2Port LCU delivery, with counterparty Autonomous 2G (오토노머스에이투지). The contract period end date was changed from Nov 30, 2026 to Jan 31, 2027, which the company says reflects the expected timing of payment collection after delivery; the reason given for the correction is the change in contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract value (total)",
+    "value": "KRW 714m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 31, 2026 to Jan 31, 2027 (revised end date)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "11.73%"
+   },
+   {
+    "label": "Advance payment received",
+    "value": "30% (completed as of the original filing date)"
+   },
+   {
+    "label": "Balance payment",
+    "value": "70%, expected after contract completion"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected single supply contract disclosures typically indicate changes to the terms or timing of a previously reported contract, such as its period or payment schedule. Shareholders generally use these filings to track revisions to expected revenue timing and to assess whether a company's disclosed order flow is changing.",
+  "company_short": "SOS LAB"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201900295",
+ "rcept_dt": "20261201",
+ "corp_code": "00204262",
+ "corp_name": "한컴",
+ "corp_name_eng": "HANCOM INC.",
+ "stock_code": "030520",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900295",
+ "summary": {
+  "headline": "HANCOM INC. resolves to cancel treasury shares worth KRW 20bn, buyback period Dec 1, 2026 to May 31, 2027",
+  "what_happened": "On Dec 1, 2026, HANCOM INC.'s board of directors resolved to cancel 1,428,571 common shares acquired as treasury stock, with an expected cancellation amount of KRW 20bn. The shares are to be acquired on the open market between Dec 1, 2026 and May 31, 2027, through Shinhan Securities Co., Ltd. under a trust contract. The filing states that the share count is calculated from the Nov 30, 2026 closing price of KRW 14,000 and may change with the share price, and that the company will file a correction once the final share count and amount are confirmed.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,428,571 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "24,179,744 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 1, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Reference closing price (Nov 30, 2026)",
+    "value": "KRW 14,000"
+   }
+  ],
+  "why_it_matters": "Treasury share cancellations generally reduce the total number of issued shares, which changes each remaining shareholder's proportional stake, while the filing notes that share capital is not reduced. Such filings typically indicate the company has repurchased its own shares and intends to retire them, and the final figures depend on the actual purchases made.",
+  "company_short": "HANCOM"
+ }
+}

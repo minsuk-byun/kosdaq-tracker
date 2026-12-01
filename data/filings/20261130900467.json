@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130900467",
+ "rcept_dt": "20261130",
+ "corp_code": "00569646",
+ "corp_name": "영우디에스피",
+ "corp_name_eng": "YoungWoo DSP Co.,Ltd.",
+ "stock_code": "143540",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900467",
+ "summary": {
+  "headline": "YoungWoo DSP wins KRW 4.37bn display equipment supply contract from Samsung Display Vietnam",
+  "what_happened": "YoungWoo DSP Co.,Ltd. disclosed on Nov 30, 2026 a single supply contract for display equipment with SAMSUNG DISPLAY VIETNAM CO.,LTD., to be supplied in Vietnam. The contract was signed on Nov 27, 2026, the date the customer issued the purchase order, and runs from Nov 27, 2026 to Jun 30, 2028. The contract is not conditional, and its payment terms are 90% as an interim payment and 10% as the balance, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.37bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.42%"
+   },
+   {
+    "label": "Recent revenue of the company (2025 consolidated)",
+    "value": "KRW 80.5bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 3,251,947.44"
+   },
+   {
+    "label": "Exchange rate applied (Nov 27, 2026)",
+    "value": "USD 1 = KRW 1,342.70"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 27, 2026 to Jun 30, 2028"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply contracts in Korea typically inform shareholders of a new order received and its approximate scale relative to the company's revenue. Such filings are often used to gauge a company's order flow, though the actual revenue impact depends on the contract's execution, timing and any subsequent changes to its terms.",
+  "company_short": "YoungWoo DSP"
+ }
+}

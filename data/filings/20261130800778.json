@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130800778",
+ "rcept_dt": "20261130",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800778",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical's subsidiary BTgen signs KRW 4.59bn drug manufacturing contract with global pharma firm",
+  "what_happened": "Dong-A Pharmaceutical's subsidiary BTgen Co., Ltd. entered into a pharmaceutical contract manufacturing agreement with a global pharmaceutical company, with a total contract value of KRW 4,586,000,000. The contract period runs from Jul 2, 2025 to Nov 30, 2026, though the end date may change by agreement between the parties. This filing is a correction that extends the disclosure deferral deadline for the contract to Jan 27, 2035, citing the counterparty's agreement.",
+  "key_numbers": [
+   {
+    "label": "Contract value (total)",
+    "value": "KRW 4.59bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 895m"
+   },
+   {
+    "label": "Subsidiary's recent revenue (2024, standalone)",
+    "value": "KRW 58.86bn"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "7.79%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 2, 2025 to Nov 30, 2026"
+   },
+   {
+    "label": "Disclosure deferral deadline (corrected)",
+    "value": "Jan 27, 2035"
+   }
+  ],
+  "why_it_matters": "Supply and manufacturing contracts disclosed by Korean listed companies show the size and timing of business awarded to a company or its subsidiaries, and a deferral of disclosure typically means the counterparty requires confidentiality for business reasons. For shareholders, such filings are generally a record of contracted business rather than a direct measure of future earnings.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

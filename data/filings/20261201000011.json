@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000011",
+ "rcept_dt": "20261201",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000011",
+ "summary": {
+  "headline": "KwangjinInd amends KRW 15bn convertible bond issue; maturity and conversion pushed to Dec 2029 and Dec 2027",
+  "what_happened": "KwangjinInd filed a corrected disclosure for its convertible bond issuance decided on Jul 2, 2026, changing the bond maturity date, subscription and payment dates, put/call option periods, and the conversion price and number of shares. The corrections follow a change of subscriber and reset the conversion price to KRW 1,495 per share, with the bonds now subscribed to by 에스앤와이지속성장2호조합 (S&Y Sustainable Growth No.2 Fund).",
+  "key_numbers": [
+   {
+    "label": "Bond face value (total)",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Conversion price (after correction)",
+    "value": "KRW 1,495 per share (previously KRW 4,740)"
+   },
+   {
+    "label": "Maturity date (after correction)",
+    "value": "Dec 28, 2029 (previously Nov 30, 2029)"
+   },
+   {
+    "label": "Payment date (after correction)",
+    "value": "Dec 28, 2026 (previously Nov 30, 2026)"
+   },
+   {
+    "label": "Shares issuable on conversion (after correction)",
+    "value": "10,033,444 shares (116.48% of total shares outstanding)"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can be converted into new shares at a set price, so conversion may dilute existing shareholders' ownership, and the scale depends on the conversion price and share count stated in the filing. Corrections to terms like these are typically made when the subscriber or pricing basis changes, and shareholders usually review the revised conversion and redemption terms in such disclosures.",
+  "company_short": "KwangjinInd"
+ }
+}

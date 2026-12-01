@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130001410",
+ "rcept_dt": "20261130",
+ "corp_code": "01453670",
+ "corp_name": "휴럼",
+ "corp_name_eng": "Hurum Co., Ltd.",
+ "stock_code": "353190",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001410",
+ "summary": {
+  "headline": "Hurum Co., Ltd. approves private placement rights offering raising KRW 600m for operating funds",
+  "what_happened": "On Nov 30, 2026, Hurum Co., Ltd.'s board approved a third-party allotment rights offering of 388,854 common shares at KRW 1,543 per share. The offering is made to three investors, and the new shares will be held in custody for one year; the payment date is Dec 8, 2026. The stated purpose is operating funds of KRW 600,001,722.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "388,854 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,543"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 600,001,722"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "7,875,684 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing shareholders' ownership and may be used to raise capital quickly. Shareholders typically review the issue price against the reference share price and the stated use of funds.",
+  "company_short": "Hurum Co., Ltd."
+ }
+}

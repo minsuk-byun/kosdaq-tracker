@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900447",
+ "rcept_dt": "20261130",
+ "corp_code": "01435489",
+ "corp_name": "범한퓨얼셀",
+ "corp_name_eng": "Bumhan Fuel Cell Co.,Ltd.",
+ "stock_code": "382900",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900447",
+ "summary": {
+  "headline": "Bumhan Fuel Cell signs KRW 3.9bn hydrogen refueling station supply contract with Hynet Pyeongtaek Hyeondeok",
+  "what_happened": "Bumhan Fuel Cell Co.,Ltd. signed a single supply contract on Nov 30, 2026 to manufacture and install equipment for the Hynet Pyeongtaek Hyeondeok hydrogen refueling station in Pyeongtaek, Gyeonggi-do. The contract covers the period from Nov 30, 2026 to Jul 28, 2027, and the counterparty is Hydrogen Energy Network Co., Ltd., a special purpose company in which the company holds a 5.10% stake.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.9bn (excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.99%"
+   },
+   {
+    "label": "Company's recent revenue (consolidated, end-2025)",
+    "value": "KRW 43,361,093,941"
+   },
+   {
+    "label": "Counterparty's recent revenue (standalone, end-2025)",
+    "value": "KRW 20,088,914,146"
+   },
+   {
+    "label": "Payment terms",
+    "value": "10% deposit, 60% interim payment, 30% balance"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type are routine disclosures that show the size of a company's order backlog relative to its revenue, and they can indicate near-term business activity. The contract amount and terms may be changed due to economic conditions, and the company has said it will file a correction if changes occur.",
+  "company_short": "Bumhan Fuel Cell"
+ }
+}

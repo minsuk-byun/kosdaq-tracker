@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130901194",
+ "rcept_dt": "20261130",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901194",
+ "summary": {
+  "headline": "YEST signs KRW 16.6bn semiconductor equipment supply deal with Korea Alpha Sun-style counterparty, term extended to May 2027",
+  "what_happened": "YEST Co.,Ltd. filed a corrected disclosure for a single supply contract for semiconductor manufacturing equipment with Hanmi Semiconductor's counterpart 한국알박 (Korea ULVAC, as named in the filing), with delivery to China. The filing states the contract's end date was changed from Nov 30, 2026 to May 30, 2027 at the customer's request, while the start date (Nov 28, 2025) and contract amount remain unchanged.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 16.6bn"
+   },
+   {
+    "label": "Contract value vs. recent revenue",
+    "value": "16.58% (of KRW 100.1bn recent revenue)"
+   },
+   {
+    "label": "Contract period (corrected)",
+    "value": "Nov 28, 2025 to May 30, 2027 (previously to Nov 30, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 60% after delivery, 10% after setup"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 429.5bn"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures of this kind typically report a company's new or extended orders and their size relative to recent revenue, and the filing's corrections often concern schedule changes that can affect the timing of revenue recognition. Investors generally read such filings alongside the company's full financial reports and any notes on contract cancellation risk.",
+  "company_short": "YEST"
+ }
+}

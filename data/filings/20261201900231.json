@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201900231",
+ "rcept_dt": "20261201",
+ "corp_code": "00874803",
+ "corp_name": "AP위성",
+ "corp_name_eng": "Asia Pacific Satellite lnc.",
+ "stock_code": "211270",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900231",
+ "summary": {
+  "headline": "Asia Pacific Satellite wins KRW 14.7bn AIS payload development contract from ETRI",
+  "what_happened": "Asia Pacific Satellite Inc. signed a single supply contract with the Electronics and Telecommunications Research Institute (ETRI) of South Korea to develop a flight model of an AIS payload for a SAR constellation satellite. The contract is a firm, unconditional agreement with a term from Nov 30, 2026 to Nov 30, 2030, and was signed electronically on Nov 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Firm contract amount",
+    "value": "KRW 14.7bn (excl. VAT)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "30.7%"
+   },
+   {
+    "label": "Recent revenue (end-2025, standalone)",
+    "value": "KRW 47.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Nov 30, 2030"
+   }
+  ],
+  "why_it_matters": "Single supply contracts of this kind are disclosed when they are large relative to a company's revenue, giving shareholders a view of its order backlog and the scale of new business. Their effect on future earnings depends on the contract's execution, payment terms and margins, which filings of this type often do not fully specify.",
+  "company_short": "Asia Pacific Satellite"
+ }
+}

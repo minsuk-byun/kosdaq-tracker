@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261130001349",
+ "rcept_dt": "20261130",
+ "corp_code": "00373021",
+ "corp_name": "테라사이언스",
+ "corp_name_eng": "TERA SCIENCE Co.,LTD",
+ "stock_code": "073640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001349",
+ "summary": {
+  "headline": "TERA SCIENCE sets third-party rights offering of 25m new shares at KRW 100 for KRW 2.5bn",
+  "what_happened": "TERA SCIENCE's board decided on a third-party allotment rights offering of 25,000,000 new common shares at KRW 100 per share, with the funds earmarked for operating expenses. The filing is a corrected version that moves the payment date to Dec 10, 2026 and the listing date of the new shares to Jan 5, 2027, and notes that the largest shareholder may change from WePlus Investment Fund (9.27%) to BM Investment Fund (24.75%) once payment is completed.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "25,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 2.5bn"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Dec 10, 2026"
+   },
+   {
+    "label": "Scheduled listing of new shares (as corrected)",
+    "value": "Jan 5, 2027"
+   },
+   {
+    "label": "Shares before offering",
+    "value": "116,378,770"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing holdings and may shift control if the new investor becomes the largest shareholder. Shareholders typically look at the issue price, the lock-up terms and any change in the largest shareholder.",
+  "company_short": "TERA SCIENCE"
+ }
+}

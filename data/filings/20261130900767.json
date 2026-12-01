@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261130900767",
+ "rcept_dt": "20261130",
+ "corp_code": "01472930",
+ "corp_name": "오브젠",
+ "corp_name_eng": "OBZEN Inc.",
+ "stock_code": "417860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900767",
+ "summary": {
+  "headline": "OBZEN signs KRW 4.62bn AI/marketing platform supply contract with LG CNS, 19.75% of sales",
+  "what_happened": "OBZEN Inc. filed a correction to its single-sale supply contract disclosure, revising the confirmed contract amount from KRW 4.68bn to KRW 4.62bn. The contract, with LG CNS Co., Ltd., covers building a marketing integration platform for Shinhan Card, including transfer and development of an integrated marketing system and AI Agent, running from Nov 23, 2026 to Jan 22, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 4.62bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 4.68bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "19.75%"
+   },
+   {
+    "label": "Advance payment (at contract signing)",
+    "value": "KRW 1.39bn (30%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 23, 2026 to Jan 22, 2028"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report major contracts relative to a company's sales, and corrections like this one typically reflect revised amounts or payment terms agreed with the counterparty. Shareholders usually use such filings to gauge the size and timing of a company's contracted revenue.",
+  "company_short": "OBZEN"
+ }
+}
