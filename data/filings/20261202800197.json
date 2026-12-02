@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202800197",
+ "rcept_dt": "20261202",
+ "corp_code": "01760738",
+ "corp_name": "OCI",
+ "corp_name_eng": "OCI Company Ltd.",
+ "stock_code": "456040",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800197",
+ "summary": {
+  "headline": "OCI signs KRW 806.5bn polysilicon supply deal with SK Siltron through 2034",
+  "what_happened": "On Dec 2, 2026, OCI Company Ltd. disclosed a single supply contract to supply polysilicon for semiconductors to SK Siltron Co., Ltd. in South Korea. The contract period runs from Dec 2, 2026 to Dec 31, 2034, while the filing notes that the supply period itself runs from 2029 to 2034. The filing states the contract includes an advance payment provision and that terms may change as the contract progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 806.5bn (KRW 806,490,607,000), equal to USD 608.81m at 1,324.70 KRW/USD"
+   },
+   {
+    "label": "Contract amount as % of 2025 consolidated revenue",
+    "value": "40.1% (2025 consolidated revenue: KRW 2.01tn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Dec 31, 2034"
+   },
+   {
+    "label": "Supply period",
+    "value": "2029 to 2034"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed in Korea are typically reported because their size relative to a company's revenue can affect future sales and business visibility. Such filings usually note that amounts are estimates based on expected volumes and unit prices, which can change over the contract term.",
+  "company_short": "OCI"
+ }
+}

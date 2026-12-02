@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900596",
+ "rcept_dt": "20261202",
+ "corp_code": "00765569",
+ "corp_name": "기가비스",
+ "corp_name_eng": "GigaVis Co., Ltd.",
+ "stock_code": "420770",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900596",
+ "summary": {
+  "headline": "GigaVis signs KRW 10.9bn overseas supply deal for semiconductor substrate inspection and repair equipment",
+  "what_happened": "GigaVis Co., Ltd. filed a corrected disclosure on a single supply contract for semiconductor substrate inspection and repair equipment with a Taiwanese semiconductor substrate manufacturer, with the contract dated Feb 27, 2026. The correction extended the contract end date and the disclosure deferral deadline from Dec 3, 2026 to Dec 3, 2027, citing customer inspection and final payment schedules; the filing states the reason for the deferral is the counterparty's confidentiality request.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 10.9bn (USD 7,660,000)"
+   },
+   {
+    "label": "Recent revenue (as stated in filing)",
+    "value": "KRW 26.1bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "41.75%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 27, 2026 to Dec 3, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% deposit on PO receipt, 60% on equipment delivery, 10% on inspection completion"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed because they represent a material share of a company's revenue, and changes to their timing or value can affect expected future sales. Contract amounts and periods may change as projects progress, so later filings may update these figures.",
+  "company_short": "GigaVis"
+ }
+}

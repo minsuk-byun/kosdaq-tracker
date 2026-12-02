@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800709",
+ "rcept_dt": "20261201",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800709",
+ "summary": {
+  "headline": "Dong-A Geological Engineering amends Jinhae New Port breakwater contract to KRW 32.1bn, term to Jan 31, 2027",
+  "what_happened": "Dong-A Geological Engineering filed a correction to its single supply contract for the first-phase DCM ground improvement works on the South Breakwater of the Busan Port Jinhae New Port, with Hyundai E&C as counterparty. The filing states the contract amount was revised from KRW 33.25bn to KRW 32.10bn and the contract end date was set at Jan 31, 2027, with the change stated as a revision of contract amount and period. The company said it is still negotiating with the counterparty and will re-disclose once agreement is complete.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 32.10bn (previously KRW 33.25bn)"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "9.3% (previously 9.6%)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 27, 2024"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts and periods are typically made when project scope or schedule changes during execution, and the company has indicated further re-disclosure once negotiations with the counterparty conclude. For shareholders in Korea, such filings generally signal updated order value and timing that may be subject to further change.",
+  "company_short": "Dong-A Geological Engineering"
+ }
+}

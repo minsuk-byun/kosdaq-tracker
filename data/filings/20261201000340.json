@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000340",
+ "rcept_dt": "20261201",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000340",
+ "summary": {
+  "headline": "Sungho Electronics to absorb wholly owned DES Holdings in no-new-share merger; Feb 2, 2027 effective date",
+  "what_happened": "Sungho Electronics Corp. (KOSDAQ-listed) resolved on Dec 1, 2026 to absorb its wholly owned subsidiary DES Holdings Co., Ltd. through a small-scale merger with a 1.0000000 : 0.0000000 exchange ratio, issuing no new shares. The board's approval replaces a shareholder meeting, and the merger is scheduled to take effect on Feb 2, 2027, with the merger agreement dated Dec 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sungho : DES Holdings)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Ownership of DES Holdings by Sungho",
+    "value": "100%"
+   },
+   {
+    "label": "DES Holdings total assets (2025)",
+    "value": "KRW 20.0bn"
+   },
+   {
+    "label": "DES Holdings net loss (2025)",
+    "value": "KRW 7.2m"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Feb 2, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, intra-group mergers in which the parent already owns 100% of the target usually involve no new share issuance and no change in control, and they are typically filed to simplify group structure. Shareholders of the surviving company generally do not receive new shares or appraisal rights in such small-scale mergers.",
+  "company_short": "Sungho Electronics"
+ }
+}

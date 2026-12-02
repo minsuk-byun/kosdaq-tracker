@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202800465",
+ "rcept_dt": "20261202",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800465",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 102.3bn share of Seoul Uiseol line extension rail project",
+  "what_happened": "Hanshin Construction Co., Ltd. signed a supply contract for civil construction work on the Uiseol Line Extension Urban Railway with the Seoul Metropolitan Government's Urban Infrastructure Headquarters, with a contract period from Sep 30, 2025 to Apr 30, 2032. The filing states the company's share is 25% of a total construction value of KRW 409.3bn, and that the contract date is Dec 2, 2026; the filing notes this is an initial disclosure made because a change agreement pushed the amount above the disclosure threshold.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 102.3bn"
+   },
+   {
+    "label": "Total construction value",
+    "value": "KRW 409.3bn"
+   },
+   {
+    "label": "Company share of total project",
+    "value": "25%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "8.9%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.15tn"
+   }
+  ],
+  "why_it_matters": "Disclosures of large construction contract awards typically indicate new order backlog that a construction company expects to recognize as revenue over the contract period, and the filing lists the payment terms as progress payments with no advance payment. Such filings are generally issued so shareholders can assess changes in a contractor's order book, though contract amounts and periods may change as work progresses.",
+  "company_short": "Hanshin Construction"
+ }
+}

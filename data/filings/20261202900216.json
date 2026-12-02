@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202900216",
+ "rcept_dt": "20261202",
+ "corp_code": "00528515",
+ "corp_name": "한라IMS",
+ "corp_name_eng": "HANLA IMS Co., LTD",
+ "stock_code": "092460",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900216",
+ "summary": {
+  "headline": "HANLA IMS to acquire 100% of newly formed shipping unit for KRW 6bn cash",
+  "what_happened": "HANLA IMS Co., LTD announced a correction to its filing on acquiring equity in another company. The company will acquire 10,000 shares, representing 100% of the newly established Hanla Global Shipping Co., Ltd., for KRW 6bn in cash, with the aim of entering the shipping industry and diversifying its business. The expected acquisition date was revised to Dec 2, 2026, from Dec 4, 2026, per the correction.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 6bn"
+   },
+   {
+    "label": "Shares acquired / ownership after acquisition",
+    "value": "10,000 shares / 100%"
+   },
+   {
+    "label": "Share of equity (self-capital) at 2025 consolidated level",
+    "value": "3.02%"
+   },
+   {
+    "label": "Expected acquisition date (revised)",
+    "value": "Dec 2, 2026 (previously Dec 4, 2026)"
+   }
+  ],
+  "why_it_matters": "For this type of filing, a Korean company typically reports an investment in a newly established subsidiary to enter a new business line, and shareholders generally look at the size of the outlay relative to the company's equity and the stated purpose. Corrections to the timing or details of such filings are common as formation procedures progress.",
+  "company_short": "HANLA IMS"
+ }
+}

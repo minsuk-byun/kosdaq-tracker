@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800529",
+ "rcept_dt": "20261201",
+ "corp_code": "00760971",
+ "corp_name": "크래프톤",
+ "corp_name_eng": "KRAFTON, Inc.",
+ "stock_code": "259960",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800529",
+ "summary": {
+  "headline": "KRAFTON acquires 100% of new AI data center firm KRAFTON GRID for KRW 250bn cash",
+  "what_happened": "KRAFTON's board approved on Dec 1, 2026 a cash investment of KRW 250bn to acquire 250,000 shares, or 100%, of KRAFTON GRID, Inc., a newly established Korean company that will operate AI data centers. The acquisition is scheduled for Jan 29, 2027 (the share payment date, which may change with the project schedule), and the company will become a subsidiary after the investment.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 250bn"
+   },
+   {
+    "label": "Shares acquired / ownership",
+    "value": "250,000 shares, 100%"
+   },
+   {
+    "label": "Ratio to equity (latest fiscal year-end, 2025)",
+    "value": "3.48%"
+   },
+   {
+    "label": "Ratio to total assets (latest fiscal year-end)",
+    "value": "2.65%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Jan 29, 2027"
+   }
+  ],
+  "why_it_matters": "Investments in newly established subsidiaries like this are typically disclosed so shareholders can see how a company is deploying capital toward new business lines, and the filing's size relative to equity and total assets indicates the scale of the commitment. Such filings often note that the schedule and terms may change as the project progresses.",
+  "company_short": "KRAFTON"
+ }
+}

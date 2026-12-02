@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000257",
+ "rcept_dt": "20261201",
+ "corp_code": "01409095",
+ "corp_name": "비트맥스",
+ "corp_name_eng": "BITMAX CO., LTD",
+ "stock_code": "377030",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000257",
+ "summary": {
+  "headline": "BITMAX: Amended CB terms cut 2026 coupon to 0%, drop early put option (KRW 61.65bn 6th CB)",
+  "what_happened": "BITMAX CO., LTD filed a corrected notice for its 6th private convertible bond issue of KRW 61.65bn, due May 7, 2029. Under the amended terms approved by bondholders on Dec 1, 2026, the coupon is 3.0% from July 1, 2026 to Nov 30, 2026 and 0.0% from Dec 1, 2026 to maturity, and the early redemption (put) option has been deleted.",
+  "key_numbers": [
+   {
+    "label": "Total bond issue amount",
+    "value": "KRW 61.65bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 2,612"
+   },
+   {
+    "label": "Coupon rate (Jul 1 to Nov 30, 2026)",
+    "value": "3.0%"
+   },
+   {
+    "label": "Coupon rate (Dec 1, 2026 to maturity)",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "May 7, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bond filings like this generally signal a change in financing terms that can affect existing shareholders through potential dilution if the bonds are converted into new shares, and changes to bond terms agreed by bondholders can alter the company's future obligations. Investors in Korean-listed companies typically review the conversion price, share count and any amended terms when assessing such filings.",
+  "company_short": "BITMAX"
+ }
+}

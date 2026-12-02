@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000311",
+ "rcept_dt": "20261201",
+ "corp_code": "01810477",
+ "corp_name": "노타",
+ "corp_name_eng": "Nota Inc.",
+ "stock_code": "486990",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000311",
+ "summary": {
+  "headline": "Nota Inc. issues KRW 33.4bn zero-coupon convertible bonds, maturing Dec 14, 2031",
+  "what_happened": "On Dec 1, 2026, Nota Inc. (주식회사 노타) decided to issue a single tranche of private, unsecured, registered convertible bonds with a total face value of KRW 33.4bn, to be used as operating funds. The bonds carry a 0% coupon, mature on Dec 14, 2031, and are convertible into common shares at a conversion price of KRW 13,654 per share, with payment due Dec 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 33.4bn"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 13,654 per share"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 14, 2031"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,446,169 shares (10.24% of total shares)"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances generally give bondholders the option to convert debt into new shares, which can dilute existing shareholders' ownership if conversion occurs, and they may include price-adjustment and early-redemption terms that affect how and when dilution or cash repayment happens. Private placements of this kind are usually sold to a limited group of investors and are subject to transfer restrictions.",
+  "company_short": "Nota"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900572",
+ "rcept_dt": "20261201",
+ "corp_code": "00317681",
+ "corp_name": "메타바이오메드",
+ "corp_name_eng": "METABIOMED.CO.,LTD",
+ "stock_code": "059210",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900572",
+ "summary": {
+  "headline": "METABIOMED.CO.,LTD cancels 770,000 treasury common shares worth KRW 2.99bn, set for Dec 14, 2026",
+  "what_happened": "On Dec 1, 2026, the board of METABIOMED.CO.,LTD resolved to cancel 770,000 common shares that the company had already acquired as treasury stock. The cancellation is scheduled for Dec 14, 2026, and the filing states the planned cancellation amount as KRW 2.99bn; the filing notes this date may change depending on consultation with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "770,000 shares"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "27,171,445 shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 2.99bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   }
+  ],
+  "why_it_matters": "A treasury share cancellation of this kind reduces the number of shares outstanding without reducing the company's capital stock, according to the filing's note that it is funded from distributable earnings. In general, cancelling treasury shares is a method companies in Korea use to return value to shareholders by reducing the total share count.",
+  "company_short": "METABIOMED"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900673",
+ "rcept_dt": "20261201",
+ "corp_code": "00409788",
+ "corp_name": "비에이치아이",
+ "corp_name_eng": "BHI Co., LTD.",
+ "stock_code": "083650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900673",
+ "summary": {
+  "headline": "BHI Co. amends LNG power plant supply contract to KRW 52.71bn after currency revaluation",
+  "what_happened": "BHI Co., LTD. filed a corrected disclosure on Dec 1, 2026 for its single supply contract for LNG combined-cycle power plant equipment with CHEC-HEI-THCC General Partner. The confirmed contract amount was revised from KRW 52.45bn to KRW 52.71bn, with the company stating the change reflects the amount being restated at the exchange rates applied as of Dec 1, 2026 and the filing noting the contract period and amount may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 52.71bn (previously KRW 52.45bn)"
+   },
+   {
+    "label": "Revenue share (per filing)",
+    "value": "6.8% of most recent revenue"
+   },
+   {
+    "label": "Most recent revenue (FY2025 consolidated)",
+    "value": "KRW 774.12bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 23, 2026 to Feb 13, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 45 days of invoice date; advance payment included"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under this category in Korea are typically large, single contracts that can indicate a company's order backlog and revenue visibility for future periods. Amendments to contract amounts, especially those driven by exchange-rate changes, are generally disclosed so shareholders can track how reported contract values may shift over time.",
+  "company_short": "BHI Co., Ltd."
+ }
+}

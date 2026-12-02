@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261202000394",
+ "rcept_dt": "20261202",
+ "corp_code": "00138792",
+ "corp_name": "아시아나항공",
+ "corp_name_eng": "Asiana Airlines Inc.",
+ "stock_code": "020560",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000394",
+ "summary": {
+  "headline": "Asiana Airlines amends KRW 300bn convertible bond filing ahead of Korean Air merger, conversion price set at KRW 32,378",
+  "what_happened": "Asiana Airlines filed a corrected disclosure (amendment dated Dec 2, 2026) for its KRW 300bn private convertible bond (107th issue), issued Nov 13, 2025. Following Korean Air's absorption merger of Asiana Airlines (merger date Dec 16, 2026), the bonds will be assumed by Korean Air, with the conversion price adjusted using the merger ratio of 0.2736432 to KRW 32,378 (9,265,550 shares convertible), and Korean Air's board resolved on Dec 2, 2026 to cancel the assumed bonds after succession.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 300bn"
+   },
+   {
+    "label": "Adjusted conversion price (post-merger)",
+    "value": "KRW 32,378 per share"
+   },
+   {
+    "label": "Convertible shares after adjustment",
+    "value": "9,265,550 shares"
+   },
+   {
+    "label": "Merger ratio (Korean Air : Asiana)",
+    "value": "1 : 0.2736432"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Dec 16, 2026"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "4.7% per year"
+   }
+  ],
+  "why_it_matters": "Convertible bond filings like this typically tell shareholders how new shares could be issued on conversion, which can dilute existing holdings, and how conversion terms change when a company merges. Corrections and merger-related amendments generally clarify whether those terms or the bond's ownership have changed.",
+  "company_short": "Asiana Airlines"
+ }
+}

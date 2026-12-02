@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000365",
+ "rcept_dt": "20261202",
+ "corp_code": "01230255",
+ "corp_name": "한울앤제주",
+ "corp_name_eng": "HanWool & Jeju, Inc.",
+ "stock_code": "276730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000365",
+ "summary": {
+  "headline": "HanWool & Jeju amends convertible bond issuance; 14th CB total cut to KRW 8.4bn",
+  "what_happened": "HanWool & Jeju, Inc. filed a corrected material-event report on Dec 2, 2026 for its 14th unsecured private convertible bond issuance, with a payment date of Dec 2, 2026. The total face value was reduced from KRW 10bn to KRW 8.4bn because of a partial non-payment, and the use of proceeds and conversion share figures were adjusted accordingly.",
+  "key_numbers": [
+   {
+    "label": "Total bond face value (corrected)",
+    "value": "KRW 8.4bn (previously KRW 10bn)"
+   },
+   {
+    "label": "Operating funds (corrected)",
+    "value": "KRW 5bn (previously KRW 6.6bn)"
+   },
+   {
+    "label": "Shares issuable on conversion (corrected)",
+    "value": "9,051,724 shares, 25.88% of total shares (previously 10,775,862 shares, 29.37%)"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 928 per share"
+   },
+   {
+    "label": "Coupon / maturity",
+    "value": "5.0% coupon; matures Dec 2, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and the conversion price may be adjusted under the terms stated in the filing. Corrections to such filings are typically made to reflect changes in the amount actually paid or in the terms of the issue.",
+  "company_short": "HanWool & Jeju"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202900451",
+ "rcept_dt": "20261202",
+ "corp_code": "01228515",
+ "corp_name": "앱튼",
+ "corp_name_eng": "APTN Inc.",
+ "stock_code": "270520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900451",
+ "summary": {
+  "headline": "APTN Inc. amends supply contract for Hongseong County geothermal works to KRW 2.29bn",
+  "what_happened": "APTN Inc. filed a correction to its single supply contract for geothermal work during the construction of Hongseong County's new government office building in South Chungcheong Province. The correction raises the confirmed contract amount from KRW 2.18bn to KRW 2.29bn, citing a change in contract amount; the contract was signed with Doowon E&C on May 21, 2025, with a term running to March 12, 2027.",
+  "key_numbers": [
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 2.18bn"
+   },
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 2.29bn"
+   },
+   {
+    "label": "Ratio to recent revenue (revised)",
+    "value": "12.47%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 21, 2025 to Mar 12, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures and amendments indicate changes in a company's order backlog and revenue visibility; in Korea, such filings are required when contract values change, and the size relative to revenue helps investors gauge materiality.",
+  "company_short": "APTN Inc."
+ }
+}

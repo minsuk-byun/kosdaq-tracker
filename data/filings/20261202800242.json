@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202800242",
+ "rcept_dt": "20261202",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800242",
+ "summary": {
+  "headline": "SAMHO DEVELOPMENT amends KRW 56.9bn road construction contract with Kolon Global after design change",
+  "what_happened": "SAMHO DEVELOPMENT CO filed a corrected report on Dec 2, 2026 for its supply contract with Kolon Global for earthworks and reinforced concrete work on the Suncheon Beolgyo-Juam (Section 3-1) road expansion project in Jeollanam-do. The amendment raised the contract amount from KRW 54.93bn to KRW 56.93bn, which the filing attributes to a design change. The contract period runs from Jun 8, 2020 to Jun 16, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 56.93bn (previously KRW 54.93bn)"
+   },
+   {
+    "label": "Revised ratio to recent revenue",
+    "value": "15.61% (previously 15.06%)"
+   },
+   {
+    "label": "Recent revenue (2019 K-IFRS consolidated)",
+    "value": "KRW 364.58bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 8, 2020 to Jun 16, 2027"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract filings in Korea disclose the size of a company's major orders relative to its revenue, which helps shareholders gauge the scale of its project pipeline. Corrections for design changes can alter the expected value of existing contracts, and investors typically review the revised amounts and terms in the filing.",
+  "company_short": "Samho Development"
+ }
+}

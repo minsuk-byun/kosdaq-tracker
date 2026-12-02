@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000031",
+ "rcept_dt": "20261202",
+ "corp_code": "00962393",
+ "corp_name": "포인트모바일",
+ "corp_name_eng": "POINT MOBILE Co., Ltd.",
+ "stock_code": "318020",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000031",
+ "summary": {
+  "headline": "POINT MOBILE signs KRW 1bn share buyback trust contract with NH Investment & Securities",
+  "what_happened": "On Dec 2, 2026, POINT MOBILE Co., Ltd. decided by board resolution to enter into a share buyback trust contract with NH Investment & Securities, with a contract amount of KRW 1bn and a contract period from Dec 2, 2026 to Jun 2, 2027, for the stated purpose of enhancing shareholder value through share repurchases. The filing states the company estimates it will acquire 340,136 common shares at a planned price of KRW 2,940 per share, and that no other buyback trust contract was in place as of the filing date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jun 2, 2027"
+   },
+   {
+    "label": "Planned acquisition price per share",
+    "value": "KRW 2,940"
+   },
+   {
+    "label": "Estimated shares to be acquired",
+    "value": "340,136 common shares"
+   },
+   {
+    "label": "Treasury shares held after the transactions described in the filing",
+    "value": "122,816 common shares (1.00%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract means a company entrusts a securities firm to repurchase its own shares on the market, and such purchases can reduce the number of shares outstanding and may support shareholder value, though actual volumes and prices can differ from planned figures. Under Korean law, repurchased shares are typically cancelled within one year unless the company decides otherwise through the legally required procedures.",
+  "company_short": "POINT MOBILE"
+ }
+}

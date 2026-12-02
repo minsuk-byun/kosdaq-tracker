@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900436",
+ "rcept_dt": "20261201",
+ "corp_code": "01498576",
+ "corp_name": "유디엠텍",
+ "corp_name_eng": "UDMTEK Co.,Ltd.",
+ "stock_code": "389680",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900436",
+ "summary": {
+  "headline": "UDMTEK signs KRW 337m supply contract for mobile line analysis system (phase 2) in Vietnam",
+  "what_happened": "UDMTEK Co.,Ltd. disclosed on Dec 1, 2026 a single supply contract to build a second phase of its mobile line integrated analysis system with BHflex vina CO.,LTD, a FPCB manufacturer, with delivery in Vietnam. The contract period runs from Dec 1, 2026 to Feb 28, 2027, and the contract is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 337m"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.50%"
+   },
+   {
+    "label": "Recent revenue (FY2025 year-end)",
+    "value": "KRW 3.2bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 252,981 (at 1 USD = KRW 1,333.70)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract exceeds a set share of a company's recent revenue, and they give shareholders a view of the size and timing of announced orders. Investors usually compare the contract value with the company's revenue and the counterparty's standing to gauge its significance.",
+  "company_short": "UDMTEK"
+ }
+}

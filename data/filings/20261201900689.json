@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900689",
+ "rcept_dt": "20261201",
+ "corp_code": "01336762",
+ "corp_name": "스피어",
+ "corp_name_eng": "Sphere Corp.",
+ "stock_code": "347700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900689",
+ "summary": {
+  "headline": "Sphere Corp. revises US aerospace supply contract to KRW 24.4bn (25.56% of sales)",
+  "what_happened": "Sphere Corp. filed a corrected disclosure for its major supply contract for specialty alloys with a U.S. global aerospace launch company, reflecting an increase in the contract amount and a change in delivery schedule. The contract amount was revised from KRW 22.9bn to KRW 24.4bn, and the contract period end date was changed from Dec 9, 2026 to Mar 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (previously KRW 22.9bn)",
+    "value": "KRW 24.4bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "25.56%"
+   },
+   {
+    "label": "Recent sales (FY2025 consolidated)",
+    "value": "KRW 95.6bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 15.8m"
+   },
+   {
+    "label": "Contract period end date (revised)",
+    "value": "Mar 15, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a company's order relative to its recent sales and any changes to contract value or timing, which helps shareholders gauge the scale of a specific order. Corrections like this typically reflect updated contract values or schedules rather than new business.",
+  "company_short": "Sphere Corp."
+ }
+}

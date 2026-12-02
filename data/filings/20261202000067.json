@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261202000067",
+ "rcept_dt": "20261202",
+ "corp_code": "00350020",
+ "corp_name": "파인디앤씨",
+ "corp_name_eng": "FINE DNC CO.,LTD.",
+ "stock_code": "049120",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000067",
+ "summary": {
+  "headline": "FINE D&C plans KRW 5bn third-party rights offering of 2,000,000 shares at KRW 2,500",
+  "what_happened": "On Dec 2, 2026, FINE D&C's board approved a third-party allotment rights offering of 2,000,000 common shares at KRW 2,500 per share, with payment due Dec 10, 2026 and listing expected Dec 28, 2026. The company said the proceeds are for a KRW 5bn investment, structured as a loan, in its newly established Vietnamese subsidiary VINA DNC CO.,LTD. for factory construction and manufacturing equipment for a new OLED glass etching business. The shares will be allotted to (주)파인엠텍, the company's largest shareholder, and will be locked up for one year after listing.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "2,000,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Total funds to be raised (facility funds)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 10, 2026"
+   },
+   {
+    "label": "Expected listing date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Shares outstanding before the offering",
+    "value": "12,688,620 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings are typically issued to a selected investor rather than offered to all existing shareholders, which can increase the total share count and dilute existing holdings if the new shares are not taken up pro rata. Filings of this type also usually state the purpose of the funds and any lock-up period on the new shares, which indicate how the proceeds will be used and when the new shares may be sold.",
+  "company_short": "FINE D&C"
+ }
+}

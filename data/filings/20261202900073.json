@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900073",
+ "rcept_dt": "20261202",
+ "corp_code": "00141389",
+ "corp_name": "KZ정밀",
+ "corp_name_eng": "KZ Precision Corporation",
+ "stock_code": "036560",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900073",
+ "summary": {
+  "headline": "KZ Precision declares KRW 900 per share cash dividend, KRW 14.18bn total",
+  "what_happened": "On Dec 2, 2026, KZ Precision Corporation's board of directors resolved a year-end cash dividend of KRW 900 per common share, with a total dividend amount of KRW 14.18bn. The record date was set at Dec 31, 2026, and the dividend remains subject to approval at the 44th regular shareholders' meeting, with the meeting date not yet fixed.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 900"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 14.18bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "8.77%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Dividend per share, prior fiscal year (43rd term)",
+    "value": "KRW 800"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision by the board typically sets the per-share payout and record date that determine which shareholders are entitled to receive it, but it usually remains provisional until approved at the shareholders' meeting. Shareholders in Korea generally should check the final approved amount and payment timing in the subsequent filings.",
+  "company_short": "KZ Precision"
+ }
+}

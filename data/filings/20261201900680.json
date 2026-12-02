@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900680",
+ "rcept_dt": "20261201",
+ "corp_code": "01292291",
+ "corp_name": "파두",
+ "corp_name_eng": "FADU INC.",
+ "stock_code": "440110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900680",
+ "summary": {
+  "headline": "FADU Inc. amends supply contract for enterprise SSD controllers worth KRW 28.7bn",
+  "what_happened": "FADU Inc. filed a correction to its earlier disclosure of a single supply contract to supply enterprise SSD controllers to an overseas NAND flash memory manufacturer. The correction changed the contract end date and disclosure deferral deadline from Dec 11, 2026 to Jan 8, 2027, after some delivery dates were adjusted through discussions with the customer.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 28.7bn (USD 19m)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "31.04%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 21, 2026 to Jan 8, 2027"
+   },
+   {
+    "label": "Advance payment received",
+    "value": "USD 1.9m, received Dec 2, 2025"
+   },
+   {
+    "label": "Revised disclosure deferral deadline",
+    "value": "Jan 8, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update contract terms such as timing, end dates, or deferral periods after the original filing. For shareholders, such filings are generally a record of how a previously disclosed contract's schedule has changed.",
+  "company_short": "FADU"
+ }
+}

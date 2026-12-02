@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900222",
+ "rcept_dt": "20261202",
+ "corp_code": "00838005",
+ "corp_name": "서진시스템",
+ "corp_name_eng": "SEOJIN SYSTEM CO.,LTD",
+ "stock_code": "178320",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900222",
+ "summary": {
+  "headline": "Seojin System signs KRW 130.3bn ESS supply contract with SK On, equal to 12.22% of recent revenue",
+  "what_happened": "Seojin System Co., Ltd. disclosed a single supply contract for ESS (energy storage system) products with SK On Co., Ltd., a battery manufacturer, for domestic supply. The contract period runs from Dec 2, 2026 to Oct 1, 2027, with a prepayment of 54% of the total order amount, and the contract date corresponds to the date the company received the purchase order (PO). Production is outsourced and carried out at the company's overseas subsidiary in Vietnam, with delivery on EXW (ex works) terms.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 130.3bn (130,326,189,000 won)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.22%"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 1.07tn (1,066,330,738,953 won)"
+   },
+   {
+    "label": "Prepayment",
+    "value": "54% of total order amount"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Oct 1, 2027"
+   }
+  ],
+  "why_it_matters": "Single-contract supply disclosures in Korea show the size of a company's new orders relative to its recent revenue, and the filing may also indicate the terms of the deal, such as prepayments and the production location. Under Korean disclosure rules, contract amounts and conditions can change through later negotiation with the customer, which the filing notes for this contract.",
+  "company_short": "Seojin System"
+ }
+}

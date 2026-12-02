@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900164",
+ "rcept_dt": "20261202",
+ "corp_code": "00580065",
+ "corp_name": "월덱스",
+ "corp_name_eng": "WORLDEXINDUSTRY&TRADINGCO.,LTD",
+ "stock_code": "101160",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900164",
+ "summary": {
+  "headline": "Worldex to cancel 723,553 treasury common shares worth KRW 20bn, scheduled Dec 28, 2026",
+  "what_happened": "On Dec 2, 2026, the board of Worldex Industry & Trading Co., Ltd. resolved to cancel 723,553 common shares held as treasury stock, with a scheduled book value of KRW 19,999,985,850. The cancellation is planned for Dec 28, 2026, and the filing notes this date may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "723,553"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "16,510,993"
+   },
+   {
+    "label": "Common shares after cancellation",
+    "value": "15,787,440"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, so each remaining share represents a larger proportion of the company, while registered capital is typically unchanged as stated in this filing. The amount is based on the book (acquisition) value of the shares as of the board resolution date.",
+  "company_short": "Worldex"
+ }
+}

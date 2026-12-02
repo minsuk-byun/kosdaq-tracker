@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201900460",
+ "rcept_dt": "20261201",
+ "corp_code": "00370255",
+ "corp_name": "테크엘",
+ "corp_name_eng": "TechL Co., LTD.",
+ "stock_code": "064520",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900460",
+ "summary": {
+  "headline": "TechL cancels 5,540 treasury shares worth KRW 5.66m, effective Dec 9, 2026",
+  "what_happened": "On Dec 1, 2026, the board of TechL Co., LTD. resolved to cancel 5,540 common shares that the company already holds as treasury stock, without a capital reduction procedure, under the amended Commercial Act provision effective Mar 6, 2026. The planned cancellation date is Dec 9, 2026, which may change depending on coordination with relevant authorities. The filing states that total issued shares will change from 22,351,062 common shares to 22,345,522 common shares after cancellation.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled",
+    "value": "5,540 common shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 5.66m"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "22,351,062 common shares"
+   },
+   {
+    "label": "Issued shares after cancellation",
+    "value": "22,345,522 common shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "A share cancellation of treasury stock reduces the total number of issued shares, which can change each shareholder's proportional ownership. Such filings are typically made to retire shares the company already holds, and the effect on individual shareholders depends on their holdings and the cancellation terms.",
+  "company_short": "TechL"
+ }
+}

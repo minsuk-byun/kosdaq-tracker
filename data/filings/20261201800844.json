@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800844",
+ "rcept_dt": "20261201",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800844",
+ "summary": {
+  "headline": "Samho Development amends Korean road construction contract; end date extended to Apr 30, 2027 (KRW 53.9bn)",
+  "what_happened": "Samho Development has filed a corrected disclosure for its contract to build the Deulmok Bridge and 6th-living-zone outer ring road in Haengjeong Multifunctional City, Sejong, with Lotte E&C as the counterparty. The correction, attributed to a design change, moves the contract end date from Dec 31, 2026 to Apr 30, 2027. The contract was originally signed on Apr 24, 2023.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 53.85bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "17.51%"
+   },
+   {
+    "label": "Recent revenue (2022, K-IFRS consolidated)",
+    "value": "KRW 307.52bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Apr 30, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or construction contract terms, such as changes to schedule or end dates, are typically disclosed so shareholders can track project timing and any effect on expected revenue recognition. Contract amounts and periods may also change as construction progresses, as the filing itself notes.",
+  "company_short": "Samho Development"
+ }
+}

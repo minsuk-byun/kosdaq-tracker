@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800509",
+ "rcept_dt": "20261201",
+ "corp_code": "00131054",
+ "corp_name": "유진증권",
+ "corp_name_eng": "EUGENE INVESTMENT & SECURITIES CO., LTD",
+ "stock_code": "001200",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800509",
+ "summary": {
+  "headline": "Eugene Investment & Securities to acquire 52.26% of Daol Investment & Securities for KRW 300.2bn",
+  "what_happened": "On Dec 1, 2026, the board of Eugene Investment & Securities approved the acquisition of 30,647,436 shares in Daol Investment & Securities Co., Ltd. for KRW 300.2bn in cash, which would bring its holding to 31,833,078 shares, or 52.26%. The filing states the purpose as expanding equity through a merger after the acquisition, improving profitability and competitiveness of existing businesses, and creating synergies among affiliates. The expected acquisition date is undetermined and depends on approval of the change in major shareholder and the investment approval under Korean law.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 300.2bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "30,647,436 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "52.26% (31,833,078 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "26.51% of KRW 1.13tn equity"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "2.72% of KRW 11.05tn total assets"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type generally indicate that a company plans to acquire a controlling or significant stake in another company, which can lead to changes in ownership, governance, and business structure. Such transactions typically depend on regulatory approvals and may be revised after due diligence, so the final terms and timing can differ from the initial announcement.",
+  "company_short": "Eugene Investment & Securities"
+ }
+}

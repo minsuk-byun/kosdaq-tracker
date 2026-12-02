@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900096",
+ "rcept_dt": "20261202",
+ "corp_code": "01326279",
+ "corp_name": "아이엘",
+ "corp_name_eng": "IL CO.,LTD.",
+ "stock_code": "307180",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900096",
+ "summary": {
+  "headline": "IL CO., LTD. signs KRW 10.9bn smart lighting control construction contract with Gachon Univ. Gil Hospital",
+  "what_happened": "IL CO., LTD. signed a single supply contract on Dec 2, 2026 for electrical and communication equipment construction, including a smart lighting control system for the Vision Tower at Gachon University Gil Hospital in Incheon. The contract runs from Dec 2, 2026 to Feb 1, 2030, with a fixed contract amount of KRW 10.9bn excluding VAT, and the counterparty is Gil Medical Foundation (Gachon University Gil Hospital).",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 10.9bn"
+   },
+   {
+    "label": "Contract amount incl. VAT",
+    "value": "KRW 11.99bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.60%"
+   },
+   {
+    "label": "Recent revenue (FY2025)",
+    "value": "KRW 102.86bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Feb 1, 2030"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts relative to a company's revenue are typically disclosed under Korean exchange rules so shareholders can gauge the potential effect on future sales and order backlog. Payment terms, progress-based billing, and possible changes from design revisions or price fluctuations can affect how the contract ultimately contributes to results.",
+  "company_short": "IL CO., LTD."
+ }
+}

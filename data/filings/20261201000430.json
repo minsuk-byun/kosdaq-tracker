@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201000430",
+ "rcept_dt": "20261201",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000430",
+ "summary": {
+  "headline": "CMES Robotics issues KRW 10bn convertible bonds via private placement, due Dec 22, 2031",
+  "what_happened": "On Dec 1, 2026, CMES Robotics Inc. resolved by board vote to issue KRW 10bn of unsecured, private-placement convertible bonds, to be paid in on Dec 22, 2026. The bonds carry a 0.0% coupon, a 3.0% maturity yield, and are convertible into 400,000 common shares at KRW 25,000 per share, with the proceeds designated as operating funds. The filing also discloses a related KRW 10bn third-party rights offering of convertible preferred shares on the same day, with the same investors.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (total)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 25,000 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "400,000 common shares (3.38% of issued shares, as stated in the filing)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 22, 2031"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "116.1184% of face value"
+   },
+   {
+    "label": "Use of funds",
+    "value": "Operating funds: KRW 10bn"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can add potential new shares to the market if bondholders convert, which may dilute existing shareholders' ownership percentage. Private placements in Korea are typically subject to transfer restrictions and their terms (such as conversion price adjustments and investor put or call options) determine how and when dilution could occur.",
+  "company_short": "CMES Robotics"
+ }
+}

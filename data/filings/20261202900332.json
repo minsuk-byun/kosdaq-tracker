@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900332",
+ "rcept_dt": "20261202",
+ "corp_code": "00229030",
+ "corp_name": "알멕",
+ "corp_name_eng": "ALMAC  CO., Ltd",
+ "stock_code": "354320",
+ "corp_cls": "K",
+ "report_nm": "영업양수결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900332",
+ "summary": {
+  "headline": "ALMAC unit AX Aerospace to acquire Orbitech's aviation business for KRW 33bn",
+  "what_happened": "On Dec 2, 2026, the board of AX Aerospace, a subsidiary of ALMAC CO., Ltd, resolved to acquire the aviation division of Orbitech Co., Ltd, including its business rights, factories/equipment, other assets and liabilities. The total acquisition price is KRW 33bn, consisting of KRW 14.73bn in cash and KRW 18.27bn in assumed liabilities. The scheduled transfer date is Mar 31, 2027, subject to approval at the seller's shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Acquisition price (total)",
+    "value": "KRW 33bn"
+   },
+   {
+    "label": "Cash payment",
+    "value": "KRW 14.73bn"
+   },
+   {
+    "label": "Assumed liabilities",
+    "value": "KRW 18.27bn"
+   },
+   {
+    "label": "Scheduled transfer date",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Subsidiary total assets (at formation)",
+    "value": "KRW 50m"
+   }
+  ],
+  "why_it_matters": "Business transfer filings like this generally indicate that a company is acquiring an operating business, including its assets, equipment and know-how, to enter or expand a line of business. Such deals can affect a company's growth plans and financial structure, and the timing may change if the parties agree to revise it.",
+  "company_short": "ALMAC"
+ }
+}

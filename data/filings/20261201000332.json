@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000332",
+ "rcept_dt": "20261201",
+ "corp_code": "01492688",
+ "corp_name": "드림인사이트",
+ "corp_name_eng": "DREAMINSIGHT Co., Ltd.",
+ "stock_code": "362990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000332",
+ "summary": {
+  "headline": "DREAMINSIGHT plans KRW 3bn third-party rights offering, 2,398,080 new shares at KRW 1,251",
+  "what_happened": "DREAMINSIGHT Co., Ltd. filed a corrected report on its rights offering decision, adding the share count of 2,398,080 new common shares and a planned issue price of KRW 1,251 per share, with the funds intended for operating capital. The offering is a third-party allotment to Lumina Investment Fund, Seo Jin-won, Yoo Geun-jong and Kang Tae-yoon, with the subscription date set for Dec 7, 2026 and the payment date set for Dec 16, 2026, and the final issue price and allotment numbers remain subject to confirmation.",
+  "key_numbers": [
+   {
+    "label": "New common shares",
+    "value": "2,398,080"
+   },
+   {
+    "label": "Planned issue price per share",
+    "value": "KRW 1,251"
+   },
+   {
+    "label": "Funds raised for operating capital",
+    "value": "KRW 3bn (KRW 2,999,998,080)"
+   },
+   {
+    "label": "Discount applied to reference price",
+    "value": "10%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute the ownership percentage of existing shareholders depending on the number of shares issued relative to total shares outstanding. Shareholders typically review the issue price, discount to the reference price and the stated use of proceeds, and the final terms may change before the subscription date.",
+  "company_short": "DREAMINSIGHT"
+ }
+}

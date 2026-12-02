@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800562",
+ "rcept_dt": "20261201",
+ "corp_code": "00131054",
+ "corp_name": "유진증권",
+ "corp_name_eng": "EUGENE INVESTMENT & SECURITIES CO., LTD",
+ "stock_code": "001200",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800562",
+ "summary": {
+  "headline": "Eugene Investment & Securities to take KRW 93bn Woori Financial Group shares via PEF liquidation",
+  "what_happened": "Eugene Investment & Securities will receive 2,968,628 common shares of Woori Financial Group Inc. as an in-kind distribution of residual assets from the liquidation of Eugene W Private Equity Fund, in which the company participated as a limited partner. The shares are valued at KRW 93,277,260,388, and the expected acquisition date is Dec 1, 2026. After the transaction, the company will hold 2,996,421 shares, a 0.41% stake, and the filing states that no separate payment is made for the shares.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "2,968,628 shares"
+   },
+   {
+    "label": "Acquisition value",
+    "value": "KRW 93.28bn"
+   },
+   {
+    "label": "Shares held after acquisition",
+    "value": "2,996,421 shares (0.41%)"
+   },
+   {
+    "label": "Equity as % of acquisition",
+    "value": "8.24% of equity (KRW 1.13tn)"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Dec 1, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type generally indicate that a Korean company is acquiring shares in another company, here through an in-kind distribution on the liquidation of an investment vehicle rather than a cash purchase. Such filings are typically reported to shareholders because they affect the company's investment holdings and may fall under related-party or large-company disclosure rules.",
+  "company_short": "Eugene Investment & Securities"
+ }
+}

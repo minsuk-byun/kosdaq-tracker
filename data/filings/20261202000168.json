@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000168",
+ "rcept_dt": "20261202",
+ "corp_code": "00668600",
+ "corp_name": "케이옥션",
+ "corp_name_eng": "K Auction Inc.",
+ "stock_code": "102370",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000168",
+ "summary": {
+  "headline": "K Auction to acquire 500,000 common shares free of charge from its largest shareholder for cancellation",
+  "what_happened": "On Dec 2, 2026, K Auction Inc.'s board resolved to acquire 500,000 common shares as treasury stock, to be received free of charge (무상수증) from the company's largest shareholder, with the acquisition period set for Jan 4, 2027 to Jan 8, 2027. The company states the shares will be fully cancelled after acquisition, and that no funds are required because the shares are gifted rather than purchased.",
+  "key_numbers": [
+   {
+    "label": "Shares to be acquired",
+    "value": "500,000 common shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 0"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Jan 4, 2027 to Jan 8, 2027"
+   },
+   {
+    "label": "Treasury shares held after acquisition (planned total)",
+    "value": "1,840,920 common shares"
+   },
+   {
+    "label": "Board attendance",
+    "value": "2 independent directors attended, none absent"
+   }
+  ],
+  "why_it_matters": "Treasury stock acquisitions followed by cancellation reduce the total number of shares outstanding, which can change each remaining shareholder's proportional stake. When shares are received free of charge rather than bought, the company's cash and capital are not directly affected by the transaction.",
+  "company_short": "K Auction"
+ }
+}

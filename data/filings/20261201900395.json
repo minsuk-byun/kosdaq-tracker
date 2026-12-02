@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900395",
+ "rcept_dt": "20261201",
+ "corp_code": "01565054",
+ "corp_name": "그래피",
+ "corp_name_eng": "Graphy Inc.",
+ "stock_code": "318060",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900395",
+ "summary": {
+  "headline": "Graphy Inc. signs KRW 15bn dental device supply contract with Megagen Implant",
+  "what_happened": "On Nov 30, 2026, Graphy Inc. entered a supply and distribution contract with Megagen Implant Co., Ltd. for dental digital equipment and 3D printing-related products, covering worldwide sales excluding contractually restricted regions. The contract runs from Nov 30, 2026 to Nov 30, 2029, with a confirmed contract amount of KRW 15bn that is stated as the cumulative minimum purchase commitment for the initial three years, excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Recent revenue of Graphy (end-2025 consolidated, as stated)",
+    "value": "KRW 20,532,799,353"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "73.05%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Nov 30, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "50% on order, 50% within 14 days of delivery"
+   }
+  ],
+  "why_it_matters": "In Korea, large supply contracts disclosed through DART are typically material to a company's revenue outlook, and their terms such as minimum purchase commitments, renewal provisions and payment conditions show the scale and reliability of expected sales. Shareholders usually review these details alongside the company's overall financial position and any counterparty or renewal risks disclosed.",
+  "company_short": "Graphy"
+ }
+}

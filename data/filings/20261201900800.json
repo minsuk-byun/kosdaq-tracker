@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900800",
+ "rcept_dt": "20261201",
+ "corp_code": "01689266",
+ "corp_name": "케이쓰리아이",
+ "corp_name_eng": "K3I. Co., Ltd.",
+ "stock_code": "431190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900800",
+ "summary": {
+  "headline": "K3I signs KRW 1.43bn contract for KEIT integrated operation and maintenance, 8.61% of 2025 sales",
+  "what_happened": "K3I. Co., Ltd. disclosed a single supply contract for integrated operation and maintenance of KEIT systems with the Korea Institute of Industrial Technology Evaluation and Planning (KEIT), a domestic counterparty, effective from Dec 1, 2026 to Nov 30, 2028. The fixed contract amount is KRW 1,432,080,000 excluding VAT, with no conditional amount, and the contract is a long-term continuing contract. This filing is a correction of a clerical error in the total project amount and share figures, which the filing describes as a simple typographical correction.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, excl. VAT)",
+    "value": "KRW 1.43bn"
+   },
+   {
+    "label": "Share of 2025 sales",
+    "value": "8.61%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Nov 30, 2028"
+   },
+   {
+    "label": "Total project amount (corrected, excl. VAT)",
+    "value": "KRW 14.04bn"
+   },
+   {
+    "label": "Company's equity stake reflected",
+    "value": "10.2%"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies are typically reported when their size relative to recent sales is significant, and they give investors a view of the company's order pipeline and revenue visibility. Corrections to such filings are usually administrative and do not by themselves change the underlying contract terms.",
+  "company_short": "K3I"
+ }
+}

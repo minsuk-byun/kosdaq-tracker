@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000305",
+ "rcept_dt": "20261202",
+ "corp_code": "01042429",
+ "corp_name": "원",
+ "corp_name_eng": "ONE Corp.",
+ "stock_code": "205500",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000305",
+ "summary": {
+  "headline": "ONE Corp. to become wholly owned by NEXUS via share exchange; 1 NEXUS share per 1.6999445 ONE shares",
+  "what_happened": "This is a correction to a previously filed report on a share exchange in which NEXUS Co., Ltd. (KOSDAQ-listed) will make ONE Store Co., Ltd. (unlisted) a wholly owned subsidiary. The exchange ratio is set at 1 NEXUS share to 1.6999445 ONE Store shares, and the exchange date has been changed to Dec 18, 2026, with new share issuance and KOSDAQ listing expected on Jan 8, 2027 (previously Dec 28, 2026 for listing).",
+  "key_numbers": [
+   {
+    "label": "Exchange ratio (NEXUS : ONE Store)",
+    "value": "1 : 1.6999445"
+   },
+   {
+    "label": "Exchange date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Expected new share listing date",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "NEXUS shareholder dilution",
+    "value": "approximately 1.63%"
+   },
+   {
+    "label": "NEXUS stake in ONE Store",
+    "value": "95.88% (21,805,311 shares)"
+   }
+  ],
+  "why_it_matters": "In Korean share exchanges, shareholders of the subsidiary typically receive shares in the parent company at a set ratio, while the parent's existing shareholders may experience dilution from newly issued shares. Changes to exchange or listing schedules are corrections that shift when those shares are issued and listed.",
+  "company_short": "NEXUS (formerly ONE Corp.)"
+ }
+}

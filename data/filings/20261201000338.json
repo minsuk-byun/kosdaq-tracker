@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000338",
+ "rcept_dt": "20261201",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000338",
+ "summary": {
+  "headline": "SUNGHO ELECTRONICS to absorb wholly owned JKI Holdings in small merger; no new shares issued (ratio 1.0:0.0)",
+  "what_happened": "SUNGHO ELECTRONICS CORP. resolved on Dec 1, 2026 to absorb-merge its wholly owned subsidiary JKI Holdings Co., Ltd. in a small-scale merger in which no new shares will be issued. The merger agreement is scheduled for Dec 7, 2026, with the merger date set for Feb 2, 2027, and the filing states the company is part of a planned series of eight absorption mergers within a simplified group structure.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (SUNGHO : JKI Holdings)",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   },
+   {
+    "label": "JKI Holdings total assets (2025)",
+    "value": "KRW 22.8bn"
+   },
+   {
+    "label": "JKI Holdings net loss (2025)",
+    "value": "KRW -254m"
+   },
+   {
+    "label": "Merger date",
+    "value": "Feb 2, 2027"
+   },
+   {
+    "label": "Shareholder objection period",
+    "value": "Dec 16, 2026 to Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, absorption mergers of wholly owned subsidiaries are generally intended to simplify group structure and reduce administrative costs; when no new shares are issued, they typically do not change ownership or control of the listed parent. Shareholders with at least 20% of the parent's shares may object within two weeks of the notice, which can prevent a small-scale merger from proceeding.",
+  "company_short": "SUNGHO ELECTRONICS"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800826",
+ "rcept_dt": "20261201",
+ "corp_code": "01519790",
+ "corp_name": "엠앤씨솔루션",
+ "corp_name_eng": "MNC Solution Co., Ltd",
+ "stock_code": "484870",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800826",
+ "summary": {
+  "headline": "MNC Solution extends KRW 403bn-revenue-scale supply contract with Hyundai Rotem to Jul 30, 2027",
+  "what_happened": "On Dec 1, 2026, MNC Solution Co., Ltd filed a corrected disclosure for a single supply contract with Hyundai Rotem Co., Ltd. The correction extends the contract period, which previously ended Dec 31, 2026, to Jul 30, 2027, with the contract start date of Jul 22, 2026 unchanged. The company reports that the contract amount is 5% or more of its 2025 revenue, and that the contract details are withheld for business confidentiality reasons.",
+  "key_numbers": [
+   {
+    "label": "Contract period (corrected)",
+    "value": "Jul 22, 2026 to Jul 30, 2027"
+   },
+   {
+    "label": "Previous contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "2025 revenue (reference)",
+    "value": "KRW 403bn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "60-day promissory note; no advance payment"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections like this one generally inform shareholders about changes in a company's contracted business and its timing, and filings that withhold contract amounts or terms signal that investors should weigh the possibility of changes or termination. The filing itself advises investors to consider these factors carefully.",
+  "company_short": "MNC Solution"
+ }
+}

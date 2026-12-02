@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800847",
+ "rcept_dt": "20261201",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800847",
+ "summary": {
+  "headline": "Samho Development amends KRW 54.8bn road construction contract (Sejong–Anseong, Section 5) after design change",
+  "what_happened": "Samho Development filed a corrected disclosure for its supply contract on the Sejong–Anseong road construction project (Section 5, earthworks and reinforced concrete works, Lot 1), with the contract amount revised from KRW 54.66bn to KRW 54.82bn due to a design change. The counterparty is KCC Engineering & Construction Co., Ltd., the contract period runs from Feb 22, 2021 to Dec 31, 2026, and payment is made as construction progresses, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 54.82bn (previously KRW 54.66bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "15.03% (previously 14.99%)"
+   },
+   {
+    "label": "Recent revenue (2019 K-IFRS consolidated)",
+    "value": "KRW 364.58bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 22, 2021 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically update the value or terms of a previously disclosed contract, often reflecting design or scope changes, so shareholders can track the size of the company's order backlog. Figures in such filings are generally subject to change as construction progresses.",
+  "company_short": "Samho Development"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900133",
+ "rcept_dt": "20261202",
+ "corp_code": "00141583",
+ "corp_name": "삼양컴텍",
+ "corp_name_eng": "SAMYANG COMTECH CO., LTD.",
+ "stock_code": "484590",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900133",
+ "summary": {
+  "headline": "Samyang Comtech: supply contract for Hyundai Rotem's K2 tank project in Poland, total amount undisclosed",
+  "what_happened": "Samyang Comtech signed a single supply contract for the export K2 tank project with Hyundai Rotem Co., Ltd. for supply to Poland, with the contract period running from Nov 30, 2026 to Sep 30, 2029. The filing states the total contract amount as '-' (not disclosed), and the disclosure of contract details has been deferred until Sep 30, 2029 due to business confidentiality.",
+  "key_numbers": [
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Sep 30, 2029"
+   },
+   {
+    "label": "Company's latest annual revenue (FY2025, per filing)",
+    "value": "KRW 154.6bn"
+   },
+   {
+    "label": "Counterparty's latest revenue",
+    "value": "KRW 5.84tn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "Not disclosed"
+   },
+   {
+    "label": "Disclosure deferral deadline",
+    "value": "Sep 30, 2029"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show a company's order backlog and revenue visibility over the contract period. When the contract amount is withheld for confidentiality, investors typically cannot gauge its financial scale and should weigh the possibility of changes or termination.",
+  "company_short": "Samyang Comtech"
+ }
+}

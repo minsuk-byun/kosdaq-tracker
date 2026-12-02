@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900377",
+ "rcept_dt": "20261201",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900377",
+ "summary": {
+  "headline": "DongwonDevelopment signs KRW 270.9bn supply contract for Haeundae mixed-use construction project",
+  "what_happened": "DongwonDevelopment disclosed a single supply contract for the construction of a mixed-use residential-commercial building in Jung-dong, Haeundae-gu, Busan, with counterparty Asia Gold Development Co., Ltd. (the filing gives the name as (주)아시아드종합개발, a related company). The contract was signed on Nov 30, 2026, runs from May 1, 2027 to Dec 31, 2031, and is not conditional; payment is made as progress billings every two months, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 270.9bn (excl. VAT)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated) and ratio to contract",
+    "value": "KRW 387.3bn; 69.94%"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 83.4bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 1, 2027 to Dec 31, 2031"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply or construction contracts disclosed under Korean rules typically indicate a company's order backlog and future revenue visibility, and the filing's size relative to recent sales is commonly highlighted for investors. Contract amounts and schedules may change under the terms of the construction agreement, as the filing itself notes.",
+  "company_short": "DongwonDevelopment"
+ }
+}

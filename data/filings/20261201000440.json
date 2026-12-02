@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201000440",
+ "rcept_dt": "20261202",
+ "corp_code": "00398701",
+ "corp_name": "엘앤에프",
+ "corp_name_eng": "L&F CO.,LTD",
+ "stock_code": "066970",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+ "summary": {
+  "headline": "L&F CO.,LTD issues KRW 200.1bn 2031 convertible bonds, proceeds to repay 2023 exchangeable bonds",
+  "what_happened": "On Dec 1, 2026, L&F CO.,LTD's board resolved to issue its 13th series of unguaranteed private convertible bonds, offered to overseas investors and listed in Singapore, with a face amount of KRW 200,055,000,000 (USD 150,000,000 at a base rate of 1,333.70 won/USD). The bonds carry a 4.875% coupon, mature on Dec 1, 2031, and are convertible into common shares from Dec 16, 2027, with the conversion price stated as KRW 85,567 per share and final terms to be set through the overseas investor offering. Proceeds are designated for repaying debt, specifically the early repurchase of the company's KRW 200,055m-equivalent outstanding 2.5% exchangeable bonds due 2030.",
+  "key_numbers": [
+   {
+    "label": "Face amount of new convertible bonds",
+    "value": "KRW 200.06bn (USD 150m)"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "4.875%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 1, 2031"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 85,567 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,337,992 shares (5.75% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 200.06bn for debt repayment"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances in Korea generally allow bondholders to exchange debt for new shares, which can dilute existing shareholders' ownership if conversion occurs; proceeds used to repay existing debt are typically aimed at changing a company's debt structure rather than funding new operations.",
+  "company_short": "L&F"
+ }
+}

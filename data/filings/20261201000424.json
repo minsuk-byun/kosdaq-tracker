@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000424",
+ "rcept_dt": "20261201",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000424",
+ "summary": {
+  "headline": "CMES Robotics approves KRW 10bn third-party rights offering of preferred shares",
+  "what_happened": "On Dec 1, 2026, CMES Robotics' board approved a third-party allotment rights offering of 453,534 convertible preferred shares at KRW 22,049 per share, with payment due Dec 22, 2026. The same day, the board also approved a private convertible bond issue of KRW 10bn to the same investors, with proceeds earmarked for operating funds.",
+  "key_numbers": [
+   {
+    "label": "Total issue price (proceeds)",
+    "value": "KRW 9,999,971,166"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 22,049"
+   },
+   {
+    "label": "New shares to be issued (convertible preferred)",
+    "value": "453,534 shares"
+   },
+   {
+    "label": "Private convertible bond face value",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Third-party allotments and convertible instruments in Korea can dilute existing shareholders' stake and may carry conversion or call terms that affect future share counts, while typically raising capital for the company. Shareholders usually review the issue price relative to market price, the conversion terms, and the intended use of proceeds.",
+  "company_short": "CMES Robotics"
+ }
+}

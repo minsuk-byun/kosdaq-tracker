@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201000359",
+ "rcept_dt": "20261201",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000359",
+ "summary": {
+  "headline": "Xcell Therapeutics: rights offering of 5,018,818 new shares, KRW 4.0bn raised, payment Dec 23, 2026",
+  "what_happened": "Xcell Therapeutics Inc. announced a third-party allotment rights offering of 5,018,818 new common shares at KRW 797 per share, with payment due on Dec 23, 2026, and listing expected on Jan 13, 2027. The company says KRW 4.0bn of proceeds will be used for operating funds, and the filing is a corrected version (amended on Dec 1, 2026) that changed the payment and listing dates. The new shares are allotted to Namo Holdings, Seoyeon CMC, two individuals, and the employee stock ownership association, with lock-up periods of one year applying to them.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "5,018,818 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 797"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 4.0bn (3,999,997,946 won)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "17,294,394 common shares"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Expected listing date (as corrected)",
+    "value": "Jan 13, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings let a company issue new shares to selected investors, which can increase the total number of shares and dilute existing shareholders' stakes, while bringing in capital for the company. Filings like this also often include side arrangements among the parties, such as put options or lock-up terms, that shareholders may wish to review.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

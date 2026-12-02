@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201000336",
+ "rcept_dt": "20261201",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000336",
+ "summary": {
+  "headline": "Sungho Electronics to absorb Hae Sung Holdings in no-new-shares merger; key ratio 1.0000000 : 0.0000000, effective Feb 2, 2027",
+  "what_happened": "Sungho Electronics Corp. announced a board resolution on Dec 1, 2026 to absorb its wholly owned subsidiary Hae Sung Holdings Co., Ltd. through a small-scale merger in which no new shares will be issued. The merger contract is scheduled for Dec 7, 2026, with the merger effective date set for Feb 2, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sungho : Hae Sung Holdings)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Sungho ownership of Hae Sung Holdings",
+    "value": "100%"
+   },
+   {
+    "label": "Hae Sung Holdings FY2025 revenue",
+    "value": "KRW 11.25bn"
+   },
+   {
+    "label": "Hae Sung Holdings FY2025 net income",
+    "value": "KRW 11.11bn"
+   },
+   {
+    "label": "Hae Sung Holdings total assets (FY2025)",
+    "value": "KRW 20.6bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger of a wholly owned subsidiary into its parent without new share issuance typically simplifies the group structure and does not change the parent's shareholder base or share count, though shareholders should review the specific terms and timeline in the filing.",
+  "company_short": "Sungho Electronics"
+ }
+}

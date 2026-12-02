@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261202900453",
+ "rcept_dt": "20261202",
+ "corp_code": "01516890",
+ "corp_name": "E8",
+ "corp_name_eng": "E8 Co.,Ltd.",
+ "stock_code": "418620",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900453",
+ "summary": {
+  "headline": "E8 Co., Ltd. amends Samsung Electronics digital twin supply contract worth KRW 811.8m",
+  "what_happened": "E8 Co., Ltd. filed a corrected disclosure on Dec 2, 2026 for its single supply contract with Samsung Electronics Co., Ltd. for development and supply of digital twin products, following a signed amendment agreement with the counterparty. The filing states that the final contract end date and the main contract conditions were not changed by the amendment; the contract period is Sep 5, 2025 to Dec 15, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 811.8m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "35.52%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 5, 2025 to Dec 15, 2026"
+   },
+   {
+    "label": "Advance payment (excl. VAT)",
+    "value": "KRW 248m"
+   },
+   {
+    "label": "Interim payment (excl. VAT)",
+    "value": "KRW 390m"
+   },
+   {
+    "label": "Final payment (excl. VAT)",
+    "value": "KRW 173.8m"
+   }
+  ],
+  "why_it_matters": "Correction filings for supply contracts in Korea typically update or clarify previously disclosed terms, so investors may use them to check whether contract value, timing or payment conditions have changed. Contract disclosures of this kind are generally a reference point for assessing a company's order flow and revenue visibility.",
+  "company_short": "E8"
+ }
+}

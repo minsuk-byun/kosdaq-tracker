@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900760",
+ "rcept_dt": "20261201",
+ "corp_code": "00184667",
+ "corp_name": "유진기업",
+ "corp_name_eng": "EUGENE Corporation",
+ "stock_code": "023410",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900760",
+ "summary": {
+  "headline": "EUGENE Corporation: subsidiary distributes (Woori Financial Group) shares worth KRW 473.3bn in liquidation",
+  "what_happened": "EUGENE Corporation disclosed that its subsidiary Eugene W Private Equity Fund (the PEF) will acquire 15,122,421 common shares of Woori Financial Group Inc. through an in-kind residual asset distribution upon liquidation of the SPC Eugene W LLC. The acquisition is scheduled for Dec 1, 2026, with a transaction amount of KRW 473.3bn based on the Dec 1 closing price, and the shares represent 2.08% of Woori Financial Group's total issued shares.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "15,122,421 shares (2.08% stake)"
+   },
+   {
+    "label": "Transaction amount",
+    "value": "KRW 473.3bn"
+   },
+   {
+    "label": "Acquisition scheduled",
+    "value": "Dec 1, 2026"
+   },
+   {
+    "label": "Share of consolidated assets",
+    "value": "19.98%"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 214.2bn (9.04% of consolidated assets)"
+   }
+  ],
+  "why_it_matters": "Filings of this type typically describe a transfer of assets between a parent company and its subsidiaries, often as part of a liquidation or internal restructuring, and may be disclosed as related-party transactions. For shareholders in Korea, such filings generally signal changes in how assets are held within a corporate group rather than new investment decisions, and the disclosed amounts are a reference for the scale of the transfer.",
+  "company_short": "EUGENE Corporation"
+ }
+}

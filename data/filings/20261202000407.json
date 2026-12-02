@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000407",
+ "rcept_dt": "20261202",
+ "corp_code": "00530413",
+ "corp_name": "더코디",
+ "corp_name_eng": "THE CODI Co., LTD.",
+ "stock_code": "224060",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000407",
+ "summary": {
+  "headline": "THE CODI announces KRW 3.0bn third-party rights issue of 2,148,997 common shares",
+  "what_happened": "On Dec 2, 2026, THE CODI Co., LTD.'s board resolved a third-party allotment capital increase issuing 2,148,997 common shares at KRW 1,396 per share, with payment due Dec 23, 2026. The shares will be allotted to Vanguard Equity Investment Fund No.1, a private placement with a one-year lock-up, and the filing states the largest shareholder will change from 이석산업개발(주) to this fund upon payment.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "2,148,997 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,396"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 3.0bn (KRW 2,999,999,812)"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "5,160,722 common shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake and may change the controlling shareholder when the new investor's holding is large. Such filings typically show the issuer's need for capital and the terms, such as discount to reference price and lock-up periods, that affect future share supply.",
+  "company_short": "THE CODI"
+ }
+}

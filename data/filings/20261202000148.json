@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000148",
+ "rcept_dt": "20261202",
+ "corp_code": "00862853",
+ "corp_name": "플레이디",
+ "corp_name_eng": "PlayD Co., Ltd.",
+ "stock_code": "237820",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000148",
+ "summary": {
+  "headline": "PlayD Co., Ltd. decides share buyback of KRW 500m, to be cancelled after acquisition",
+  "what_happened": "On Dec 2, 2026, PlayD's board resolved to acquire up to 230,414 common shares on the KOSDAQ market through direct on-exchange purchases, with a planned acquisition amount of KRW 500m. The acquisition period runs from Dec 3, 2026 to Mar 2, 2027, and the company stated the purpose is to enhance shareholder value through acquisition and cancellation of treasury shares.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 500m"
+   },
+   {
+    "label": "Planned common shares to acquire",
+    "value": "230,414 shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 3, 2026 to Mar 2, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "23,041 shares"
+   },
+   {
+    "label": "Reference closing price (day before board resolution)",
+    "value": "KRW 2,170"
+   }
+  ],
+  "why_it_matters": "In Korea, buyback-and-cancellation filings like this generally mean a company is repurchasing its own shares on the open market, and once cancelled the total number of outstanding shares is reduced, which can change each remaining shareholder's proportional stake. The actual number of shares acquired may differ from the planned figure depending on share price movements.",
+  "company_short": "PlayD"
+ }
+}

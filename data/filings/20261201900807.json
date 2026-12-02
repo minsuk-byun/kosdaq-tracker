@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201900807",
+ "rcept_dt": "20261201",
+ "corp_code": "01011526",
+ "corp_name": "엔켐",
+ "corp_name_eng": "Enchem Co., Ltd.",
+ "stock_code": "348370",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900807",
+ "summary": {
+  "headline": "Enchem: Largest shareholder Wyatt Group unwinds KRW 5bn share pledge on Dec 1, 2026",
+  "what_happened": "On Dec 1, 2026, a share-backed loan agreement between Wyatt Group Co., Ltd. (the largest shareholder, as pledgor) and Oasis No. 2 Private Investment Limited Partnership (as pledgee/creditor) was terminated. The release covered 218,405 shares and one contract, and after the termination Wyatt Group holds no remaining share pledge contracts as of the filing.",
+  "key_numbers": [
+   {
+    "label": "Shares released from pledge",
+    "value": "218,405 shares"
+   },
+   {
+    "label": "Pledge amount released",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Wyatt Group shareholding (as of filing)",
+    "value": "266,233 shares (1.22%)"
+   },
+   {
+    "label": "Pledge contracts after release",
+    "value": "0"
+   }
+  ],
+  "why_it_matters": "In Korea, a termination of a share pledge by a largest shareholder generally means the shares are no longer encumbered as collateral for a loan, which reduces the risk of those shares being transferred to a lender upon default. Such filings are typically disclosed to inform investors about changes in shareholder-level encumbrances.",
+  "company_short": "Enchem"
+ }
+}

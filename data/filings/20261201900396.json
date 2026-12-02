@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900396",
+ "rcept_dt": "20261201",
+ "corp_code": "00132992",
+ "corp_name": "성우하이텍",
+ "corp_name_eng": "SUNGWOO HITECH CO., LTD",
+ "stock_code": "015750",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900396",
+ "summary": {
+  "headline": "SUNGWOO HITECH to cancel 8,407 treasury shares; cost KRW 130m, set for Dec 15, 2026",
+  "what_happened": "On Dec 1, 2026, the board of SUNGWOO HITECH CO., LTD resolved to cancel 8,407 common shares it already holds as treasury stock, with a scheduled cancellation date of Dec 15, 2026. The shares were acquired from fractional shares arising from free bonus share issues carried out on Nov 24, 2011 and Jun 2, 2014, and the filing states that the total issued share count will decrease while share capital will not.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "8,407 shares"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "80,000,000 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 130m (KRW 130,120,923)"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation reduces the total number of issued shares, so each remaining shareholder's proportional stake is typically increased, although the company's share capital is unchanged when the cancellation is made without a capital reduction. The filing notes that the scheduled date may change depending on discussions with relevant authorities.",
+  "company_short": "SUNGWOO HITECH"
+ }
+}

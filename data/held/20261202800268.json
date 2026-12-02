@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261202800268",
+ "rcept_dt": "20261202",
+ "corp_code": "00299002",
+ "corp_name": "HL홀딩스",
+ "corp_name_eng": "HL Holdings Corporation",
+ "stock_code": "060980",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800268",
+ "text": "HL홀딩스/단일판매ㆍ공급계약체결/(2026.12.02)단일판매ㆍ공급계약체결\n단일판매ㆍ공급계약 체결\n자회사인\n에이치엘디앤아이한라(주)\n의 주요경영사항신고\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n우이신설연장선도시철도건설공사\n2. 계약내역\n계약금액(원)\n214,084,365,000\n최근매출액(원)\n1,741,923,655,122\n매출액대비(%)\n12.29\n대규모법인여부\n미해당\n3. 계약상대\n서울특별시도시기반시설본부\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n서울 도봉구 도당로 75 일원\n5. 계약기간\n시작일\n2025-09-16\n종료일\n2032-04-30\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2025-09-16\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세를 제외한 금액이며, 총 계약금액 409,300백만원 중 당사지분은 52%입니다. - 당사는 2025년 9월 16일 본 공사의 최초 계약(당사 계약금액 499,450,000원)을 체결하였으나, 당시 계약금액이 공시기준에 미달하여 공시하지 않았습니다. 금번 변경계약으로 당사 계약금액이 213,584,915,000원 증가한 214,084,365,000원이 되어 공시기준을 충족함에 따라 공시합니다. - 상기 2. 계약내역의 최근매출액은 2025년 연결 재무제표 기준 금액입니다. - 공사도급계약서에 규정하는 조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "HL Holdings' subsidiary wins KRW 214.08bn Seoul urban rail construction contract",
+  "what_happened": "HL Holdings disclosed that its subsidiary HL D&I Halla Co., Ltd. signed a construction contract for the Uisinseol Extension Urban Railway project with the Seoul Metropolitan Government's Urban Infrastructure Headquarters, with a contract amount of KRW 214.08bn (excluding VAT). The filing states the contract was first signed on Sep 16, 2025 at a lower amount, and this change order raised the subsidiary's amount to meet the disclosure threshold; the total project contract value is KRW 409.3bn, of which the company holds a 52% stake.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 214.08bn"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 409.3bn"
+   },
+   {
+    "label": "Company's share of the project",
+    "value": "52%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 16, 2025 to Apr 30, 2032"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.74tn (12.29% of revenue as stated in filing)"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically show a company's order backlog and future revenue visibility, and they can signal the scale of a subsidiary's project pipeline. Shareholders often look at the contract size relative to recent revenue as stated in the filing, and at payment terms and schedule, which can be subject to change under the contract.",
+  "company_short": "HL Holdings"
+ },
+ "held_reasons": [
+  "number not in source: 409.3bn"
+ ]
+}

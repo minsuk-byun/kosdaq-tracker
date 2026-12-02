@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261202000212",
+ "rcept_dt": "20261202",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000212",
+ "summary": {
+  "headline": "KwangjinInd to issue KRW 10bn private convertible bonds, due Jan 14, 2030",
+  "what_happened": "KwangjinInd's board on Nov 2, 2026 resolved to issue its 5th series of unsecured, private convertible bonds with a total face value of KRW 10bn, with proceeds designated for acquiring securities of other companies. The bonds carry a 3.0% coupon and mature on Jan 14, 2030, convertible into common shares at KRW 1,518 per share during Jan 14, 2028 to Dec 13, 2029. The filing is a corrected version (filed Dec 2, 2026) that updated the reported shareholder information of the subscribing investment partnerships.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,518 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "6,587,617 shares"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "3.0% per year"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 14, 2030"
+   },
+   {
+    "label": "Subscription allocation to AMSSSPAC No.1 Fund",
+    "value": "KRW 7bn"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can dilute existing shareholders if the bonds are converted into new shares, and conversion or early-redemption features determine when such dilution or cash outflows could occur. Shareholders typically review the conversion price, the number of shares issuable relative to shares outstanding, and any put or call options.",
+  "company_short": "KwangjinInd"
+ }
+}

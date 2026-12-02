@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900692",
+ "rcept_dt": "20261201",
+ "corp_code": "01292291",
+ "corp_name": "파두",
+ "corp_name_eng": "FADU INC.",
+ "stock_code": "440110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900692",
+ "summary": {
+  "headline": "FADU Inc. signs KRW 46.5bn supply contract for enterprise SSD controllers with overseas NAND maker",
+  "what_happened": "FADU Inc. disclosed a single supply contract for supplying enterprise SSD controllers to an overseas NAND flash memory manufacturer, with a fixed contract amount of KRW 46.5bn and a contract period from May 28, 2026 to Jan 28, 2027. The filing is a correction that changed the contract end date and disclosure deferral deadline from Jan 1, 2027 to Jan 28, 2027, after delivery dates for some volumes were adjusted through discussion with the customer.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 46.5bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "50.32%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 28, 2026 to Jan 28, 2027"
+   },
+   {
+    "label": "Advance payment received",
+    "value": "USD 3.097m (10% of total, received Dec 2, 2025)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 30.97m"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts relative to a company's revenue are typically disclosed so shareholders can gauge the scale of a specific order and its effect on near-term sales. Corrections to contract terms or dates, like this one, generally indicate that the schedule or conditions were revised after the original disclosure.",
+  "company_short": "FADU"
+ }
+}

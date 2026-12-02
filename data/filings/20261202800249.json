@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202800249",
+ "rcept_dt": "20261202",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800249",
+ "summary": {
+  "headline": "Samho Development amends Yongin Cluster 1 construction contract to KRW 30.4bn after design change",
+  "what_happened": "Samho Development filed a corrected disclosure on Dec 2, 2026, revising the contract value for the Yongin Cluster 1 construction project from KRW 25.1bn to KRW 30.4bn due to a design change. The contract, with counterparty SK Ecoplant Co., Ltd., was originally signed on Nov 28, 2025, and runs from Feb 27, 2025 to Dec 31, 2026, with payment tied to construction progress.",
+  "key_numbers": [
+   {
+    "label": "Revised contract value",
+    "value": "KRW 30.4bn (previously KRW 25.1bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "7.58% (previously 6.25%)"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 401.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 27, 2025 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or construction contract values are typically disclosed so shareholders can track changes in expected order size, which may affect a construction company's future revenue visibility. Contract amounts and schedules can change during construction, as the filing itself notes.",
+  "company_short": "Samho Development"
+ }
+}

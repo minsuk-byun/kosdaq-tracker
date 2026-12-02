@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900138",
+ "rcept_dt": "20261202",
+ "corp_code": "00494476",
+ "corp_name": "이녹스",
+ "corp_name_eng": "INNOXCorporation",
+ "stock_code": "088390",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900138",
+ "summary": {
+  "headline": "INNOX subsidiary Alton signs KRW 7.1bn e-bicycle supply contract with mobility platform firm",
+  "what_happened": "Alton (ALTON Co., Ltd.), a subsidiary of INNOX Corporation, signed a single supply contract for electric bicycles and related products on Dec 2, 2026, with a mobility platform company as the counterparty. The contract covers supply within South Korea, runs from Dec 2, 2026 to Apr 19, 2027, and provides for a 30% advance payment with the remaining 70% paid in seven installments.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 7.1bn"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "22.07%"
+   },
+   {
+    "label": "Subsidiary's recent revenue (FY2025, consolidated)",
+    "value": "KRW 32.2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Apr 19, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30%"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures of this type generally show the size of a new order relative to a subsidiary's revenue, which can help shareholders gauge the scale of business under contract. Investors typically also look at payment terms and timing, since advance payments and installment schedules affect when revenue and cash are received.",
+  "company_short": "INNOX"
+ }
+}

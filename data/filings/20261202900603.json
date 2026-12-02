@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900603",
+ "rcept_dt": "20261202",
+ "corp_code": "00350020",
+ "corp_name": "파인디앤씨",
+ "corp_name_eng": "FINE DNC CO.,LTD.",
+ "stock_code": "049120",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900603",
+ "summary": {
+  "headline": "Fine D&C signs KRW 12.06bn etch equipment supply contract for Vietnam, 18.33% of sales",
+  "what_happened": "Fine D&C Co., Ltd. disclosed a single supply contract for etching equipment to be delivered in Vietnam, with a fixed contract amount of KRW 12.06bn, signed on Dec 1, 2026. The contract runs from Dec 1, 2026 to Dec 30, 2027, and is produced through outsourced manufacturing. The counterparty's details were withheld at its request for confidentiality.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 12.06bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "18.33%"
+   },
+   {
+    "label": "Recent sales (2025 fiscal year)",
+    "value": "KRW 65.79bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 9,105,452.80 (at 1,324.70 KRW/USD)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2026 to Dec 30, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, large supply contract disclosures are required when a contract reaches a set share of a company's recent sales, giving investors information about upcoming revenue and the company's order flow. Such filings are typically informational and do not by themselves indicate the financial outcome of the contract.",
+  "company_short": "Fine D&C"
+ }
+}

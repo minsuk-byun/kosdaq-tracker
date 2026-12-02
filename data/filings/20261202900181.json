@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261202900181",
+ "rcept_dt": "20261202",
+ "corp_code": "00136925",
+ "corp_name": "신원종합개발",
+ "corp_name_eng": "ShinwonConstruction",
+ "stock_code": "017000",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900181",
+ "summary": {
+  "headline": "ShinwonConstruction wins KRW 54.1bn supply contract for Sohadong 4th-zone housing project in Gwangmyeong",
+  "what_happened": "ShinwonConstruction (신원종합개발) disclosed a single supply contract for the Sohadong 4th-zone small-scale housing redevelopment project in Gwangmyeong, Gyeonggi-do, with a fixed contract amount of KRW 54.1bn excluding VAT. The contract is a construction contract (도급계약) with the Sohadong 4th-zone redevelopment association, with a start date of Dec 1, 2026, and payment tied to construction progress with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 54.1bn (excl. VAT)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "25.60% (based on FY2025 standalone revenue of KRW 211.3bn)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 1, 2026"
+   },
+   {
+    "label": "Agreed construction period",
+    "value": "33 months from actual construction start; end date not yet fixed"
+   }
+  ],
+  "why_it_matters": "Large construction contracts relative to a company's revenue are typically significant to shareholders because they indicate future order backlog and revenue visibility. However, the final amounts and construction period may be revised under the construction agreement.",
+  "company_short": "ShinwonConstruction"
+ }
+}

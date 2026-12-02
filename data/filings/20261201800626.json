@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201800626",
+ "rcept_dt": "20261201",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800626",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 141.6bn Janghang Line rail contract, up from KRW 137.8bn",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure for its single supply contract for the Janghang Line Phase 2, Section 1 subgrade construction project, awarded by Korea National Railway on Mar 30, 2022. The reason given for the correction is a change in contract amount, which was revised from KRW 137,847.6m to KRW 141,581.0m. The company's stake is 60% of a total construction value of KRW 235,968.4m, and the contract period runs from Apr 1, 2022 to Mar 31, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 141.58bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 137.85bn"
+   },
+   {
+    "label": "Total construction value",
+    "value": "KRW 235.97bn"
+   },
+   {
+    "label": "Company stake",
+    "value": "60%"
+   },
+   {
+    "label": "Contract ratio to recent revenue",
+    "value": "10.8% (previously 10.5%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 1, 2022 to Mar 31, 2028"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically reflect changes to the contract value, often due to design modifications or construction progress adjustments, and may affect the revenue a company expects to recognize from the project. Such filings are generally disclosed so shareholders can track changes in a company's order backlog.",
+  "company_short": "Hanshin Construction"
+ }
+}

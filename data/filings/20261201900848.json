@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261201900848",
+ "rcept_dt": "20261201",
+ "corp_code": "00769158",
+ "corp_name": "케이엔제이",
+ "corp_name_eng": "KnJ Co.,Ltd.",
+ "stock_code": "272110",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900848",
+ "summary": {
+  "headline": "KnJ Co.,Ltd. to cancel 116,376 treasury common shares, worth KRW 3.0bn, on Dec 8, 2026",
+  "what_happened": "KnJ Co.,Ltd.'s board approved on Dec 1, 2026 the cancellation of 116,376 common shares it holds as treasury stock, with a scheduled cancellation date of Dec 8, 2026. The estimated cancellation amount is KRW 2,999,137,350, which the filing states is the total acquisition cost of the shares (average acquisition price of approximately KRW 25,771 per share). The filing states the cancellation is carried out to implement the shareholder return policy in the company's corporate value enhancement plan disclosed on the same day, and that the cancellation reduces the number of shares only, with no reduction in share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "116,376"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 3.0bn (KRW 2,999,137,350)"
+   },
+   {
+    "label": "Total common shares outstanding before cancellation",
+    "value": "8,025,395"
+   },
+   {
+    "label": "Total common shares outstanding after cancellation",
+    "value": "7,909,019"
+   },
+   {
+    "label": "Treasury shares held directly after cancellation",
+    "value": "194,656"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations of this type generally reduce the total number of outstanding shares, which can change each remaining shareholder's proportional stake, while the filing notes that share capital is unchanged. Such filings are commonly part of a company's shareholder return measures, and the scheduled date may be changed subject to coordination with relevant authorities.",
+  "company_short": "KnJ Co., Ltd."
+ }
+}

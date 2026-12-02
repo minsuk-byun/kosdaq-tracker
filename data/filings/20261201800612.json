@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800612",
+ "rcept_dt": "20261201",
+ "corp_code": "00142661",
+ "corp_name": "우성",
+ "corp_name_eng": "WOOSUNG CO., LTD.",
+ "stock_code": "006980",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800612",
+ "summary": {
+  "headline": "Woosung Co., Ltd.: largest shareholder changes to Jung Jun-young group at 49.62% after merger and share sale",
+  "what_happened": "On Dec 1, 2026, the largest shareholder of Woosung Co., Ltd. changed from the group led by Jung Bo-yeon (14 related persons) to the group led by Jung Jun-young (13 related persons). The change followed the completion of the merger with Woosung Yutong Co., Ltd. (merger effective date Dec 1, 2026), under which treasury shares were delivered as merger consideration, and a share sale agreement between related parties of the former largest shareholder.",
+  "key_numbers": [
+   {
+    "label": "Previous largest shareholder group ownership",
+    "value": "38.37% (1,185,539 shares)"
+   },
+   {
+    "label": "New largest shareholder group ownership",
+    "value": "49.62% (1,533,224 shares)"
+   },
+   {
+    "label": "Jung Jun-young's stake after change",
+    "value": "14.39% (444,699 shares), up from 6.31%"
+   },
+   {
+    "label": "Woosung Yutong shares absorbed by merger",
+    "value": "4.85% (149,813 shares)"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder in Korea generally indicates a shift in which person or group holds the most voting control over the company, which can affect decisions at shareholder meetings and the composition of the board. Changes arising from mergers and related-party share transfers are often driven by internal restructuring rather than a third-party acquisition.",
+  "company_short": "Woosung"
+ }
+}

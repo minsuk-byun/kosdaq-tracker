@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900705",
+ "rcept_dt": "20261201",
+ "corp_code": "01566248",
+ "corp_name": "에코프로에이치엔",
+ "corp_name_eng": "ECOPRO HN CO., LTD",
+ "stock_code": "383310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900705",
+ "summary": {
+  "headline": "ECOPRO HN signs KRW 20.0bn greenhouse gas reduction equipment supply contract with US firm",
+  "what_happened": "ECOPRO HN CO., LTD received a supply contract for greenhouse gas reduction equipment from Hoffman Construction Co Of America, with the contract signed on Nov 13, 2026, and running from Nov 6, 2026 to Aug 31, 2028. The filing is a correction: the contract end date was changed from Nov 30, 2028 to Aug 31, 2028. The equipment is large-capacity catalytic PFCs (perfluorinated compounds) treatment equipment for a site in Idaho, USA.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 20.0bn (USD 15,011,566)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.2%"
+   },
+   {
+    "label": "Recent revenue (consolidated, 2025 business report)",
+    "value": "KRW 141.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 6, 2026 to Aug 31, 2028"
+   },
+   {
+    "label": "Advance payment (deposit)",
+    "value": "20% of contract amount"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when they reach a set size relative to a company's recent revenue, giving shareholders information on the scale of a specific order. Corrections to such filings, such as a change in contract period, usually reflect updated contract terms rather than a change in the underlying deal.",
+  "company_short": "ECOPRO HN"
+ }
+}

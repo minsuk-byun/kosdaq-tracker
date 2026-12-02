@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900702",
+ "rcept_dt": "20261201",
+ "corp_code": "01405390",
+ "corp_name": "핌스",
+ "corp_name_eng": "PIMS Inc.",
+ "stock_code": "347770",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900702",
+ "summary": {
+  "headline": "PIMS Inc. largest shareholder Joo Kwang-yeon releases share pledge after full loan repayment; KRW 240m pledge cleared",
+  "what_happened": "On Dec 1, 2026, a share pledge agreement between Hana Securities (pledgee) and Joo Kwang-yeon, the company's largest shareholder (pledgor and borrower), was terminated after Joo fully repaid the share-backed loan. The pledge covered 34,265 shares and one contract. No remaining pledge contracts are reported after the release.",
+  "key_numbers": [
+   {
+    "label": "Pledged shares released",
+    "value": "34,265 shares"
+   },
+   {
+    "label": "Pledge amount released",
+    "value": "KRW 240,203,258"
+   },
+   {
+    "label": "Number of contracts released",
+    "value": "1"
+   },
+   {
+    "label": "Largest shareholder's holding (as of filing)",
+    "value": "843,402 shares (18.61%)"
+   },
+   {
+    "label": "Release date",
+    "value": "Dec 1, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a release of a share pledge generally means the shares that were held as collateral for a loan are no longer encumbered, typically because the borrowing has been repaid. Changes involving the largest shareholder's pledged shares are disclosed because they can signal shifts in the controlling shareholder's financing position.",
+  "company_short": "PIMS Inc."
+ }
+}

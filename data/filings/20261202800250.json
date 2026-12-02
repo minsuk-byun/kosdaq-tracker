@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202800250",
+ "rcept_dt": "20261202",
+ "corp_code": "00173944",
+ "corp_name": "우진",
+ "corp_name_eng": "WOOJIN INC",
+ "stock_code": "105840",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800250",
+ "summary": {
+  "headline": "WOOJIN INC amends KRW 9.79bn nuclear reactor instrument supply contract with KHNP",
+  "what_happened": "WOOJIN INC filed a corrected disclosure for a supply contract with Korea Hydro & Nuclear Power Co., Ltd. for first-lot purchase of in-core instrumentation (ICI) for the 2027 standard-type nuclear plant O/H project, covering Saeul 1, Gori 3, Hanbit 2 and Wolsong 3 units. The contract amount was revised from KRW 9,323,397,972 to KRW 9,789,501,733, which the company attributed to a change in contract amount. The contract period runs from Feb 26, 2026 to Mar 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 9.79bn (excluding VAT)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 9.32bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.96% (recent revenue KRW 140.73bn, 2024 consolidated basis)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 26, 2026 to Mar 15, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 5 days of payment claim; no advance payment"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically report revisions to a contract's stated value or terms that were previously disclosed, so shareholders can track changes in reported order size. Such filings generally indicate the scale of a company's contracted business relative to its revenue, and the filing notes that amounts and periods may change with project progress.",
+  "company_short": "WOOJIN"
+ }
+}

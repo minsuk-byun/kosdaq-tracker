@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900363",
+ "rcept_dt": "20261201",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900363",
+ "summary": {
+  "headline": "VitzroSys: Largest shareholder pledges 1.04m shares in stock collateral deals; KRW 2.55bn secured",
+  "what_happened": "VitzroSys disclosed, in a corrected filing dated Dec 1, 2026, that its largest shareholder, 우수정기 (Woosujeonggi Co., Ltd.), has entered into share pledge agreements covering a cumulative 1,041,215 shares, with total debt and secured amounts of KRW 2.55bn. The correction reduced the cumulative pledged share count from 1,516,472 to 1,041,215, which the filing describes as a correction of a clerical error. The filing covers two individual pledge contracts, dated Sep 3, 2026 and Oct 15, 2026, with lenders (주)스모트로닉 and (주)다올저축은행.",
+  "key_numbers": [
+   {
+    "label": "Cumulative pledged shares (corrected)",
+    "value": "1,041,215 shares"
+   },
+   {
+    "label": "Total debt / secured amount",
+    "value": "KRW 2.55bn"
+   },
+   {
+    "label": "Largest shareholder's holding before pledge",
+    "value": "2,557,687 shares (19.11%)"
+   },
+   {
+    "label": "Largest shareholder's holding if pledges fully enforced",
+    "value": "1,516,472 shares (11.33%)"
+   },
+   {
+    "label": "Pledge with (주)스모트로닉",
+    "value": "KRW 2.00bn, 616,923 shares"
+   }
+  ],
+  "why_it_matters": "Share pledges by a major shareholder are typically used to secure loans; if the borrower defaults or fails to maintain required collateral levels, the lender may enforce the pledge, which can change shareholding levels. Investors usually watch such filings for the size of the pledged stake and the conditions under which enforcement could occur.",
+  "company_short": "VitzroSys"
+ }
+}

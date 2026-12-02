@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261201800677",
+ "rcept_dt": "20261201",
+ "corp_code": "00122551",
+ "corp_name": "백산",
+ "corp_name_eng": "BAIKSAN CO.,LTD",
+ "stock_code": "035150",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800677",
+ "summary": {
+  "headline": "BAIKSAN to acquire 0.99% stake in US chip firm Primemas for KRW 13.3bn",
+  "what_happened": "On Dec 1, 2026, BAIKSAN's board approved the acquisition of 359,580 shares, or convertible preferred shares (CPS), of Primemas Inc., a US fabless semiconductor design company, for a cash consideration of KRW 13,336,988,957. The acquisition is for medium-to-long-term corporate value enhancement and is scheduled for Dec 1, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 13,336,988,957"
+   },
+   {
+    "label": "Shares acquired / stake after acquisition",
+    "value": "359,580 shares / 0.99%"
+   },
+   {
+    "label": "Share of equity capital",
+    "value": "5.12%"
+   },
+   {
+    "label": "Primemas net loss, 2025",
+    "value": "KRW -82,236,446,139"
+   }
+  ],
+  "why_it_matters": "Equity investments in other companies like this typically involve a cash outflow and exposure to the investee's performance, which can affect the investing company's finances and returns for shareholders. Disclosures of this kind let investors assess the size of the investment relative to the company's equity.",
+  "company_short": "BAIKSAN"
+ }
+}

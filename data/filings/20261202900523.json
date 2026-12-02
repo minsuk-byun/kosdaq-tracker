@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900523",
+ "rcept_dt": "20261202",
+ "corp_code": "01042429",
+ "corp_name": "원",
+ "corp_name_eng": "ONE Corp.",
+ "stock_code": "205500",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900523",
+ "summary": {
+  "headline": "ONE Corp. subsidiary ONE store to become wholly owned by Nexus via share exchange; ratio 1.6999445",
+  "what_happened": "On Sep 29, 2026, the board of ONE store Co., Ltd., a subsidiary of ONE Corp. (Nexus-related filer), resolved a share exchange under which ONE store becomes a wholly owned subsidiary of Nexus Co., Ltd. (㈜넥써쓰). The share exchange date was revised from Dec 8, 2026 to Dec 18, 2026, and the new share certificate delivery date from Dec 28, 2026 to Jan 8, 2027, due to changes in the schedule.",
+  "key_numbers": [
+   {
+    "label": "Share exchange ratio",
+    "value": "1.6999445"
+   },
+   {
+    "label": "Share exchange date (revised)",
+    "value": "Dec 18, 2026 (previously Dec 8, 2026)"
+   },
+   {
+    "label": "New shares to be issued by Nexus",
+    "value": "1,402,566 common shares"
+   },
+   {
+    "label": "Buyback price per share (ONE store)",
+    "value": "KRW 3,065"
+   },
+   {
+    "label": "ONE store total assets",
+    "value": "KRW 170.29bn"
+   }
+  ],
+  "why_it_matters": "In Korea, share exchanges typically make a company a wholly owned subsidiary of another, with remaining minority shareholders receiving shares of the parent and, where dissent is filed, a statutory right to demand a buyback at a set price. Shareholders in such deals generally need to watch deadlines for submitting share certificates and buyback requests, and any resulting share lock-ups.",
+  "company_short": "ONE store"
+ }
+}

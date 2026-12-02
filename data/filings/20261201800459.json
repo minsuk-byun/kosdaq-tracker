@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800459",
+ "rcept_dt": "20261201",
+ "corp_code": "00117337",
+ "corp_name": "동양",
+ "corp_name_eng": "TONGYANG Inc",
+ "stock_code": "001520",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459",
+ "summary": {
+  "headline": "TONGYANG Inc to receive 3,288,944 WooriFG shares worth KRW 103.3bn via PEF liquidation",
+  "what_happened": "On Dec 1, 2026, TONGYANG Inc's board resolved to acquire 3,288,944 common shares of Woori Financial Group Inc. The shares are distributed in kind as part of the liquidation of Eugene W Private Equity Partnership (PEF), in which TONGYANG is a limited partner, with the transfer scheduled for Dec 1, 2026. After the acquisition, TONGYANG will hold 3,288,944 shares, a 0.45% stake.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 103.3bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "3,288,944"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "0.45%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "13.65%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "7.10%"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company acquiring shares or equity interests in another company, which can change the investing company's holdings and balance sheet. For shareholders, such disclosures are generally used to understand the size of the transaction relative to the company's equity and assets and how it is being funded or settled.",
+  "company_short": "TONGYANG"
+ }
+}

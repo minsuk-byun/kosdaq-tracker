@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202900128",
+ "rcept_dt": "20261202",
+ "corp_code": "00821607",
+ "corp_name": "알톤",
+ "corp_name_eng": "Alton Co.,Ltd.",
+ "stock_code": "123750",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900128",
+ "summary": {
+  "headline": "Alton Co.,Ltd. signs KRW 7.1bn supply contract for electric bicycles and related products",
+  "what_happened": "On Dec 2, 2026, Alton Co.,Ltd. disclosed a single supply contract for electric bicycles and related products with a mobility platform company, with a contract period from Dec 2, 2026 to Apr 19, 2027. The fixed contract amount is KRW 7,096,800,000 (excluding VAT), equal to 22.07% of the company's 2025 consolidated revenue as stated in the filing. Payment terms call for a 30% advance with the remaining 70% paid in seven installments, and the counterparty's identity and details have been withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 7.1bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "22.07%"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 32.16bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Apr 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are filed when a contract exceeds a set share of a company's recent revenue, giving shareholders information on the size and timing of new business. Such filings do not by themselves indicate future profitability, as contract margins, costs and payment collection are not disclosed.",
+  "company_short": "Alton"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201800852",
+ "rcept_dt": "20261201",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800852",
+ "summary": {
+  "headline": "Samho Development amends KRW 49.8bn highway construction contract (Gyeongbu Line Sejong–Anseong section) after design change",
+  "what_happened": "Samho Development Co filed a corrected report on its supply contract for the Sejong–Anseong section of Expressway No. 29, Construction Section 5-2, with a counterparty of KCC Construction Co., Ltd. The revision lowers the contract amount due to a design change, from KRW 50.20bn to KRW 49.79bn, with the contract period running from Jun 30, 2022 to Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 49.79bn (previously KRW 50.20bn)"
+   },
+   {
+    "label": "Ratio to recent revenue (revised)",
+    "value": "15.69% (previously 15.82%)"
+   },
+   {
+    "label": "Recent revenue (FY2021, K-IFRS consolidated)",
+    "value": "KRW 317.26bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 30, 2022"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected contract filings like this one generally indicate that the value of a previously disclosed contract has changed, often because of scope or design revisions, and shareholders typically look to the revised amount relative to revenue to gauge its significance. Payment is tied to construction progress and no advance payment is stated in the filing.",
+  "company_short": "Samho Development"
+ }
+}

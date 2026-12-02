@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261201900880",
+ "rcept_dt": "20261201",
+ "corp_code": "01492688",
+ "corp_name": "드림인사이트",
+ "corp_name_eng": "DREAMINSIGHT Co., Ltd.",
+ "stock_code": "362990",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900880",
+ "summary": {
+  "headline": "DREAMINSIGHT: Largest shareholder changes to KCB Tech Fund No.1 after KRW 10bn share purchase",
+  "what_happened": "On Dec 1, 2026, the largest shareholder of DREAMINSIGHT Co., Ltd. changed from Kim Ki-cheol and five related persons to KBiotech No.1 New Technology Investment Partnership and two related persons, following completion of a share purchase and sale agreement signed on Nov 20, 2026. The acquirer reports its equity-acquisition purpose as obtaining management control and plans to appoint new directors at an extraordinary shareholders' meeting scheduled for Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Former largest shareholder stake",
+    "value": "56.88% (9,555,415 shares)"
+   },
+   {
+    "label": "New largest shareholder stake",
+    "value": "35.95% (6,039,544 shares)"
+   },
+   {
+    "label": "Acquisition funding (own capital)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 1, 2026"
+   },
+   {
+    "label": "Planned extraordinary shareholders' meeting",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder in Korea signals a shift in control, which can lead to changes in management and board composition and possibly in the company's strategic direction. Shareholders typically watch the new controlling party's stated plans and any subsequent shareholder meetings for appointments.",
+  "company_short": "DREAMINSIGHT"
+ }
+}
