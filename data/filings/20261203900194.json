@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900194",
+ "rcept_dt": "20261203",
+ "corp_code": "01462605",
+ "corp_name": "지투파워",
+ "corp_name_eng": "G2Power Co. Ltd",
+ "stock_code": "388050",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900194",
+ "summary": {
+  "headline": "G2Power signs KRW 20.7bn ESS equipment supply deal with Korea Electric Power Corp.",
+  "what_happened": "G2Power Co. Ltd signed a single supply contract on Dec 3, 2026 to supply grid-stabilization ESS equipment (Nonggong S/S) to Korea Electric Power Corporation (KEPCO) within Korea. The contract is unconditional, runs from Dec 3, 2026 to Dec 31, 2027, and the company reports it equals 26.78% of its recent revenue. Payment is due upon delivery, completion/installation and commissioning, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 20.7bn"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 77.4bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "26.78%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 97,429bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures like this typically show a company's new order volume and can indicate changes in future revenue, though the actual impact depends on delivery, payment timing and the terms being met. Shareholders usually watch the size of the contract relative to the company's revenue and whether the contract terms could change.",
+  "company_short": "G2Power"
+ }
+}

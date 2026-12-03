@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000230",
+ "rcept_dt": "20261203",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000230",
+ "summary": {
+  "headline": "Sempio Company to merge into Sempio Foods via absorption; merger ratio 1:2.0881235, KRW 60bn appraisal cap",
+  "what_happened": "Sempio Company (the listed holding company) will be absorbed by its subsidiary Sempio Foods Company, with Sempio Foods as the surviving company, following a board resolution and merger agreement dated Oct 30, 2026. Shareholders of Sempio Company will receive 2.0881235 Sempio Foods common shares per common share held, and dissenting shareholders may exercise appraisal rights at an indicative purchase price of KRW 61,707. This filing is a corrected version (filed Dec 3, 2026) that revised the schedule, including the merger date, which is now listed as Mar 1, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sempio Foods : Sempio Company)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Indicative appraisal purchase price",
+    "value": "KRW 61,707 per share"
+   },
+   {
+    "label": "Cap on appraisal payments before parties may terminate",
+    "value": "KRW 60bn"
+   },
+   {
+    "label": "Scheduled merger date (as corrected)",
+    "value": "Mar 1, 2027"
+   },
+   {
+    "label": "New Sempio Foods common shares to be issued",
+    "value": "4,208,546 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings like this typically set out the exchange ratio, the timetable for shareholder votes and appraisal rights, and the expected effects on the surviving company's ownership. Shareholders generally need to consider whether to vote for or against the merger, whether to exercise appraisal rights within the stated deadlines, and how their holdings will be converted into shares of the surviving company.",
+  "company_short": "Sempio Company"
+ }
+}

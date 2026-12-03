@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000158",
+ "rcept_dt": "20261203",
+ "corp_code": "00131197",
+ "corp_name": "서원",
+ "corp_name_eng": "SEOWON CO.,LTD",
+ "stock_code": "021050",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000158",
+ "summary": {
+  "headline": "SEOWON CO.,LTD to buy back up to KRW 2bn of common shares, Dec 4–31, 2026",
+  "what_happened": "On Dec 3, 2026, SEOWON CO.,LTD's board decided to acquire up to 2,597,402 common shares for up to KRW 2bn on the KOSPI market through NH Investment & Securities, with the acquisition period running from Dec 4, 2026 to Dec 31, 2026. The company stated the purpose is to stabilize its share price and to enhance shareholder value through cancellation of the repurchased shares, which it plans to cancel after the acquisition is complete.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Planned number of common shares",
+    "value": "2,597,402 shares"
+   },
+   {
+    "label": "Daily buy order limit (common shares)",
+    "value": "259,740 shares"
+   },
+   {
+    "label": "Reference closing price (Dec 2, 2026)",
+    "value": "KRW 770"
+   },
+   {
+    "label": "Acquisition amount limit",
+    "value": "KRW 10.98bn"
+   }
+  ],
+  "why_it_matters": "A share buyback followed by cancellation generally reduces the number of shares outstanding, which can increase each remaining shareholder's proportional stake, and such buybacks are often announced to support the share price. Actual quantities and amounts may differ from the planned figures depending on market price movements.",
+  "company_short": "SEOWON"
+ }
+}

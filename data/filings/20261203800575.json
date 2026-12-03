@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800575",
+ "rcept_dt": "20261203",
+ "corp_code": "00102618",
+ "corp_name": "계양전기",
+ "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+ "stock_code": "012200",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800575",
+ "summary": {
+  "headline": "KEYANG Electric to take 100% of new US auto-motor unit for KRW 5.3bn, closing Jun 30, 2027",
+  "what_happened": "KEYANG Electric Machinery's board approved on Dec 3, 2026 an investment to acquire a 100% stake in KEYANG Automotive USA, Inc. (provisional name), a company yet to be incorporated in the United States that will supply electric motors for automobiles. The investment will be made through a cash contribution of USD 4,000,000 and an in-kind contribution of machinery and equipment, with the acquisition expected to be completed on Jun 30, 2027. The filing states the purpose as establishing a local presence in the US to strengthen supply responsiveness and pursue new business with global automaker customers.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 5.3bn"
+   },
+   {
+    "label": "Share of equity capital (self-capital)",
+    "value": "25.5%"
+   },
+   {
+    "label": "Share of total assets (latest year-end)",
+    "value": "2.4%"
+   },
+   {
+    "label": "Stake acquired after transaction",
+    "value": "100%"
+   },
+   {
+    "label": "Expected completion date",
+    "value": "Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Investments of this type, in which a Korean listed company sets up or acquires an overseas subsidiary, generally signal an expansion of overseas operations and can affect a company's capital spending and future earnings. Shareholders typically look at the size of the investment relative to the company's equity and assets, as stated in the filing, along with the stated business purpose.",
+  "company_short": "KEYANG Electric"
+ }
+}

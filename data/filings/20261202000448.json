@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261202000448",
+ "rcept_dt": "20261203",
+ "corp_code": "01381391",
+ "corp_name": "에스피소프트",
+ "corp_name_eng": "SPSoft Inc.",
+ "stock_code": "443670",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448",
+ "summary": {
+  "headline": "SPSoft to buy back up to 709,220 shares for KRW 4.0bn for employee stock rewards",
+  "what_happened": "On Dec 2, 2026, SPSoft Inc. decided to acquire 709,220 common shares through direct purchase on the KOSDAQ market, with an expected acquisition amount of KRW 4.0bn, over the period Dec 3, 2026 to Mar 2, 2027. The stated purpose is employee and executive stock compensation; the company plans to dispose of the shares after shareholder approval of a disposal plan, and to cancel all of them if the plan is not approved.",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire",
+    "value": "709,220 common shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 4.0bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 3, 2026 to Mar 2, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "240,105 shares"
+   },
+   {
+    "label": "Reference closing price (Dec 1, 2026)",
+    "value": "KRW 5,640 per share"
+   }
+  ],
+  "why_it_matters": "Share buyback decisions like this generally mean a listed company is repurchasing its own shares, which can reduce the number of shares outstanding and may be used for employee compensation or cancelled. The effect on individual shareholders depends on whether the shares are later cancelled or redistributed.",
+  "company_short": "SPSoft"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800650",
+ "rcept_dt": "20261203",
+ "corp_code": "00193328",
+ "corp_name": "수산인더스트리",
+ "corp_name_eng": "SOOSAN INDUSTRIES CO., LTD.",
+ "stock_code": "126720",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800650",
+ "summary": {
+  "headline": "Soosan Industries amends Boryeong power plant coal handling contract to KRW 98.2bn (32.36% of sales)",
+  "what_happened": "Soosan Industries filed a corrected disclosure for a major supply contract, the Boryeong Thermal Power Units 1-8 coal handling facility routine maintenance work, with Korea Midland Power Co., Ltd. The contract value was revised from KRW 97.2bn to KRW 98.2bn following a change agreement, and the contract period runs from Jun 1, 2015 to Dec 31, 2026. The filing notes the contract is a joint-venture deal with an 80% share applied to a total contract value of KRW 122.8bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract value",
+    "value": "KRW 98.2bn (previously KRW 97.2bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "32.36% (previously 32.03%)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 303.5bn"
+   },
+   {
+    "label": "Total joint-venture contract value",
+    "value": "KRW 122.8bn (Soosan's share: 80%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 1, 2015 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Disclosures of large supply or construction contracts in Korea allow shareholders to track the scale of a company's order book relative to its revenue. Amendments to previously filed contracts are typically disclosed so that investors can update their understanding of the contract's size and timing.",
+  "company_short": "Soosan Industries"
+ }
+}

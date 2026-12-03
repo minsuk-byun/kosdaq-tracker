@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800459",
+ "rcept_dt": "20261203",
+ "corp_code": "01437186",
+ "corp_name": "ESR켄달스퀘어리츠",
+ "corp_name_eng": "ESR Kendall Square REIT Co., Ltd.",
+ "stock_code": "365550",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800459",
+ "summary": {
+  "headline": "ESR Kendall Square REIT's subsidiary plans KRW 34.5bn rights offering to repay secured loans",
+  "what_happened": "On Dec 3, 2026, the board of ESR Kendall Square Asset No.2 REIT Co., Ltd., a major subsidiary of ESR Kendall Square REIT, approved a rights offering of 6,900,000 new common shares at a fixed price of KRW 5,000 per share. The parent company will acquire all of the new shares, and the subsidiary plans to use the proceeds to repay existing secured loans. The subsidiary's total assets were KRW 926.8bn as of May 2026, equal to 33.6% of the parent's consolidated total assets.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "6,900,000 shares"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Funds raised for debt repayment",
+    "value": "KRW 34.5bn"
+   },
+   {
+    "label": "Subsidiary total assets (May 2026)",
+    "value": "KRW 926.8bn"
+   },
+   {
+    "label": "Share of parent's consolidated assets",
+    "value": "33.6%"
+   }
+  ],
+  "why_it_matters": "A rights offering gives existing shareholders the chance to subscribe for new shares in proportion to their holdings, and the new shares typically dilute the stake of anyone who does not take part. Filings of this type are often used to reduce debt or strengthen a company's balance sheet, and the parent's full take-up of the shares is a related point shareholders usually note.",
+  "company_short": "ESR Kendall Square REIT"
+ }
+}

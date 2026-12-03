@@ -3198,5 +3198,345 @@
   "est_dt": "19620716",
   "hm_url": "www.yungjin.co.kr",
   "induty_code": "212"
+ },
+ "00675594": {
+  "corp_name": "(주)디티앤씨",
+  "corp_name_eng": "Dt&C Co., Ltd.",
+  "stock_code": "187220",
+  "corp_cls": "K",
+  "ceo_nm": "남기혁",
+  "est_dt": "20001018",
+  "hm_url": "www.dtnc.co.kr",
+  "induty_code": "729"
+ },
+ "01217865": {
+  "corp_name": "주식회사 프롬바이오",
+  "corp_name_eng": "From Bio Co., Ltd.",
+  "stock_code": "377220",
+  "corp_cls": "K",
+  "ceo_nm": "심태진",
+  "est_dt": "20060626",
+  "hm_url": "frombio-company.co.kr",
+  "induty_code": "108"
+ },
+ "00103644": {
+  "corp_name": "(주)비츠로테크",
+  "corp_name_eng": "Vitzro Tech Co.,LTD.",
+  "stock_code": "042370",
+  "corp_cls": "K",
+  "ceo_nm": "유병언, 장범수",
+  "est_dt": "19680130",
+  "hm_url": "www.vitzrotech.com",
+  "induty_code": "64992"
+ },
+ "01326792": {
+  "corp_name": "(주)비투엔",
+  "corp_name_eng": "B2En Co., Ltd.",
+  "stock_code": "307870",
+  "corp_cls": "K",
+  "ceo_nm": "문장민",
+  "est_dt": "20180912",
+  "hm_url": "www.b2en.com",
+  "induty_code": "582"
+ },
+ "01787072": {
+  "corp_name": "유진기업인수목적10호 주식회사",
+  "corp_name_eng": "EUGENE SPECIAL PURPOSE ACQUISITION 10 COMPANY",
+  "stock_code": "468760",
+  "corp_cls": "K",
+  "ceo_nm": "김동진",
+  "est_dt": "20230914",
+  "hm_url": "",
+  "induty_code": "66191"
+ },
+ "01194607": {
+  "corp_name": "주식회사 비츠로넥스텍",
+  "corp_name_eng": "Vitzro Nextech Co., LTD",
+  "stock_code": "488900",
+  "corp_cls": "K",
+  "ceo_nm": "이병호",
+  "est_dt": "20160830",
+  "hm_url": "www.vitzronextech.com",
+  "induty_code": "31322"
+ },
+ "00130383": {
+  "corp_name": "(주)서부티엔디",
+  "corp_name_eng": "Seobu T&D Co.,Ltd",
+  "stock_code": "006730",
+  "corp_cls": "K",
+  "ceo_nm": "승만호",
+  "est_dt": "19790713",
+  "hm_url": "",
+  "induty_code": "551"
+ },
+ "00385415": {
+  "corp_name": "(주)일신바이오베이스",
+  "corp_name_eng": "ilShinbiobase Co., Ltd.",
+  "stock_code": "068330",
+  "corp_cls": "K",
+  "ceo_nm": "홍성대",
+  "est_dt": "19940927",
+  "hm_url": "http://www.ilshinlab.co.kr",
+  "induty_code": "29171"
+ },
+ "00351579": {
+  "corp_name": "(주)비트플래닛",
+  "corp_name_eng": "BITPLANET Co.,Ltd.",
+  "stock_code": "049470",
+  "corp_cls": "K",
+  "ceo_nm": "박재한",
+  "est_dt": "19971121",
+  "hm_url": "bit-planet.kr",
+  "induty_code": "582"
+ },
+ "00267881": {
+  "corp_name": "보성파워텍(주)",
+  "corp_name_eng": "BOSUNG POWER TECHNOLOGY CO., LTD.",
+  "stock_code": "006910",
+  "corp_cls": "K",
+  "ceo_nm": "임재황",
+  "est_dt": "19701121",
+  "hm_url": "www.bosungpower.co.kr",
+  "induty_code": "2511"
+ },
+ "01203376": {
+  "corp_name": "(주)유비쿼스",
+  "corp_name_eng": "Ubiquoss Inc.",
+  "stock_code": "264450",
+  "corp_cls": "K",
+  "ceo_nm": "이상근, 이정길(공동대표)",
+  "est_dt": "20170302",
+  "hm_url": "www.ubiquoss.com",
+  "induty_code": "26410"
+ },
+ "00615723": {
+  "corp_name": "(주)엠에스디아이",
+  "corp_name_eng": "MSDI Co.,Ltd",
+  "stock_code": "123010",
+  "corp_cls": "K",
+  "ceo_nm": "황성환",
+  "est_dt": "20031008",
+  "hm_url": "www.optopac.com",
+  "induty_code": "262"
+ },
+ "00961570": {
+  "corp_name": "(주)신도기연",
+  "corp_name_eng": "Shindo Eng. Lab., Ltd.",
+  "stock_code": "290520",
+  "corp_cls": "K",
+  "ceo_nm": "박웅기",
+  "est_dt": "20000803",
+  "hm_url": "www.lcd.co.kr",
+  "induty_code": "29272"
+ },
+ "00605124": {
+  "corp_name": "(주)알파칩스",
+  "corp_name_eng": "Alphachips, Inc.",
+  "stock_code": "117670",
+  "corp_cls": "K",
+  "ceo_nm": "윤석원",
+  "est_dt": "20021101",
+  "hm_url": "www.alpha-holdings.co.kr",
+  "induty_code": "2611"
+ },
+ "00411385": {
+  "corp_name": "(주)유비쿼스홀딩스",
+  "corp_name_eng": "Ubiquoss Holdings Inc.",
+  "stock_code": "078070",
+  "corp_cls": "K",
+  "ceo_nm": "이상근",
+  "est_dt": "20000711",
+  "hm_url": "www.ubiquoss.com",
+  "induty_code": "64992"
+ },
+ "01462605": {
+  "corp_name": "지투파워(주)",
+  "corp_name_eng": "G2Power Co. Ltd",
+  "stock_code": "388050",
+  "corp_cls": "K",
+  "ceo_nm": "김동현, 장철수(각자대표)",
+  "est_dt": "20101217",
+  "hm_url": "www.g2p.co.kr",
+  "induty_code": "28123"
+ },
+ "01540453": {
+  "corp_name": "(주)에이직랜드",
+  "corp_name_eng": "ASICLAND Co.,Ltd",
+  "stock_code": "445090",
+  "corp_cls": "K",
+  "ceo_nm": "이종민",
+  "est_dt": "20160411",
+  "hm_url": "www.asicland.com",
+  "induty_code": "26112"
+ },
+ "00493185": {
+  "corp_name": "(주)제이스로보틱스",
+  "corp_name_eng": "JAS Robotics Inc.",
+  "stock_code": "090470",
+  "corp_cls": "K",
+  "ceo_nm": "정재송",
+  "est_dt": "19950309",
+  "hm_url": "www.jastech.co.kr",
+  "induty_code": "29271"
+ },
+ "00913689": {
+  "corp_name": "(주)세경하이테크",
+  "corp_name_eng": "Se Gyung Hi Tech Co., Ltd.",
+  "stock_code": "148150",
+  "corp_cls": "K",
+  "ceo_nm": "이기승",
+  "est_dt": "20060116",
+  "hm_url": "www.sghitech.co.kr/",
+  "induty_code": "2629"
+ },
+ "01678312": {
+  "corp_name": "아이빔테크놀로지(주)",
+  "corp_name_eng": "IVIM Technology, Inc.",
+  "stock_code": "460470",
+  "corp_cls": "K",
+  "ceo_nm": "김필한",
+  "est_dt": "20170623",
+  "hm_url": "www.ivimtech.com",
+  "induty_code": "27309"
+ },
+ "01709065": {
+  "corp_name": "(주)마키나락스",
+  "corp_name_eng": "MakinaRocks Co., Ltd.",
+  "stock_code": "477850",
+  "corp_cls": "K",
+  "ceo_nm": "윤성호",
+  "est_dt": "20171221",
+  "hm_url": "www.makinarocks.ai",
+  "induty_code": "582"
+ },
+ "01065013": {
+  "corp_name": "콜마바이오텍(주)",
+  "corp_name_eng": "Kolmar BioTech, Inc.",
+  "stock_code": "215380",
+  "corp_cls": "K",
+  "ceo_nm": "문병석",
+  "est_dt": "20150225",
+  "hm_url": "kolmarbiotech.com",
+  "induty_code": "701"
+ },
+ "01381391": {
+  "corp_name": "주식회사 에스피소프트",
+  "corp_name_eng": "SPSoft Inc.",
+  "stock_code": "443670",
+  "corp_cls": "K",
+  "ceo_nm": "이은재",
+  "est_dt": "20130128",
+  "hm_url": "www.spsoft.co.kr",
+  "induty_code": "620"
+ },
+ "00152385": {
+  "corp_name": "(주)에이프로젠",
+  "corp_name_eng": "Aprogen, Inc",
+  "stock_code": "007460",
+  "corp_cls": "Y",
+  "ceo_nm": "김재섭",
+  "est_dt": "19711115",
+  "hm_url": "www.aprogen.com",
+  "induty_code": "212"
+ },
+ "00101044": {
+  "corp_name": "(주)에이프로젠바이오로직스",
+  "corp_name_eng": "Aprogen Biologics Inc.",
+  "stock_code": "003060",
+  "corp_cls": "Y",
+  "ceo_nm": "김재섭, 김정출",
+  "est_dt": "19601203",
+  "hm_url": "www.aprogen-pharm.com",
+  "induty_code": "212"
+ },
+ "00102618": {
+  "corp_name": "계양전기(주)",
+  "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+  "stock_code": "012200",
+  "corp_cls": "Y",
+  "ceo_nm": "임영환",
+  "est_dt": "19770427",
+  "hm_url": "www.keyang.co.kr",
+  "induty_code": "291"
+ },
+ "00244455": {
+  "corp_name": "(주)케이티앤지",
+  "corp_name_eng": "KT&G Corporation",
+  "stock_code": "033780",
+  "corp_cls": "Y",
+  "ceo_nm": "방경만",
+  "est_dt": "19870401",
+  "hm_url": "www.ktng.com",
+  "induty_code": "12000"
+ },
+ "01261893": {
+  "corp_name": "(주)케이씨텍",
+  "corp_name_eng": "KCTECH CO., LTD",
+  "stock_code": "281820",
+  "corp_cls": "Y",
+  "ceo_nm": "양호근, 최동규 (각자 대표이사)",
+  "est_dt": "20171101",
+  "hm_url": "www.kctech.co.kr",
+  "induty_code": "272"
+ },
+ "01437186": {
+  "corp_name": "이에스알켄달스퀘어위탁관리부동산투자회사주식회사",
+  "corp_name_eng": "ESR Kendall Square REIT Co., Ltd.",
+  "stock_code": "365550",
+  "corp_cls": "Y",
+  "ceo_nm": "조주현",
+  "est_dt": "20200220",
+  "hm_url": "www.esrks-reit.com",
+  "induty_code": "681"
+ },
+ "00130091": {
+  "corp_name": "샘표(주)",
+  "corp_name_eng": "SEMPIO COMPANY",
+  "stock_code": "007540",
+  "corp_cls": "Y",
+  "ceo_nm": "박진선",
+  "est_dt": "19711209",
+  "hm_url": "www.sempio.com",
+  "induty_code": "64992"
+ },
+ "01167056": {
+  "corp_name": "샘표식품(주)",
+  "corp_name_eng": "SEMPIO FOODS COMPANY",
+  "stock_code": "248170",
+  "corp_cls": "Y",
+  "ceo_nm": "박진선",
+  "est_dt": "20160704",
+  "hm_url": "www.sempio.com",
+  "induty_code": "108"
+ },
+ "00112651": {
+  "corp_name": "(주)대창",
+  "corp_name_eng": "DAECHANG Co.,Ltd",
+  "stock_code": "012800",
+  "corp_cls": "Y",
+  "ceo_nm": "조시영, 조정호",
+  "est_dt": "19771219",
+  "hm_url": "www.brassone.com",
+  "induty_code": "24221"
+ },
+ "00131197": {
+  "corp_name": "(주)서원",
+  "corp_name_eng": "SEOWON CO.,LTD",
+  "stock_code": "021050",
+  "corp_cls": "Y",
+  "ceo_nm": "조경호, 박주황",
+  "est_dt": "19880907",
+  "hm_url": "www.swbrass.co.kr",
+  "induty_code": "243"
+ },
+ "00366438": {
+  "corp_name": "산일전기(주)",
+  "corp_name_eng": "SANIL ELECTRIC CO., LTD",
+  "stock_code": "062040",
+  "corp_cls": "Y",
+  "ceo_nm": "박동석, 한익희 (공동대표)",
+  "est_dt": "19940326",
+  "hm_url": "www.sanil.co.kr",
+  "induty_code": "28112"
  }
 }

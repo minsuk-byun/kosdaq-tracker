@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900535",
+ "rcept_dt": "20261203",
+ "corp_code": "00351579",
+ "corp_name": "비트플래닛",
+ "corp_name_eng": "BITPLANET Co.,Ltd.",
+ "stock_code": "049470",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900535",
+ "summary": {
+  "headline": "BITPLANET signs KRW 3.83bn security server supply contract for 2026 project",
+  "what_happened": "On Dec 2, 2026, BITPLANET Co.,Ltd. signed a single supply contract for a 2026 security server construction project with KT Engineering Corp. (주식회사 케이티엔지니어링), with a contract period from Dec 2, 2026 to Dec 31, 2026. The contract is a fixed-amount total contract with no contract deposit or advance payment, and payment is due within 15 days after the counterparty collects payment from its client.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 3.83bn"
+   },
+   {
+    "label": "Contract amount incl. VAT",
+    "value": "KRW 4.21bn"
+   },
+   {
+    "label": "Recent revenue of BITPLANET (2025 standalone)",
+    "value": "KRW 24.84bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "15.42%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are reported when they are large relative to a company's recent revenue, so they give investors a view of new business awarded. The filing's figures and terms, such as payment conditions and possible changes to contract amounts or periods as work progresses, are the main details shareholders can use to understand the contract's scale and timing.",
+  "company_short": "BITPLANET"
+ }
+}

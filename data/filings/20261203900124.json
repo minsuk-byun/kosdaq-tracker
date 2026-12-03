@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900124",
+ "rcept_dt": "20261203",
+ "corp_code": "01065013",
+ "corp_name": "콜마바이오텍",
+ "corp_name_eng": "Kolmar BioTech, Inc.",
+ "stock_code": "215380",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900124",
+ "summary": {
+  "headline": "Kolmar BioTech wins KRW 6.26bn contract for CMG Pharm Siheung plant remodeling",
+  "what_happened": "On Dec 2, 2026, Kolmar BioTech signed a construction contract with CMG Pharm Co., Ltd. for remodeling work at CMG Pharm's Siheung plant in Gyeonggi-do, under which Kolmar BioTech will carry out the work for a fixed contract amount of KRW 6.257bn (excluding VAT). The contract period runs from Feb 1, 2027 to Dec 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 6.257bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.65%"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 2, 2026"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 1, 2027 to Dec 15, 2027"
+   },
+   {
+    "label": "Progress payment terms",
+    "value": "Up to 90% of contract amount paid as progress payments; 10% balance upon completion"
+   }
+  ],
+  "why_it_matters": "Major supply or construction contract disclosures in Korea inform shareholders of new contracted revenue relative to a company's recent sales, which can indicate the scale of its order backlog. Contract amounts and periods may change as work progresses.",
+  "company_short": "Kolmar BioTech"
+ }
+}

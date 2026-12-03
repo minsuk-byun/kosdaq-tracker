@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000193",
+ "rcept_dt": "20261203",
+ "corp_code": "00288343",
+ "corp_name": "삼영이엔씨",
+ "corp_name_eng": "Samyung ENC Co., Ltd.",
+ "stock_code": "065570",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000193",
+ "summary": {
+  "headline": "Samyung ENC to issue 20m new shares to (주)화이브오션 via third-party allotment, KRW 10bn raise",
+  "what_happened": "Samyung ENC Co., Ltd. filed a correction on Dec 3, 2026 to its rights offering report, changing the expected listing date of the new shares from Dec 4, 2026 to Dec 23, 2026 following consultation with relevant authorities. The company is issuing 20,000,000 new common shares at KRW 500 per share to (주)화이브오션 through a third-party allotment as part of court-approved rehabilitation plan procedures, with the proceeds to be used for repaying rehabilitation secured and unsecured claims.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "20,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Funds raised (other funds)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Dec 23, 2026 (revised from Dec 4, 2026)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Nov 16, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings typically issue new shares to a designated investor rather than existing shareholders, which can dilute existing holdings and may change the largest shareholder. Shares issued this way are often subject to lock-up periods, and listing dates can shift when regulatory or court procedures change.",
+  "company_short": "Samyung ENC"
+ }
+}

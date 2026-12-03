@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203800376",
+ "rcept_dt": "20261203",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800376",
+ "summary": {
+  "headline": "Sempio Foods to absorb parent Sempio Co. in merger; ratio 1:2.0881235, shares issued 4,208,546",
+  "what_happened": "Sempio Foods Co. (surviving company) board approved on Oct 30, 2026 the absorption merger of Sempio Co. (dissolving company), with a share exchange ratio of 1 : 2.0881235 and 4,208,546 new common shares to be issued. The corrected filing of Dec 3, 2026 moved the schedule back: the shareholder meeting is now expected on Jan 22, 2027, the merger date on Mar 1, 2027, and listing of new shares on Mar 17, 2027. Dissenting shareholders may request share purchase at an expected price of KRW 29,797.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sempio Foods : Sempio Co.)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "New common shares to be issued",
+    "value": "4,208,546 shares"
+   },
+   {
+    "label": "Expected share purchase price for dissenting shareholders",
+    "value": "KRW 29,797"
+   },
+   {
+    "label": "Sempio Foods merger value per share",
+    "value": "KRW 21,050"
+   },
+   {
+    "label": "Sempio Co. merger value per share",
+    "value": "KRW 43,955"
+   },
+   {
+    "label": "Revised shareholder meeting date",
+    "value": "Jan 22, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings like this typically set the exchange ratio that determines how many shares of the surviving company existing holders receive, and they open a window in which shareholders opposed to the merger may demand their shares be bought back at a set price. Schedule corrections usually shift the timetable for shareholder votes, buyback requests and share listing.",
+  "company_short": "Sempio Foods"
+ }
+}

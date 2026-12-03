@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000118",
+ "rcept_dt": "20261203",
+ "corp_code": "00605124",
+ "corp_name": "알파칩스",
+ "corp_name_eng": "Alphachips, Inc.",
+ "stock_code": "117670",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000118",
+ "summary": {
+  "headline": "Alphachips issues KRW 18bn 0% convertible bonds (13th series) in private placement",
+  "what_happened": "On Dec 3, 2026, Alphachips, Inc. resolved by board decision to issue its 13th series of unsecured, private placement convertible bonds with a total face value of KRW 18bn, maturing Dec 11, 2031. Funds are earmarked for operating capital (KRW 7bn) and acquisition of other companies' securities (KRW 11bn), with payment due Dec 11, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 18bn"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Conversion price (KRW per share)",
+    "value": "4,765"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,777,544 common shares (22.09% of total shares)"
+   },
+   {
+    "label": "Use of funds",
+    "value": "KRW 7bn operating funds; KRW 11bn acquisition of other companies' securities"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and put/call options may affect the eventual ownership structure. The effect depends on the conversion price relative to the market price at the time of conversion.",
+  "company_short": "Alphachips"
+ }
+}

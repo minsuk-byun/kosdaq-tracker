@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900550",
+ "rcept_dt": "20261203",
+ "corp_code": "00267881",
+ "corp_name": "보성파워텍",
+ "corp_name_eng": "BOSUNG POWER TECHNOLOGY CO., LTD.",
+ "stock_code": "006910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900550",
+ "summary": {
+  "headline": "Bosung Power Technology amends Shin Hanul 3&4 steel contract to KRW 55.75bn (102.8% of sales)",
+  "what_happened": "Bosung Power Technology filed a corrected disclosure on Dec 3, 2026 for a single supply contract to Korea Hydro & Nuclear Power for steel structures for Shin Hanul nuclear power plant units 3 and 4, located in Uljin-gun, Gyeongsangbuk-do. The corrected contract amount is KRW 55,750,772,494, replacing the previously reported KRW 56,121,145,191, following a contract amount change agreement. The contract period runs from Dec 22, 2023 to Mar 31, 2029, with payment subject to inspection conditions and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (excl. VAT)",
+    "value": "KRW 55,750,772,494"
+   },
+   {
+    "label": "Previously reported amount",
+    "value": "KRW 56,121,145,191"
+   },
+   {
+    "label": "Contract as % of recent sales",
+    "value": "102.8%"
+   },
+   {
+    "label": "Recent sales (FY2022, separate statements)",
+    "value": "KRW 54,198,727,500"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2023 to Mar 31, 2029"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures that are large relative to a company's sales are typically reported because they can significantly affect future revenue visibility for shareholders. Corrections to contract amounts generally reflect changes agreed between the parties and may be adjusted further as the project progresses.",
+  "company_short": "Bosung Power Technology"
+ }
+}

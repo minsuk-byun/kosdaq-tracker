@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900190",
+ "rcept_dt": "20261203",
+ "corp_code": "00493185",
+ "corp_name": "제이스로보틱스",
+ "corp_name_eng": "JAS Robotics Inc.",
+ "stock_code": "090470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900190",
+ "summary": {
+  "headline": "JAS Robotics amends AGV supply contract with Samsung SDS; contract value KRW 5.76bn",
+  "what_happened": "JAS Robotics Inc. filed a corrected disclosure on Dec 3, 2026, amending the end date of its AGV autonomous mobile robot supply contract with Samsung SDS Co., Ltd. from Dec 31, 2026 to Jul 30, 2027, by agreement with the customer. The filing states the contract's confirmed value is KRW 5.759bn, with a term running from Dec 2, 2024 to Jul 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract value",
+    "value": "KRW 5.76bn"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Jul 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "7.99%"
+   },
+   {
+    "label": "Recent revenue (2023, consolidated)",
+    "value": "KRW 72.09bn"
+   },
+   {
+    "label": "Payment structure",
+    "value": "Two installments: 70% interim, 30% balance"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms such as end dates are typically administrative or schedule adjustments agreed with the customer, and shareholders generally look at them to understand changes in the timing of expected revenue. The filing itself notes the end date is tied to delivery and may change with the schedule.",
+  "company_short": "JAS Robotics"
+ }
+}

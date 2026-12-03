@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000373",
+ "rcept_dt": "20261203",
+ "corp_code": "01492688",
+ "corp_name": "드림인사이트",
+ "corp_name_eng": "DREAMINSIGHT Co., Ltd.",
+ "stock_code": "362990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000373",
+ "summary": {
+  "headline": "DREAMINSIGHT plans KRW 3.0bn third-party rights offering at KRW 1,376 per share",
+  "what_happened": "DREAMINSIGHT Co., Ltd. filed a corrected disclosure on Dec 3, 2026 for a third-party allotment rights offering of 2,180,230 common shares. The issue price was revised to KRW 1,376 per share, based on a reference price of KRW 1,528 with a 10% discount, and the proceeds are earmarked for operating funds, with payment due on Dec 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "2,180,230 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,376"
+   },
+   {
+    "label": "Reference price (weighted average, 3 to 5 trading days before subscription)",
+    "value": "KRW 1,528 (10% discount applied)"
+   },
+   {
+    "label": "Funds to be raised (operating funds)",
+    "value": "KRW 3.0bn (KRW 2,999,996,480)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders pro rata, which can dilute the holdings of existing shareholders in proportion to the number of new shares issued relative to shares already outstanding. Such filings also typically state the issue price, discount rate and allottees, which shareholders can use to assess the terms of the financing.",
+  "company_short": "DREAMINSIGHT"
+ }
+}

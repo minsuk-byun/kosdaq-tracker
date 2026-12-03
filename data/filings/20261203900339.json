@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261203900339",
+ "rcept_dt": "20261203",
+ "corp_code": "00961570",
+ "corp_name": "신도기연",
+ "corp_name_eng": "Shindo Eng. Lab., Ltd.",
+ "stock_code": "290520",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900339",
+ "summary": {
+  "headline": "Shindo Eng. Lab signs KRW 4.39bn display equipment supply deal with LG Display Vietnam",
+  "what_happened": "On Dec 2, 2026, Shindo Eng. Lab., Ltd. signed a single supply contract to provide display manufacturing equipment to LG Display Vietnam Haiphong Co., Ltd., with delivery in Vietnam. The contract period runs from Dec 2, 2026 to Jan 20, 2028, and the contract is not conditional; payment is 90% after shipment and 10% after inspection is completed.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.39bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.76%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 31.92bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jan 20, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of a company's new order wins and their size relative to recent revenue. Such filings are typically one data point for judging order flow, and the contract's terms and end dates can be subject to change by agreement between the parties.",
+  "company_short": "Shindo Eng. Lab"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800503",
+ "rcept_dt": "20261203",
+ "corp_code": "00244455",
+ "corp_name": "케이티앤지",
+ "corp_name_eng": "KT&G Corporation",
+ "stock_code": "033780",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800503",
+ "summary": {
+  "headline": "KT&G amends share cancellation: 1,982,703 common shares, KRW 360bn value, scheduled Dec 8, 2026",
+  "what_happened": "KT&G Corporation filed a corrected share cancellation decision, updating the number of common shares to be cancelled from 2,071,346 to 1,982,703 and the planned cancellation amount to KRW 359,999,891,750, reflecting the completion of its treasury share acquisition. The company plans to cancel the shares after the acquisition is completed, with the scheduled cancellation date set for Dec 8, 2026, subject to change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled (revised)",
+    "value": "1,982,703 shares"
+   },
+   {
+    "label": "Planned cancellation amount (revised)",
+    "value": "KRW 360bn (359,999,891,750 won)"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "103,810,456 shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Sep 23, 2026 to Dec 1, 2026"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, while the registered capital typically stays the same when cancellation is made under the proviso of Article 343(1) of the Commercial Act. The exact effect depends on the final cancelled quantity and the timing of the cancellation.",
+  "company_short": "KT&G"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900149",
+ "rcept_dt": "20261203",
+ "corp_code": "01678312",
+ "corp_name": "아이빔테크놀로지",
+ "corp_name_eng": "IVIM Technology, Inc.",
+ "stock_code": "460470",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900149",
+ "summary": {
+  "headline": "IVIM Technology signs KRW 549m supply contract for biomicroscopes with Opton Laser International",
+  "what_happened": "IVIM Technology, Inc. disclosed a single supply contract for biomicroscope equipment with Opton Laser International, a laser and optical equipment distributor, with supply to France. The contract was signed on Dec 2, 2026 and runs from Dec 2, 2026 to Apr 30, 2027; the filing notes the final customer is CRBS (France).",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 549m (USD 413,717.87, converted at KRW 1,326.10 per USD)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "12.5%"
+   },
+   {
+    "label": "Company's recent revenue (2025)",
+    "value": "KRW 4.38bn"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 10.64bn (EUR 7.4m, converted at KRW 1,437.23 per EUR)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report the size of an individual order relative to a company's recent revenue, which helps shareholders gauge how significant the deal is to overall sales. Such filings may be revised later if the contract terms or progress change, as the filing itself notes.",
+  "company_short": "IVIM Technology"
+ }
+}

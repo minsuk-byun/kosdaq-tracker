@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203000319",
+ "rcept_dt": "20261203",
+ "corp_code": "01437432",
+ "corp_name": "디티앤씨알오",
+ "corp_name_eng": "DT&CRO CO., Ltd.",
+ "stock_code": "383930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000319",
+ "summary": {
+  "headline": "DT&CRO to raise KRW 3.0bn via rights offering of 2,415,458 new shares at KRW 1,242",
+  "what_happened": "DT&CRO CO., Ltd. board approved a general public rights offering of 2,415,458 new common shares at a confirmed issue price of KRW 1,242 per share, with a 25% discount to the reference price. The filing is a correction of the December 2, 2026 report, which had shown a preliminary issue price of KRW 1,427 and 2,102,312 shares; subscription runs Dec 7–8, 2026, with payment on Dec 10, 2026 and listing expected on Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "2,415,458 shares"
+   },
+   {
+    "label": "Confirmed issue price per share",
+    "value": "KRW 1,242"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 3.0bn (KRW 2,999,998,836)"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "25%"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "12,784,128 common shares"
+   },
+   {
+    "label": "Subscription period",
+    "value": "Dec 7, 2026 – Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "A rights offering issues new shares to raise capital, which can dilute the ownership percentage of existing shareholders if they do not participate, and the discounted issue price is typical of such offerings in Korea. Corrections to issue details like share count and price are common when the final price is set after the preliminary filing.",
+  "company_short": "DT&CRO"
+ }
+}

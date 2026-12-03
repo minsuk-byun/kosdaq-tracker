@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000165",
+ "rcept_dt": "20261203",
+ "corp_code": "00112651",
+ "corp_name": "대창",
+ "corp_name_eng": "DAECHANG Co.,Ltd",
+ "stock_code": "012800",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165",
+ "summary": {
+  "headline": "DAECHANG to buy back up to KRW 3bn of its own shares for cancellation, Dec 2026",
+  "what_happened": "On Dec 3, 2026, DAECHANG Co., Ltd. (주식회사 대창) resolved to acquire 3,973,510 of its common shares on the KOSPI market for up to KRW 3bn, with the buyback period running from Dec 4, 2026 to Dec 30, 2026. The company stated the purpose as stabilising its share price and enhancing shareholder value through share cancellation, and said it plans to cancel the acquired shares within a certain period after completion.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Planned number of common shares to acquire",
+    "value": "3,973,510 shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 4, 2026 to Dec 30, 2026"
+   },
+   {
+    "label": "Own shares held before this decision",
+    "value": "5,684,085 shares (6.24%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "397,351 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback announcement usually means a company plans to purchase its own listed shares on the exchange, often to support the share price or to reduce outstanding shares through cancellation, which can affect the ownership percentage of remaining shareholders. Actual purchases may be smaller than the planned amount or number of shares, depending on market conditions.",
+  "company_short": "DAECHANG"
+ }
+}

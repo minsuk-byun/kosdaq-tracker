@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203000455",
+ "rcept_dt": "20261203",
+ "corp_code": "01042650",
+ "corp_name": "큐리언트",
+ "corp_name_eng": "Qurient Co., Ltd.",
+ "stock_code": "115180",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000455",
+ "summary": {
+  "headline": "Qurient Co., Ltd. issues KRW 4bn private convertible bond (Round 5), maturing Dec 11, 2031",
+  "what_happened": "On Dec 3, 2026, Qurient Co., Ltd. decided to issue its 5th round of unregistered, unguaranteed private convertible bonds with a total face value of KRW 4bn, all funds to be used as operating capital for company operations and pipeline R&D. The bonds carry a 0.0% coupon, will be repaid at 110.4895% of face value on the maturity date of Dec 11, 2031, and are convertible into 209,852 common shares at KRW 19,061 per share from Dec 11, 2027 to Nov 11, 2031.",
+  "key_numbers": [
+   {
+    "label": "Bond face value",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Repayment at maturity",
+    "value": "110.4895% of face value (maturity Dec 11, 2031)"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 19,061 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "209,852 (0.55% of total shares)"
+   },
+   {
+    "label": "Issuance/payment date",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances generally allow the holder to convert debt into new shares, which can dilute existing shareholders' ownership if conversion occurs, and certain bond terms (such as conversion price adjustments tied to share price) can affect how much dilution takes place. Investors typically review the conversion terms, repayment and any put/call options in such filings to understand potential future share issuance.",
+  "company_short": "Qurient"
+ }
+}

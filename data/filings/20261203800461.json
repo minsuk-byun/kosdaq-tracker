@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800461",
+ "rcept_dt": "20261203",
+ "corp_code": "01261893",
+ "corp_name": "케이씨텍",
+ "corp_name_eng": "KCTECH CO., LTD",
+ "stock_code": "281820",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800461",
+ "summary": {
+  "headline": "KCTECH signs KRW 33.3bn semiconductor equipment supply deal with Samsung Electronics",
+  "what_happened": "KCTECH CO., LTD disclosed a supply contract for semiconductor manufacturing equipment with Samsung Electronics Co., Ltd., with the contract signed and PO received on Dec 2, 2026. The contract period runs from Dec 2, 2026 to Jun 30, 2027, and the contract amount is stated excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 33.3bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 382.9bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "8.69%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "50% advance expected Jan 10, 2027; 40% on delivery; 10% on installation completion"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when they reach a materially significant size relative to a company's revenue, giving shareholders visibility into new business wins. Their effect on earnings depends on the contract's size relative to sales and on how payments and delivery are scheduled.",
+  "company_short": "KCTech"
+ }
+}

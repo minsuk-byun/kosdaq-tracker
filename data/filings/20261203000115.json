@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000115",
+ "rcept_dt": "20261203",
+ "corp_code": "00411385",
+ "corp_name": "유비쿼스홀딩스",
+ "corp_name_eng": "Ubiquoss Holdings Inc.",
+ "stock_code": "078070",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000115",
+ "summary": {
+  "headline": "Ubiquoss Holdings signs KRW 1bn share buyback trust deal with NH Investment & Securities",
+  "what_happened": "On Dec 3, 2026, Ubiquoss Holdings' board approved a share buyback trust contract worth KRW 1bn with NH Investment & Securities, to run from Dec 4, 2026 to Jun 4, 2027, with the stated purpose of stabilizing the share price and enhancing shareholder value. The company expects to acquire 125,470 common shares at a planned price of KRW 7,970 per share, though the actual quantity and price may vary with market movements.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Jun 4, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "125,470 common shares"
+   },
+   {
+    "label": "Planned acquisition price per share",
+    "value": "KRW 7,970"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "542,176 common shares (3.18%)"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts are generally entered into through a securities firm that buys shares on the market on the company's behalf, and the company typically states its aim as price stabilization or shareholder value. Repurchased shares are usually retired within a set period under the Commercial Act, which reduces the total number of outstanding shares.",
+  "company_short": "Ubiquoss Holdings"
+ }
+}

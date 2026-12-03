@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900185",
+ "rcept_dt": "20261203",
+ "corp_code": "01540453",
+ "corp_name": "에이직랜드",
+ "corp_name_eng": "ASICLAND Co.,Ltd",
+ "stock_code": "445090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900185",
+ "summary": {
+  "headline": "ASICLAND amends SK hynix chip design supply contract to KRW 42.7bn (58.6% of sales)",
+  "what_happened": "ASICLAND Co.,Ltd filed a corrected disclosure (amendment) for its single-sale and supply contract for ASIC design of an eSSD controller with SK hynix, changing the contract amount from KRW 41.0bn to KRW 42.7bn. The contract period runs from May 27, 2025 to Dec 31, 2027, with payment due in cash within 30 days of the invoice date. The correction was filed on Dec 3, 2026 and is based on a change in the contract amount.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 42.7bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 41.0bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "58.6%"
+   },
+   {
+    "label": "Recent sales (FY2025 consolidated)",
+    "value": "KRW 72.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 27, 2025 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies show the size of a contract relative to recent sales, and amendments to contract amounts or periods are disclosed so investors can track changes in expected revenue. Such corrections may reflect adjustments made during the course of the work and are not in themselves a forecast of future results.",
+  "company_short": "ASICLAND"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900653",
+ "rcept_dt": "20261203",
+ "corp_code": "01194607",
+ "corp_name": "비츠로넥스텍",
+ "corp_name_eng": "Vitzro Nextech Co., LTD",
+ "stock_code": "488900",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900653",
+ "summary": {
+  "headline": "Vitzro Nextech signs KRW 4.6bn tungsten component supply deal with Swedish counterparty",
+  "what_happened": "On Dec 3, 2026, Vitzro Nextech signed a single supply contract for tungsten components for high-heat-flux elements, to be supplied to a counterparty in Sweden (delivery to designated locations within the EU). The contract runs from Dec 3, 2026 to Aug 8, 2028, and the counterparty's name has been withheld from disclosure until the contract ends at the counterparty's request for confidentiality.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4,604,475,309 (approx. KRW 4.6bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.5%"
+   },
+   {
+    "label": "Recent revenue (company)",
+    "value": "KRW 36,790,989,927 (approx. KRW 36.8bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Aug 8, 2028"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 3, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are typically disclosed to inform shareholders of new orders that may contribute to future revenue, with the size relative to recent revenue indicating their scale. Payment is usually staged against deliveries, and contract terms and amounts may change as the work proceeds.",
+  "company_short": "Vitzro Nextech"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800290",
+ "rcept_dt": "20261203",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800290",
+ "summary": {
+  "headline": "Namkwang E&C corrects Suhyang port repair contract to KRW 27.2bn (11.44% of sales)",
+  "what_happened": "Namkwang Engineering & Construction filed a correction (Dec 3, 2026) to its earlier supply contract disclosure for the Susan/Suhyang port maintenance works in Jindo County, South Jeolla, awarded through the Public Procurement Service for the Mokpo Regional Maritime and Fisheries Affairs Office. The correction reflects a construction change contract, raising the company's contract amount from KRW 25,745,360,000 (10.82% of revenue) to KRW 27,222,800,000 (11.44% of revenue). The filing states the total contract value is KRW 34.03bn, of which the company's 80% share is reported, and that the contract period runs from Jun 7, 2021 to Jan 21, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share, incl. VAT)",
+    "value": "KRW 27.22bn"
+   },
+   {
+    "label": "Previous contract amount (as originally reported)",
+    "value": "KRW 25.75bn"
+   },
+   {
+    "label": "Corrected share of revenue",
+    "value": "11.44%"
+   },
+   {
+    "label": "Total contract value (100%, incl. VAT)",
+    "value": "KRW 34.03bn"
+   },
+   {
+    "label": "Company's stake applied",
+    "value": "80%"
+   }
+  ],
+  "why_it_matters": "Contract amendments such as construction change orders are a routine part of public infrastructure projects in Korea and typically reflect scope or design adjustments during execution. For shareholders, such filings are generally disclosed so that changes to disclosed contract values, which may be used to gauge order backlog and revenue exposure, can be tracked.",
+  "company_short": "Namkwang E&C"
+ }
+}

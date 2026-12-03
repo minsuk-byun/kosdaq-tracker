@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203000229",
+ "rcept_dt": "20261203",
+ "corp_code": "01167056",
+ "corp_name": "샘표식품",
+ "corp_name_eng": "SEMPIO FOODS COMPANY",
+ "stock_code": "248170",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229",
+ "summary": {
+  "headline": "Sempio Foods to absorb parent Sempio Co. in merger; share ratio 1:2.0881235, KRW 96.13bn vs KRW 88.59bn valuation",
+  "what_happened": "Sempio Foods Co. (surviving company) will absorb Sempio Co. (dissolved company) by merger, with Sempio Co. dissolving. The board approved the merger on Oct 30, 2026, and the filing is a corrected version (dated Dec 3, 2026) that revised the schedule, with the shareholder meeting now expected on Jan 22, 2027 and the merger date on Mar 1, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sempio Foods : Sempio Co.)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Entity value – surviving company (Sempio Foods)",
+    "value": "KRW 96.13bn"
+   },
+   {
+    "label": "Entity value – dissolved company (Sempio Co.)",
+    "value": "KRW 88.59bn"
+   },
+   {
+    "label": "New shares to be issued (common)",
+    "value": "4,208,546 shares"
+   },
+   {
+    "label": "Estimated post-merger largest shareholder stake (Park Jin-sun)",
+    "value": "23.41%"
+   },
+   {
+    "label": "Appraisal right purchase price (indicative)",
+    "value": "KRW 29,797 per share"
+   }
+  ],
+  "why_it_matters": "In general, Korean merger filings like this one mean that shareholders of the merging companies will receive new shares or appraisal rights according to a set exchange ratio, with outcomes subject to shareholder meeting approval and the rights of dissenting shareholders to demand share purchases. Such changes can affect ownership percentages, share counts and the terms under which shares trade.",
+  "company_short": "Sempio Foods"
+ }
+}

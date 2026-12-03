@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261203800545",
+ "rcept_dt": "20261203",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800545",
+ "summary": {
+  "headline": "Kolon Corporation's unit wins KRW 297.6bn Merck Korea plant construction contract, extended to Mar 2027",
+  "what_happened": "Kolon Global, a subsidiary of Kolon Corporation, signed a construction contract with Merck Korea for the Merck S. Korea Bio.P Project in Guryong-dong, Yuseong-gu, Daejeon, covering a production building and six other buildings. The filing is a correction to an earlier disclosure: the contract amount was raised from KRW 278.99bn to KRW 297.60bn and the contract end date was set at Mar 31, 2027, with the amounts stated excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected)",
+    "value": "KRW 297.60bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 278.99bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "11.44%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 18, 2024 to Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures like this one generally indicate the scale of a subsidiary's order backlog and can show how much future revenue is tied to a single project. Corrections to contract amounts or schedules are typically made when project terms change, and the company notes that amounts and periods may change with construction progress.",
+  "company_short": "Kolon Corporation"
+ }
+}

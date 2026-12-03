@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900139",
+ "rcept_dt": "20261203",
+ "corp_code": "01709065",
+ "corp_name": "마키나락스",
+ "corp_name_eng": "MakinaRocks Co., Ltd.",
+ "stock_code": "477850",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900139",
+ "summary": {
+  "headline": "MakinaRocks signs KRW 1.3bn AI solution supply contract with Chungnam Technopark",
+  "what_happened": "MakinaRocks Co., Ltd. disclosed a single supply contract for AI solutions with Chungnam Technopark, a domestic counterparty, with a fixed contract amount of KRW 1,304,859,400. The contract period runs from Dec 2, 2026 to Jan 31, 2027, and the filing states that the contract was signed on Dec 2, 2026. The filing also notes that this is a long-term continuing contract with a total project period through Oct 28, 2027 and a total contract amount of KRW 2.75bn, and that a second-stage contract is expected to be signed in January.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 1.30bn (1,304,859,400 won)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "11.39%"
+   },
+   {
+    "label": "Total long-term contract amount",
+    "value": "KRW 2.75bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jan 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% within 60 days after contract"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are required filings that let shareholders see the size of a new order relative to the company's recent sales. Such filings are often tied to contract terms that may change through later negotiation, so the stated amounts and periods are not always final.",
+  "company_short": "MakinaRocks"
+ }
+}

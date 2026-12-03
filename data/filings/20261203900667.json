@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261203900667",
+ "rcept_dt": "20261203",
+ "corp_code": "00103644",
+ "corp_name": "비츠로테크",
+ "corp_name_eng": "Vitzro Tech Co.,LTD.",
+ "stock_code": "042370",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900667",
+ "summary": {
+  "headline": "Vitzro Tech subsidiary signs KRW 4.6bn tungsten component supply deal with Swedish counterparty",
+  "what_happened": "Vitzro Tech's subsidiary Vitzro Nextec signed a supply contract on Dec 3, 2026 to supply tungsten components for high-heat-flux elements, to a counterparty in Sweden with delivery to designated locations within the EU. The contract runs from Dec 3, 2026 to Aug 8, 2028, and the filing notes that the counterparty's name is withheld until the contract ends at the counterparty's request, and that the terms may change as the project proceeds.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.6bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.5%"
+   },
+   {
+    "label": "Subsidiary's recent revenue",
+    "value": "KRW 36.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Aug 8, 2028"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies, and by their subsidiaries, are generally reported because they can affect expected revenue and order backlog over the contract period. Shareholders typically look at the contract size relative to the company's recent sales and at whether payment and delivery terms are firm or subject to change.",
+  "company_short": "Vitzro Tech"
+ }
+}

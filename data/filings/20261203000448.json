@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000448",
+ "rcept_dt": "20261203",
+ "corp_code": "01787072",
+ "corp_name": "유진스팩10호",
+ "corp_name_eng": "EUGENE SPECIAL PURPOSE ACQUISITION 10 COMPANY",
+ "stock_code": "468760",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000448",
+ "summary": {
+  "headline": "Eugene SPAC 10 cancels planned merger with FMW (KRW 8.48bn target value) after FMW withdraws listing review",
+  "what_happened": "Eugene Special Purpose Acquisition 10 Company filed a corrected report (Dec 3, 2026) stating that its merger with FMW Co., Ltd. has been cancelled: FMW withdrew its preliminary listing review due to internal circumstances, the merger agreement was terminated by mutual agreement, and the board resolution of June 30, 2026 was revoked. All related planned merger matters have been cancelled.",
+  "key_numbers": [
+   {
+    "label": "Board resolution date (cancelled)",
+    "value": "Jun 30, 2026"
+   },
+   {
+    "label": "Corrected filing date",
+    "value": "Dec 3, 2026"
+   },
+   {
+    "label": "Merger ratio (as originally stated)",
+    "value": "1 : 0.2174386"
+   },
+   {
+    "label": "Company value of the absorbed SPAC (as stated)",
+    "value": "KRW 8.48bn"
+   },
+   {
+    "label": "FMW total assets, FY2025 (as stated)",
+    "value": "KRW 16.86bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a cancelled merger filing generally means the planned combination and related steps, such as new share issuance, listing and any shareholder approvals, will not proceed as previously disclosed, so shareholders should not expect the originally described outcome. Such cancellations can also leave a SPAC still needing to pursue another business combination under its existing structure.",
+  "company_short": "Eugene SPAC 10"
+ }
+}

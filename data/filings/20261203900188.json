@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203900188",
+ "rcept_dt": "20261203",
+ "corp_code": "00913689",
+ "corp_name": "세경하이테크",
+ "corp_name_eng": "Se Gyung Hi Tech Co., Ltd.",
+ "stock_code": "148150",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900188",
+ "summary": {
+  "headline": "Se Gyung Hi Tech cancels 1,555,597 common shares worth KRW 9.92bn",
+  "what_happened": "On Dec 3, 2026, the board of Se Gyung Hi Tech Co., Ltd. resolved to cancel 1,555,597 common shares, all of them previously acquired treasury shares. The cancellation is scheduled for Dec 18, 2026, with an expected amount of KRW 9.92bn based on book value as of the board resolution date. The filing states that the total number of issued shares will fall, but the registered capital will not change.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,555,597 shares"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 9.92bn (KRW 9,916,081,883)"
+   },
+   {
+    "label": "Total common shares issued before cancellation",
+    "value": "35,542,818 shares"
+   },
+   {
+    "label": "Total common shares issued after cancellation",
+    "value": "33,987,221 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation of previously acquired treasury shares reduces the total number of issued shares, so each remaining share represents a slightly larger proportion of the company, while registered capital is unchanged. The company may also need to disclose a related treasury share disposal, which this filing states is covered by this notice.",
+  "company_short": "Se Gyung Hi Tech"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000263",
+ "rcept_dt": "20261203",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000263",
+ "summary": {
+  "headline": "MSDI Co.,Ltd issues KRW 20bn convertible bonds via private placement, conversion price KRW 2,579",
+  "what_happened": "MSDI Co.,Ltd filed a corrected major-matters report on Dec 3, 2026 (amending a report first submitted May 12, 2026) on its decision to issue its 7th series of unsecured private convertible bonds, with a total face value of KRW 20bn, maturing Dec 10, 2029. The corrections reflect changes to the subscribers, a recalculated conversion price of KRW 2,579 per share, and the subscription date of Dec 9, 2026. The bonds are to be subscribed by two investment partnerships, Meridian Investment Partnership and Solidus Investment Partnership No. 1, each for KRW 10bn.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,579 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "7,754,943 shares (38.36% of total shares outstanding)"
+   },
+   {
+    "label": "Coupon / yield to maturity",
+    "value": "2.0% coupon; 6.0% yield to maturity (quarterly compounding)"
+   },
+   {
+    "label": "Subscription date / payment date",
+    "value": "Dec 9, 2026 / Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bond issues in Korea can lead to new shares being issued if holders convert, which may dilute the ownership percentage of existing shareholders. Conversion terms, including any price adjustment clauses, determine how many shares may eventually be issued.",
+  "company_short": "MSDI"
+ }
+}

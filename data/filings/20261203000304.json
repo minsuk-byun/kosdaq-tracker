@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203000304",
+ "rcept_dt": "20261203",
+ "corp_code": "01203376",
+ "corp_name": "유비쿼스",
+ "corp_name_eng": "Ubiquoss Inc.",
+ "stock_code": "264450",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000304",
+ "summary": {
+  "headline": "Ubiquoss signs KRW 3bn share buyback trust contract with NH Investment & Securities",
+  "what_happened": "On Dec 3, 2026, Ubiquoss Inc.'s board resolved to enter into a share buyback trust contract worth KRW 3bn, with NH Investment & Securities as the contracted institution, running from Dec 4, 2026 to Jun 4, 2027. The stated purpose is stabilizing the share price and enhancing shareholder value, with about 309,597 common shares planned for acquisition at KRW 9,690 per share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Jun 4, 2027"
+   },
+   {
+    "label": "Planned common shares to acquire",
+    "value": "309,597"
+   },
+   {
+    "label": "Planned acquisition price per share",
+    "value": "KRW 9,690"
+   },
+   {
+    "label": "Maximum buyback amount under Commercial Act limit",
+    "value": "KRW 149.5bn"
+   }
+  ],
+  "why_it_matters": "Share buyback trust contracts generally mean a company entrusts a securities firm to repurchase its own shares over a set period, often to support the share price or return value to shareholders. Under Korean rules, repurchased shares are usually required to be cancelled within one year of acquisition, which reduces the total number of outstanding shares.",
+  "company_short": "Ubiquoss"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800226",
+ "rcept_dt": "20261203",
+ "corp_code": "00366438",
+ "corp_name": "산일전기",
+ "corp_name_eng": "SANIL ELECTRIC CO., LTD",
+ "stock_code": "062040",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800226",
+ "summary": {
+  "headline": "SANIL ELECTRIC signs KRW 25.4bn supply contract for BESS and renewable transformers in the US",
+  "what_happened": "SANIL ELECTRIC CO., LTD signed a supply contract for BESS and renewable-energy transformers, to be supplied to the United States, with a contract amount of KRW 25.4bn (USD 19.16m). The contract period runs from Nov 20, 2026 to Jul 1, 2030, and the contract was dated Dec 2, 2026 per the filing; the counterparty has not been disclosed and is to be revealed after the disclosure deferral period under a mutual confidentiality agreement.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 25.4bn (USD 19.16m)"
+   },
+   {
+    "label": "Recent revenue",
+    "value": "KRW 501.9bn"
+   },
+   {
+    "label": "Contract as % of revenue",
+    "value": "5.06%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 20, 2026 to Jul 1, 2030"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 2, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are announced under Korean disclosure rules so shareholders can see the size of new orders relative to recent sales. Filings that defer the counterparty's identity and the disclosure of the contract are common when confidentiality terms apply.",
+  "company_short": "Sanil Electric"
+ }
+}

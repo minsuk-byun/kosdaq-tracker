@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203900595",
+ "rcept_dt": "20261203",
+ "corp_code": "00385415",
+ "corp_name": "일신바이오",
+ "corp_name_eng": "ilShinbiobase Co., Ltd.",
+ "stock_code": "068330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900595",
+ "summary": {
+  "headline": "ilShinbiobase signs KRW 2.25bn freeze-dryer supply contract; end date extended to Jun 30, 2027",
+  "what_happened": "ilShinbiobase Co., Ltd. filed a corrected disclosure of its single supply contract for freeze-dryers with Ownerb, a Korean company, for KRW 2.25bn excluding VAT. On Dec 3, 2026, the parties signed an amendment changing the payment terms and the delivery deadline to Jun 30, 2027, with the contract amount unchanged. The factory acceptance test was completed on Nov 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2.25bn"
+   },
+   {
+    "label": "Recent revenue (2024 year-end, separate financials)",
+    "value": "KRW 10,817,961,079"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "20.8%"
+   },
+   {
+    "label": "Contract period end date (amended)",
+    "value": "Jun 30, 2027"
+   },
+   {
+    "label": "Advance payment (30.0%, incl. VAT)",
+    "value": "KRW 742.5m, received Jan 30, 2026"
+   },
+   {
+    "label": "Late payment interest rate",
+    "value": "6% per year on unpaid balance"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean rules are typically material relative to a company's recent revenue, and amendments to payment terms or delivery deadlines are usually disclosed so shareholders can track changes to expected cash flows. Contract-related penalties and termination compensation terms are standard disclosure items that indicate how the agreement would be handled if a party defaults.",
+  "company_short": "ilShinbiobase"
+ }
+}

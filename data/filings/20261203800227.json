@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261203800227",
+ "rcept_dt": "20261203",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800227",
+ "summary": {
+  "headline": "Hanshin Construction amends road works contract with Gwangju city; value rises to KRW 34.6bn",
+  "what_happened": "Hanshin Construction filed a correction to its supply contract for the Sangmu District to Cheomdan Industrial Complex road construction (Section 1) with Gwangju Metropolitan City. The amendment, signed on Apr 28, 2026, raised the contract amount from KRW 32.4bn to KRW 34.6bn and extended the contract period end date from Mar 31, 2028 to Oct 30, 2028. The original contract was first signed on Mar 23, 2020, and the total project cost is KRW 67.9bn, of which the company's 51% share is KRW 34.6bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 34.6bn (previously KRW 32.4bn)"
+   },
+   {
+    "label": "Share of revenue (2025 consolidated)",
+    "value": "3.0% (previously 2.8%)"
+   },
+   {
+    "label": "Total project cost",
+    "value": "KRW 67.9bn"
+   },
+   {
+    "label": "Company's stake",
+    "value": "51%"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Oct 30, 2028 (previously Mar 31, 2028)"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts in Korea typically reflect changes in contract value or timing, which can affect a construction company's expected revenue and backlog. Investors usually look at the size of the revised amount relative to annual revenue and the new completion timeline.",
+  "company_short": "Hanshin Construction"
+ }
+}

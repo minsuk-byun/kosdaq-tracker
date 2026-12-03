@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261203800490",
+ "rcept_dt": "20261203",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800490",
+ "summary": {
+  "headline": "KolonGlobal amends Merck Korea bio plant construction contract to KRW 297.6bn",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its construction contract with Merck Korea (Merck S. Korea Bio.P Project) in Daejeon, raising the contract value from KRW 279.0bn to KRW 297.6bn and setting the contract end date at Mar 31, 2027. The correction was made because of the increased construction price and changed construction period, and the company says the period is still being negotiated with the client and it will re-disclose once confirmed.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 297.6bn (previously KRW 279.0bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "11.44% (previously 10.72%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 18, 2024 to Mar 31, 2027"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 2,602.1bn (end-2022 consolidated)"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes in contract value or schedule, which can affect the expected revenue and timing of a construction company's orders. Shareholders often look at such revisions to understand how large a project is relative to company revenue and whether its timeline may shift.",
+  "company_short": "KolonGlobal"
+ }
+}

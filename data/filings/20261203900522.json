@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261203900522",
+ "rcept_dt": "20261203",
+ "corp_code": "00130383",
+ "corp_name": "서부T&D",
+ "corp_name_eng": "Seobu T&D Co.,Ltd",
+ "stock_code": "006730",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900522",
+ "summary": {
+  "headline": "Seobu T&D declares KRW 100 per share cash dividend; total KRW 6.37bn",
+  "what_happened": "On Dec 3, 2026, Seobu T&D's board of directors resolved a year-end cash dividend of KRW 100 per common share, with a total dividend amount of KRW 6.37bn, based on 63,670,852 outstanding shares after excluding treasury shares. The dividend is subject to approval at the 47th regular shareholders' meeting covering the year from Jan 1, 2026 to Dec 31, 2026, and may change during the approval process. The record date is Dec 31, 2026, and payment is planned within one month after the shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 6.37bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 3, 2026"
+   },
+   {
+    "label": "Shares used for calculation",
+    "value": "63,670,852 shares"
+   },
+   {
+    "label": "Funding source",
+    "value": "KRW 65bn retained earnings converted from capital reserves (approved Nov 6, 2024)"
+   }
+  ],
+  "why_it_matters": "A cash dividend declared by a board and subject to shareholder approval typically means eligible shareholders on the record date may receive the stated per-share payment if the shareholders' meeting approves it, and the amount can still change during that approval process. Shareholders generally should check the record date and the final resolution at the shareholders' meeting.",
+  "company_short": "Seobu T&D"
+ }
+}
