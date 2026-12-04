@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900590",
+ "rcept_dt": "20261204",
+ "corp_code": "00131504",
+ "corp_name": "서한",
+ "corp_name_eng": "Seohan",
+ "stock_code": "011370",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900590",
+ "summary": {
+  "headline": "Seohan wins KRW 164.3bn redevelopment supply contract for Seongdang Woobang Apartment project",
+  "what_happened": "Seohan disclosed on Dec 4, 2026 that it signed a single supply contract for the Seongdang Woobang Apartment redevelopment project in Daegu Metropolitan City's Dalseo-gu, with the Seongdang Woobang Apartment Redevelopment Project Association as counterparty. The contract is unconditional, with a fixed contract amount of KRW 164,283,791,700 and a contract period from Dec 4, 2026 to Dec 3, 2029.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 164.28bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 645.11bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "25.47%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Dec 3, 2029"
+   },
+   {
+    "label": "Construction period",
+    "value": "36 months from construction start (actual start date may change)"
+   }
+  ],
+  "why_it_matters": "Major supply contracts disclosed under Korean rules indicate a large order relative to the company's revenue, which can affect expected future sales and order backlog. Figures stated in such filings are typically exclusive of VAT, and start dates may shift after signing.",
+  "company_short": "Seohan"
+ }
+}

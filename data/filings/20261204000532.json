@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000532",
+ "rcept_dt": "20261204",
+ "corp_code": "00356839",
+ "corp_name": "메디콕스",
+ "corp_name_eng": "MEDICOX Co., Ltd.",
+ "stock_code": "054180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000532",
+ "summary": {
+  "headline": "MEDICOX: third-party rights offering of 4,008,016 shares; payment date moved to Dec 22, 2026",
+  "what_happened": "MEDICOX Co., Ltd. filed a corrected report on a third-party allotment rights offering decided by its board on Dec 4, 2026, issuing 4,008,016 common shares at KRW 998 per share to 씨오홀딩스투자조합 (CO Holdings Investment Partnership). The corrections moved the payment date from Dec 8, 2026 to Dec 22, 2026 and the scheduled listing date from Dec 29, 2026 to Jan 12, 2027.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "4,008,016 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 998"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 4.0bn (3,999,999,968 won)"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Dec 22, 2026 (previously Dec 8, 2026)"
+   },
+   {
+    "label": "Scheduled listing date",
+    "value": "Jan 12, 2027 (previously Dec 29, 2026)"
+   }
+  ],
+  "why_it_matters": "Third-party allotments issue new shares to a selected investor rather than to existing shareholders pro rata, which can dilute existing holders' stakes and may change the controlling shareholder. Changes to payment and listing schedules are typically procedural adjustments made while the offering is being finalized with regulators and the investor.",
+  "company_short": "MEDICOX"
+ }
+}

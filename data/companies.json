@@ -3538,5 +3538,215 @@
   "est_dt": "19940326",
   "hm_url": "www.sanil.co.kr",
   "induty_code": "28112"
+ },
+ "01327092": {
+  "corp_name": "주식회사 라닉스",
+  "corp_name_eng": "RANIX INC.",
+  "stock_code": "317120",
+  "corp_cls": "K",
+  "ceo_nm": "최승욱",
+  "est_dt": "20030926",
+  "hm_url": "www.ranix.co.kr",
+  "induty_code": "26112"
+ },
+ "00490090": {
+  "corp_name": "이지케어텍(주)",
+  "corp_name_eng": "ezCaretech Co., LTD",
+  "stock_code": "099750",
+  "corp_cls": "K",
+  "ceo_nm": "홍우선",
+  "est_dt": "20010207",
+  "hm_url": "www.ezcaretech.com",
+  "induty_code": "58222"
+ },
+ "00608839": {
+  "corp_name": "(주)에이루트",
+  "corp_name_eng": "Aroot Co., Ltd.",
+  "stock_code": "096690",
+  "corp_cls": "K",
+  "ceo_nm": "서문동군",
+  "est_dt": "20020408",
+  "hm_url": "www.aroot.co.kr",
+  "induty_code": "26329"
+ },
+ "01704680": {
+  "corp_name": "(주)엠83",
+  "corp_name_eng": "M eighty-three Co.,Ltd.",
+  "stock_code": "476080",
+  "corp_cls": "K",
+  "ceo_nm": "정성진",
+  "est_dt": "20200220",
+  "hm_url": "m83.co.kr",
+  "induty_code": "59111"
+ },
+ "00404941": {
+  "corp_name": "(주)한텍",
+  "corp_name_eng": "HANTECH LTD.",
+  "stock_code": "098070",
+  "corp_cls": "K",
+  "ceo_nm": "김강식",
+  "est_dt": "19981009",
+  "hm_url": "hantechltd.com",
+  "induty_code": "251"
+ },
+ "00870861": {
+  "corp_name": "와이엠씨(주)",
+  "corp_name_eng": "YMC Co., Ltd.",
+  "stock_code": "155650",
+  "corp_cls": "K",
+  "ceo_nm": "이윤용",
+  "est_dt": "20080212",
+  "hm_url": "www.ymc-inc.com",
+  "induty_code": "262"
+ },
+ "01579570": {
+  "corp_name": "시큐레터 주식회사",
+  "corp_name_eng": "SecuLetter Co., Ltd.",
+  "stock_code": "418250",
+  "corp_cls": "K",
+  "ceo_nm": "정동진",
+  "est_dt": "20150910",
+  "hm_url": "www.seculetter.com/",
+  "induty_code": "58221"
+ },
+ "01069736": {
+  "corp_name": "(주)한독크린텍",
+  "corp_name_eng": "Handok Clean Tech Co., Ltd.",
+  "stock_code": "256150",
+  "corp_cls": "K",
+  "ceo_nm": "고인선, 이광규",
+  "est_dt": "20031126",
+  "hm_url": "hdctech.co.kr",
+  "induty_code": "29175"
+ },
+ "01099861": {
+  "corp_name": "(주)에이텍모빌리티",
+  "corp_name_eng": "ATEC MOBILITY Co., Ltd",
+  "stock_code": "224110",
+  "corp_cls": "K",
+  "ceo_nm": "신승영, 최성용(각자대표이사)",
+  "est_dt": "20150720",
+  "hm_url": "www.atecmobility.com",
+  "induty_code": "26429"
+ },
+ "00866451": {
+  "corp_name": "워트 주식회사",
+  "corp_name_eng": "WOT.CO.,LTD.",
+  "stock_code": "396470",
+  "corp_cls": "K",
+  "ceo_nm": "박승배",
+  "est_dt": "20040408",
+  "hm_url": "wot.co.kr",
+  "induty_code": "29271"
+ },
+ "00605328": {
+  "corp_name": "씨앤지하이테크(주)",
+  "corp_name_eng": "C&G Hi Tech Co., Ltd",
+  "stock_code": "264660",
+  "corp_cls": "K",
+  "ceo_nm": "홍사문, 홍중선 (각자 대표이사)",
+  "est_dt": "20020716",
+  "hm_url": "www.cnghitech.com",
+  "induty_code": "29271"
+ },
+ "00867849": {
+  "corp_name": "(주)오파스넷",
+  "corp_name_eng": "OPASNET co., Ltd.",
+  "stock_code": "173130",
+  "corp_cls": "K",
+  "ceo_nm": "장수현",
+  "est_dt": "20041025",
+  "hm_url": "www.opasnet.co.kr",
+  "induty_code": "62021"
+ },
+ "00152783": {
+  "corp_name": "(주)코메론",
+  "corp_name_eng": "KOMELON CORPORATION",
+  "stock_code": "049430",
+  "corp_cls": "K",
+  "ceo_nm": "강동헌",
+  "est_dt": "19830125",
+  "hm_url": "www.komelon.co.kr",
+  "induty_code": "27219"
+ },
+ "00250997": {
+  "corp_name": "대정화금(주)",
+  "corp_name_eng": "Daejung Chemicals & Metals Co., Ltd",
+  "stock_code": "120240",
+  "corp_cls": "K",
+  "ceo_nm": "송영준",
+  "est_dt": "19861113",
+  "hm_url": "www.daejung.kr",
+  "induty_code": "201"
+ },
+ "01237434": {
+  "corp_name": "(주)플리토",
+  "corp_name_eng": "Flitto Inc.",
+  "stock_code": "300080",
+  "corp_cls": "K",
+  "ceo_nm": "이정수",
+  "est_dt": "20120824",
+  "hm_url": "www.flitto.com",
+  "induty_code": "63120"
+ },
+ "00106119": {
+  "corp_name": "(주)금양",
+  "corp_name_eng": "KUMYANG CO.,LTD",
+  "stock_code": "001570",
+  "corp_cls": "Y",
+  "ceo_nm": "류광지",
+  "est_dt": "19551117",
+  "hm_url": "www.kyc.co.kr",
+  "induty_code": "201"
+ },
+ "00105855": {
+  "corp_name": "엘에스일렉트릭 주식회사",
+  "corp_name_eng": "LS ELECTRIC CO., LTD",
+  "stock_code": "010120",
+  "corp_cls": "Y",
+  "ceo_nm": "구자균, 채대석",
+  "est_dt": "19740724",
+  "hm_url": "www.ls-electric.com",
+  "induty_code": "28121"
+ },
+ "00261443": {
+  "corp_name": "(주)엔씨",
+  "corp_name_eng": "NC Corporation",
+  "stock_code": "036570",
+  "corp_cls": "Y",
+  "ceo_nm": "김택진, 박병무 (공동대표이사)",
+  "est_dt": "19970311",
+  "hm_url": "www.nc.com",
+  "induty_code": "582"
+ },
+ "00450010": {
+  "corp_name": "(주)씨티알모빌리티",
+  "corp_name_eng": "CTR Mobility Co.,Ltd.",
+  "stock_code": "308170",
+  "corp_cls": "Y",
+  "ceo_nm": "강상우, 최재흔",
+  "est_dt": "19940221",
+  "hm_url": "www.ctrmobility.co.kr",
+  "induty_code": "303"
+ },
+ "00145437": {
+  "corp_name": "주식회사 아센디오",
+  "corp_name_eng": "Ascendio Co., Ltd.",
+  "stock_code": "012170",
+  "corp_cls": "Y",
+  "ceo_nm": "정회정",
+  "est_dt": "19770421",
+  "hm_url": "ascendio.co.kr",
+  "induty_code": "591"
+ },
+ "00173795": {
+  "corp_name": "(주)신흥",
+  "corp_name_eng": "SHINHUNG CO.,LTD",
+  "stock_code": "004080",
+  "corp_cls": "Y",
+  "ceo_nm": "문현기",
+  "est_dt": "19641113",
+  "hm_url": "www.shinhung.co.kr",
+  "induty_code": "4659"
  }
 }

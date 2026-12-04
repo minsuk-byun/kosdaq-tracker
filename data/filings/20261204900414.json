@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900414",
+ "rcept_dt": "20261204",
+ "corp_code": "01336762",
+ "corp_name": "스피어",
+ "corp_name_eng": "Sphere Corp.",
+ "stock_code": "347700",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900414",
+ "summary": {
+  "headline": "Sphere Corp. signs KRW 12.27bn special alloy supply contract with US space launch company",
+  "what_happened": "On Dec 4, 2026, Sphere Corp. disclosed a single supply contract for special alloys with a US global aerospace launch company, with a total contract value of KRW 12.27bn. The contract is conditional, and the counterparty has requested confidentiality, so its name and details were not disclosed; the company stated that the contract may be changed or cancelled by the counterparty and that it will issue a corrective disclosure if changes occur.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 12.27bn"
+   },
+   {
+    "label": "Contract value in USD",
+    "value": "USD 9,289,500 (converted at 1,321.00 KRW/USD)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.83%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Nov 15, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30 days from invoice issue date; no advance payment"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a contract is large relative to a company's revenue, and they give shareholders information on the scale and timing of new business. Conditional contracts may be changed or cancelled, so such disclosures are typically updated as the terms become final.",
+  "company_short": "Sphere Corp."
+ }
+}

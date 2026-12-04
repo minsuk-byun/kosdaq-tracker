@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800112",
+ "rcept_dt": "20261204",
+ "corp_code": "00972503",
+ "corp_name": "일진하이솔루스",
+ "corp_name_eng": "ILJIN HYSOLUS Co., Ltd.",
+ "stock_code": "271940",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800112",
+ "summary": {
+  "headline": "ILJIN HYSOLUS signs KRW 3.56bn supply contract for hydrogen tube trailers with Dong Hwa Entec",
+  "what_happened": "ILJIN HYSOLUS Co., Ltd. signed a domestic supply contract on Dec 3, 2026 to supply MEGC Type 4, 40ft tube trailers (420 bar) to Dong Hwa Entec Co., Ltd. The contract period runs from Dec 3, 2026 to Feb 28, 2027, with a 20% advance payment and the 80% balance due after delivery unit by unit. The filing notes the contract amount and period may change depending on progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3.56bn"
+   },
+   {
+    "label": "Recent revenue (2025, standalone) as stated in filing",
+    "value": "KRW 81.59bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "4.36%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "20%"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures like this one generally inform shareholders about a company's order intake and the scale of a specific deal relative to its recent sales. Contract terms such as payment schedules and possible amount changes indicate how revenue may be recognized over time.",
+  "company_short": "ILJIN HYSOLUS"
+ }
+}

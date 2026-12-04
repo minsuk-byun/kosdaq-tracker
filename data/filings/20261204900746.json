@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900746",
+ "rcept_dt": "20261204",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900746",
+ "summary": {
+  "headline": "VitzroSys amends KRW 4.5bn railway platform screen door supply contract after price cut",
+  "what_happened": "VitzroSys., Co. LTD filed a corrected report on Dec 4, 2026 for a single supply contract for manufacturing and installing platform screen doors at stations on the Seohae Line, with National Railway Authority of Korea as counterparty. The correction, made due to a settlement-based reduction, lowered the confirmed contract amount from KRW 5.20bn to KRW 4.50bn, and the contract period runs from Aug 20, 2025 to Nov 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 4.50bn"
+   },
+   {
+    "label": "Original confirmed contract amount",
+    "value": "KRW 5.20bn"
+   },
+   {
+    "label": "Revised share of revenue",
+    "value": "17.55%"
+   },
+   {
+    "label": "Original share of revenue",
+    "value": "20.27%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 20, 2025 to Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections of this kind are typically made when a contract's size relative to recent sales crosses the exchange's disclosure threshold, and a downward amendment reflects a change in the agreed contract value that shareholders may use to track expected revenue. The effect on any company's business depends on the specific contract and its terms.",
+  "company_short": "VitzroSys"
+ }
+}

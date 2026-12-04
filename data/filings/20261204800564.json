@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800564",
+ "rcept_dt": "20261204",
+ "corp_code": "00152385",
+ "corp_name": "에이프로젠",
+ "corp_name_eng": "Aprogen, Inc",
+ "stock_code": "007460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800564",
+ "summary": {
+  "headline": "Aprogen, Inc unit Aprogen Biologics plans KRW 1bn rights offering of 1,000,000 common shares",
+  "what_happened": "On Dec 3, 2026, the board of Aprogen Biologics, Inc, a subsidiary of Aprogen, Inc, resolved to issue 1,000,000 new common shares through a general public offering, with proceeds of KRW 1bn designated for operating funds. The subscription period was amended to Dec 8 to Dec 9, 2026, with payment due on Dec 14, 2026, and the issue price set at a 16.25% discount to the reference price.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,000,000 shares"
+   },
+   {
+    "label": "Operating funds to be raised",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Issue price discount to reference price",
+    "value": "16.25% (amended from 16.67%)"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,000"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "30,079,501 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering or public share issuance adds new shares to the company's outstanding share count, which can dilute the ownership stake of existing shareholders, and the issue price is typically set below market reference prices. Investors generally review the purpose of funds, the issue price, and the subscription and payment schedule disclosed in such filings.",
+  "company_short": "Aprogen Biologics"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204900421",
+ "rcept_dt": "20261204",
+ "corp_code": "00870861",
+ "corp_name": "와이엠씨",
+ "corp_name_eng": "YMC Co., Ltd.",
+ "stock_code": "155650",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900421",
+ "summary": {
+  "headline": "YMC Co., Ltd. to cancel 651,138 treasury common shares, KRW 3.80bn, on Dec 11, 2026",
+  "what_happened": "YMC Co., Ltd.'s board approved on Dec 4, 2026 the cancellation of 651,138 common shares, all previously acquired treasury shares, with an expected cancellation amount of KRW 3,804,084,202. The scheduled cancellation date is Dec 11, 2026, and the filing notes this date may change depending on coordination with relevant authorities and procedural progress. The filing states the cancellation implements the shareholder return policy in the company's Value-up 2.0 plan announced on Sep 16, 2026, and that the company's issued common shares will fall to 18,323,220 after cancellation, with no change to capital stock.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "651,138 shares"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 3.80bn"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "18,974,358 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "18,323,220 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, while leaving the company's registered capital unchanged. Such filings are often part of a company's shareholder return policy, and the scheduled date may be subject to change.",
+  "company_short": "YMC"
+ }
+}

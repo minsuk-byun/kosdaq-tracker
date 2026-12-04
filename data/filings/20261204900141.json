@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900141",
+ "rcept_dt": "20261204",
+ "corp_code": "00535676",
+ "corp_name": "테크윙",
+ "corp_name_eng": "Techwing, Inc.",
+ "stock_code": "089030",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900141",
+ "summary": {
+  "headline": "Techwing signs KRW 8.58bn HBM inspection equipment supply deal with Samsung Electronics",
+  "what_happened": "Techwing, Inc. disclosed a single supply contract to supply HBM inspection equipment to Samsung Electronics Co., Ltd., with a fixed contract amount of KRW 8.58bn, signed on Dec 3, 2026. The contract period runs from Dec 3, 2026 to Oct 30, 2027, and payment is 90% within 30 days after delivery and 10% within 30 days after setup. The filing notes the contract amount equals 5.39% of Techwing's 2025 consolidated revenue of KRW 159.1bn, and that the supply period and amount may change at the customer's request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 8.58bn"
+   },
+   {
+    "label": "Ratio to 2025 consolidated revenue",
+    "value": "5.39%"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 159.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Oct 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% within 30 days after delivery; 10% within 30 days after setup"
+   }
+  ],
+  "why_it_matters": "In Korea, disclosures of single supply contracts are filings that inform shareholders of a company's order intake and the size of a deal relative to its recent revenue. Such contracts can indicate changes in future revenue, though the timing of revenue recognition and the final amounts may differ if the terms are later revised.",
+  "company_short": "Techwing"
+ }
+}

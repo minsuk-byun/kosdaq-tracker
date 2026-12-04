@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800719",
+ "rcept_dt": "20261204",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800719",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 81.8bn Incheon Gyeyang public housing contract value",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure on Dec 4, 2026 amending the contract amount for its supply contract for the Incheon Gyeyang Techno Valley Public Housing District Site Development Works Lot 2, with the Korea Land and Housing Corporation. The contract amount was revised from KRW 67.65bn to KRW 81.77bn, reflecting an increase in the total construction amount from KRW 75.17bn to KRW 90.86bn, with the company's 90% share unchanged. The contract period runs from May 30, 2024 to Sep 30, 2029, and the contract and amounts may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 81.77bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 67.65bn"
+   },
+   {
+    "label": "Revised total construction amount",
+    "value": "KRW 90.86bn"
+   },
+   {
+    "label": "Share of contract amount to recent revenue",
+    "value": "6.2%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 30, 2024 to Sep 30, 2029"
+   }
+  ],
+  "why_it_matters": "In Korea, a corrected supply contract filing usually indicates that the amount or terms of a previously disclosed contract have changed, which can affect a construction company's expected order backlog and revenue visibility. Shareholders typically look at such amendments to understand updates to a company's previously announced major contracts.",
+  "company_short": "Hanshin Construction"
+ }
+}

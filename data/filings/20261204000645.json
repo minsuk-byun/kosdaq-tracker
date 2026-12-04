@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204000645",
+ "rcept_dt": "20261204",
+ "corp_code": "01327092",
+ "corp_name": "라닉스",
+ "corp_name_eng": "RANIX INC.",
+ "stock_code": "317120",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000645",
+ "summary": {
+  "headline": "RANIX INC. issues KRW 2bn convertible bond (private placement, 5th round) on Dec 4, 2026",
+  "what_happened": "On Dec 4, 2026, RANIX INC.'s board approved the issuance of the 5th round of non-guaranteed, unsecured, private convertible bonds with a total face value of KRW 2bn, to be subscribed by Synergy Bridge New Technology Investment Fund (subscription and payment both on Dec 15, 2026). The proceeds are designated as operating funds, specifically for R&D (personnel costs, etc.) for automotive security and communication system semiconductors, with KRW 500m planned for 2026 and KRW 1.5bn for 2027.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 1,439 per share"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 15, 2030"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "121.9889% of principal"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,389,854 shares (9.11% of total shares)"
+   },
+   {
+    "label": "Collateral provided",
+    "value": "KRW 2.6bn (130% of bond face value)"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can be converted into new shares under set terms, so their issuance may lead to dilution of existing shareholders' stake if conversion occurs. Terms such as conversion price adjustments, put and call options, and collateral are typically disclosed so investors can assess potential future share issuance and the company's financing arrangements.",
+  "company_short": "RANIX INC."
+ }
+}

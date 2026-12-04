@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900662",
+ "rcept_dt": "20261204",
+ "corp_code": "01211232",
+ "corp_name": "코윈로보틱스",
+ "corp_name_eng": "COWIN ROBOTICS Co., Ltd",
+ "stock_code": "282880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900662",
+ "summary": {
+  "headline": "COWIN ROBOTICS terminates KRW 18.5bn US supply contract after counterparty restructuring; KRW 4.33bn received",
+  "what_happened": "COWIN ROBOTICS filed a correction to its supply contract disclosure, reporting that the contract was ended on Dec 4, 2026. The counterparty, a secondary-battery post-process equipment maker, entered corporate restructuring and could no longer perform the contract; the company notified termination, and the contract ended without any reply or remedy from the counterparty. The contract amount was changed to KRW 4.33bn, reflecting payments received (a 23.42% completion rate against the original KRW 18.49bn).",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 18.49bn"
+   },
+   {
+    "label": "Amount revised to / received",
+    "value": "KRW 4.33bn"
+   },
+   {
+    "label": "Completion rate vs. original amount",
+    "value": "23.42%"
+   },
+   {
+    "label": "Contract period (original start to revised end)",
+    "value": "Mar 3, 2023 to Dec 4, 2026"
+   },
+   {
+    "label": "Revised amount as % of recent revenue",
+    "value": "4.07%"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction reducing or ending a major supply contract generally signals that expected revenue from that deal will not be realized as originally disclosed, which can affect shareholders' expectations of future sales. Such filings also show how a counterparty's financial difficulties can lead to contract termination, with payments only partly collected.",
+  "company_short": "COWIN Robotics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000185",
+ "rcept_dt": "20261204",
+ "corp_code": "00450010",
+ "corp_name": "씨티알모빌리티",
+ "corp_name_eng": "CTR Mobility Co.,Ltd.",
+ "stock_code": "308170",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000185",
+ "summary": {
+  "headline": "CTR Mobility plans rights offering of 684,931 shares, KRW 2.0bn for operations",
+  "what_happened": "CTR Mobility Co., Ltd. decided on Dec 4, 2026 to issue 684,931 new common shares through a general public rights offering, with a subscription period from Feb 2 to Feb 3, 2027 and a payment date of Feb 5, 2027. The issue price is an estimated KRW 2,920 per share, a 5.0% discount to the reference price, and will be finalized three days before subscription.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "684,931 shares"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 2.0bn"
+   },
+   {
+    "label": "Estimated issue price per share",
+    "value": "KRW 2,920 (5.0% discount)"
+   },
+   {
+    "label": "Subscription period",
+    "value": "Feb 2, 2027 to Feb 3, 2027"
+   },
+   {
+    "label": "Listing date of new shares",
+    "value": "Feb 26, 2027"
+   }
+  ],
+  "why_it_matters": "A rights offering of new shares to the public dilutes existing shareholders' ownership percentage unless they participate, and the issue price is often set at a discount to market prices. Shareholders typically review the final issue price and the use of proceeds in later amended filings.",
+  "company_short": "CTR Mobility"
+ }
+}

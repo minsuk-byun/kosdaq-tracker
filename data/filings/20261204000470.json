@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000470",
+ "rcept_dt": "20261204",
+ "corp_code": "01022902",
+ "corp_name": "애드바이오텍",
+ "corp_name_eng": "ADBIOTECH Co.,Ltd.",
+ "stock_code": "179530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000470",
+ "summary": {
+  "headline": "ADBIOTECH plans KRW 11bn private convertible bond issue; conversion price set at KRW 815 in corrected filing",
+  "what_happened": "ADBIOTECH Co.,Ltd. filed a corrected main-matters report (dated Dec 4, 2026) on its decision to issue a KRW 11bn private convertible bond, originally resolved by the board on Jun 26, 2026. The correction sets the initial conversion price at KRW 815 per share (previously KRW 932) and states that the proceeds will be used for acquiring other companies' securities, specifically the acquisition of shares in Dreaminsight (drim insight), an advertising agency, at a price of KRW 2,567.5 per share.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 11bn"
+   },
+   {
+    "label": "Initial conversion price (corrected)",
+    "value": "KRW 815 per share (previously KRW 932)"
+   },
+   {
+    "label": "Shares issuable on conversion (corrected)",
+    "value": "13,496,932 shares (33.37% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "6.0% per year"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bonds issued through private placements can dilute existing shareholders if converted into new shares, and their conversion price is often adjusted if the share price falls, which can increase dilution. Investors typically review the conversion price, number of shares issuable, and the stated use of proceeds in such filings.",
+  "company_short": "ADBIOTECH"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900425",
+ "rcept_dt": "20261204",
+ "corp_code": "00404941",
+ "corp_name": "한텍",
+ "corp_name_eng": "HANTECH LTD.",
+ "stock_code": "098070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900425",
+ "summary": {
+  "headline": "HANTECH amends US supply deal with BECHTEL ENERGY; contract value now KRW 24.6bn, term to Jun 30, 2027",
+  "what_happened": "Hantech filed a correction to its earlier supply contract for heat exchangers for North America, with US counterparty BECHTEL ENERGY INC. The amendment updates the confirmed contract value to KRW 24,613,163,835 from KRW 24,314,860,500, and extends the contract end date to Jun 30, 2027 from Dec 31, 2026, due to a change in the customer's shipping schedule.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract value",
+    "value": "KRW 24.6bn"
+   },
+   {
+    "label": "Previous contract value",
+    "value": "KRW 24.3bn"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "15.79% (previously 15.60%)"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 155.9bn"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Supply contract amendments in Korea typically update the value, delivery timing or term of a previously disclosed contract, often reflecting changes in customer schedules or project progress. Shareholders generally use these filings to track revisions to a company's order backlog and the expected timing of related revenue.",
+  "company_short": "Hantech"
+ }
+}

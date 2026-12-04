@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900684",
+ "rcept_dt": "20261204",
+ "corp_code": "01042085",
+ "corp_name": "엑셈",
+ "corp_name_eng": "EXEM CO., LTD.",
+ "stock_code": "205100",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900684",
+ "summary": {
+  "headline": "EXEM signs KRW 5.63bn MDMS supply contract with KEPCO, 11.78% of recent sales",
+  "what_happened": "EXEM CO., LTD. disclosed on Dec 4, 2026 a single supply contract for materials for an MDMS capacity expansion and operating environment improvement project, with Korea Electric Power Corporation as counterparty. The contract, dated Dec 3, 2026, has a fixed amount of KRW 5.63bn excluding VAT and runs from Dec 3, 2026 to Oct 21, 2027, with delivery in Naju, Jeollanam-do/Gwangju.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 5.63bn"
+   },
+   {
+    "label": "Share of recent sales (2025 year-end consolidated)",
+    "value": "11.78%"
+   },
+   {
+    "label": "Recent sales (2025 year-end consolidated)",
+    "value": "KRW 47.76bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Oct 21, 2027"
+   },
+   {
+    "label": "Delivery deadline",
+    "value": "Oct 6, 2027 (early delivery possible)"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contracts disclosed under this category are usually reported when they exceed a set share of recent sales, giving investors a sense of the scale of new orders relative to the company's business. Such filings note that contract terms, amounts and periods may change as the project progresses, and that contracts can be cancelled or terminated if delivery is missed or if government policy or laws change.",
+  "company_short": "EXEM"
+ }
+}

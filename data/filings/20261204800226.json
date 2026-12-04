@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800226",
+ "rcept_dt": "20261204",
+ "corp_code": "00173795",
+ "corp_name": "신흥",
+ "corp_name_eng": "SHINHUNG CO.,LTD",
+ "stock_code": "004080",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800226",
+ "summary": {
+  "headline": "Shinhung to cancel 100,000 treasury common shares worth KRW 1.44bn on Dec 9, 2026",
+  "what_happened": "On Dec 4, 2026, Shinhung's board resolved to cancel 100,000 common shares, all previously acquired treasury shares, out of 9,200,000 issued common shares. The estimated cancellation amount is KRW 1,437,066,088, based on the book value of the treasury shares as of the board resolution date, with the scheduled cancellation date of Dec 9, 2026 subject to change in coordination with relevant authorities. The filing states the cancellation is under the proviso of Article 343(1) of the Korean Commercial Act, which does not reduce share capital.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "100,000"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "9,200,000"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 1.44bn (KRW 1,437,066,088)"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock in Korea reduce the total number of shares outstanding, which can change each remaining shareholder's proportional ownership, while a cancellation that does not reduce share capital leaves the company's registered capital unchanged. Such filings also indicate that previously repurchased shares are being retired rather than held or resold.",
+  "company_short": "Shinhung"
+ }
+}

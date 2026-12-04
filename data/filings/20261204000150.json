@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204000150",
+ "rcept_dt": "20261204",
+ "corp_code": "00152783",
+ "corp_name": "코메론",
+ "corp_name_eng": "KOMELON CORPORATION",
+ "stock_code": "049430",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000150",
+ "summary": {
+  "headline": "Komelon sets KRW 10bn share buyback trust via NH Investment & Securities, runs Dec 4, 2026 to Jun 3, 2027",
+  "what_happened": "On Dec 4, 2026, Komelon's board resolved to enter into a self-share acquisition trust contract worth KRW 10bn with NH Investment & Securities, running from Dec 4, 2026 to Jun 3, 2027. The filing states the purpose is share price stabilization and shareholder value enhancement, and that it implements a shareholder proposal approved at the 43rd annual general meeting for a KRW 40.5bn buyback. The filing also notes a 1,059,676-share cancellation completed on Oct 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Jun 3, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "495,050 common shares"
+   },
+   {
+    "label": "Reference price (prior-day close, Dec 3, 2026)",
+    "value": "KRW 20,200 per share"
+   },
+   {
+    "label": "Cumulative acquisition amount including this contract",
+    "value": "KRW 39,999,511,820"
+   },
+   {
+    "label": "Remaining buyback limit under the AGM approval",
+    "value": "KRW 500,488,180"
+   }
+  ],
+  "why_it_matters": "Trust-based share buybacks in Korea typically mean the company entrusts a securities firm to repurchase its own shares over a set period, and the repurchased shares are often later cancelled, which reduces the total number of shares outstanding. Shareholders may see changes in per-share ownership and share count, and the actual amount spent may differ from the contract amount depending on market prices.",
+  "company_short": "Komelon"
+ }
+}

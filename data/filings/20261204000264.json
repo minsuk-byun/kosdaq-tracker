@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000264",
+ "rcept_dt": "20261204",
+ "corp_code": "01405390",
+ "corp_name": "핌스",
+ "corp_name_eng": "PIMS Inc.",
+ "stock_code": "347770",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000264",
+ "summary": {
+  "headline": "PIMS Inc. to buy back KRW 300m of shares for price stabilization, Dec 2026 to Mar 2027",
+  "what_happened": "PIMS Inc.'s board resolved on Dec 4, 2026 to acquire 82,759 common shares through direct on-exchange purchases on the KOSDAQ market, via NH Investment & Securities. The planned acquisition period runs from Dec 7, 2026 to Mar 3, 2027, with the stated purpose of stabilizing the share price.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 300m"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "82,759 common shares"
+   },
+   {
+    "label": "Shares held before this decision",
+    "value": "42,591 shares (0.93%) acquired within distributable profit limits"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 7, 2026 to Mar 3, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "8,275 shares"
+   }
+  ],
+  "why_it_matters": "A share buyback filing like this generally signals that a Korean listed company intends to purchase its own shares in the open market, often to support its share price or for other capital management purposes. Acquired shares may later be cancelled or held as treasury stock, and actual purchases may be smaller than the planned amounts.",
+  "company_short": "PIMS Inc."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900566",
+ "rcept_dt": "20261204",
+ "corp_code": "00490090",
+ "corp_name": "이지케어텍",
+ "corp_name_eng": "ezCaretech Co., LTD",
+ "stock_code": "099750",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900566",
+ "summary": {
+  "headline": "ezCaretech extends Wonju Severance hospital EHR contract end date to Mar 16, 2027; KRW 10.77bn contract",
+  "what_happened": "ezCaretech Co., LTD filed a corrected disclosure extending the end date of its single supply contract for the Wonju Severance Christian Hospital next-generation medical information system project from Jan 13, 2027 to Mar 16, 2027. The company said the extension follows a 2-month extension agreement signed on Nov 30, 2026, due to the time needed for inspection, and that the new end date is the expected receipt date for the remaining payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 10.77bn"
+   },
+   {
+    "label": "Contract period end date (revised)",
+    "value": "Mar 16, 2027 (previously Jan 13, 2027)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "14.8%"
+   },
+   {
+    "label": "Remaining payment as % of contract amount",
+    "value": "approx. 5.9%"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance 20%, interim 40%, balance 40%"
+   }
+  ],
+  "why_it_matters": "Corrections to large supply contracts typically indicate changes in project schedule or payment timing, which can affect when a company recognizes revenue and receives cash. Shareholders usually look at such updates to understand the revised timeline rather than as a direct signal about the company's overall value.",
+  "company_short": "ezCaretech"
+ }
+}

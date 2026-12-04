@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800323",
+ "rcept_dt": "20261204",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800323",
+ "summary": {
+  "headline": "DL E&C wins KRW 988bn Gwangan A redevelopment construction contract in Busan, 13.35% of recent revenue",
+  "what_happened": "DL E&C signed a construction contract for the Gwangan A District redevelopment project in Suyeong-gu, Busan, with the Gwangan A District Redevelopment Maintenance Business Association, on Dec 3, 2026. The contract amount is KRW 988bn, equal to 80% of the total contract value of KRW 1,235.4bn (excluding VAT), with no advance payment and payment to be made from sales proceeds.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (DL E&C share, excl. VAT)",
+    "value": "KRW 988bn"
+   },
+   {
+    "label": "Total contract value (excl. VAT)",
+    "value": "KRW 1,235.4bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.35%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 7,402bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "48 months from actual construction start"
+   }
+  ],
+  "why_it_matters": "Large construction contract awards are generally reported to shareholders as indicators of a construction firm's order backlog and future revenue visibility, and the amounts are disclosed because they are material relative to annual sales. Contract amounts and periods may change with construction progress, as the filing notes.",
+  "company_short": "DL E&C"
+ }
+}

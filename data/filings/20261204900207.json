@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900207",
+ "rcept_dt": "20261204",
+ "corp_code": "00250997",
+ "corp_name": "대정화금",
+ "corp_name_eng": "Daejung Chemicals & Metals Co., Ltd",
+ "stock_code": "120240",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900207",
+ "summary": {
+  "headline": "Daejung Chemicals acquires 50% of SK Chemical Daejung for KRW 6.0bn; put option term amended",
+  "what_happened": "Daejung Chemicals & Metals filed a corrected disclosure (dated Dec 4, 2026) to amend the terms of its contract with SK Chemicals, the 50% stake in SK Chemical Daejung it acquired in 2021 for KRW 6.0bn. The correction changes the put option exercise period from 'four years after the closing date' to Oct 1, 2029 – Dec 31, 2029, and extends the joint venture contract period to Dec 31, 2029. The board approved the correction on Dec 4, 2026, and the land repurchase right was revised to be exercisable only if both parties agree not to do so.",
+  "key_numbers": [
+   {
+    "label": "Acquisition price (50% stake, 877,303 shares)",
+    "value": "KRW 6.0bn"
+   },
+   {
+    "label": "Stake held after acquisition",
+    "value": "50%"
+   },
+   {
+    "label": "Put option exercise period",
+    "value": "Oct 1, 2029 – Dec 31, 2029"
+   },
+   {
+    "label": "Joint venture contract period extended to",
+    "value": "Dec 31, 2029"
+   },
+   {
+    "label": "Acquisition as % of total assets (last fiscal year-end)",
+    "value": "3.97%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected disclosures of this kind typically reflect changes to the terms of an existing joint venture or stake acquisition, such as option exercise windows or contract durations. For shareholders, such changes can affect the timing and conditions of potential future transactions involving the investee.",
+  "company_short": "Daejung Chemicals & Metals"
+ }
+}

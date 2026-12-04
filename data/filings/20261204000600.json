@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204000600",
+ "rcept_dt": "20261204",
+ "corp_code": "00106119",
+ "corp_name": "금양",
+ "corp_name_eng": "KUMYANG CO.,LTD",
+ "stock_code": "001570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000600",
+ "summary": {
+  "headline": "KUMYANG CO.,LTD (Kumyang) amends spin-off: split date moved to Jan 6, 2027; net assets KRW 415.8bn after split",
+  "what_happened": "Kumyang Co., Ltd. filed a corrected report on a company split decision, moving the split date from Dec 5, 2026 to Jan 6, 2027, and the completion report meeting and split registration date to Jan 12, 2027. The company states the delay is due to additional adjustments and negotiations on the final execution plan and related contract terms, and that it is still pursuing a provisional injunction and main administrative lawsuit regarding a financial regulator's suspension of its representative director and executives.",
+  "key_numbers": [
+   {
+    "label": "New split date",
+    "value": "Jan 6, 2027"
+   },
+   {
+    "label": "Shareholder appraisal (buyback) price offered",
+    "value": "KRW 9,900"
+   },
+   {
+    "label": "Buyback cancellation threshold",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "Total assets of surviving company (Kumyang), as of Mar 31, 2026",
+    "value": "KRW 1,174.9bn"
+   },
+   {
+    "label": "Total assets of new company (KYDC), as of Mar 31, 2026",
+    "value": "KRW 504.6bn"
+   },
+   {
+    "label": "Shareholder appraisal claim period ends",
+    "value": "Nov 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a spin-off through a physical split typically moves specified business divisions into a newly established subsidiary that the parent keeps 100% of, and dissenting shareholders may have appraisal rights to sell their shares to the company at a court- or statute-based price. Changes to the split date and registration timing generally shift when such rights, creditor objection periods and the reorganization take effect.",
+  "company_short": "Kumyang"
+ }
+}

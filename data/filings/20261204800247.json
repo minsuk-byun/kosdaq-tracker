@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800247",
+ "rcept_dt": "20261204",
+ "corp_code": "00145437",
+ "corp_name": "아센디오",
+ "corp_name_eng": "Ascendio Co., Ltd.",
+ "stock_code": "012170",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800247",
+ "summary": {
+  "headline": "Ascendio signs KRW 1.09bn cosmetics supply contract with UAE buyer, 18.45% of revenue",
+  "what_happened": "Ascendio Co., Ltd. disclosed on Dec 4, 2026 that it signed a cosmetics supply contract with GOMIMALL GENERAL TRADING L.L.C, with delivery to the UAE. The contract runs from Dec 3, 2026 to Dec 2, 2027, with a contract amount of KRW 1,092,850,000 (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 1.09bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "18.45%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 5.92bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Dec 2, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "20% advance on order; 80% balance within 60 days of delivery completion"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures report the value and terms of individual sales agreements, which can indicate changes in a company's order flow and revenue sources. The filing notes that contract details may change as the project progresses.",
+  "company_short": "Ascendio"
+ }
+}

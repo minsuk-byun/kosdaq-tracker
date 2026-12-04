@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900292",
+ "rcept_dt": "20261204",
+ "corp_code": "01069736",
+ "corp_name": "한독크린텍",
+ "corp_name_eng": "Handok Clean Tech Co., Ltd.",
+ "stock_code": "256150",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900292",
+ "summary": {
+  "headline": "Handok Clean Tech cancels 235,000 treasury shares worth KRW 2.08bn on Dec 10, 2026",
+  "what_happened": "On Dec 4, 2026, the board of Handok Clean Tech Co., Ltd. resolved to cancel 235,000 common shares that the company had previously acquired as treasury stock. The cancellation is scheduled for Dec 10, 2026, and the filing states that the scheduled amount is KRW 2,082,504,200 on a book-value basis. The total number of issued shares falls as a result, but the company's capital stock is not reduced.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "235,000 shares"
+   },
+   {
+    "label": "Total issued common shares (before cancellation, as stated)",
+    "value": "8,395,000 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 2.08bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares under a board resolution generally reduces the total number of issued shares, which changes the denominator used for each shareholder's ownership percentage, while capital stock itself is typically unchanged. The filing notes that the cancellation date may change depending on coordination with relevant authorities.",
+  "company_short": "Handok Clean Tech"
+ }
+}

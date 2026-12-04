@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900534",
+ "rcept_dt": "20261204",
+ "corp_code": "00608839",
+ "corp_name": "에이루트",
+ "corp_name_eng": "Aroot Co., Ltd.",
+ "stock_code": "096690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900534",
+ "summary": {
+  "headline": "Aroot Co., Ltd. extends mini printer supply contract to Apr 30, 2028; value KRW 6.25bn",
+  "what_happened": "Aroot Co., Ltd. filed a corrected disclosure for its single-sale and supply contract for mini printers, extending the contract period and the related disclosure deferral deadline from Dec 31, 2026 to Apr 30, 2028. The contract, originally signed on Jul 30, 2021, has a total contract amount of KRW 6.25bn, equal to 18.02% of recent sales of KRW 34.67bn as stated in the filing.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 6.25bn"
+   },
+   {
+    "label": "Recent sales (FY2020, consolidated)",
+    "value": "KRW 34.67bn"
+   },
+   {
+    "label": "Contract sales ratio (as stated)",
+    "value": "18.02%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Apr 30, 2028"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Jul 30, 2021"
+   }
+  ],
+  "why_it_matters": "Corrections extending supply contract periods are typically disclosed so shareholders can track changes in the duration of a company's major revenue agreements. Such filings generally indicate the contract's term has been updated and do not by themselves signal a change in the business's scale.",
+  "company_short": "Aroot"
+ }
+}

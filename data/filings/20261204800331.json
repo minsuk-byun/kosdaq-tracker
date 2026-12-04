@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204800331",
+ "rcept_dt": "20261204",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800331",
+ "summary": {
+  "headline": "DL Holdings unit DL E&C wins KRW 988bn Gwangan A redevelopment contract in Busan",
+  "what_happened": "DL E&C, a subsidiary of DL Holdings, signed a contract on Dec 3, 2026 for the Gwangan A District redevelopment project in Busan's Suyeong-gu, with the Gwangan A District Redevelopment Project Association as counterparty. The filing states the contract amount is KRW 988bn, equal to 80% of the total KRW 1,235.4bn contract value, excluding VAT, and that the project covers 2,550 units across 18 apartment buildings with 48 months of construction from the actual start date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (DL E&C share, excl. VAT)",
+    "value": "KRW 988bn"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 1,235.4bn"
+   },
+   {
+    "label": "Share of contract held by DL E&C",
+    "value": "80%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.35%"
+   },
+   {
+    "label": "Construction period",
+    "value": "48 months from actual start date"
+   },
+   {
+    "label": "Housing units",
+    "value": "2,550 units in 18 buildings"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically indicate a subsidiary's order intake and can signal future revenue visibility for the group, though actual payments and timing may change with construction progress. Shareholders often look at such filings to gauge the size of new orders relative to recent sales.",
+  "company_short": "DL Holdings"
+ }
+}

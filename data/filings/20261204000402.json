@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204000402",
+ "rcept_dt": "20261204",
+ "corp_code": "00101044",
+ "corp_name": "에이프로젠바이오로직스",
+ "corp_name_eng": "Aprogen Biologics Inc.",
+ "stock_code": "003060",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000402",
+ "summary": {
+  "headline": "Aprogen Biologics approves KRW 1bn rights offering at KRW 1,000 per share; subscription Dec 8–9, 2026",
+  "what_happened": "Aprogen Biologics Inc.'s board approved a general public offering of 1,000,000 new common shares at KRW 1,000 per share, priced at a 16.25% discount to the reference price, with proceeds of KRW 1bn earmarked for operating funds. In a corrected filing dated Dec 4, 2026, the subscription period was moved to Dec 8–9, 2026, the payment date to Dec 14, 2026, and the refund date for excess subscription deposits to Dec 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,000,000 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,000"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "16.25%"
+   },
+   {
+    "label": "Use of funds (operating funds)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Subscription period (corrected)",
+    "value": "Dec 8, 2026 – Dec 9, 2026"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "A rights or public offering of new shares generally increases the number of shares outstanding, which can dilute the ownership percentage of existing shareholders who do not subscribe. Shareholders in Korea typically also watch the offering price relative to the market price and the stated use of proceeds.",
+  "company_short": "Aprogen Biologics"
+ }
+}

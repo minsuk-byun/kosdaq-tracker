@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900426",
+ "rcept_dt": "20261204",
+ "corp_code": "00404941",
+ "corp_name": "한텍",
+ "corp_name_eng": "HANTECH LTD.",
+ "stock_code": "098070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900426",
+ "summary": {
+  "headline": "HANTECH amends North America heat exchanger supply contract with Bechtel; value KRW 25.0bn",
+  "what_happened": "HANTECH LTD. filed a corrected disclosure on Dec 3, 2026 for its single supply contract for heat exchangers and other equipment for North America, with counterparty BECHTEL ENERGY INC. The amendment raised the confirmed contract amount from KRW 24.7bn to KRW 25.0bn and extended the contract period end date from May 12, 2027 to Jul 31, 2027, reflecting a change in the customer's shipment schedule.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (after amendment)",
+    "value": "KRW 24.97bn"
+   },
+   {
+    "label": "Previous contract amount (before amendment)",
+    "value": "KRW 24.75bn"
+   },
+   {
+    "label": "Share of recent revenue (after amendment)",
+    "value": "16.02%"
+   },
+   {
+    "label": "Contract period end date (after amendment)",
+    "value": "Jul 31, 2027"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Oct 20, 2025"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and amendments inform shareholders of changes to a company's order backlog, including revised amounts and delivery timelines that can result from customer scheduling changes. Such filings are generally used by investors to track the scale and timing of contracted revenue.",
+  "company_short": "HANTECH"
+ }
+}

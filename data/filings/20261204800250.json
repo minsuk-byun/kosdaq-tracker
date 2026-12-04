@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800250",
+ "rcept_dt": "20261204",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800250",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 153.4bn Pohang breakwater contract, raising value from KRW 144.9bn",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for its single supply contract for the Pohang Yeongilman Port South Breakwater (Phase 2) construction, won from the Public Procurement Service for the Ministry of Oceans and Fisheries. The corrected contract amount is KRW 153.4bn (VAT included), up from KRW 144.9bn in the prior filing, reflecting a contract change; the filing states the company's share (civil works 40%, electrical 45%) of the total contract value of KRW 383.4bn. The contract runs from Feb 6, 2025 to Sep 4, 2029, with payment on a progress-payment basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share, VAT incl.)",
+    "value": "KRW 153.4bn"
+   },
+   {
+    "label": "Previous contract amount (as originally stated)",
+    "value": "KRW 144.9bn"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 383.4bn"
+   },
+   {
+    "label": "Share of revenue (as stated)",
+    "value": "28.00%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 6, 2025 to Sep 4, 2029"
+   }
+  ],
+  "why_it_matters": "Supply or construction contract disclosures in Korea inform shareholders of significant contracts won or amended by a listed company, and the size of a contract relative to revenue is a common reference point for assessing its scale. Corrections to contract amounts typically reflect changes in scope or design during project execution.",
+  "company_short": "Namkwang Engineering & Construction"
+ }
+}

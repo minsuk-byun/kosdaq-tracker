@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261204800643",
+ "rcept_dt": "20261204",
+ "corp_code": "00105855",
+ "corp_name": "엘에스일렉트릭",
+ "corp_name_eng": "LS ELECTRIC CO., LTD",
+ "stock_code": "010120",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643",
+ "summary": {
+  "headline": "LS Electric raises supply contract for North American data center power equipment to KRW 189.2bn",
+  "what_happened": "LS Electric filed a corrected disclosure for its supply contract for power equipment for a North American data center project, supplying switchgear and distribution transformers to its subsidiary LS ELECTRIC AMERICA Inc. The corrected filing increased the contract amount from KRW 170.3bn to KRW 189.2bn and extended the contract period end date from Dec 31, 2026 to Apr 30, 2027, with the contract dated Apr 10, 2026.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 189.2bn (previously KRW 170.3bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "3.81% (previously 3.43%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 10, 2026 to Apr 30, 2027"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 127.8m (converted at KRW 1,481.1 per USD)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type generally indicate the size of a company's order backlog and its scale relative to annual revenue, which shareholders often use to gauge near-term business activity. Corrections to contract amounts or periods are typically made to reflect changes in pricing or delivery schedules, and such changes may be subject to further revision as the project progresses.",
+  "company_short": "LS Electric"
+ }
+}

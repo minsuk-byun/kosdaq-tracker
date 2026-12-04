@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900585",
+ "rcept_dt": "20261204",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900585",
+ "summary": {
+  "headline": "TSI Co., Ltd. extends Mixing Systems Equipment supply contract end date to Dec 31, 2027 (KRW 64.6bn)",
+  "what_happened": "TSI Co., Ltd. filed a correction to its earlier single-sales/supply contract disclosure, changing the contract period end date from Dec 30, 2026 to Dec 31, 2027, for a Mixing Systems Equipment supply contract with a fixed contract amount of KRW 64,627,247,160. The contract was signed on Feb 3, 2024, and the company states it is equal to 43.44% of its recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 64.6bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "43.44%"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated, as stated)",
+    "value": "KRW 148.8bn"
+   },
+   {
+    "label": "Contract period (revised end date)",
+    "value": "Feb 3, 2024 to Dec 31, 2027"
+   },
+   {
+    "label": "Contract amount in USD (at Feb 5, 2024 rate)",
+    "value": "USD 48,771,600.00"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures usually indicate changes in the schedule or terms of an existing contract, which shareholders may use to update their understanding of the company's order backlog and project timing. Contract amounts and end dates can change with project progress, so readers often check the revised dates and any disclosed conditions or termination risks.",
+  "company_short": "TSI Co., Ltd."
+ }
+}

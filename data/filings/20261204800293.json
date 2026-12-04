@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800293",
+ "rcept_dt": "20261204",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800293",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering amends Pohang breakwater contract to KRW 19.17bn (5.6% of sales)",
+  "what_happened": "Dong-Ah Geological Engineering filed a corrected disclosure for its supply contract for the Pohang Yeongilman South Breakwater (Phase 2) construction, a public works contract with the Public Procurement Service for the Ministry of Oceans and Fisheries. The amendment, filed Dec 4, 2026, revises the contract amount from KRW 18.11bn to KRW 19.17bn, reflecting a change in the contract amount as stated in the filing. The contract period runs from Feb 6, 2025 to Sep 4, 2029, and the filing notes that the contract period and amount may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 19.17bn (previously KRW 18.11bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "5.6% (previously 5.2%)"
+   },
+   {
+    "label": "Total project cost (incl. VAT)",
+    "value": "KRW 383.41bn (previously KRW 362.10bn)"
+   },
+   {
+    "label": "Company's stake in project",
+    "value": "5%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 6, 2025 to Sep 4, 2029"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea report the size of a new or amended order relative to recent sales, which helps shareholders gauge its scale against the company's business. Amendments typically reflect changes in contract value or terms as projects progress.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000538",
+ "rcept_dt": "20261204",
+ "corp_code": "00618410",
+ "corp_name": "KS인더스트리",
+ "corp_name_eng": "KS Industry Co., Ltd.",
+ "stock_code": "101000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000538",
+ "summary": {
+  "headline": "KS Industry plans KRW 5bn third-party rights offering of 7,299,270 new shares at KRW 685",
+  "what_happened": "On Nov 26, 2026, the board of KS Industry Co., Ltd. approved a third-party allotment rights offering of 7,299,270 common shares at an issue price of KRW 685 per share. The proceeds are earmarked for operating funds, and the shares will be allotted to Prime Light Investment Fund No. 1; the payment date was amended from Dec 4, 2026 to Dec 14, 2026, and the listing date for the new shares is now Jan 4, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "7,299,270"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 685"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Jan 4, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to a specific investor rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and per-share value. Such filings also typically set out the issue price relative to a reference price and any lock-up period on the new shares.",
+  "company_short": "KS Industry"
+ }
+}

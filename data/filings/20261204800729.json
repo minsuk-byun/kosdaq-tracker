@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261204800729",
+ "rcept_dt": "20261204",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800729",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction amends KRW 227.6bn Gyeonggi rail contract (Wolgot–Pangyo line)",
+  "what_happened": "KUMHO Engineering & Construction Co., Ltd. filed a corrected disclosure of a single supply contract for construction of the Wolgot–Pangyo double-track railway, Section 9 (subgrade works), with the Korea National Railway as counterparty. The correction reflects a change to the subcontract, raising the company's contract amount from KRW 223.2bn to KRW 227.6bn, and the total contract value for the project from KRW 278.9bn to KRW 284.4bn, of which the company's construction share is 80%. The contract period runs from Dec 19, 2023 to Nov 21, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company)",
+    "value": "KRW 227.56bn"
+   },
+   {
+    "label": "Previous contract amount (company)",
+    "value": "KRW 223.17bn"
+   },
+   {
+    "label": "Total project contract value (corrected)",
+    "value": "KRW 284.4bn (zero-rated)"
+   },
+   {
+    "label": "Company construction share",
+    "value": "80%"
+   },
+   {
+    "label": "Ratio to recent revenue (as filed)",
+    "value": "11.11%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 19, 2023 – Nov 21, 2028"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea generally inform shareholders of new or revised order backlog and the expected scale of future construction revenue. Corrections to amounts or conditions of an existing contract typically indicate that the originally disclosed figures have been updated, and payment terms and any changes in contract value may be adjusted during project execution.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

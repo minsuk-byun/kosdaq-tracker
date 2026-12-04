@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900569",
+ "rcept_dt": "20261204",
+ "corp_code": "01704680",
+ "corp_name": "M83",
+ "corp_name_eng": "M eighty-three Co.,Ltd.",
+ "stock_code": "476080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900569",
+ "summary": {
+  "headline": "M83 extends KRW 5.6bn drama VFX supply contract with Filmmonster to Mar 31, 2027",
+  "what_happened": "M eighty-three Co.,Ltd. filed a correction to its earlier supply contract for VFX work on the drama <J (working title)> with counterparty Filmmonster, a film and drama production and investment company. Following a change agreement with the counterparty, the contract period end date was moved from Dec 7, 2026 to Mar 31, 2027, and the company states that the full contract deposit and first through third interim payments, equal to 70% of the total contract amount, have been received.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 5.6bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "9.63%"
+   },
+   {
+    "label": "Revised contract period end date",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Original contract period end date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Share of total contract amount already received",
+    "value": "70%"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea show the size and timing of a company's contracted work relative to its recent revenue, and corrections to contract terms such as period extensions are typically disclosed so shareholders can track how and when the associated payments and revenue are expected to be recognized. Figures in such filings may change as the project progresses, according to the company.",
+  "company_short": "M83"
+ }
+}

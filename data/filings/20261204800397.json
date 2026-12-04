@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800397",
+ "rcept_dt": "20261204",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800397",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical's unit BTGen signs KRW 11.1bn pharma manufacturing contract with global biotech firm",
+  "what_happened": "Dong-A Pharmaceutical disclosed that its subsidiary BTGen Co., Ltd. signed a pharmaceutical contract manufacturing (위탁생산) agreement with a global biotech company on Dec 4, 2026. The total contract amount is KRW 11.12bn, running from Dec 4, 2026 to Mar 31, 2029, with the end date subject to change by mutual agreement of the parties.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 11.12bn"
+   },
+   {
+    "label": "Share of subsidiary's latest revenue",
+    "value": "10.72%"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 2.78bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Mar 31, 2029"
+   },
+   {
+    "label": "Subsidiary's latest revenue (2025 standalone)",
+    "value": "KRW 103.73bn"
+   }
+  ],
+  "why_it_matters": "Supply and manufacturing contracts of this kind generally indicate future revenue visibility for the subsidiary and can reflect its production capacity and client relationships. Investors typically look at contract size relative to revenue, payment terms, and whether the contract is subject to change or disclosure deferral.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261204900266",
+ "rcept_dt": "20261204",
+ "corp_code": "00866451",
+ "corp_name": "워트",
+ "corp_name_eng": "WOT.CO.,LTD.",
+ "stock_code": "396470",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900266",
+ "summary": {
+  "headline": "WOT Co., Ltd. signs KRW 1.19bn supply contract with Samsung Electronics for THC equipment",
+  "what_happened": "WOT Co., Ltd. signed a single supply contract on Dec 3, 2026 to supply ultra-precision constant temperature and humidity control devices (THC) to Samsung Electronics, a semiconductor manufacturer, for its Giheung and Hwaseong sites. The contract period runs from Dec 3, 2026 to Nov 30, 2027, and payment is 100% due after equipment delivery (cash within 30 days), with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, excl. VAT)",
+    "value": "KRW 1.19bn"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "7.82%"
+   },
+   {
+    "label": "Latest annual revenue (consolidated, FY2025)",
+    "value": "KRW 15.22bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korea's voluntary disclosure system show the size of a specific order relative to a company's recent revenue, which helps shareholders gauge its order flow. Such filings are typically informational and do not by themselves indicate the company's overall financial performance.",
+  "company_short": "WOT Co., Ltd."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204800319",
+ "rcept_dt": "20261204",
+ "corp_code": "00261443",
+ "corp_name": "NC",
+ "corp_name_eng": "NC Corporation",
+ "stock_code": "036570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800319",
+ "summary": {
+  "headline": "NC Corporation: China publishing deal for 5 mobile IPs, contract value KRW 137.5bn (5.69% of revenue)",
+  "what_happened": "NC Corporation filed a corrected disclosure on Dec 4, 2026 for its supply contract covering China publishing of five mobile IPs, first signed on Sep 9, 2021, with Shenzhen Tencent Computer Systems and Hainan Tencent Network Information Technology. The filing fixes the contract end date at Jan 5, 2030, following the decision on the China launch date of 'Lineage M', and lifts the earlier non-disclosure. Two of the five titles, 'Trickster M' and 'Hoyeon', were previously determined not to launch and are excluded from the contract value.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 137.5bn (USD 117.5m)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.69%"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Jan 5, 2030"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Sep 9, 2021"
+   },
+   {
+    "label": "Recent revenue basis (FY2020 consolidated)",
+    "value": "KRW 2.42tn"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected disclosures of major supply contracts usually update the contract terms, value, or end date after facts change, such as a game's launch timing. For shareholders, they show how large overseas publishing deals are valued and when they are expected to end, though the actual period may change based on progress and agreement between the parties.",
+  "company_short": "NC Corporation"
+ }
+}

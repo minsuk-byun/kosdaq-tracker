@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900268",
+ "rcept_dt": "20261204",
+ "corp_code": "01099861",
+ "corp_name": "에이텍모빌리티",
+ "corp_name_eng": "ATEC MOBILITY Co., Ltd",
+ "stock_code": "224110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900268",
+ "summary": {
+  "headline": "ATEC MOBILITY amends Donbuksun auto fare collection supply contract to KRW 6.73bn (10.47% of sales)",
+  "what_happened": "ATEC MOBILITY Co., Ltd filed a correction to its single supply contract for an automatic fare collection system for the Donbuksun line, with the contract value amended from KRW 6,661,772,835 to KRW 6,728,864,393 (VAT excluded). The change was made by an amendment agreement signed on Dec 4, 2026, with counterparty T-money Co., Ltd, and the contract period runs from Feb 23, 2023 to Nov 11, 2027.",
+  "key_numbers": [
+   {
+    "label": "Amended contract value (VAT excluded)",
+    "value": "KRW 6.73bn"
+   },
+   {
+    "label": "Original contract value",
+    "value": "KRW 5.72bn"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "10.47%"
+   },
+   {
+    "label": "Company's recent revenue (2025, standalone)",
+    "value": "KRW 64.28bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 23, 2023 to Nov 11, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction to a previously disclosed supply contract, particularly one that changes the contract value or payment terms, is generally disclosed so shareholders can track updates to the size and timing of expected revenue. Such filings are typically informational and do not by themselves indicate the company's overall financial performance.",
+  "company_short": "ATEC Mobility"
+ }
+}

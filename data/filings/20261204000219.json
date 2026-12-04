@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204000219",
+ "rcept_dt": "20261204",
+ "corp_code": "01579570",
+ "corp_name": "시큐레터",
+ "corp_name_eng": "SecuLetter Co., Ltd.",
+ "stock_code": "418250",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000219",
+ "summary": {
+  "headline": "SecuLetter plans KRW 300m third-party rights offering, 151,976 new shares at KRW 1,974",
+  "what_happened": "On Dec 4, 2026, SecuLetter Co., Ltd.'s board resolved a third-party allotment rights offering of 151,976 new common shares at KRW 1,974 per share, with payment due Dec 14, 2026. The filing states the proceeds will be used for operating funds, and the shares will be allotted to the largest shareholder and locked up for one year.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "151,976 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,974"
+   },
+   {
+    "label": "Funds raised for operating funds",
+    "value": "KRW 300m"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "7,626,216 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings allotted to a specific third party, such as a major shareholder, generally increase the number of shares outstanding and can dilute existing shareholders if they do not participate. Shares issued this way are often subject to lock-up periods that limit their resale for a set time.",
+  "company_short": "SecuLetter"
+ }
+}

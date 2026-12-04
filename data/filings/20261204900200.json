@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900200",
+ "rcept_dt": "20261204",
+ "corp_code": "00867849",
+ "corp_name": "오파스넷",
+ "corp_name_eng": "OPASNET co., Ltd.",
+ "stock_code": "173130",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900200",
+ "summary": {
+  "headline": "OPASNET to cancel 3,389 treasury shares (KRW 28.98m book value) on Dec 14, 2026",
+  "what_happened": "OPASNET co., Ltd.'s board approved on Dec 4, 2026 the cancellation of 3,389 common shares, all previously acquired treasury shares, with a scheduled cancellation date of Dec 14, 2026. The shares arose as fractional shares from the 0.1-share stock dividend approved at the March 28, 2024 annual general meeting, and the cancellation reduces the total number of issued shares but not the share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "3,389 shares"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "13,046,473 shares"
+   },
+   {
+    "label": "Issued shares after cancellation (expected)",
+    "value": "13,043,084 shares"
+   },
+   {
+    "label": "Scheduled book value of cancelled shares",
+    "value": "KRW 28.98m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation reduces the total number of outstanding shares, which changes each remaining shareholder's proportional ownership, while share capital is typically unchanged when the cancelled shares were acquired for this purpose. Such filings are generally administrative in nature and are often tied to fractional shares from stock dividends.",
+  "company_short": "OPASNET"
+ }
+}

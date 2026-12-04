@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900213",
+ "rcept_dt": "20261204",
+ "corp_code": "00605328",
+ "corp_name": "씨앤지하이테크",
+ "corp_name_eng": "C&G Hi Tech Co., Ltd",
+ "stock_code": "264660",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900213",
+ "summary": {
+  "headline": "C&G Hi Tech signs KRW 42.5bn semiconductor equipment supply contract with Samsung Electronics",
+  "what_happened": "C&G Hi Tech Co., Ltd disclosed a single supply contract for semiconductor manufacturing equipment with Samsung Electronics Co., Ltd, with a fixed contract amount of KRW 42.5bn (excluding VAT). The contract was signed on Dec 3, 2026, with a performance period from Dec 3, 2026 to Jun 30, 2027, and the end date may change by agreement between the parties.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 42.5bn (excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "21.68% (vs. 2025 year-end consolidated revenue of KRW 196.2bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance payment, 60% interim payment, 10% balance"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 333.6tn (2025 year-end consolidated)"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of a company's new contracted orders and their size relative to recent revenue, which can indicate the expected scale of upcoming business activity. The contract's timing, payment structure, and any changes to its terms are typically the details investors review in such filings.",
+  "company_short": "C&G Hi Tech"
+ }
+}

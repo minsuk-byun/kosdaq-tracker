@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261204900188",
+ "rcept_dt": "20261204",
+ "corp_code": "01237434",
+ "corp_name": "플리토",
+ "corp_name_eng": "Flitto Inc.",
+ "stock_code": "300080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900188",
+ "summary": {
+  "headline": "Flitto Inc. revises AI data supply contract to KRW 6.89bn (19.15% of sales)",
+  "what_happened": "Flitto Inc. filed a corrected disclosure on Dec 4, 2026 for a single supply contract to provide data for research and development of an AI-based language model to an unnamed global IT company. The confirmed contract amount was revised upward from KRW 4.03bn to KRW 6.89bn following a change order executed on Apr 3, 2026, which increased the order amount. The contract period runs from Oct 2, 2025 to Feb 9, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 6.89bn"
+   },
+   {
+    "label": "Previous contract amount (as corrected)",
+    "value": "KRW 4.03bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "19.15% (previously 11.19%)"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 35.98bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 2, 2025 to Feb 9, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, major supply contract disclosures report the size of a company's new or revised orders relative to its recent sales, so shareholders can gauge the scale of business commitments. Amendments to previously disclosed contracts are typically filed to correct or update the amounts and terms that investors rely on.",
+  "company_short": "Flitto"
+ }
+}
