@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261207900249",
+ "rcept_dt": "20261207",
+ "corp_code": "00298340",
+ "corp_name": "에스티아이",
+ "corp_name_eng": "Systems Technology Incorporated",
+ "stock_code": "039440",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900249",
+ "summary": {
+  "headline": "Systems Technology (STI) wins KRW 96.5bn semiconductor equipment supply deal with Samsung Electronics",
+  "what_happened": "Systems Technology Incorporated (에스티아이) disclosed a single supply contract to supply semiconductor manufacturing equipment in South Korea to Samsung Electronics. The contract runs from Dec 3, 2026 to Apr 5, 2027, with the contract date reported as Dec 4, 2026, and is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 96.5bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "29.4% (relative to recent revenue of KRW 328.1bn, 2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 3, 2026 to Apr 5, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 60% interim payment, 10% balance"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean rules are material orders that show the scale of a company's expected business relative to its recent revenue. Shareholders typically look at the contract size, counterparty, and payment schedule to understand near-term revenue visibility.",
+  "company_short": "Systems Technology (STI)"
+ }
+}

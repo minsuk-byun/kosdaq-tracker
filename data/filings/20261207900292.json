@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900292",
+ "rcept_dt": "20261207",
+ "corp_code": "01573284",
+ "corp_name": "코닉오토메이션",
+ "corp_name_eng": "Kornic Automation Co.Ltd.",
+ "stock_code": "391710",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900292",
+ "summary": {
+  "headline": "Kornic Automation signs KRW 11bn semiconductor clean logistics automation supply contract",
+  "what_happened": "On Dec 4, 2026, Kornic Automation Co.Ltd. signed a single supply contract for a semiconductor clean logistics automation system with a domestic counterparty, with a contract period from Dec 4, 2026 to Apr 3, 2028. The contract amount is KRW 11bn, equal to 36.5% of the company's most recent annual revenue of KRW 30.1bn (based on 2025 financial statements). The filing states the counterparty's identity and detailed contract terms are withheld at the counterparty's request until the disclosure deferral period ends.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, total)",
+    "value": "KRW 11bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "36.5%"
+   },
+   {
+    "label": "Recent revenue (2025 financial statements)",
+    "value": "KRW 30.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Apr 3, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance 30%, interim payments 30% and 30%, balance 10%"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are filed when a contract is large relative to a company's revenue, and they give shareholders information on the company's order book and expected business volume over the contract period. Contracts whose details are deferred at a counterparty's request typically mean shareholders receive limited information until the deferral period ends.",
+  "company_short": "Kornic Automation"
+ }
+}

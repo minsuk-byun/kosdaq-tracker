@@ -3748,5 +3748,375 @@
   "est_dt": "19641113",
   "hm_url": "www.shinhung.co.kr",
   "induty_code": "4659"
+ },
+ "00385363": {
+  "corp_name": "(주)빅텍",
+  "corp_name_eng": "VICTEK. Co., Ltd.",
+  "stock_code": "065450",
+  "corp_cls": "K",
+  "ceo_nm": "임만규",
+  "est_dt": "19960109",
+  "hm_url": "www.victek.co.kr",
+  "induty_code": "27211"
+ },
+ "00781202": {
+  "corp_name": "파이온엑스",
+  "corp_name_eng": "PHIONX",
+  "stock_code": "900100",
+  "corp_cls": "K",
+  "ceo_nm": "이지훈",
+  "est_dt": "19780501",
+  "hm_url": "www.phionx.com",
+  "induty_code": "452"
+ },
+ "01049167": {
+  "corp_name": "롤링스톤(주)",
+  "corp_name_eng": "RollingStone Co., Ltd.",
+  "stock_code": "214610",
+  "corp_cls": "K",
+  "ceo_nm": "이재성",
+  "est_dt": "20090306",
+  "hm_url": "www.rolling-stone.co.kr",
+  "induty_code": "27199"
+ },
+ "00148531": {
+  "corp_name": "제이스코홀딩스(주)",
+  "corp_name_eng": "J Steel Company Holdings Inc.",
+  "stock_code": "023440",
+  "corp_cls": "K",
+  "ceo_nm": "한상민",
+  "est_dt": "19640718",
+  "hm_url": "www.jscoholdings.co.kr",
+  "induty_code": "24121"
+ },
+ "00258102": {
+  "corp_name": "(주)지엔코",
+  "corp_name_eng": "Great New wave Coming Co., Ltd.",
+  "stock_code": "065060",
+  "corp_cls": "K",
+  "ceo_nm": "김석주 (단독대표이사)",
+  "est_dt": "19970531",
+  "hm_url": "www.gnco.co.kr,www.thursdayisland.com",
+  "induty_code": "141"
+ },
+ "00369213": {
+  "corp_name": "(주)폴라리스에이아이",
+  "corp_name_eng": "Polaris AI Corp.",
+  "stock_code": "039980",
+  "corp_cls": "K",
+  "ceo_nm": "윤정희",
+  "est_dt": "19910201",
+  "hm_url": "www.polarisai.co.kr/",
+  "induty_code": "620"
+ },
+ "01573381": {
+  "corp_name": "레이저쎌 주식회사",
+  "corp_name_eng": "Laserssel Co. Ltd.",
+  "stock_code": "412350",
+  "corp_cls": "K",
+  "ceo_nm": "안건준",
+  "est_dt": "20150406",
+  "hm_url": "www.laserssel.com",
+  "induty_code": "29271"
+ },
+ "00989619": {
+  "corp_name": "(주)알테오젠",
+  "corp_name_eng": "Alteogen Inc.",
+  "stock_code": "196170",
+  "corp_cls": "K",
+  "ceo_nm": "전태연",
+  "est_dt": "20080513",
+  "hm_url": "www.alteogen.com",
+  "induty_code": "70113"
+ },
+ "00353610": {
+  "corp_name": "이니텍(주)",
+  "corp_name_eng": "INITECH Co., Ltd.",
+  "stock_code": "053350",
+  "corp_cls": "K",
+  "ceo_nm": "이응길",
+  "est_dt": "19970613",
+  "hm_url": "www.initech.com",
+  "induty_code": "58221"
+ },
+ "01764099": {
+  "corp_name": "(주)링크솔루션",
+  "corp_name_eng": "LINCSOLUTION CO., LTD.",
+  "stock_code": "474650",
+  "corp_cls": "K",
+  "ceo_nm": "최근식",
+  "est_dt": "20150528",
+  "hm_url": "www.lincsolution.com",
+  "induty_code": "29222"
+ },
+ "00453929": {
+  "corp_name": "메디포스트(주)",
+  "corp_name_eng": "MEDIPOSTCO.,LTD.",
+  "stock_code": "078160",
+  "corp_cls": "K",
+  "ceo_nm": "오원일, 민호성 (각자대표)",
+  "est_dt": "20000626",
+  "hm_url": "www.medi-post.co.kr",
+  "induty_code": "211"
+ },
+ "00939942": {
+  "corp_name": "(주)포시에스",
+  "corp_name_eng": "FORCS Co., Ltd.",
+  "stock_code": "189690",
+  "corp_cls": "K",
+  "ceo_nm": "박미경, 조종민",
+  "est_dt": "20080723",
+  "hm_url": "www.forcs.com",
+  "induty_code": "58222"
+ },
+ "00605522": {
+  "corp_name": "(주)아리바이오홀딩스",
+  "corp_name_eng": "ARIBIO Holdings Inc.",
+  "stock_code": "290690",
+  "corp_cls": "K",
+  "ceo_nm": "정재준",
+  "est_dt": "19960702",
+  "hm_url": "www.solux.co.kr",
+  "induty_code": "28422"
+ },
+ "00526872": {
+  "corp_name": "(주)이수앱지스",
+  "corp_name_eng": "ISU Abxis Co., Ltd.",
+  "stock_code": "086890",
+  "corp_cls": "K",
+  "ceo_nm": "유준수",
+  "est_dt": "20010329",
+  "hm_url": "www.abxis.com",
+  "induty_code": "213"
+ },
+ "01246034": {
+  "corp_name": "(주)다이나믹솔루션",
+  "corp_name_eng": "Dynamic solution Co.,Ltd.",
+  "stock_code": "290660",
+  "corp_cls": "K",
+  "ceo_nm": "백명훈",
+  "est_dt": "20100603",
+  "hm_url": "www.neofect.com",
+  "induty_code": "27199"
+ },
+ "00560122": {
+  "corp_name": "(주)한울소재과학",
+  "corp_name_eng": "HanWool Materials Science, Inc.",
+  "stock_code": "091440",
+  "corp_cls": "K",
+  "ceo_nm": "신규철, 임세혁(각자 대표이사)",
+  "est_dt": "20000920",
+  "hm_url": "www.hanwoolms.com",
+  "induty_code": "26410"
+ },
+ "00110750": {
+  "corp_name": "(주)지엠아이벤처",
+  "corp_name_eng": "GMI Venture Co.,Ltd",
+  "stock_code": "019570",
+  "corp_cls": "K",
+  "ceo_nm": "백상현",
+  "est_dt": "19861127",
+  "hm_url": "www.geminivc.co.kr",
+  "induty_code": "64209"
+ },
+ "00346407": {
+  "corp_name": "(주)크레오에스지",
+  "corp_name_eng": "CreoSG Co.,Ltd.",
+  "stock_code": "040350",
+  "corp_cls": "K",
+  "ceo_nm": "이상균",
+  "est_dt": "19970424",
+  "hm_url": "www.curocom.com",
+  "induty_code": "620"
+ },
+ "01168684": {
+  "corp_name": "스튜디오드래곤(주)",
+  "corp_name_eng": "Studio Dragon Corporation",
+  "stock_code": "253450",
+  "corp_cls": "K",
+  "ceo_nm": "Jang Kyung-ik",
+  "est_dt": "20160503",
+  "hm_url": "www.studiodragon.net",
+  "induty_code": "59114"
+ },
+ "01222113": {
+  "corp_name": "(주)인스웨이브",
+  "corp_name_eng": "Inswave Co., Ltd.",
+  "stock_code": "450520",
+  "corp_cls": "K",
+  "ceo_nm": "어세룡",
+  "est_dt": "20020415",
+  "hm_url": "www.inswave.com",
+  "induty_code": "58222"
+ },
+ "00379229": {
+  "corp_name": "(주)에스에이티",
+  "corp_name_eng": "SystemandApplicationTechnologiesInc.",
+  "stock_code": "060540",
+  "corp_cls": "K",
+  "ceo_nm": "정성원, 김희창 (각자 대표이사)",
+  "est_dt": "19981221",
+  "hm_url": "www.satech.co.kr",
+  "induty_code": "27215"
+ },
+ "00138446": {
+  "corp_name": "(주)아가방앤컴퍼니",
+  "corp_name_eng": "AGABANG&COMPANY",
+  "stock_code": "013990",
+  "corp_cls": "K",
+  "ceo_nm": "신상국",
+  "est_dt": "19790402",
+  "hm_url": "www.agabang.com",
+  "induty_code": "46414"
+ },
+ "00642897": {
+  "corp_name": "브레인즈컴퍼니(주)",
+  "corp_name_eng": "Brainzcompany Co., Ltd.",
+  "stock_code": "099390",
+  "corp_cls": "K",
+  "ceo_nm": "강선근",
+  "est_dt": "20000316",
+  "hm_url": "www.brainz.co.kr",
+  "induty_code": "58221"
+ },
+ "00170026": {
+  "corp_name": "(주)시공테크",
+  "corp_name_eng": "SIGONG TECH Co.,Ltd.",
+  "stock_code": "020710",
+  "corp_cls": "K",
+  "ceo_nm": "김승태",
+  "est_dt": "19880219",
+  "hm_url": "www.sigongtech.co.kr",
+  "induty_code": "732"
+ },
+ "01573284": {
+  "corp_name": "코닉오토메이션(주)",
+  "corp_name_eng": "Kornic Automation Co.Ltd.",
+  "stock_code": "391710",
+  "corp_cls": "K",
+  "ceo_nm": "서종휘 김호정",
+  "est_dt": "20210609",
+  "hm_url": "",
+  "induty_code": "292"
+ },
+ "00923826": {
+  "corp_name": "(주)일월지엠엘",
+  "corp_name_eng": "ILWOUL GML Co.,Ltd",
+  "stock_code": "178780",
+  "corp_cls": "K",
+  "ceo_nm": "김영동, 이광모(각자대표이사)",
+  "est_dt": "20060801",
+  "hm_url": "www.ilwoulgml.co.kr",
+  "induty_code": "468"
+ },
+ "01513440": {
+  "corp_name": "(주)파이버프로",
+  "corp_name_eng": "FIBERPRO, Inc.",
+  "stock_code": "368770",
+  "corp_cls": "K",
+  "ceo_nm": "고연완",
+  "est_dt": "20201013",
+  "hm_url": "www.fiberpro.com",
+  "induty_code": "27219"
+ },
+ "00298340": {
+  "corp_name": "(주)에스티아이",
+  "corp_name_eng": "Systems Technology Incorporated",
+  "stock_code": "039440",
+  "corp_cls": "K",
+  "ceo_nm": "서인수, 이우석 (각자대표)",
+  "est_dt": "19970710",
+  "hm_url": "www.stinc.co.kr",
+  "induty_code": "29271"
+ },
+ "00145163": {
+  "corp_name": "파미셀(주)",
+  "corp_name_eng": "Pharmicell Co.,Ltd.",
+  "stock_code": "005690",
+  "corp_cls": "Y",
+  "ceo_nm": "김현수",
+  "est_dt": "19680820",
+  "hm_url": "www.pharmicell.com",
+  "induty_code": "262"
+ },
+ "01310269": {
+  "corp_name": "아이파크현대산업개발(주)",
+  "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+  "stock_code": "294870",
+  "corp_cls": "Y",
+  "ceo_nm": "정경구",
+  "est_dt": "20180502",
+  "hm_url": "www.ipark-dvp.com",
+  "induty_code": "411"
+ },
+ "00156150": {
+  "corp_name": "(주)엑시큐어하이트론",
+  "corp_name_eng": "EXICURE HITRON INC.",
+  "stock_code": "019490",
+  "corp_cls": "Y",
+  "ceo_nm": "김정수, 장윤식(공동대표이사)",
+  "est_dt": "19861110",
+  "hm_url": "www.hitron.co.kr",
+  "induty_code": "265"
+ },
+ "00353878": {
+  "corp_name": "다스코(주)",
+  "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+  "stock_code": "058730",
+  "corp_cls": "Y",
+  "ceo_nm": "한상원, 한남철",
+  "est_dt": "19960126",
+  "hm_url": "www.dasco.kr",
+  "induty_code": "25112"
+ },
+ "00109806": {
+  "corp_name": "(주)삼일씨엔에스",
+  "corp_name_eng": "SAMIL C&S CO.,LTD",
+  "stock_code": "004440",
+  "corp_cls": "Y",
+  "ceo_nm": "배강열,장기철,문용진",
+  "est_dt": "19651231",
+  "hm_url": "www.esamil.com",
+  "induty_code": "23325"
+ },
+ "00904672": {
+  "corp_name": "넷마블(주)",
+  "corp_name_eng": "Netmarble Corporation",
+  "stock_code": "251270",
+  "corp_cls": "Y",
+  "ceo_nm": "김병규",
+  "est_dt": "20111117",
+  "hm_url": "company.netmarble.com",
+  "induty_code": "5821"
+ },
+ "00150828": {
+  "corp_name": "진흥기업(주)",
+  "corp_name_eng": "CHINHUNG INTERNATIONAL INC",
+  "stock_code": "002780",
+  "corp_cls": "Y",
+  "ceo_nm": "김태균",
+  "est_dt": "19590903",
+  "hm_url": "www.chinhung.co.kr",
+  "induty_code": "41221"
+ },
+ "00168401": {
+  "corp_name": "(주)금비",
+  "corp_name_eng": "KUMBI CO.,LTD",
+  "stock_code": "008870",
+  "corp_cls": "Y",
+  "ceo_nm": "고기영",
+  "est_dt": "19730605",
+  "hm_url": "www.e-kumbi.co.kr",
+  "induty_code": "23192"
+ },
+ "00141626": {
+  "corp_name": "(주)오리엔트바이오",
+  "corp_name_eng": "ORIENTBIO Inc.",
+  "stock_code": "002630",
+  "corp_cls": "Y",
+  "ceo_nm": "장재진",
+  "est_dt": "19590416",
+  "hm_url": "www.orientbio.co.kr/",
+  "induty_code": "212"
  }
 }

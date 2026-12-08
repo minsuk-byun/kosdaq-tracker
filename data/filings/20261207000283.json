@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000283",
+ "rcept_dt": "20261207",
+ "corp_code": "01235296",
+ "corp_name": "셀리드",
+ "corp_name_eng": "Cellid Co., Ltd.",
+ "stock_code": "299660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000283",
+ "summary": {
+  "headline": "Cellid Co., Ltd. announces KRW 10bn third-party rights offering; new shares to be issued at KRW 1,738",
+  "what_happened": "Cellid Co., Ltd.'s board approved on Sep 21, 2026 a third-party allotment rights offering of 5,753,739 common shares at KRW 1,738 per share, with the stated purpose of securing operating funds. In a corrected filing dated Dec 7, 2026, the payment date was changed from Dec 8, 2026 to Feb 2, 2027, the new shares' dividend start date from Jan 1, 2026 to Jan 1, 2027, and the listing date from Dec 29, 2026 to Feb 25, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "5,753,739 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,738"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 9,999,998,382 (KRW 10bn, rounded)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "29,502,977 common shares"
+   },
+   {
+    "label": "Revised payment date",
+    "value": "Feb 2, 2027 (previously Dec 8, 2026)"
+   },
+   {
+    "label": "Revised listing date",
+    "value": "Feb 25, 2027 (previously Dec 29, 2026)"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering issues new shares to selected investors instead of existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and may change who holds control of the company. Schedule changes in such filings typically affect when the new shares are paid for, begin receiving dividends, and become tradable.",
+  "company_short": "Cellid"
+ }
+}

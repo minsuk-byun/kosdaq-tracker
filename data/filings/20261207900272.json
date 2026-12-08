@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900272",
+ "rcept_dt": "20261207",
+ "corp_code": "01513440",
+ "corp_name": "파이버프로",
+ "corp_name_eng": "FIBERPRO, Inc.",
+ "stock_code": "368770",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900272",
+ "summary": {
+  "headline": "FIBERPRO signs IMU supply contract with Halcon Systems worth KRW 5.53bn",
+  "what_happened": "FIBERPRO, Inc. disclosed a single supply contract for inertial measurement units (IMUs) with Halcon Systems L.L.C, with the contract signed on Dec 4, 2026. Supply is to the United Arab Emirates, with a contract period from Dec 4, 2026 to Jun 30, 2027, and payment due within 60 days after delivery (Net 60 days by T/T). The contract is USD-denominated (USD 4,183,338), converted at the initial published rate of 1,321.00 KRW/USD.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 5.53bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 4,183,338"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "12.71%"
+   },
+   {
+    "label": "Recent revenue",
+    "value": "KRW 43.47bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required when a contract is large relative to a company's revenue, so they let shareholders see the scale of new business. Such filings are typically based on initial contract terms, which may be revised during performance and are often followed by correction filings if material changes occur.",
+  "company_short": "FIBERPRO"
+ }
+}

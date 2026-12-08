@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261207800773",
+ "rcept_dt": "20261207",
+ "corp_code": "00109806",
+ "corp_name": "삼일씨엔에스",
+ "corp_name_eng": "SAMIL C&S CO.,LTD",
+ "stock_code": "004440",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800773",
+ "summary": {
+  "headline": "Samil C&S wins KRW 21.4bn contract for Siecheon Bridge steel structure work",
+  "what_happened": "Samil C&S disclosed a single supply contract for steel structure work on the Siecheon Bridge (시천대교 강구조물 공사) in Dangha-dong, Seo-gu, Incheon. The contract, signed on Dec 5, 2026, is with Hyundai E&C, Yuho Industrial Development and Gyeonggi General Construction, and runs from Dec 11, 2026 to Dec 31, 2028. The filing states the contract amount is on a supply-value basis and may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 21.4bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "9.59%"
+   },
+   {
+    "label": "Latest revenue (end-2025)",
+    "value": "KRW 223.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Dec 31, 2028"
+   }
+  ],
+  "why_it_matters": "Large single contracts disclosed under Korean rules are typically reported when they are significant relative to a company's recent sales, giving shareholders visibility into order intake and expected project revenue. Contract amounts and periods in such filings can change as work progresses.",
+  "company_short": "Samil C&S"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900631",
+ "rcept_dt": "20261207",
+ "corp_code": "00524421",
+ "corp_name": "테스",
+ "corp_name_eng": "TESCO.,LTD.",
+ "stock_code": "095610",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900631",
+ "summary": {
+  "headline": "TESCO signs KRW 18.4bn semiconductor equipment supply contract with SK hynix",
+  "what_happened": "TESCO.,LTD. disclosed a single supply contract for semiconductor manufacturing equipment with SK hynix, a Korean company engaged in semiconductor manufacturing and sales, for delivery within South Korea. The contract was signed on Dec 6, 2026, with a contract period from Dec 6, 2026 to May 31, 2027, and is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 18.4bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated in filing)",
+    "value": "5.24%"
+   },
+   {
+    "label": "Recent revenue of TESCO (consolidated, per latest audited report)",
+    "value": "KRW 351.1bn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after equipment delivery (FOB), 10% after set-up completion"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 6, 2026 to May 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures report the value and terms of a company's individual large orders, which can help shareholders gauge the scale of a contract relative to the company's revenue. The actual effect on a company's financial results depends on factors such as delivery timing and payment completion, which the filing does not fully quantify.",
+  "company_short": "TESCO"
+ }
+}

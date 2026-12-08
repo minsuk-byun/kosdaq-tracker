@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800379",
+ "rcept_dt": "20261207",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800379",
+ "summary": {
+  "headline": "Kolon Global wins KRW 111bn P5 external power-tunnel construction contract from Samsung Electronics",
+  "what_happened": "Kolon Global Corporation disclosed on Dec 7, 2026 that it signed a single supply contract, classified as a construction order, for the P5 external connection power-tunnel construction project with Samsung Electronics Co., Ltd. The work covers building shafts and power tunnels at Godeok-dong, Pyeongtaek-si, Gyeonggi-do, with contract signing dated Dec 4, 2026 and a contract period from Dec 21, 2026 to Nov 30, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 111bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "4.13%"
+   },
+   {
+    "label": "Latest revenue (consolidated, end-2025)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 35 months from actual start"
+   },
+   {
+    "label": "Planned construction start",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "Large single construction contracts in Korea are typically disclosed because they can affect a construction company's order backlog and future revenue visibility, with the impact depending on contract size relative to annual sales. Payment terms, schedule and amount may change as work progresses, as the filing notes.",
+  "company_short": "Kolon Global"
+ }
+}

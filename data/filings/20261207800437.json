@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800437",
+ "rcept_dt": "20261207",
+ "corp_code": "00161116",
+ "corp_name": "HL D&I",
+ "corp_name_eng": "HL D&I HALLA CORPORATION",
+ "stock_code": "014790",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800437",
+ "summary": {
+  "headline": "HL D&I amends Jeonju Seosin-dong redevelopment contract period; key contract value KRW 175bn",
+  "what_happened": "HL D&I filed a corrected disclosure on Dec 7, 2026 for its supply contract for the Jeonju Seosin-dong Gamnamu-gol housing redevelopment project, changing the contract period to Dec 21, 2023 – Oct 20, 2026 following the start of construction and submission of completion documents. The company reported that it notified the client of construction completion on Oct 20, 2026, and received partial completion approval on Nov 25, 2026, with full completion approval expected.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company)",
+    "value": "KRW 175bn"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 583.6bn"
+   },
+   {
+    "label": "Company share of project",
+    "value": "30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2023 – Oct 20, 2026"
+   },
+   {
+    "label": "Scale of project",
+    "value": "28 buildings, 1,914 households"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of this type typically update contract timing or value after construction milestones or final settlement, and may signal changes in expected revenue recognition for shareholders. Contract amounts can change under the terms of the construction agreement, and the company has stated it will file a further correction if the contract amount changes after final settlement with the client.",
+  "company_short": "HL D&I"
+ }
+}

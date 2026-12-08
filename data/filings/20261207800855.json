@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800855",
+ "rcept_dt": "20261207",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800855",
+ "summary": {
+  "headline": "Development Advance Solution amends KRW 9.94bn Yulchon 1st Industrial Complex water works contract",
+  "what_happened": "Development Advance Solution Co., Ltd. filed a corrected disclosure of its single supply contract for the Yulchon 1st Industrial Complex Jeongbae Water Treatment Plant modernization project, with the counterparty Gwangyang Bay Free Economic Zone Authority. The amendment changed the contract amount from KRW 9,408,334,400 to KRW 9,941,268,000 (VAT included) and extended the contract end date from Jan 7, 2027 to Mar 8, 2027, with the reason given as a contract change.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT incl.)",
+    "value": "KRW 9.94bn (previously KRW 9.41bn)"
+   },
+   {
+    "label": "Revised ratio to recent revenue",
+    "value": "2.63% (previously 2.49%)"
+   },
+   {
+    "label": "Recent revenue (end-2023, consolidated)",
+    "value": "KRW 378.09bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 10, 2024 to Mar 8, 2027 (28 months)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Sep 9, 2024"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea typically reflect changes in contract value or schedule, which can affect the expected revenue timing and size of a company's order backlog. Such filings are generally disclosed so shareholders can track changes to previously announced contracts; amounts and dates may still change as construction progresses.",
+  "company_short": "Development Advance Solution"
+ }
+}

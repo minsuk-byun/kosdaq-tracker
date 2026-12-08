@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000041",
+ "rcept_dt": "20261208",
+ "corp_code": "00781202",
+ "corp_name": "파이온엑스",
+ "corp_name_eng": "PHIONX",
+ "stock_code": "900100",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000041",
+ "summary": {
+  "headline": "PHIONX: Rights offering corrected after subscription results; 112,900 new common shares, KRW 118m",
+  "what_happened": "PHIONX (formerly Ameridge Corporation) filed a correction on Dec 8, 2026 to its rights offering decision, revising the number of new common shares to 112,900 (from 1,912,045) and the operating funds raised to KRW 118,093,400 (from KRW 1,999,999,070), following the subscription results. The offering was set at a confirmed issue price of KRW 1,046 per share, with general public subscription on Nov 17-18, 2026 and payment due Nov 20, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "112,900"
+   },
+   {
+    "label": "Operating funds raised (corrected)",
+    "value": "KRW 118m"
+   },
+   {
+    "label": "Confirmed issue price per share",
+    "value": "KRW 1,046"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "30%"
+   },
+   {
+    "label": "Trading listing date for new shares",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Rights and public offerings of new shares generally increase the total number of shares outstanding, which can dilute the ownership percentage of existing shareholders, and the proceeds are typically used for stated purposes such as operating funds or debt repayment. Corrections to such filings after subscription results usually reflect the actual number of shares sold and the actual proceeds received.",
+  "company_short": "PHIONX"
+ }
+}

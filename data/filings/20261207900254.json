@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207900254",
+ "rcept_dt": "20261207",
+ "corp_code": "01237434",
+ "corp_name": "플리토",
+ "corp_name_eng": "Flitto Inc.",
+ "stock_code": "300080",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900254",
+ "summary": {
+  "headline": "Flitto Inc. to set up US unit Vogl AI Inc. with USD 2m investment (KRW 2.63bn)",
+  "what_happened": "Flitto Inc.'s board approved on Dec 7, 2026 a cash investment in Vogl AI Inc., a newly established US subsidiary, acquiring 200,000,000 new shares, a 100% stake. The total investment is USD 2,000,000, converted to KRW 2,634,600,000 at the board-date rate of KRW 1,317.30/USD; the planned acquisition date is Jan 7, 2027, and the stated purpose is expanding overseas sales channels and the global business of the Vogl solution.",
+  "key_numbers": [
+   {
+    "label": "Total investment amount",
+    "value": "KRW 2.63bn (USD 2,000,000)"
+   },
+   {
+    "label": "Shares acquired / ownership",
+    "value": "200,000,000 shares, 100%"
+   },
+   {
+    "label": "Share of company's equity",
+    "value": "15.15%"
+   },
+   {
+    "label": "Share of total assets (latest fiscal year-end)",
+    "value": "10.72%"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Jan 7, 2027"
+   }
+  ],
+  "why_it_matters": "Investments in newly established overseas subsidiaries are generally disclosed to show how a company is allocating capital toward expansion, which shareholders typically assess against the size of the investment relative to the company's equity and assets. Such filings also indicate that the subsidiary's financial details are limited because it is newly formed.",
+  "company_short": "Flitto"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000380",
+ "rcept_dt": "20261207",
+ "corp_code": "00453929",
+ "corp_name": "메디포스트",
+ "corp_name_eng": "MEDIPOSTCO.,LTD.",
+ "stock_code": "078160",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000380",
+ "summary": {
+  "headline": "MediPost to absorb subsidiary Immunique via small-scale merger; key ratio 1:0.0980692",
+  "what_happened": "MediPost Co., Ltd. (KOSDAQ-listed) resolved on Dec 7, 2026 to absorb its subsidiary IMMUNIQUE Inc., an unlisted cell therapy R&D company, through a small-scale merger in which MediPost survives. Under the agreed merger ratio of 1:0.0980692, Immunique shareholders will receive new MediPost common shares, and the merger is scheduled to take effect on Feb 11, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (MediPost : Immunique)",
+    "value": "1 : 0.0980692"
+   },
+   {
+    "label": "New shares to be issued",
+    "value": "42,333 common shares (about 0.11% of 39,204,603 outstanding)"
+   },
+   {
+    "label": "MediPost per-share value",
+    "value": "KRW 9,167"
+   },
+   {
+    "label": "Immunique per-share value (adopted)",
+    "value": "KRW 899"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Feb 11, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, mergers between a parent and its wholly or majority-owned subsidiary often aim to consolidate operations and reduce administrative costs, and they typically dilute existing shareholders' stake slightly through new share issuance. Shareholders generally weigh the merger ratio, valuation methodology and any appraisal or dissent rights when assessing such filings.",
+  "company_short": "MediPost"
+ }
+}

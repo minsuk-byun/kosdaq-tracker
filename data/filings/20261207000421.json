@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000421",
+ "rcept_dt": "20261207",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "[첨부추가]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000421",
+ "summary": {
+  "headline": "SUNGHO ELECTRONICS to absorb Hae Sung Chemical in a no-new-shares merger; effective Apr 1, 2027",
+  "what_happened": "SUNGHO ELECTRONICS CORP.'s board approved on Dec 7, 2026 the absorption merger of its indirect subsidiary Hae Sung Chemical Co., Ltd., with SUNGHO ELECTRONICS as the surviving company and Hae Sung Chemical dissolved. The merger ratio is 1.0000000 : 0.0000000 and no new shares will be issued, so the filing states there is no change in management control or largest shareholder. The merger is scheduled to take effect on Apr 1, 2027, subject to the schedule and conditions in the filing.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (SUNGHO : Hae Sung Chemical)",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   },
+   {
+    "label": "Hae Sung Chemical total assets (FY2025)",
+    "value": "KRW 15,962,192,425"
+   },
+   {
+    "label": "Hae Sung Chemical net profit (FY2025)",
+    "value": "KRW 271,205,626"
+   },
+   {
+    "label": "Hae Sung Chemical revenue (FY2025)",
+    "value": "KRW 7,046,332,601"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Apr 1, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger in which the surviving company issues no new shares generally proceeds without a shareholder meeting and without share-purchase rights for the surviving company's shareholders, and such mergers typically do not dilute existing holders. Filings of this type are usually part of intra-group restructuring, which may be followed by further merger filings.",
+  "company_short": "SUNGHO ELECTRONICS"
+ }
+}

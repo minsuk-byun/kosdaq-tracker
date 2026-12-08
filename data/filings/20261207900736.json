@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900736",
+ "rcept_dt": "20261207",
+ "corp_code": "00939942",
+ "corp_name": "포시에스",
+ "corp_name_eng": "FORCS Co., Ltd.",
+ "stock_code": "189690",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900736",
+ "summary": {
+  "headline": "FORCS to cancel 378,210 treasury shares worth KRW 930m, effective Jan 20, 2027",
+  "what_happened": "FORCS Co., Ltd.'s board approved on Dec 7, 2026 the cancellation of 378,210 common shares already held as treasury stock, with an expected cancellation amount of KRW 930m based on book value. The planned cancellation date is Jan 20, 2027, which the filing notes may change depending on coordination with authorities and practical procedures.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "378,210 shares"
+   },
+   {
+    "label": "Shares outstanding before cancellation",
+    "value": "27,321,969 shares"
+   },
+   {
+    "label": "Shares outstanding after cancellation (expected)",
+    "value": "26,943,759 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 930m"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Jan 20, 2027"
+   }
+  ],
+  "why_it_matters": "Treasury share cancellations reduce the total number of issued shares outstanding without reducing registered capital, so each remaining share represents a larger proportion of the company. Such filings are generally made to return repurchased shares to a cancelled state, and the company states the purpose as enhancing shareholder value.",
+  "company_short": "FORCS"
+ }
+}

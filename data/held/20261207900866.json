@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900866",
+ "rcept_dt": "20261207",
+ "corp_code": "01217865",
+ "corp_name": "프롬바이오",
+ "corp_name_eng": "From Bio Co., Ltd.",
+ "stock_code": "377220",
+ "corp_cls": "K",
+ "report_nm": "기타주요경영사항              (일반공모증자(소액공모) 유상증자 결정 철회)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900866",
+ "text": "프롬바이오/기타 주요경영사항/(2026.12.07)기타 주요경영사항(일반공모증자(소액공모) 유상증자 결정 철회)\n기타 주요경영사항\n1. 제출사유\n일반공모증자(소액공모) 유상증자 결정 철회\n2. 주요내용\n1. 개요 당사는 2026년 12월 3일 최초 이사회 결의를 통해 유상증자발행을 결정하여 관련 공시를 진행하였습니다. 1) 유상증자 결정 철회\n가. 최초공시제출일 및 이사회일: 2026년 12월 3일\n나. 발행예정주식수 : 기명식 보통주 2,831,000주\n다. 발행예정금액 : 2,624,337,000원\n라. 신주발행예정가액 : 927원\n마. 청약예정일 : 2026년 12월 14일\n바. 납입(예정)일 : 2026년 12월 17일\n사. 자금조달 목적 : 운영자금\n아. 증자방식 : 일반공모(소액공모) 2. 철회 사유 당사는 일반공모 유상증자(소액공모) 방식으로 신주가 발행될 경우 신주의 집중 배정에 따른 기존 주주의 지분가치 훼손과, 의무보유 대상이 아닌 신주가 단기간에 매도될 경우 주가 변동성이 확대될 우려가 있음을 고려하여 유상증자발행 결정을 철회합니다.\n3. 결정(발생)일자\n2026-12-07\n4. 기타 투자판단에 참고할 사항\n1. 관련 공시\n- 2026.12.03 주요사항보고서(유상증자결정)",
+ "summary": {
+  "headline": "From Bio withdraws KRW 2.6bn rights offering decided on Dec 3, 2026",
+  "what_happened": "On Dec 7, 2026, From Bio Co., Ltd. announced it has withdrawn its decision on a general public (small-amount) rights offering, which its board had first approved on Dec 3, 2026. The company cited concerns that concentrated allotment of new shares could impair existing shareholders' stake value and that unlocked new shares sold in the short term could increase share price volatility.",
+  "key_numbers": [
+   {
+    "label": "Planned new shares withdrawn",
+    "value": "2,831,000 common shares"
+   },
+   {
+    "label": "Planned issuance amount withdrawn",
+    "value": "KRW 2.62bn"
+   },
+   {
+    "label": "Planned issue price per share",
+    "value": "KRW 927"
+   },
+   {
+    "label": "Originally planned subscription date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a withdrawn rights offering means the planned issuance of new shares and the associated capital raise will not proceed as originally announced, so existing shareholders are not diluted by that issuance. Withdrawals of this kind are generally disclosed to inform investors that the previously stated funding plan, including its stated use of operating funds, has been cancelled.",
+  "company_short": "From Bio"
+ },
+ "held_reasons": [
+  "number not in source: 2.6bn"
+ ]
+}

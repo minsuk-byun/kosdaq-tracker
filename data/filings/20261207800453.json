@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800453",
+ "rcept_dt": "20261207",
+ "corp_code": "00168401",
+ "corp_name": "금비",
+ "corp_name_eng": "KUMBI CO.,LTD",
+ "stock_code": "008870",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800453",
+ "summary": {
+  "headline": "KUMBI CO.,LTD declares KRW 800 cash dividend per common share, total KRW 800m",
+  "what_happened": "KUMBI CO.,LTD's board approved a year-end cash dividend of KRW 800 per common share on Dec 7, 2026, with a total dividend amount of KRW 800m, based on a record date of Sep 30, 2026. The dividend is subject to approval at the shareholders' meeting scheduled for Dec 22, 2026, and the filing states it may change following the external auditor's review and the shareholder approval process.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 800"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 800m"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "2.01%"
+   },
+   {
+    "label": "Record date",
+    "value": "Sep 30, 2026"
+   },
+   {
+    "label": "Shareholders' meeting date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type means the company has proposed a cash payout to shareholders of record on the stated record date, typically subject to shareholder approval at a general meeting. Such figures are usually presented for shareholders to review, and the final amount can change if approval or audit results differ.",
+  "company_short": "KUMBI"
+ }
+}

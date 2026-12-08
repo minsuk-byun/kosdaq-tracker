@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208800001",
+ "rcept_dt": "20261208",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800001",
+ "summary": {
+  "headline": "LIG Defense&Aerospace wins KRW 57.8bn supply contract with Defense Acquisition Program Administration",
+  "what_happened": "LIG Defense&Aerospace Co., Ltd. disclosed on Dec 8, 2026 that it signed a supply contract worth KRW 57,782,000,000 with the Defense Acquisition Program Administration (DAPA) in South Korea for mass production of underwater autonomous mine detection units. The contract period runs from Dec 7, 2026 to Dec 31, 2029, and the contract date is Dec 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 57.78bn (excluding VAT)"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "1.34% of recent revenue of KRW 4.31tn (2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 7, 2026 to Dec 31, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance payment included; payment per defense industry down-payment and interim payment rules"
+   }
+  ],
+  "why_it_matters": "Large supply contracts from government defense customers typically provide shareholders with visibility into future revenue over the contract period, though actual amounts and timing can change as projects progress. Filings of this type are generally disclosed to inform investors of material business wins.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

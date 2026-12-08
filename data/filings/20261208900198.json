@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900198",
+ "rcept_dt": "20261208",
+ "corp_code": "00385363",
+ "corp_name": "빅텍",
+ "corp_name_eng": "VICTEK. Co., Ltd.",
+ "stock_code": "065450",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900198",
+ "summary": {
+  "headline": "VICTEK signs KRW 7.5bn export supply deal for K2 tank thermal imaging units with Hanwha Systems",
+  "what_happened": "On Dec 8, 2026, VICTEK Co., Ltd. disclosed a single supply contract for thermal imaging units for export K2 tanks, with Hanwha Systems Co., Ltd. as counterparty. The contract is unconditional, runs from Dec 8, 2026 to Feb 15, 2029, and will be produced in-house, with payment due in cash within 10 days after delivery.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 7.50bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "9.03%"
+   },
+   {
+    "label": "VICTEK recent revenue (FY2025 consolidated)",
+    "value": "KRW 82.96bn"
+   },
+   {
+    "label": "Counterparty recent revenue (FY2025 consolidated)",
+    "value": "KRW 3,664.15bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Feb 15, 2029"
+   }
+  ],
+  "why_it_matters": "Single-supply contract disclosures report a specific order that a listed company has won, typically showing the scale of that order relative to its revenue and the length of time it covers. Shareholders often use these filings to gauge future revenue visibility, though contract values and terms can change as projects progress.",
+  "company_short": "VICTEK"
+ }
+}

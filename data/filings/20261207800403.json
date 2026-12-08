@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800403",
+ "rcept_dt": "20261207",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800403",
+ "summary": {
+  "headline": "KOLON CORPORATION subsidiary wins KRW 111bn P5 underground power-tunnel construction contract from Samsung Electronics",
+  "what_happened": "Kolon Global, a subsidiary of KOLON CORPORATION, signed a construction contract (P5 external connected power tunnel works) with Samsung Electronics on Dec 4, 2026, covering shaft and power-tunnel construction at Gudeok-dong, Pyeongtaek-si, Gyeonggi-do. The contract period runs from Dec 21, 2026 to Nov 30, 2029, with payment on a progress-billing basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 111bn"
+   },
+   {
+    "label": "Latest revenue (end-2025, consolidated)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Contract as % of revenue (as stated)",
+    "value": "4.13%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Nov 30, 2029"
+   },
+   {
+    "label": "Construction duration",
+    "value": "About 35 months from actual start"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed by Korean listed companies typically indicate new order backlog for the group, and contract amounts and periods may be adjusted as work progresses. Shareholders usually track such filings to understand the scale of future revenue relative to the company's sales.",
+  "company_short": "Kolon"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000312",
+ "rcept_dt": "20261207",
+ "corp_code": "00526872",
+ "corp_name": "이수앱지스",
+ "corp_name_eng": "ISU Abxis Co., Ltd.",
+ "stock_code": "086890",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000312",
+ "summary": {
+  "headline": "ISU Abxis issues KRW 40bn private convertible bonds, conversion price KRW 3,225 per share",
+  "what_happened": "On Dec 7, 2026, ISU Abxis Co., Ltd.'s board resolved to issue its 9th series of unsecured, non-guaranteed private convertible bonds with a total face value of KRW 40bn. The bonds carry a 0.0% coupon, mature on Dec 15, 2029, and are convertible into common shares at KRW 3,225 per share during the period from Dec 15, 2027 to Nov 15, 2029, with payment due Dec 15, 2026. Proceeds are allocated to operating funds (KRW 18,366m) and repayment of debt (KRW 21,634m), and the bonds were placed with investment funds and trust accounts including Nautic-DS Bio New Technology Investment Fund No. 1 (KRW 22.5bn).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 40bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 3,225 per share"
+   },
+   {
+    "label": "Number of shares issuable on conversion",
+    "value": "12,403,100 shares"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 15, 2029"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Allocation to debt repayment",
+    "value": "KRW 21,633,866,908"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances like this one can dilute existing shareholders if the bonds are converted into new shares, and their terms (conversion price, put and call options) determine how much dilution is possible. Shareholders typically review the conversion terms, the use of proceeds, and the investors involved to assess potential effects on share count and ownership.",
+  "company_short": "ISU Abxis"
+ }
+}

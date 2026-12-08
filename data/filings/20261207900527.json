@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900527",
+ "rcept_dt": "20261207",
+ "corp_code": "00346407",
+ "corp_name": "크레오에스지",
+ "corp_name_eng": "CreoSG Co.,Ltd.",
+ "stock_code": "040350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900527",
+ "summary": {
+  "headline": "CreoSG: Largest shareholder Curo Holdings extends KRW 3.65bn share pledge to Dec 2026 (amended filing)",
+  "what_happened": "CreoSG Co., Ltd. filed a corrected disclosure on Dec 7, 2026 regarding a share pledge contract tied to a change in largest shareholder. The pledge, made by largest shareholder Curo Holdings Co., Ltd. in favor of Q Capital Partners Co., Ltd., is a re-contract that extends the pledge period, which the filing states changed the pledge period and contract date. The filing also states that the second, third and fourth largest shareholders are affiliates of the company and that any change in the largest shareholder would have no substantive effect on management control.",
+  "key_numbers": [
+   {
+    "label": "Pledge amount (this contract)",
+    "value": "KRW 3.65bn"
+   },
+   {
+    "label": "Total borrowings of largest shareholder",
+    "value": "KRW 20.5bn"
+   },
+   {
+    "label": "Total pledged amount of largest shareholder",
+    "value": "KRW 24.04bn"
+   },
+   {
+    "label": "Largest shareholder's ownership after filing",
+    "value": "19.92%"
+   },
+   {
+    "label": "Shares pledged under this contract",
+    "value": "433,564 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, share pledge filings by a largest shareholder typically disclose that shares held as collateral could be transferred to the lender if the borrower defaults or collateral falls short, which may lead to a change in control. Such filings are generally used by investors to monitor the financial pressure and ownership stability of the controlling shareholder.",
+  "company_short": "CreoSG"
+ }
+}

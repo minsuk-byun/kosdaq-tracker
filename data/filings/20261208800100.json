@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208800100",
+ "rcept_dt": "20261208",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800100",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 73.4bn road construction contract; end date extended to Sep 8, 2027",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure on Dec 8, 2026 for a single supply contract for the National Road No. 42 Hoengseong Anheung–Bangrim 1 road construction project, with the procurement agency PPS (Public Procurement Service) acting for the Ministry of Land, Infrastructure and Transport's Wonju Regional Land Management Office. The company stated that the contract period end date was changed from Jun 9, 2027 to Sep 8, 2027 due to a construction contract modification.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, VAT included)",
+    "value": "KRW 73.4bn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 97.8bn"
+   },
+   {
+    "label": "Company stake applied",
+    "value": "75%"
+   },
+   {
+    "label": "Recent revenue (2019 consolidated basis), as stated",
+    "value": "KRW 236.2bn"
+   },
+   {
+    "label": "Revenue ratio, as stated",
+    "value": "31.07%"
+   },
+   {
+    "label": "Contract period end date (revised)",
+    "value": "Sep 8, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update contract terms such as completion dates or amounts after changes to the underlying project, and they are filed so investors have accurate information on a company's order backlog. Contract amounts disclosed in such filings are often subject to change during project execution, as the filing itself notes.",
+  "company_short": "Namkwang E&C"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208900080",
+ "rcept_dt": "20261208",
+ "corp_code": "01569102",
+ "corp_name": "라이콤",
+ "corp_name_eng": "LiComm Co., Ltd.",
+ "stock_code": "388790",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900080",
+ "summary": {
+  "headline": "LiComm signs KRW 1.79bn overseas supply deal for optical amplifiers with 1Finity",
+  "what_happened": "LiComm Co., Ltd. disclosed a single supply contract, dated Dec 7, 2026, to supply optical amplifiers used in data center interconnect (DCI) to counterparty 1Finity, with overseas delivery. The contract runs from Dec 7, 2026 to Feb 21, 2028, and the filing states the contract amount as KRW 1,794,139,913 (USD 1,361,980.50 converted at 1,317.30 KRW/USD), with no conditional portion.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (total)",
+    "value": "KRW 1.79bn"
+   },
+   {
+    "label": "Recent revenue (2025 financial statements)",
+    "value": "KRW 17.69bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "10.14%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 7, 2026 – Feb 21, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a deal exceeds a set share of a company's revenue, giving shareholders information on the scale of new orders. The contract's size relative to revenue and its payment terms (payment after delivery and settlement) are the main details investors typically review.",
+  "company_short": "LiComm"
+ }
+}

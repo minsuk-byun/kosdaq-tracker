@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000398",
+ "rcept_dt": "20261207",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "[첨부추가]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000398",
+ "summary": {
+  "headline": "SUNGHO ELECTRONICS to absorb subsidiary Koosoo Heavy Electric in small-scale merger; 1.0 : 0.0 ratio, no new shares",
+  "what_happened": "SUNGHO ELECTRONICS CORP.'s board approved on Dec 7, 2026 a small-scale absorption merger in which it will absorb Koosoo Heavy Electric Co., Ltd., with SUNGHO as the surviving company and Koosoo dissolving. The merger ratio is 1.0000000 : 0.0000000 and no new shares will be issued, and the merger date is set for Mar 2, 2027, subject to the filing's stated conditions and schedule.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (SUNGHO : Koosoo)",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   },
+   {
+    "label": "Board approval date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Expected merger date",
+    "value": "Mar 2, 2027"
+   },
+   {
+    "label": "Koosoo total assets (FY2025)",
+    "value": "KRW 10.16bn"
+   },
+   {
+    "label": "Koosoo net loss (FY2025)",
+    "value": "KRW -2.31bn"
+   }
+  ],
+  "why_it_matters": "Absorption mergers in Korea typically consolidate a group's subsidiaries into a single entity, which can change how shareholders' holdings are structured and may affect the surviving company's reporting; when no new shares are issued, the direct effect on existing shareholders' stakes is generally limited. Shareholders also usually look at the stated schedule and any conditions that could change or terminate the deal.",
+  "company_short": "SUNGHO Electronics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800804",
+ "rcept_dt": "20261207",
+ "corp_code": "01310269",
+ "corp_name": "IPARK현대산업개발",
+ "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+ "stock_code": "294870",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800804",
+ "summary": {
+  "headline": "IPARK Hyundai Development extends Sillim-Bongcheon tunnel road contract; amount rises to KRW 103.3bn",
+  "what_happened": "IPARK Hyundai Development amended its supply contract for the Sillim-Bongcheon Tunnel Road Construction Project (Section 1), a civil works contract with the Seoul Metropolitan Government's Urban Infrastructure Headquarters. The amendment raised the contract amount from KRW 95.1bn to KRW 103.3bn and extended the contract period end date from Dec 31, 2026 to Dec 31, 2031. The filing states the original contract was first disclosed only now because the amendment brought it above the disclosure threshold.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (before amendment)",
+    "value": "KRW 95.1bn"
+   },
+   {
+    "label": "Contract amount (after amendment)",
+    "value": "KRW 103.3bn"
+   },
+   {
+    "label": "Share of revenue (after amendment)",
+    "value": "3.1%"
+   },
+   {
+    "label": "Contract period end (before → after)",
+    "value": "Dec 31, 2026 → Dec 31, 2031"
+   },
+   {
+    "label": "Company share of the project",
+    "value": "25%"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures generally inform shareholders about the size and duration of a company's order backlog and its share of revenue from individual projects. Amendments that change contract value or term can signal changes in expected future revenue, subject to the conditions set out in the underlying contract.",
+  "company_short": "IPARK Hyundai Development"
+ }
+}

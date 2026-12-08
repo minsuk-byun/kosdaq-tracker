@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800681",
+ "rcept_dt": "20261207",
+ "corp_code": "00904672",
+ "corp_name": "넷마블",
+ "corp_name_eng": "Netmarble Corporation",
+ "stock_code": "251270",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800681",
+ "summary": {
+  "headline": "Netmarble completes KRW 150bn purchase of Coway shares, raising stake to 28.60%",
+  "what_happened": "Netmarble Corporation has completed its cash purchase of 1,543,423 shares of Coway Co., Ltd., an affiliate, for a total of KRW 149,972,383,750 on Dec 7, 2026. After the acquisition, Netmarble holds 20,054,869 Coway shares, or 28.60% of the issued shares. The purchase was made on the open market under a board-approved total limit of approximately KRW 150bn to be bought in installments within one year.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "1,543,423 shares"
+   },
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 149,972,383,750 (about KRW 150bn)"
+   },
+   {
+    "label": "Shares held after acquisition",
+    "value": "20,054,869 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "28.60%"
+   },
+   {
+    "label": "Acquisition amount as % of total assets",
+    "value": "1.85%"
+   }
+  ],
+  "why_it_matters": "Filings of this type disclose an acquisition of another company's shares, which in Korea typically signals changes in a company's ownership ties with that company and can affect how its group structure and capital allocation are viewed. Such disclosures are generally made so shareholders can track large investments and related-party share transactions.",
+  "company_short": "Netmarble"
+ }
+}

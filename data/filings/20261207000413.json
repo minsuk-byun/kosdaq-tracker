@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000413",
+ "rcept_dt": "20261207",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "[첨부추가]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000413",
+ "summary": {
+  "headline": "Sungho Electronics to absorb wholly owned JKI Co., Ltd. in 0-share merger; KRW 0 shares issued, Mar 2, 2027 target date",
+  "what_happened": "Sungho Electronics Corp. (KOSDAQ-listed) resolved on Dec 7, 2026 to absorb JKI Co., Ltd. (a non-listed company it indirectly owns 100% of through JKI Holdings), as a small-scale merger with a 1.0000000 : 0.0000000 ratio and no new shares issued. The filing states the merger is planned to take effect on Mar 2, 2027, and that no change in management control or largest shareholder is expected.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sungho : JKI)",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   },
+   {
+    "label": "JKI total assets (FY2025)",
+    "value": "KRW 29,757,033,960"
+   },
+   {
+    "label": "JKI net income (FY2025)",
+    "value": "KRW 2,911,787,396"
+   },
+   {
+    "label": "JKI revenue (FY2025)",
+    "value": "KRW 9,485,382,521"
+   },
+   {
+    "label": "Planned merger effective date",
+    "value": "Mar 2, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger of a wholly owned subsidiary into its parent without new share issuance typically simplifies the group structure and does not dilute existing shareholders, though such filings often include conditions and timelines that can change. Shareholders should review the scheduled dates and any shareholder objection thresholds in the full filing.",
+  "company_short": "Sungho Electronics"
+ }
+}

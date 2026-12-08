@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900675",
+ "rcept_dt": "20261207",
+ "corp_code": "01246034",
+ "corp_name": "다이나믹솔루션",
+ "corp_name_eng": "Dynamic solution Co.,Ltd.",
+ "stock_code": "290660",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900675",
+ "summary": {
+  "headline": "Dynamic solution to acquire 33.48% of Heungsung Engineering for KRW 7.7bn via CB repayment",
+  "what_happened": "Dynamic solution Co.,Ltd. decided on Dec 7, 2026 to acquire 14,061 existing shares of Heungsung Engineering Co., Ltd. (흥성엔지니어링) for KRW 7,700,084,820, with payment made by substituting its 11th private perpetual convertible bond. After the acquisition, the company will hold 14,061 shares, a 33.48% stake, with the acquisition scheduled for Dec 15, 2026; the stated purpose is business diversification.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 7.7bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "14,061 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "33.48%"
+   },
+   {
+    "label": "Equity capital ratio",
+    "value": "14.48% of equity (KRW 53.18bn)"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "Equity acquisitions of this kind are typically disclosed so shareholders can assess how a company is deploying capital and whether it is expanding into new business areas. Payment by substituting convertible bonds means the transaction is tied to the company's existing financing arrangements rather than new cash outlay, as stated in the filing.",
+  "company_short": "Dynamic Solution"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900703",
+ "rcept_dt": "20261207",
+ "corp_code": "01359815",
+ "corp_name": "한울반도체",
+ "corp_name_eng": "HanWool Semiconductor, Inc.",
+ "stock_code": "320000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900703",
+ "summary": {
+  "headline": "HanWool Semiconductor: largest shareholder amends share pledge deal, borrowings now KRW 6.0bn",
+  "what_happened": "HanWool Semiconductor filed a corrected report on Dec 7, 2026 for a share pledge agreement tied to a change of largest shareholder, after its largest shareholder, HanWool Materials Science, extended a share-backed loan and repaid part of its debt. The largest shareholder's stake is stated as 19.98% as of the filing date, down from 20.68% in the original filing, and total borrowings were revised to KRW 6.0bn from KRW 6.4bn, with the maximum secured amount revised to KRW 7.8bn from KRW 8.3bn. The filing lists two pledge contracts, with lenders Sangsangin Plus Savings Bank and Sangsangin Securities, both secured by share pledges.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder stake (as of filing date)",
+    "value": "19.98% (previously 20.68%)"
+   },
+   {
+    "label": "Total borrowings (corrected)",
+    "value": "KRW 6.0bn (previously KRW 6.4bn)"
+   },
+   {
+    "label": "Total maximum secured amount (corrected)",
+    "value": "KRW 7.8bn (previously KRW 8.3bn)"
+   },
+   {
+    "label": "Shares pledged under the two contracts",
+    "value": "1,430,000 shares"
+   },
+   {
+    "label": "Pledge contract with Sangsangin Plus Savings Bank",
+    "value": "KRW 6.5bn secured, signed Dec 12, 2025"
+   }
+  ],
+  "why_it_matters": "Share pledge filings of this type generally inform shareholders that the largest shareholder has used its shares as collateral for loans, which can create a risk of share sales if the loans are not repaid and the lender enforces the pledge. Corrections to such filings typically reflect updated loan balances, extensions or repayments.",
+  "company_short": "HanWool Semiconductor"
+ }
+}

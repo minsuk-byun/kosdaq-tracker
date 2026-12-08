@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900412",
+ "rcept_dt": "20261207",
+ "corp_code": "00379229",
+ "corp_name": "에스에이티",
+ "corp_name_eng": "SystemandApplicationTechnologiesInc.",
+ "stock_code": "060540",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900412",
+ "summary": {
+  "headline": "SystemandApplicationTechnologies: board approves KRW 50/share year-end cash dividend, total KRW 1.31bn",
+  "what_happened": "On Dec 7, 2026, the board of SystemandApplicationTechnologies Inc. decided on a year-end (결산) cash dividend of KRW 50 per common share, with a total dividend amount of KRW 1.31bn. The record date is Dec 31, 2026, and the dividend is subject to approval at the 29th regular shareholders' meeting and may change depending on the external audit and the shareholders' meeting resolution.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 50"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1.31bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Expected payment timing",
+    "value": "Within 1 month after the shareholders' meeting (date not yet set)"
+   }
+  ],
+  "why_it_matters": "A year-end cash dividend decision of this kind typically means shareholders on the record date may receive the declared cash payment, but the amount and timing remain subject to shareholder approval and can change. Investors usually also watch the follow-up filings for the shareholders' meeting date and the final dividend yield, which the company has said it will disclose later.",
+  "company_short": "SystemandApplicationTechnologies (SAT)"
+ }
+}

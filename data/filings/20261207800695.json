@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800695",
+ "rcept_dt": "20261207",
+ "corp_code": "00150828",
+ "corp_name": "진흥기업",
+ "corp_name_eng": "CHINHUNG INTERNATIONAL INC",
+ "stock_code": "002780",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800695",
+ "summary": {
+  "headline": "CHINHUNG INTERNATIONAL amends KRW 69.5bn road construction contract in Daegu, up from KRW 68.5bn",
+  "what_happened": "CHINHUNG INTERNATIONAL INC filed a corrected disclosure on Dec 7, 2026 for a supply contract for the Dasa–Waegwan wide-area road construction project in Daegu Metropolitan City, with the contract amount revised from KRW 68,497,110,780 to KRW 69,543,749,010 due to a change in the construction amount. The contract was signed with the Public Procurement Service (demand side: Daegu Metropolitan City Construction Headquarters), with a contract period from Jun 29, 2020 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 69.54bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 68.50bn"
+   },
+   {
+    "label": "Total project value (revised)",
+    "value": "KRW 124.52bn"
+   },
+   {
+    "label": "Company's share of total project",
+    "value": "55.85%"
+   },
+   {
+    "label": "Contract revenue as % of recent sales",
+    "value": "12.72%"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contract disclosures typically reflect changes in contract value during construction, which can affect the revenue a company expects to recognize from a project and are relevant for shareholders tracking backlog. Contract amounts and periods in such filings may change as work progresses.",
+  "company_short": "CHINHUNG International"
+ }
+}

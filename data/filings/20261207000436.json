@@ -1,0 +1,33 @@
+{
+ "rcept_no": "20261207000436",
+ "rcept_dt": "20261207",
+ "corp_code": "01217865",
+ "corp_name": "프롬바이오",
+ "corp_name_eng": "From Bio Co., Ltd.",
+ "stock_code": "377220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000436",
+ "summary": {
+  "headline": "From Bio Co., Ltd. corrects rights offering filing; original KRW amounts not stated in corrected filing",
+  "what_happened": "On Dec 7, 2026, From Bio Co., Ltd. filed a correction to its material matters report (rights offering decision), originally submitted on Dec 3, 2026. The correction item is listed as the withdrawal of the rights offering decision (유상증자 철회), with the reason given as a correction of the earlier 'decision' entry.",
+  "key_numbers": [
+   {
+    "label": "Original filing date",
+    "value": "Dec 3, 2026"
+   },
+   {
+    "label": "Correction filing date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Financing amount stated",
+    "value": "None (all amount fields are blank in the filing)"
+   }
+  ],
+  "why_it_matters": "A rights offering is an issuance of new shares offered to existing shareholders, typically diluting existing holdings unless they subscribe. A correction or withdrawal of such a filing means the previously disclosed plan has been changed or cancelled, so shareholders should consult the company's official disclosures for the current status.",
+  "company_short": "From Bio"
+ }
+}

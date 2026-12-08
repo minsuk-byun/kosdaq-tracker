@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000313",
+ "rcept_dt": "20261207",
+ "corp_code": "00526872",
+ "corp_name": "이수앱지스",
+ "corp_name_eng": "ISU Abxis Co., Ltd.",
+ "stock_code": "086890",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000313",
+ "summary": {
+  "headline": "ISU Abxis to issue 6.2m new shares to ISU Co. at KRW 3,225, raising KRW 20bn",
+  "what_happened": "On Dec 7, 2026, ISU Abxis Co., Ltd.'s board approved a third-party rights offering of 6,201,550 new common shares at KRW 3,225 per share, with payment due Dec 15, 2026 and listing expected Dec 30, 2026. The shares will be allocated to (주)이수 (ISU Co.), the company's largest shareholder's largest shareholder, and are subject to a one-year lock-up from delivery of the share certificates. The filing states the funds will be used for operating funds, specifically new drug pipeline investment and other corporate business purposes.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "6,201,550"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,225"
+   },
+   {
+    "label": "Operating funds raised (payment amount)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "40,777,455"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering allocates new shares to a selected investor rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' stake and voting interest if the shares are issued without their participation. Investors typically look at the issue price relative to market prices, the size of the new share count against shares outstanding, and any lock-up terms.",
+  "company_short": "ISU Abxis"
+ }
+}

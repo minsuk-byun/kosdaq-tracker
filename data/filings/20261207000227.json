@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000227",
+ "rcept_dt": "20261207",
+ "corp_code": "00130587",
+ "corp_name": "서울전자통신",
+ "corp_name_eng": "SEOUL ELECTRONICS & TELECOM",
+ "stock_code": "027040",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000227",
+ "summary": {
+  "headline": "Seoul Electronics & Telecom plans KRW 14.7bn third-party rights offering at KRW 1,816 per share",
+  "what_happened": "On Dec 4, 2026, the board of Seoul Electronics & Telecom approved a third-party allotment rights offering of 8,094,713 new common shares at KRW 1,816 per share, with payment scheduled for Mar 2, 2027. The company says the proceeds of about KRW 14.7bn will be used for operating funds, and the allottees are GLAMOROUS INTERNATIONAL INVESTMENT LIMITED (3,744,493 shares) and Arashiyama Asia M&A G.K. (4,350,220 shares). A corrected filing dated Dec 7, 2026 changed the description of how one allottee corporation financed its payment (from borrowing from its representative director to borrowing from its largest shareholder).",
+  "key_numbers": [
+   {
+    "label": "New common shares",
+    "value": "8,094,713 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,816"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 14.7bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Mar 2, 2027"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "13,917,769 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings are typically used by companies to raise capital from selected investors rather than existing shareholders, which can dilute existing shareholders' ownership and may affect the share price. Shares issued this way are commonly subject to a lock-up period, and the issue price is generally set by reference to recent market prices with a discount.",
+  "company_short": "Seoul Electronics & Telecom"
+ }
+}

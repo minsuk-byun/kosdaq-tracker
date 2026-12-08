@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000433",
+ "rcept_dt": "20261207",
+ "corp_code": "00369213",
+ "corp_name": "폴라리스AI",
+ "corp_name_eng": "Polaris AI Corp.",
+ "stock_code": "039980",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000433",
+ "summary": {
+  "headline": "Polaris AI Corp. resolves KRW 6.5bn third-party rights offering at KRW 4,086 per share",
+  "what_happened": "Polaris AI Corp. resolved at its board meeting on Dec 7, 2026 to issue 1,590,798 new common shares via a third-party allotment, with a payment date of Dec 15, 2026 and planned listing on Jan 5, 2027. The new shares will be issued at KRW 4,086 per share, a 10.0% discount to the reference price of KRW 4,540, and the proceeds of KRW 6.5bn will be used as operating funds. The sole allottee named is Polaris Sewon Co., Ltd., the largest shareholder, and the shares will be held in custody with the Korea Securities Depository for one year.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,590,798 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 4,086"
+   },
+   {
+    "label": "Reference price (weighted average)",
+    "value": "KRW 4,540"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "10.0%"
+   },
+   {
+    "label": "Proceeds for operating funds",
+    "value": "KRW 6.5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering typically increases the number of outstanding shares and may dilute existing shareholders' ownership, while the proceeds are commonly used to fund operations or strategic goals. Shareholders in Korea usually review the issue price relative to the market price, the identity of the allottee, and any lock-up terms when assessing such filings.",
+  "company_short": "Polaris AI"
+ }
+}

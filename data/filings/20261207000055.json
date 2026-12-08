@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000055",
+ "rcept_dt": "20261207",
+ "corp_code": "00923826",
+ "corp_name": "일월지엠엘",
+ "corp_name_eng": "ILWOUL GML Co.,Ltd",
+ "stock_code": "178780",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000055",
+ "summary": {
+  "headline": "ILWOUL GML plans KRW 3.0bn third-party rights offering of 1,514,385 shares at KRW 1,981",
+  "what_happened": "On Aug 28, 2026, the board of ILWOUL GML Co.,Ltd approved a third-party allotment rights offering of 1,514,385 common shares at KRW 1,981 per share, with a par value of KRW 500. The proceeds are designated for operating funds to support new business initiatives, and the three allottees are Joo Geon Tech Co., Ltd., SHEEN POWER CORPORATION LIMITED and JOY BILLION STRATEGY LIMITED. This amended filing, dated Dec 7, 2026, changes the expected listing date of the new shares from Dec 15, 2026 to Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,514,385 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,981"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 3.0bn (KRW 2,999,996,685)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Sep 23, 2026"
+   },
+   {
+    "label": "Revised expected listing date",
+    "value": "Dec 29, 2026 (previously Dec 15, 2026)"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea add new shares to the market and can dilute existing shareholders' ownership unless they participate. Shares issued this way are often subject to lock-up periods, and the timing and terms are set by the board, with the exact effect depending on the company's share count and market conditions.",
+  "company_short": "ILWOUL GML"
+ }
+}

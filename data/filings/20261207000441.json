@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000441",
+ "rcept_dt": "20261207",
+ "corp_code": "01573381",
+ "corp_name": "레이저쎌",
+ "corp_name_eng": "Laserssel Co. Ltd.",
+ "stock_code": "412350",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000441",
+ "summary": {
+  "headline": "Laserssel Co. Ltd. Sets Private KRW 5bn 5th Convertible Bond Issue, Due Dec 15, 2031",
+  "what_happened": "On Dec 7, 2026, Laserssel's board decided to issue its 5th series of unsecured, zero-coupon private convertible bonds with a total face value of KRW 5bn, to be paid in cash on Dec 15, 2026. The bonds convert into common shares at KRW 4,540 per share, with conversion possible from Dec 15, 2027 to Nov 15, 2031, and the stated funds are for operating purposes.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 4,540 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,101,321 shares (7.54% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 15, 2031"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "110.4080% of face value"
+   },
+   {
+    "label": "Pro-rata shares outstanding after issuance (existing convertible bonds included)",
+    "value": "16.61% of previously issued shares"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and the conversion price and any adjustment terms determine how many shares may be issued. Private placements of this kind are typically sold to selected investors rather than offered to all existing shareholders.",
+  "company_short": "Laserssel"
+ }
+}

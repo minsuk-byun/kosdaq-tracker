@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207900716",
+ "rcept_dt": "20261207",
+ "corp_code": "00605522",
+ "corp_name": "아리바이오홀딩스",
+ "corp_name_eng": "ARIBIO Holdings Inc.",
+ "stock_code": "290690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900716",
+ "summary": {
+  "headline": "ARIBIO Holdings to acquire 28.56% of GreenPlus for KRW 14.96bn in cash via stake purchase and rights issue",
+  "what_happened": "ARIBIO Holdings Inc.'s board approved on Dec 7, 2026 the acquisition of shares in Green Plus Co., Ltd., comprising existing shares bought from its largest shareholder and related parties plus new shares subscribed in a third-party rights issue, for a total of 3,824,430 shares. After the acquisition, the company would hold 3,824,430 shares, or 28.56%; the stated acquisition date for the existing shares was revised from Dec 8, 2026 to Jan 14, 2027, due to a delay in the share transfer schedule.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 14.96bn"
+   },
+   {
+    "label": "Shares acquired (existing + new)",
+    "value": "3,824,430 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "28.56%"
+   },
+   {
+    "label": "Acquisition amount for existing shares",
+    "value": "KRW 7.96bn"
+   },
+   {
+    "label": "Put option price per share",
+    "value": "KRW 6,000"
+   },
+   {
+    "label": "Scheduled acquisition date (existing shares)",
+    "value": "Jan 14, 2027"
+   }
+  ],
+  "why_it_matters": "Acquisition filings like this typically indicate that a listed company is expanding through a stake purchase in another company, which can affect its capital expenditure, financial position and future business direction for shareholders. Put option arrangements, where the company may be obliged to buy back remaining shares at a set price, can create future cash obligations that shareholders may wish to review in the full filing.",
+  "company_short": "ARIBIO Holdings"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900645",
+ "rcept_dt": "20261207",
+ "corp_code": "01011526",
+ "corp_name": "엔켐",
+ "corp_name_eng": "Enchem Co., Ltd.",
+ "stock_code": "348370",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900645",
+ "summary": {
+  "headline": "Enchem America merger with THE GROWTHUB LIMITED delayed; key valuation USD 400m (KRW 596.88bn)",
+  "what_happened": "Enchem Co.'s subsidiary Enchem America Inc. plans a reverse triangular merger with a subsidiary of Nasdaq-listed THE GROWTHUB LIMITED, under which Enchem would hold at least 85% of THE GROWTHUB after the deal. The filing, amended on Dec 7, 2026, states that the merger timetable has changed because of delays in overseas regulatory review, and that the closing and merger date are now to be determined, and that the merger agreement has not been terminated.",
+  "key_numbers": [
+   {
+    "label": "Enchem America enterprise value",
+    "value": "USD 400m (KRW 596.88bn)"
+   },
+   {
+    "label": "Minimum stake Enchem to hold in THE GROWTHUB after merger",
+    "value": "85%"
+   },
+   {
+    "label": "Enchem America share capital",
+    "value": "KRW 14.92bn"
+   },
+   {
+    "label": "Subsidiary total assets as share of consolidated assets",
+    "value": "20.11% (KRW 222.68bn of KRW 1.11tn)"
+   },
+   {
+    "label": "Board approval date",
+    "value": "Jul 15, 2026"
+   }
+  ],
+  "why_it_matters": "For Korean listed companies, amended merger filings that delay schedules or describe pending conditions typically signal that the transaction timing or completion is uncertain, which can affect shareholders' expectations about the deal. The filing also notes the merger agreement can be terminated under certain stated conditions.",
+  "company_short": "Enchem"
+ }
+}

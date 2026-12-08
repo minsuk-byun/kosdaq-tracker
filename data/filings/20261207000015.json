@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000015",
+ "rcept_dt": "20261207",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000015",
+ "summary": {
+  "headline": "Hanshin Construction signs KRW 5bn share buyback trust deal, shares to be cancelled",
+  "what_happened": "On Dec 7, 2026, Hanshin Construction's board approved a trust contract to buy back treasury shares worth KRW 5bn, to run from Dec 7, 2026 to Jun 6, 2027, through Samsung Securities. The stated purpose is stabilising the share price and enhancing shareholder value, and the company plans to cancel the acquired shares.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 7, 2026 to Jun 6, 2027"
+   },
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "442,869 shares"
+   },
+   {
+    "label": "Acquisition price (common, reference)",
+    "value": "KRW 11,290 per share"
+   },
+   {
+    "label": "Expected holding period",
+    "value": "Within 1 year"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract means the company entrusts a securities firm to purchase its own shares over a set period, and buybacks followed by cancellation reduce the total number of shares outstanding. Such filings are generally made to support the share price or return value to shareholders, but the actual quantity and timing depend on market prices during the contract period.",
+  "company_short": "Hanshin Construction"
+ }
+}

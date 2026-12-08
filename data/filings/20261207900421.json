@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900421",
+ "rcept_dt": "20261207",
+ "corp_code": "01222113",
+ "corp_name": "인스웨이브",
+ "corp_name_eng": "Inswave Co., Ltd.",
+ "stock_code": "450520",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900421",
+ "summary": {
+  "headline": "Inswave signs KRW 3.9bn market surveillance system contract with Koscom (10.02% of revenue)",
+  "what_happened": "Inswave Co., Ltd. signed a single supply contract with Koscom Co., Ltd. for development services and software introduction to upgrade a market surveillance system, with a contract period from Oct 26, 2026 to Apr 25, 2028. The contract was concluded on Dec 4, 2026, and the filing was made on Dec 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.905bn (excluding VAT)"
+   },
+   {
+    "label": "Development services portion",
+    "value": "KRW 3.11bn"
+   },
+   {
+    "label": "Software introduction portion",
+    "value": "KRW 795m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.02% (vs. 2025 consolidated revenue of KRW 38.96bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 26, 2026 to Apr 25, 2028"
+   }
+  ],
+  "why_it_matters": "Disclosures of major supply contracts in Korea inform shareholders of new business awards and their scale relative to the company's revenue, which helps them assess the company's order pipeline. The contract's significance depends on its size relative to the company's overall business.",
+  "company_short": "Inswave"
+ }
+}

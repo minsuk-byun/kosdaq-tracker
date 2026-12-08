@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800921",
+ "rcept_dt": "20261207",
+ "corp_code": "00145163",
+ "corp_name": "파미셀",
+ "corp_name_eng": "Pharmicell Co.,Ltd.",
+ "stock_code": "005690",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800921",
+ "summary": {
+  "headline": "Pharmicell amends KRW 7.22bn electronic materials supply deal with Doosan; end date moved to Dec 7, 2026",
+  "what_happened": "Pharmicell Co.,Ltd. filed a corrected disclosure for its supply contract for electronic materials with Doosan (주), a domestic counterparty in South Korea. The filing states the correction was made because deliveries ended, and it revises the contract amount from KRW 7,403,911,944 to KRW 7,219,563,529 and the contract end date from Dec 31, 2026 to Dec 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 7.22bn (previously KRW 7.40bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.33% (previously 6.49%)"
+   },
+   {
+    "label": "Recent revenue (end-2025 basis)",
+    "value": "KRW 114.06bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 13, 2026 to Dec 7, 2026 (end date revised from Dec 31, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Bill issued on the 12th of the following month; 60 days from tax invoice date; no advance payment"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts like this one generally reflect changes in delivered volumes or final settlement amounts, and they update investors on the actual size and timing of a company's sales commitments. Such filings are typically routine disclosures of contract value and revenue share rather than signals of a change in the company's overall business.",
+  "company_short": "Pharmicell"
+ }
+}

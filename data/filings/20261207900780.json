@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261207900780",
+ "rcept_dt": "20261207",
+ "corp_code": "00353610",
+ "corp_name": "이니텍",
+ "corp_name_eng": "INITECH Co., Ltd.",
+ "stock_code": "053350",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900780",
+ "summary": {
+  "headline": "INITECH signs KRW 4.03bn IT development outsourcing contract with Shinyoung Securities",
+  "what_happened": "On Dec 7, 2026, INITECH Co., Ltd. disclosed a single supply contract for IT development outsourcing services (전산개발업무 위탁계약) with Shinyoung Securities Co., Ltd., a domestic securities brokerage firm. The contract runs from Nov 1, 2026 to Oct 31, 2031, is unconditional, and its amount is paid monthly in arrears per a separate cost schedule, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 4.03bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.29%"
+   },
+   {
+    "label": "INITECH recent revenue (FY2025 consolidated)",
+    "value": "KRW 32.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 1, 2026 to Oct 31, 2031"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported so shareholders can gauge a company's order pipeline and revenue visibility. Contract amounts are often subject to change with progress and may be terminated annually by either party, so the stated figures should be read as maximums rather than guaranteed revenue.",
+  "company_short": "INITECH"
+ }
+}

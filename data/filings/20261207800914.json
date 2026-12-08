@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800914",
+ "rcept_dt": "20261207",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800914",
+ "summary": {
+  "headline": "Hanshin Construction amends Seoul Metro Line 9 Stage 4 contract to KRW 74.5bn, 6.1% of sales",
+  "what_happened": "Hanshin Construction filed a corrected disclosure of its construction supply contract for Seoul Urban Railway Line 9 Stage 4 Extension Project Section 3, with the contract amount revised from KRW 66.5bn to KRW 74.5bn following a contract amendment. The total project cost is KRW 158.6bn, of which the company holds a 47% share, and the contract period runs from Dec 30, 2021 to Jul 25, 2028, with payment on a progress-billing basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 74.5bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 66.5bn"
+   },
+   {
+    "label": "Total project cost",
+    "value": "KRW 158.6bn"
+   },
+   {
+    "label": "Company's share of project",
+    "value": "47%"
+   },
+   {
+    "label": "Contract sales ratio",
+    "value": "6.1% of sales (based on 2022 consolidated sales of KRW 1.22tn)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes in contract value from amendments or scope adjustments, which investors often review to understand updates to a company's order backlog. Contract amounts and periods may change further as construction progresses.",
+  "company_short": "Hanshin Construction"
+ }
+}

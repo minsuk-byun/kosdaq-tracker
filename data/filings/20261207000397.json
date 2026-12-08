@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000397",
+ "rcept_dt": "20261207",
+ "corp_code": "01764099",
+ "corp_name": "링크솔루션",
+ "corp_name_eng": "LINCSOLUTION CO., LTD.",
+ "stock_code": "474650",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000397",
+ "summary": {
+  "headline": "LincSolution issues KRW 4bn private convertible bonds (3rd series), due Dec 24, 2031",
+  "what_happened": "On Dec 7, 2026, LincSolution's board approved the issuance of the company's 3rd series of unregistered, unsecured, private convertible bonds with a total face value of KRW 4bn, to be paid in cash on Dec 24, 2026 and maturing on Dec 24, 2031 at 0.0% coupon. The bonds are convertible into common shares at an initial conversion price of KRW 16,770 per share, and are being placed with three investors: L&S 4th Private Investment LP (KRW 2bn), L&S K-Semi Renaissance Investment Fund (KRW 1bn) and Startup Korea L&S Global Star II Fund (KRW 1bn).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 16,770 per share"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 24, 2031"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "238,521 shares (3.97% of total shares)"
+   },
+   {
+    "label": "Call option premium",
+    "value": "101.0% of face value"
+   },
+   {
+    "label": "Stated use of proceeds",
+    "value": "KRW 4bn for operating funds"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to future dilution of existing shareholders if bondholders convert into new shares, and their conversion price can be adjusted under the terms set out in the filing. Private placements of this kind are typically sold to a limited number of selected investors rather than offered to the public.",
+  "company_short": "LincSolution"
+ }
+}

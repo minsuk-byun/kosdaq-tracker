@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000164",
+ "rcept_dt": "20261207",
+ "corp_code": "00106119",
+ "corp_name": "금양",
+ "corp_name_eng": "KUMYANG CO.,LTD",
+ "stock_code": "001570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000164",
+ "summary": {
+  "headline": "KUMYANG splits off data-center and recycling units into KYDC; KRW 100bn buyback-cap clause, payment delayed to Jan 5, 2027",
+  "what_happened": "KUMYANG CO.,LTD (Kumyang) filed a corrected report on its plan to split the company via a simple,物적 (wholly-owned subsidiary) split, transferring listed business units to a newly established subsidiary, 주식회사 케이와이디씨 (KYDC), which Kumyang will hold 100%. The split date was moved to Jan 6, 2027, and the shareholder appraisal-right (buyback) payment, previously scheduled for Dec 8, 2026, has been delayed; the company targets completing payment by Jan 5, 2027. The filing also states the company's representative directors and officers are subject to a suspension ordered by the Financial Services Commission, which the company is contesting.",
+  "key_numbers": [
+   {
+    "label": "Split date",
+    "value": "Jan 6, 2027"
+   },
+   {
+    "label": "Buyback purchase price (expected)",
+    "value": "KRW 9,900 per share"
+   },
+   {
+    "label": "Buyback payment target",
+    "value": "by Jan 5, 2027 (originally Dec 8, 2026)"
+   },
+   {
+    "label": "Buyback cap (split may be halted if exceeded)",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "Shareholder appraisal right exercise period",
+    "value": "Oct 20, 2026 to Nov 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a corporate split typically lets dissenting shareholders demand that the company buy their shares at a court- or statute-based price, and the company may have to fund those payouts; delays in payment and any cap on total buyback amounts can change the timing and scale of cash outflows. Shareholders generally should read the split plan's asset transfer details and any changes to the timetable carefully, as these are often revised before completion.",
+  "company_short": "Kumyang"
+ }
+}

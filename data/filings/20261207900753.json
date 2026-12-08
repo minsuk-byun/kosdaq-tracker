@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207900753",
+ "rcept_dt": "20261207",
+ "corp_code": "00307028",
+ "corp_name": "경남제약",
+ "corp_name_eng": "KYUNG NAM PHARM.CO.,LTD.",
+ "stock_code": "053950",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900753",
+ "summary": {
+  "headline": "Kyung Nam Pharm: largest shareholder changes to (주)엑스 at 31.40% after KRW 4.0bn third-party rights issue",
+  "what_happened": "On Dec 7, 2026, the largest shareholder of Kyung Nam Pharm changed from (주)빌리언스 and related party to (주)엑스, which rose to a 31.40% stake after acquiring 3,164,556 new shares in a third-party allotment rights issue. The reason given is that (주)엑스, a major shareholder, took part in the company's third-party rights issue; the acquired shares are to be held in custody with the Korea Securities Depository for one year. The filing states the purpose of acquisition as 'management participation,' funded with own capital.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder stake after change (주)엑스",
+    "value": "31.40%"
+   },
+   {
+    "label": "Largest shareholder stake before change (주)빌리언스 and related party",
+    "value": "21.83%"
+   },
+   {
+    "label": "New shares acquired by (주)엑스",
+    "value": "3,164,556 shares"
+   },
+   {
+    "label": "Shares held by (주)엑스 after change",
+    "value": "7,154,734 shares"
+   },
+   {
+    "label": "Acquisition funding (own capital)",
+    "value": "KRW 4.0bn"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 7, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder typically signals a shift in control or influence over a listed company, which can affect corporate governance and strategic direction. In Korea, such changes are disclosed so investors can track who holds significant control, and rights issues involving existing major shareholders are often reviewed for their capital and governance implications.",
+  "company_short": "Kyung Nam Pharm"
+ }
+}

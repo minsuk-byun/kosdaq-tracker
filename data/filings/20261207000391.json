@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000391",
+ "rcept_dt": "20261207",
+ "corp_code": "01235296",
+ "corp_name": "셀리드",
+ "corp_name_eng": "Cellid Co., Ltd.",
+ "stock_code": "299660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000391",
+ "summary": {
+  "headline": "Cellid Co., Ltd. Announces Corrected Rights Offering: 1,102,973 New Shares, KRW 2.41bn Raised",
+  "what_happened": "Cellid Co., Ltd. filed a corrected disclosure of its September 22, 2026 decision to issue 1,102,973 new common shares via a third-party allotment, at an issue price of KRW 2,185 per share. The company will use the KRW 2.41bn raised for operating funds. The corrected filing sets the new shares' listing date as December 21, 2026, replacing the previously stated November 4, 2026, as the listing schedule has not been finalized.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,102,973 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,185"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 2.41bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Oct 14, 2026"
+   },
+   {
+    "label": "Corrected listing date of new shares",
+    "value": "Dec 21, 2026 (previously Nov 4, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can increase the total number of shares outstanding and dilute existing holdings. Filings of this type are commonly used by companies to raise capital, and the issue price relative to market prices is a key factor for shareholders to review.",
+  "company_short": "Cellid"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000124",
+ "rcept_dt": "20261207",
+ "corp_code": "00642897",
+ "corp_name": "브레인즈컴퍼니",
+ "corp_name_eng": "Brainzcompany Co., Ltd.",
+ "stock_code": "099390",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000124",
+ "summary": {
+  "headline": "Brainzcompany signs KRW 1bn share buyback trust contract with Samsung Securities",
+  "what_happened": "On Dec 7, 2026, Brainzcompany's board resolved to enter a new treasury share acquisition trust contract worth KRW 1bn with Samsung Securities, running from Dec 7, 2026 to Jun 7, 2027. The company plans to acquire 318,471 common shares at a reference price of KRW 3,140, based on the prior day's closing price, and the stated purpose is securing funds for employee compensation and stabilizing the share price while enhancing shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 7, 2026 to Jun 7, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "318,471 common shares"
+   },
+   {
+    "label": "Reference share price",
+    "value": "KRW 3,140"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "600,946 common shares (7.32%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract means the company entrusts a securities firm to buy its own shares on the market, which can reduce the number of shares outstanding if the shares are later cancelled, and the filing states that acquired shares are generally to be cancelled within one year under the Commercial Act, though the company may also keep or dispose of them after following legal procedures. The actual amount acquired may differ from the contract amount depending on share price movements.",
+  "company_short": "Brainzcompany"
+ }
+}

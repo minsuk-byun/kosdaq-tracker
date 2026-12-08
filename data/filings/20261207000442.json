@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000442",
+ "rcept_dt": "20261207",
+ "corp_code": "00367695",
+ "corp_name": "에이전트AI",
+ "corp_name_eng": "Agent AI Co.,Ltd.",
+ "stock_code": "060900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000442",
+ "summary": {
+  "headline": "Agent AI Co.,Ltd. issues KRW 12bn convertible bonds via private placement, maturing Mar 19, 2030",
+  "what_happened": "Agent AI Co.,Ltd. filed a corrected disclosure (amended from its original Sep 22, 2026 filing) on its decision to issue its 36th unregistered, non-guaranteed private convertible bond with a total face value of KRW 12bn. The corrected filing moves the payment date and maturity to Mar 19, 2027 and Mar 19, 2030 respectively, with the conversion period now running from Mar 19, 2028 to Feb 19, 2030, and the stated proceeds purpose is acquisition of other companies' securities (the counterparty and target were listed as undetermined).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 12bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 3,200"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,750,000 shares"
+   },
+   {
+    "label": "Maturity date (as corrected)",
+    "value": "Mar 19, 2030"
+   },
+   {
+    "label": "Share of total issued shares after conversion (per filing)",
+    "value": "36.43%"
+   },
+   {
+    "label": "Total dilution ratio of outstanding convertible bonds after correction",
+    "value": "62.22% of issued shares"
+   }
+  ],
+  "why_it_matters": "Convertible bond issues can lead to dilution of existing shareholders' stakes if bondholders convert into new shares, and conversion prices that adjust downward with the share price can increase the number of shares issued. Shareholders typically look at the conversion price, potential share count, and the stated use of proceeds in such filings.",
+  "company_short": "Agent AI"
+ }
+}

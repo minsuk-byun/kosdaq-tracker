@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207900376",
+ "rcept_dt": "20261207",
+ "corp_code": "00138446",
+ "corp_name": "아가방컴퍼니",
+ "corp_name_eng": "AGABANG&COMPANY",
+ "stock_code": "013990",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900376",
+ "summary": {
+  "headline": "AGABANG&COMPANY to cancel 9,244,078 treasury common shares, worth KRW 41.3bn at book value",
+  "what_happened": "On Dec 7, 2026, AGABANG&COMPANY's board resolved to cancel 9,244,078 common shares held as treasury stock, previously acquired, with an expected cancellation date of Dec 14, 2026. The filing states the cancellation is made under the proviso of Article 343(1) of the Commercial Act, within distributable profits, reducing only the number of shares, with no reduction in capital; total common shares outstanding would change from 32,887,536 to 23,643,458 after cancellation.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "9,244,078 shares"
+   },
+   {
+    "label": "Common shares outstanding before cancellation",
+    "value": "32,887,536 shares"
+   },
+   {
+    "label": "Common shares outstanding after cancellation (expected)",
+    "value": "23,643,458 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 41.35bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancellation of treasury shares generally reduces the total number of shares outstanding, which changes each remaining shareholder's proportional ownership, while the company's capital is not reduced when it is done under the distributable-profit provision. The schedule may change depending on consultations with relevant authorities, as the filing notes.",
+  "company_short": "AGABANG&COMPANY"
+ }
+}

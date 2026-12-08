@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207900837",
+ "rcept_dt": "20261207",
+ "corp_code": "00130383",
+ "corp_name": "서부T&D",
+ "corp_name_eng": "Seobu T&D Co.,Ltd",
+ "stock_code": "006730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900837",
+ "summary": {
+  "headline": "Seobu T&D: Largest shareholder pledges shares for new KRW 3.9bn loan with KB Securities",
+  "what_happened": "On Dec 7, 2026, Seobu T&D filed a correction to a share pledge agreement involving a change of largest shareholder. The largest shareholder, MYH (엠와이에이치), added a new KB Securities share-backed loan of KRW 3.9bn secured by 555,556 shares, while a prior loan agreement was cancelled. After the change, the cumulative number of pledged shares is 5,873,890 and the largest shareholder's holding is 11,272,629 shares (17.54%).",
+  "key_numbers": [
+   {
+    "label": "New KB Securities loan (secured amount)",
+    "value": "KRW 3.9bn"
+   },
+   {
+    "label": "Shares pledged under new loan",
+    "value": "555,556 shares"
+   },
+   {
+    "label": "Largest shareholder's shares held (as of filing)",
+    "value": "11,272,629 shares (17.54%)"
+   },
+   {
+    "label": "Cumulative shares pledged",
+    "value": "5,873,890 shares"
+   },
+   {
+    "label": "Total borrowings of largest shareholder",
+    "value": "KRW 31,355,001,100"
+   },
+   {
+    "label": "Total secured amount",
+    "value": "KRW 67,112,501,870"
+   }
+  ],
+  "why_it_matters": "Share pledges by a controlling shareholder are generally disclosed so investors can track whether the shareholder's stake could be sold or transferred if loan covenants are breached, which could in principle affect control of the company. Such filings are typically informational and do not by themselves indicate the company's operating performance.",
+  "company_short": "Seobu T&D"
+ }
+}

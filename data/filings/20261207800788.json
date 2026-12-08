@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800788",
+ "rcept_dt": "20261207",
+ "corp_code": "00156150",
+ "corp_name": "엑시큐어하이트론",
+ "corp_name_eng": "EXICURE HITRON INC.",
+ "stock_code": "019490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800788",
+ "summary": {
+  "headline": "EXICURE HITRON supply contract with Seoul Metro for Line 7 monitoring upgrade; KRW 2.42bn",
+  "what_happened": "EXICURE HITRON Inc. filed a corrected disclosure for a supply contract for the Line 7 aging monitoring system upgrade project with Seoul Metro (Seoul Transportation Corporation), a public institution. The contract amount was revised from KRW 2.45bn to KRW 2.42bn due to a design change, and the contract period end date was confirmed as Dec 11, 2026. The company participates through a joint consortium with SK Telecom and KT, holding a 21% share.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT, company's share)",
+    "value": "KRW 2.42bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 2.45bn"
+   },
+   {
+    "label": "Share of revenue (based on 2024 consolidated revenue)",
+    "value": "36.81%"
+   },
+   {
+    "label": "Consortium stake held by the company",
+    "value": "21%"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract disclosures in Korea typically reflect changes to contract value, scope, or period after an original filing, and they give shareholders updated information on the size and timing of expected deliveries. Investors often compare such amounts against the company's reported revenue to gauge the contract's relative scale.",
+  "company_short": "EXICURE HITRON"
+ }
+}

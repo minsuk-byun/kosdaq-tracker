@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261207000461",
+ "rcept_dt": "20261208",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
+ "summary": {
+  "headline": "Ryuk-il C&S. resolves KRW 15bn convertible bond issue (4th series), subject to litigation",
+  "what_happened": "On Nov 27, 2026, Ryuk-il C&S., Ltd. announced a decision to issue its 4th series of unguaranteed, private placement convertible bonds with a total face value of KRW 15bn, with proceeds allocated to acquiring other companies' securities. On Dec 7, 2026, the company filed a correction stating that, after lawsuits concerning management rights and a request to halt the issuance were filed against it on Dec 1 and Dec 4, 2026, the subscribers agreed to suspend deposit payments during the litigation, and the payment schedule will be re-agreed once the legal uncertainty is resolved.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Coupon rate / maturity date",
+    "value": "3.0% / Dec 22, 2029"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 2,474"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "6,063,055 shares (25.55% of total shares)"
+   },
+   {
+    "label": "Call Option limit",
+    "value": "KRW 7.5bn (50% of bond principal)"
+   },
+   {
+    "label": "Payment date (as originally filed)",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders later convert into new shares, and the conversion price and terms determine the extent of that effect. Filings that are corrected or delayed due to pending lawsuits signal that the issuance's legal status and payment timing remain uncertain.",
+  "company_short": "Ryuk-il C&S."
+ }
+}

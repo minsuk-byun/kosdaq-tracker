@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800227",
+ "rcept_dt": "20261207",
+ "corp_code": "00225159",
+ "corp_name": "SNT홀딩스",
+ "corp_name_eng": "SNT Holdings CO.,LTD",
+ "stock_code": "036530",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800227",
+ "summary": {
+  "headline": "SNT Holdings' unit SNT Energy signs KRW 56.05bn LNG power plant equipment supply deal",
+  "what_happened": "SNT Energy, a subsidiary of SNT Holdings, signed a supply contract on Dec 4, 2026 to provide HRSG (heat recovery steam generator) and surface condenser equipment for a combined-cycle LNG power plant project in Honam, Korea, run by Hyundai Engineering Co., Ltd. The contract runs from Dec 4, 2026 to May 30, 2030, with the contract amount subject to change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excluding VAT)",
+    "value": "KRW 56.05bn"
+   },
+   {
+    "label": "Recent revenue (as of end-2025, consolidated)",
+    "value": "KRW 606.12bn"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "9.25%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to May 30, 2030"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 4, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contracts are disclosed when they are material to a company's business, and they generally indicate the size of new orders relative to recent sales. Investors typically watch the contract's share of revenue and its payment terms, noting that amounts and timing can change as projects progress.",
+  "company_short": "SNT Holdings"
+ }
+}

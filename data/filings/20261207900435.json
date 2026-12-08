@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900435",
+ "rcept_dt": "20261207",
+ "corp_code": "01168684",
+ "corp_name": "스튜디오드래곤",
+ "corp_name_eng": "Studio Dragon Corporation",
+ "stock_code": "253450",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900435",
+ "summary": {
+  "headline": "Studio Dragon signs KRW 530.7bn-revenue-base Netflix supply contract for 'Harem Men'; amount withheld",
+  "what_happened": "Studio Dragon Corporation disclosed a single supply contract to produce the Netflix original content 'Harem Men' for worldwide distribution, with the contract signed on Dec 4, 2026 and a stated period from Dec 4, 2026 to Dec 3, 2031. The contract amount is not disclosed: the company has withheld the figures at the counterparty's request for confidentiality, with the disclosure deferral running until Dec 3, 2031.",
+  "key_numbers": [
+   {
+    "label": "Recent revenue (2025 consolidated, K-IFRS)",
+    "value": "KRW 530,685,384,145 (KRW 530.7bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 4, 2026 to Dec 3, 2031"
+   },
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed (withheld for confidentiality)"
+   },
+   {
+    "label": "Netflix shareholding in Studio Dragon",
+    "value": "4.67%"
+   },
+   {
+    "label": "Disclosure deferral deadline",
+    "value": "Dec 3, 2031"
+   }
+  ],
+  "why_it_matters": "Supply contracts for content production are typically disclosed in Korea when they exceed a set share of recent annual revenue, and they indicate the scale of a producer's pipeline with a given distributor. When contract values are withheld, investors generally rely on the company's later disclosures or revisions to gauge financial impact.",
+  "company_short": "Studio Dragon"
+ }
+}

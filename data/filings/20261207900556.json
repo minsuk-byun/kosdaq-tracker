@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900556",
+ "rcept_dt": "20261207",
+ "corp_code": "00110750",
+ "corp_name": "GMI벤처",
+ "corp_name_eng": "GMI Venture Co.,Ltd",
+ "stock_code": "019570",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900556",
+ "summary": {
+  "headline": "GMI Venture: Largest shareholder Value Up Impact Investment pledges 1.48m shares as collateral, KRW 3.41bn",
+  "what_happened": "On Dec 7, 2026, GMI Venture Co., Ltd. filed a corrected disclosure on a share-pledge agreement involving its largest shareholder, Value Up Impact Investment (밸류업임팩트투자), which holds 1,092,553 shares (10.21%). The correction extends the pledge period, which now runs from Dec 7, 2026 to Dec 29, 2027 (previously Nov 6, 2026 to Dec 7, 2026). The pledge covers 1,480,000 shares, secures a loan of KRW 2.2bn from Stockon Daejeong (스탁온대부), and sets a collateral amount of KRW 3.41bn; the filing states that the largest shareholder's shares would fall to 0 (0%) if the pledge were fully enforced.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder (as of filing)",
+    "value": "1,092,553 shares (10.21%)"
+   },
+   {
+    "label": "Shares pledged (cumulative)",
+    "value": "1,480,000 shares"
+   },
+   {
+    "label": "Loan amount",
+    "value": "KRW 2.2bn"
+   },
+   {
+    "label": "Collateral amount set",
+    "value": "KRW 3.41bn"
+   },
+   {
+    "label": "Pledge period (corrected)",
+    "value": "Dec 7, 2026 to Dec 29, 2027"
+   }
+  ],
+  "why_it_matters": "Share-pledge filings like this typically indicate that a major shareholder has borrowed against its stake, and shareholders generally watch for the risk that the pledged shares could be sold if loan conditions are breached, such as a shortfall in the required collateral maintenance ratio. The filing lists this as a possible enforcement condition.",
+  "company_short": "GMI Venture"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800359",
+ "rcept_dt": "20261207",
+ "corp_code": "00141626",
+ "corp_name": "오리엔트바이오",
+ "corp_name_eng": "ORIENTBIO Inc.",
+ "stock_code": "002630",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800359",
+ "summary": {
+  "headline": "ORIENTBIO cancels 6,425 treasury shares, KRW 11.3m book value, effective Dec 21, 2026",
+  "what_happened": "On Dec 7, 2026, the board of ORIENTBIO Inc. resolved to cancel 6,425 common shares held as treasury stock, which the company says is all of its treasury shares. The cancellation is scheduled for Dec 21, 2026, and the company states that the issued share total will fall from 29,645,751 shares to 29,639,326 shares while share capital is unchanged.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "6,425 shares"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "29,645,751 shares"
+   },
+   {
+    "label": "Issued shares after cancellation",
+    "value": "29,639,326 shares"
+   },
+   {
+    "label": "Book value of shares to be cancelled",
+    "value": "KRW 11.3m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock in Korea generally reduce the total number of issued shares, so each remaining share represents a slightly larger proportion of the company, while share capital is typically unchanged. Such filings are often made to meet legal requirements or to return repurchased shares to a cancelled status.",
+  "company_short": "ORIENTBIO"
+ }
+}

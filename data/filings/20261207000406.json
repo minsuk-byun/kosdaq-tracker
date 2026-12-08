@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207000406",
+ "rcept_dt": "20261207",
+ "corp_code": "00317210",
+ "corp_name": "성호전자",
+ "corp_name_eng": "SUNGHO ELECTRONICS CORP.",
+ "stock_code": "043260",
+ "corp_cls": "K",
+ "report_nm": "[첨부추가]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000406",
+ "summary": {
+  "headline": "SUNGHO ELECTRONICS to absorb subsidiary DES Co. in no-new-shares merger; KRW 0 new shares issued",
+  "what_happened": "SUNGHO ELECTRONICS CORP. board resolved on Dec 7, 2026 to absorb-merge its indirect subsidiary DES Co., Ltd. under a small-scale merger procedure, with a share exchange ratio of 1.0000000 : 0.0000000 and no new shares issued. The merger is conditional on the prior completion of a merger with DES Holdings, after which SUNGHO will directly own 100% of DES Co., and the merger date is set for Mar 2, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger date (expected)",
+    "value": "Mar 2, 2027"
+   },
+   {
+    "label": "Share exchange ratio (SUNGHO : DES Co.)",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   },
+   {
+    "label": "DES Co. total assets (2025)",
+    "value": "KRW 18,125,941,164"
+   },
+   {
+    "label": "DES Co. revenue (2025)",
+    "value": "KRW 27,870,687,891"
+   },
+   {
+    "label": "DES Co. net income (2025)",
+    "value": "KRW 5,181,290,110"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger in which the surviving company already owns 100% of the target and issues no new shares is generally a internal group restructuring that simplifies ownership structure, typically without changing control or share count; shareholders' stakes are usually not diluted in such cases. Investors generally look to the completion conditions, timetable and any shareholder objections, since these can change the outcome.",
+  "company_short": "SUNGHO Electronics"
+ }
+}

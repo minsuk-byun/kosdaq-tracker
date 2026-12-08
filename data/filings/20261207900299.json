@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900299",
+ "rcept_dt": "20261207",
+ "corp_code": "00170026",
+ "corp_name": "시공테크",
+ "corp_name_eng": "SIGONG TECH Co.,Ltd.",
+ "stock_code": "020710",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900299",
+ "summary": {
+  "headline": "SIGONG TECH cancels 473,882 treasury common shares, carrying value KRW 2.45bn, effective Dec 17, 2026",
+  "what_happened": "On Dec 7, 2026, SIGONG TECH's board resolved to cancel 473,882 common shares that the company had already acquired as treasury stock, under the proviso of Article 343(1) of the Commercial Act. The filing states that the cancellation reduces only the total number of issued shares and does not change capital stock; the expected cancellation date is Dec 17, 2026, subject to change depending on consultations with relevant authorities. The filing notes that the total issued common shares will fall from 20,047,970 to 19,574,088 after cancellation.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "473,882"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "20,047,970"
+   },
+   {
+    "label": "Total issued common shares after cancellation",
+    "value": "19,574,088"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 2.45bn"
+   },
+   {
+    "label": "Expected cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which changes each remaining shareholder's proportional stake, while leaving capital stock unchanged when the cancellation is done under board resolution as described here. Investors typically review such filings to understand changes in the share count and the timing of the cancellation.",
+  "company_short": "SIGONG TECH"
+ }
+}

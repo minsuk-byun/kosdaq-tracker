@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900312",
+ "rcept_dt": "20261207",
+ "corp_code": "00404941",
+ "corp_name": "한텍",
+ "corp_name_eng": "HANTECH LTD.",
+ "stock_code": "098070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900312",
+ "summary": {
+  "headline": "HANTECH signs KRW 28.87bn supply contract for heat exchangers with Shintech Louisiana (Jan 27, 2026)",
+  "what_happened": "HANTECH LTD. filed a corrected disclosure for a single supply contract for heat exchangers and other equipment for North America, with counterparty Shintech Louisiana, LLC, in the United States. The contract period runs from Jan 27, 2026 to Dec 31, 2027, and the correction was made because the contract amount was revised from KRW 28,861,049,800 to KRW 28,871,991,995. The filing states the amount is based on USD 20,011,084.00 converted at the initial posted exchange rate of 1,442.80 KRW/USD on the contract date.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 28.87bn"
+   },
+   {
+    "label": "Previous contract amount (before correction)",
+    "value": "KRW 28.86bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "18.52%"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated)",
+    "value": "KRW 155.88bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 27, 2026 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a single supply contract disclosure reports a contract's size relative to recent revenue and its period, and corrections usually reflect changes in the contract amount due to exchange rates or project progress. Such filings give shareholders a reference for the scale of contracted business, though final amounts and periods may change as work progresses.",
+  "company_short": "HANTECH"
+ }
+}

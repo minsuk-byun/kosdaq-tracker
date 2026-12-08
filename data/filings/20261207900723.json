@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207900723",
+ "rcept_dt": "20261207",
+ "corp_code": "00602279",
+ "corp_name": "그린플러스",
+ "corp_name_eng": "GREEN PLUS Co., Ltd.",
+ "stock_code": "186230",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900723",
+ "summary": {
+  "headline": "GREEN PLUS: Largest shareholder to change via 15.09% stake sale to Ari Bio Holdings for KRW 7.96bn",
+  "what_happened": "On Oct 26, 2026, the largest shareholder group led by Park Young-hwan agreed to sell 1,700,000 shares (15.09% of issued shares) to Ari Bio Holdings Co., Ltd. for a total of KRW 7.96bn. The filing amends the expected change date for the largest shareholder from Dec 8, 2026 to Jan 14, 2027, and the balance payment date accordingly from Dec 8, 2026 to Jan 14, 2027.",
+  "key_numbers": [
+   {
+    "label": "Shares to be transferred",
+    "value": "1,700,000 shares (15.09%)"
+   },
+   {
+    "label": "Total transfer price",
+    "value": "KRW 7.96bn"
+   },
+   {
+    "label": "Down payment (paid Oct 26, 2026)",
+    "value": "KRW 760m"
+   },
+   {
+    "label": "Balance payment",
+    "value": "KRW 7.196bn, expected Jan 14, 2027"
+   },
+   {
+    "label": "Expected change of largest shareholder",
+    "value": "Jan 14, 2027"
+   }
+  ],
+  "why_it_matters": "Filings of this type indicate that control of a listed Korean company may change hands through a private share transfer, which can affect the company's management direction and governance. Shareholders typically monitor whether the transfer completes on the scheduled date, as the change of largest shareholder is generally confirmed only after payment and transfer are finalized.",
+  "company_short": "GREEN PLUS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261207800501",
+ "rcept_dt": "20261207",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800501",
+ "summary": {
+  "headline": "Samho Development revises Yeongdong-daero 3rd-zone contract to KRW 130.3bn after design change",
+  "what_happened": "Samho Development amended its earlier disclosure on the Yeongdong-daero underground complex development (Zone 3) contract with Hyundai E&C Co., Ltd., raising the contract amount from KRW 97.0bn to KRW 130.3bn due to a design change. The contract covers the area from the COEX intersection to the Samseong station intersection in Gangnam-gu, with a period from May 27, 2025 to Sep 30, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 130.3bn (previously KRW 97.0bn)"
+   },
+   {
+    "label": "Share of 2024 revenue (revised)",
+    "value": "32.43% (previously 24.14%)"
+   },
+   {
+    "label": "2024 revenue (K-IFRS consolidated)",
+    "value": "KRW 401.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 27, 2025 to Sep 30, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Paid according to construction progress; no advance payment"
+   }
+  ],
+  "why_it_matters": "For a construction company, a revised contract amount generally reflects a change in project scope, which can alter the expected revenue and the share of annual revenue the contract represents, while schedules and amounts may still change as work proceeds, as the filing notes.",
+  "company_short": "Samho Development"
+ }
+}
