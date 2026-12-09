@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000355",
+ "rcept_dt": "20261208",
+ "corp_code": "01327092",
+ "corp_name": "라닉스",
+ "corp_name_eng": "RANIX INC.",
+ "stock_code": "317120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000355",
+ "summary": {
+  "headline": "RANIX INC. amends 5th convertible bond issue; KRW 2bn private placement, put option moved to Apr 15, 2028",
+  "what_happened": "RANIX INC. filed a correction on Dec 8, 2026 to its Dec 4, 2026 report on its 5th private convertible bond issue, with a total face value of KRW 2bn. The correction changes the put option start to 16 months after issue (Apr 15, 2028) and the call option start to 6 months after issue (Jun 15, 2027), and updates the bondholder information. Subscription and payment are both scheduled for Dec 15, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Conversion price (initial)",
+    "value": "KRW 1,439 per share"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "121.9889% of face value"
+   },
+   {
+    "label": "Collateral provided",
+    "value": "KRW 2.6bn (130% of bond total)"
+   },
+   {
+    "label": "Early redemption (put) start",
+    "value": "Apr 15, 2028"
+   }
+  ],
+  "why_it_matters": "For convertible bond issues in Korea, shareholders are generally affected through potential dilution if bonds are converted into new shares, and through conversion price adjustments that can change the number of shares issued. Corrections to put and call option terms alter when bondholders or the issuer may require early redemption or sale of the bonds.",
+  "company_short": "RANIX"
+ }
+}

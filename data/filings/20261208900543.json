@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900543",
+ "rcept_dt": "20261208",
+ "corp_code": "01091054",
+ "corp_name": "쎄노텍",
+ "corp_name_eng": "CENOTEC Co., Ltd",
+ "stock_code": "222420",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900543",
+ "summary": {
+  "headline": "CENOTEC to cancel 3 treasury common shares, scheduled for Dec 14, 2026 (KRW 18,476 book value)",
+  "what_happened": "On Dec 8, 2026, CENOTEC's board of directors resolved to cancel 3 common shares that the company already holds as treasury stock, under Article 343 of the Commercial Act, without a capital reduction. The scheduled cancellation date is Dec 14, 2026, and the filing notes it may change depending on coordination with authorities and internal processing.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "3 shares"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "48,418,523 shares"
+   },
+   {
+    "label": "Common shares after cancellation (as stated)",
+    "value": "48,418,520 shares"
+   },
+   {
+    "label": "Scheduled book value of cancellation",
+    "value": "KRW 18,476"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations of this kind generally reduce the total number of issued shares without changing registered capital, so each remaining share's proportional ownership is affected only slightly. Investors typically check the post-cancellation share count and whether the cancellation date may shift.",
+  "company_short": "CENOTEC"
+ }
+}

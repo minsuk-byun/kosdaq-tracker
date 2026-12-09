@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000245",
+ "rcept_dt": "20261208",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000245",
+ "summary": {
+  "headline": "FreeT, Inc. approves KRW 2.9bn third-party rights offering of 1.16m shares at KRW 2,500",
+  "what_happened": "FreeT, Inc. (프리티) decided on a third-party allotment rights offering of 1,160,000 common shares at an issue price of KRW 2,500 per share, with proceeds of KRW 2.9bn designated for operating funds. The corrected filing changes the allottee from Prime Light Investment Partnership No. 1 to PreBS No. 1 Partnership, moves the payment date to Dec 16, 2026, and moves the listing date of the new shares to Jan 4, 2027. The board resolution was dated Dec 8, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares",
+    "value": "1,160,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 2.9bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 16, 2026"
+   },
+   {
+    "label": "Planned listing date of new shares (corrected)",
+    "value": "Jan 4, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stakes and may change the controlling shareholder if the allottee acquires a large block. Filings of this type typically also show the issue price relative to market-based reference prices, and any lock-up on the new shares.",
+  "company_short": "FreeT"
+ }
+}

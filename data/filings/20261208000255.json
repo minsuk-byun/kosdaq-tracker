@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208000255",
+ "rcept_dt": "20261208",
+ "corp_code": "00252269",
+ "corp_name": "아이에이",
+ "corp_name_eng": "iA, Inc.",
+ "stock_code": "038880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000255",
+ "summary": {
+  "headline": "iA, Inc. announces rights offering of 3,700,000 common shares, raising KRW 10.27bn for operations",
+  "what_happened": "iA, Inc. (주식회사 아이에이) filed a corrected material report on its rights offering decision, dated Dec 8, 2026, after changing the offering schedule. The company plans to issue 3,700,000 new common shares to existing shareholders at an expected issue price of KRW 2,775 per share, with the subscription period moved to Mar 3–4, 2027 and payment due Mar 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "3,700,000 shares"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 10.27bn"
+   },
+   {
+    "label": "Expected issue price (common)",
+    "value": "KRW 2,775 per share"
+   },
+   {
+    "label": "Shareholder allotment ratio",
+    "value": "0.5075940180 new shares per existing share"
+   },
+   {
+    "label": "Shareholder subscription period",
+    "value": "Mar 3, 2027 to Mar 4, 2027"
+   },
+   {
+    "label": "Listing date for new shares",
+    "value": "Mar 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering gives existing shareholders the first right to subscribe to new shares, usually in proportion to their holdings, and new issuance can dilute the ownership of shareholders who do not take part. Corrected filings of this kind typically reflect changes to the timetable, which can affect when investors must act on subscription and payment.",
+  "company_short": "iA, Inc."
+ }
+}

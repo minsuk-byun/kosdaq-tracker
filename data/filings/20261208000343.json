@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000343",
+ "rcept_dt": "20261208",
+ "corp_code": "00118521",
+ "corp_name": "진원생명과학",
+ "corp_name_eng": "GeneOne Life Science, Inc.",
+ "stock_code": "011000",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000343",
+ "summary": {
+  "headline": "GeneOne Life Science: KRW 15bn third-party rights offering, payment set for Dec 15, 2026",
+  "what_happened": "GeneOne Life Science, Inc. filed a corrected report on a third-party allotment rights offering of 6,224,066 common shares at KRW 2,410 per share, with the payment date changed from Dec 11, 2026 to Dec 15, 2026 at the request of the allottee, REVOLT Investment Fund. The corrected filing also moves the share certificate issue date and listing date to Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "New shares offered",
+    "value": "6,224,066 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,410"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 15, 2026 (previously Dec 11, 2026)"
+   },
+   {
+    "label": "Planned use of funds",
+    "value": "KRW 11bn operating funds; KRW 4bn other funds (early acquisition of convertible bonds)"
+   },
+   {
+    "label": "Shares to be locked up",
+    "value": "All allotted shares, for 1 year"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea typically issue new shares to a select investor, which can dilute existing shareholders' stake and may change the largest shareholder, as the filing notes here. Shareholders generally examine the issue price relative to the reference price, the use of proceeds, and any lock-up terms.",
+  "company_short": "GeneOne Life Science"
+ }
+}

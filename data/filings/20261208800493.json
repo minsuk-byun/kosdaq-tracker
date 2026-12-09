@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208800493",
+ "rcept_dt": "20261208",
+ "corp_code": "00169048",
+ "corp_name": "HLB글로벌",
+ "corp_name_eng": "HLB GLOBAL Co., Ltd.",
+ "stock_code": "003580",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800493",
+ "summary": {
+  "headline": "HLB GLOBAL cancels 5,860 treasury shares, carrying value KRW 27.57m, effective Dec 16, 2026",
+  "what_happened": "On Dec 8, 2026, HLB GLOBAL's board of directors resolved to cancel 5,860 common shares that the company already held as treasury stock, under the proviso of Article 343(1) of the Korean Commercial Act. The expected cancellation date is Dec 16, 2026, which may change depending on consultations with relevant authorities. The filing states that the number of issued shares will fall from 50,663,505 to 50,657,645 after cancellation, with no change to share capital.",
+  "key_numbers": [
+   {
+    "label": "Treasury shares to be cancelled",
+    "value": "5,860 common shares"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "50,663,505 common shares"
+   },
+   {
+    "label": "Expected issued shares after cancellation",
+    "value": "50,657,645 common shares"
+   },
+   {
+    "label": "Expected carrying value of shares cancelled",
+    "value": "KRW 27.57m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation reduces the total number of issued shares, so each remaining shareholder's proportional stake in the company is changed accordingly, while share capital is typically unchanged. Companies usually state that such cancellations are intended to enhance shareholder value.",
+  "company_short": "HLB Global"
+ }
+}

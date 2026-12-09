@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208000344",
+ "rcept_dt": "20261208",
+ "corp_code": "00406037",
+ "corp_name": "CSA 코스믹",
+ "corp_name_eng": "CSA COSMIC CO., LTD.",
+ "stock_code": "083660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000344",
+ "summary": {
+  "headline": "CSA Cosmic: KRW 15bn third-party rights offering (7.11m new shares) via corrected filing",
+  "what_happened": "CSA Cosmic filed a corrected major-matters report on a third-party allotment rights offering of 7,109,004 common shares at KRW 2,110 per share, with the board resolution dated Jun 9, 2026. The correction reflects a 2-for-1 share consolidation effective Dec 8, 2026, which halved the share count and doubled the par value and issue price from the original filing. Proceeds are designated for operating funds, with payment due Dec 28, 2026, and the shares are scheduled for listing on Jan 21, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares (post-consolidation)",
+    "value": "7,109,004"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,110"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 15bn (KRW 14,999,998,440)"
+   },
+   {
+    "label": "Shares outstanding before offering (post-consolidation)",
+    "value": "9,314,929"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Jan 21, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings typically add new shares issued to selected investors rather than existing shareholders, which can dilute existing holdings and change ownership, and the proceeds are often used for working capital. Shares issued this way are usually subject to a one-year custody lock-up at the Korea Securities Depository, which restricts their sale during that period.",
+  "company_short": "CSA Cosmic"
+ }
+}

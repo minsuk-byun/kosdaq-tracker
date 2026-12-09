@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208900665",
+ "rcept_dt": "20261208",
+ "corp_code": "00144243",
+ "corp_name": "유니슨",
+ "corp_name_eng": "UNISON CO., LTD.",
+ "stock_code": "018000",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900665",
+ "summary": {
+  "headline": "UNISON signs KRW 7.5bn Hanbit offshore wind early-works service contract, 18.63% of sales",
+  "what_happened": "On Dec 8, 2026, UNISON Co., Ltd. signed an unconditional contract to provide early-stage works services for the Hanbit offshore wind power complex in Yeonggwang-gun, Jeollanam-do, with Hanbit Offshore Wind Co., Ltd., a related company. The contract runs from Dec 8, 2026 to Feb 28, 2027, with payment due within 5 days after receipt of an invoice following signing and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 7.5bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "18.63%"
+   },
+   {
+    "label": "Recent sales (2025 consolidated)",
+    "value": "KRW 40,267,921,584"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "Supply and service contracts above a set share of recent sales are disclosed so shareholders can gauge the size of new business relative to the company's revenue. Such filings often indicate near-term order flow, though the actual revenue impact depends on performance and any changes to contract terms over time.",
+  "company_short": "UNISON"
+ }
+}

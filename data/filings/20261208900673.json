@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208900673",
+ "rcept_dt": "20261208",
+ "corp_code": "01299203",
+ "corp_name": "그리드위즈",
+ "corp_name_eng": "Gridwiz Co.,Ltd",
+ "stock_code": "453450",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900673",
+ "summary": {
+  "headline": "Gridwiz to invest up to KRW 20bn in new EV charging unit, 100% stake",
+  "what_happened": "Gridwiz Co.,Ltd's board on Dec 8, 2026 approved acquiring a 100% stake in a newly established company, provisionally named Gridwiz Flex, focused on EV charging infrastructure operation. The investment is a cash contribution capped at KRW 20bn, to be made in three stages, with the final contribution scheduled by Dec 31, 2028. The new company is expected to be incorporated in early January 2027, and its name may change.",
+  "key_numbers": [
+   {
+    "label": "Total investment cap",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Share of Gridwiz's equity capital",
+    "value": "13.83%"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Stage 1 contribution (H1 2027)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Stage 2 contribution (H2 2027)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Stage 3 contribution (2028)",
+    "value": "KRW 10bn"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type, where a listed company sets up or invests in a subsidiary through capital contributions, generally show how the company plans to allocate capital and separate business units, and they can lead to future changes in the company's stake if outside investors join. The board has delegated timing and amounts within the cap to the CEO, and changes will be disclosed.",
+  "company_short": "Gridwiz"
+ }
+}

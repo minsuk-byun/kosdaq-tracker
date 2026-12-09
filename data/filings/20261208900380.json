@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900380",
+ "rcept_dt": "20261208",
+ "corp_code": "01182578",
+ "corp_name": "DH오토리드",
+ "corp_name_eng": "DH AUTOLEAD Co.,Ltd.",
+ "stock_code": "290120",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900380",
+ "summary": {
+  "headline": "DH AUTOLEAD proposes annual cash dividend of KRW 100 per share, total KRW 1.58bn",
+  "what_happened": "On Dec 8, 2026, the board of DH AUTOLEAD Co.,Ltd. resolved a year-end cash dividend of KRW 100 per common share, with a total dividend amount of KRW 1,582,517,700, based on a record date of Dec 31, 2026. The dividend is subject to approval at the regular shareholders' meeting for fiscal year 2026 and may change depending on the external audit results and the meeting resolution.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1,582,517,700 (approx. KRW 1.58bn)"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 8, 2026"
+   },
+   {
+    "label": "Total issued shares",
+    "value": "15,825,177 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision by the board is typically a proposal that takes effect only after shareholder approval at the general meeting; shareholders on the record date are generally the ones entitled to receive the payment. The final amount and timing can still change until the meeting resolution.",
+  "company_short": "DH AUTOLEAD"
+ }
+}

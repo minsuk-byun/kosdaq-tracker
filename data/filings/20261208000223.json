@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000223",
+ "rcept_dt": "20261208",
+ "corp_code": "00302582",
+ "corp_name": "캐스텍코리아",
+ "corp_name_eng": "CASTEC KOREA CO.,LTD",
+ "stock_code": "071850",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000223",
+ "summary": {
+  "headline": "CASTEC KOREA plans KRW 3bn rights offering of 2,516,778 common shares at KRW 1,192",
+  "what_happened": "On Nov 26, 2026, CASTEC KOREA's board approved a public rights offering of 2,516,778 new common shares at a fixed issue price of KRW 1,192 per share, with subscription on Nov 30 to Dec 1, 2026 and payment on Dec 4, 2026. The filing is a correction that changes the listing date of the new shares from Dec 18, 2026 to Dec 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "2,516,778 shares"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 1,192"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 3bn (KRW 2,999,999,376)"
+   },
+   {
+    "label": "Subscription period",
+    "value": "Nov 30, 2026 to Dec 1, 2026"
+   },
+   {
+    "label": "Corrected listing date of new shares",
+    "value": "Dec 16, 2026 (previously Dec 18, 2026)"
+   }
+  ],
+  "why_it_matters": "A rights offering issues new shares to raise capital, which can dilute the holdings of existing shareholders in proportion to the new shares issued, depending on whether they subscribe. Because this offering is a small public offering, the filing states that no securities registration statement or prospectus was filed, and investors are directed to review the company's small-offering disclosure documents on DART.",
+  "company_short": "CASTEC KOREA"
+ }
+}

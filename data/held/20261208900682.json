@@ -1,0 +1,49 @@
+{
+ "rcept_no": "20261208900682",
+ "rcept_dt": "20261208",
+ "corp_code": "01089378",
+ "corp_name": "디와이디",
+ "corp_name_eng": "DYD Co.,LTD.",
+ "stock_code": "219550",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900682",
+ "text": "디와이디/주식소각 결정/(2026.12.08)주식소각 결정\n주식소각 결정\n1. 소각할 주식의 종류와 수\n보통주식(주)\n18,605\n종류주식(주)\n-\n2. 발행주식총수\n보통주식(주)\n41,379,219\n종류주식(주)\n-\n3. 1주당 가액(원)\n100\n4. 소각예정금액(원)\n3,837,523\n5. 소각을 위한 자기주식 취득 예정기간\n시작일\n-\n종료일\n-\n6. 소각할 주식의 취득방법\n기취득 자기주식\n7. 소각 예정일\n2026-12-22\n8. 자기주식 취득 위탁 투자중개업자\n-\n9. 이사회결의일\n2026-12-08\n-사외이사 참석여부\n참석(명)\n1\n불참(명)\n1\n-감사(감사위원) 참석여부\n불참\n10. 공정거래위원회 신고대상 여부\n미해당\n11. 기타 투자판단에 참고할 사항\n- 상기 주식 소각은 상법 제343조(주식의 소각) 제1항 단서 조항에 따라 취득사유 관계없이 회사가 보유 중인 자기주식을 자본금 감소 절차 없이 이사회 결의로 소각하는 건입니다. - 상기 '2. 발행주식총수'는 주식 소각 전 주식수이며, 소각 완료 후 발행주식 총수는 보통주 41,379,219주에서 41,360,614주로 변경될 예정입니다. - 상기 '3. 1주당 가액(원)'은 액면가입니다. - 상기 '4. 소각예정금액(원)'은 무상증자로 인해 발생된 단수주의 취득금액입니다. - 상기 '7. 소각 예정일'은 관계기관과의 협의 등에 따라 변경될 수 있습니다. - 기취득한 자기주식을 소각하는 경우이므로 본 공시로 자기주식처분 공시를 갈음합니다.\n※관련공시\n-",
+ "summary": {
+  "headline": "DYD Co.,LTD. to cancel 18,605 treasury common shares, resolved Dec 8, 2026 (KRW 3.8m)",
+  "what_happened": "On Dec 8, 2026, DYD Co.,LTD.'s board of directors resolved to cancel 18,605 common shares it already holds as treasury stock, under the proviso of Article 343(1) of the Korean Commercial Act, which allows cancellation by board resolution without a capital reduction procedure. The cancellation is scheduled for Dec 22, 2026, and the total issued share count is expected to fall from 41,379,219 to 41,360,614 shares.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "18,605 shares"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "41,379,219 shares"
+   },
+   {
+    "label": "Expected issued shares after cancellation",
+    "value": "41,360,614 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 3.84m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, and they are typically disclosed as a substitute for a separate treasury share disposal filing. The scheduled date may change depending on coordination with relevant authorities.",
+  "company_short": "DYD"
+ },
+ "held_reasons": [
+  "number not in source: 3.8m"
+ ]
+}

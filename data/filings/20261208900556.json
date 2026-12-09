@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208900556",
+ "rcept_dt": "20261208",
+ "corp_code": "00605522",
+ "corp_name": "아리바이오홀딩스",
+ "corp_name_eng": "ARIBIO Holdings Inc.",
+ "stock_code": "290690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900556",
+ "summary": {
+  "headline": "ARIBIO Holdings to acquire 28.56% of Green Plus for KRW 14.96bn in cash via share purchase and rights offering",
+  "what_happened": "ARIBIO Holdings Inc.'s board decided on Dec 8, 2026 to acquire shares in Green Plus Co., Ltd., a Korean aluminum rolling, extrusion and drawing products maker, paying in cash through a share purchase agreement for existing shares and participation in a third-party rights offering. After the acquisition, ARIBIO would hold 3,824,430 shares, a 28.56% stake, with the expected acquisition date for the new shares set at Jan 15, 2027 (the existing-share acquisition date is Jan 14, 2027). The filing also discloses a put option under which ARIBIO may be required to buy the remaining 1,203,168 shares held by the sellers at KRW 6,000 per share, exercisable in two tranches.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 14.96bn"
+   },
+   {
+    "label": "Shares acquired (existing + new)",
+    "value": "3,824,430 shares"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "28.56%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "13.17%"
+   },
+   {
+    "label": "Put option price per share",
+    "value": "KRW 6,000"
+   },
+   {
+    "label": "Put option shares remaining",
+    "value": "1,203,168 shares"
+   }
+  ],
+  "why_it_matters": "Acquisitions of equity stakes in other companies are generally disclosed so shareholders can assess how a transaction may affect the company's capital, cash position and strategic direction. Put options and rights-offering participation typically create future payment obligations or dilution considerations that shareholders may review in the filing.",
+  "company_short": "ARIBIO Holdings"
+ }
+}

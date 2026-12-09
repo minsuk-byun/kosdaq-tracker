@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208800353",
+ "rcept_dt": "20261208",
+ "corp_code": "00459871",
+ "corp_name": "농심홀딩스",
+ "corp_name_eng": "Nongshim Holdings",
+ "stock_code": "072710",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800353",
+ "summary": {
+  "headline": "Nongshim Holdings' subsidiary Sewoo declares KRW 20,000 interim cash dividend per share, KRW 6.6bn total",
+  "what_happened": "On Dec 8, 2026, the board of Sewoo Co., Ltd., a wholly owned subsidiary of Nongshim Holdings, resolved to pay an interim cash dividend of KRW 20,000 per common share, totaling KRW 6.6bn. The record date and payment date are both Dec 23, 2026, and no shareholders' meeting was held for this decision. The filing is disclosed as a major management matter of the subsidiary, with Sewoo's total asset weight stated as 15.22%.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 20,000"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 6.6bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Subsidiary asset total weight",
+    "value": "15.22%"
+   }
+  ],
+  "why_it_matters": "Dividend decisions like this generally indicate that a subsidiary is distributing profits to its parent or shareholders on a set schedule, and the record date determines which shareholders are entitled to receive the payment. For a wholly owned subsidiary, the dividend flows primarily to the parent company.",
+  "company_short": "Nongshim Holdings"
+ }
+}

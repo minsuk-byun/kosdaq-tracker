@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208800571",
+ "rcept_dt": "20261208",
+ "corp_code": "01261893",
+ "corp_name": "케이씨텍",
+ "corp_name_eng": "KCTECH CO., LTD",
+ "stock_code": "281820",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800571",
+ "summary": {
+  "headline": "KCTECH signs KRW 33.3bn semiconductor equipment supply contract with Samsung Electronics",
+  "what_happened": "KCTECH CO., LTD disclosed a supply contract for semiconductor manufacturing equipment with Samsung Electronics Co., Ltd., with a contract period from Dec 2, 2026 to Jun 30, 2027, the latter being the final equipment delivery date. The contract amount is KRW 33.3bn (excluding VAT), and the amended filing changed the payment terms to delivery-based payment, with 90% after delivery and 10% after installation completion, and no advance payment. The original filing had listed a 50% advance payment, with a 40% payment after delivery and a 10% payment after installation completion.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 33.3bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 382.9bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "8.69%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms (as amended)",
+    "value": "90% after delivery, 10% after installation completion; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported so shareholders can gauge a company's order flow and near-term revenue visibility. Amendments to payment terms are disclosed because they affect when and how much cash the company receives.",
+  "company_short": "KCTECH"
+ }
+}

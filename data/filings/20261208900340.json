@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208900340",
+ "rcept_dt": "20261208",
+ "corp_code": "00276083",
+ "corp_name": "피노",
+ "corp_name_eng": "FINO INC.",
+ "stock_code": "033790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900340",
+ "summary": {
+  "headline": "FINO INC. to acquire 100% of FINO NEW ENERGY via KRW 51.0bn cash subscription",
+  "what_happened": "FINO INC. resolved on Nov 6, 2026 to acquire 38,000,000 shares of FINO NEW ENERGY, a Singapore-based subsidiary, for a total consideration of KRW 50,996,000,000 paid in cash, giving it 38,100,000 shares, or 100%, after the acquisition. The filing was corrected on Dec 8, 2026 to change the expected acquisition date from Dec 31, 2026 to Dec 3, 2026 following completion of the acquisition. The stated purpose is to secure funds for a new materials business through participation in a rights offering by the overseas subsidiary.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 50,996,000,000 (KRW 51.0bn)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "38,000,000 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "38,100,000 shares, 100%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "26.79%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year)",
+    "value": "31.16%"
+   },
+   {
+    "label": "Expected acquisition date (as corrected)",
+    "value": "Dec 3, 2026"
+   }
+  ],
+  "why_it_matters": "Share acquisition and capital subscription filings in Korea typically disclose a company's investment in another company, including the amount, purpose and ownership change. For shareholders, such investments can affect the company's cash position and the scale of its subsidiaries' operations.",
+  "company_short": "FINO"
+ }
+}

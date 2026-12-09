@@ -1,0 +1,33 @@
+{
+ "rcept_no": "20261208000319",
+ "rcept_dt": "20261208",
+ "corp_code": "00989664",
+ "corp_name": "코아스템켐온",
+ "corp_name_eng": "CORESTEMCHEMON Inc.",
+ "stock_code": "166480",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000319",
+ "summary": {
+  "headline": "CORESTEMCHEMON cancels convertible bond issuance decision after underwriter fails to agree to rescission (corrected filing)",
+  "what_happened": "In a corrected filing dated Dec 8, 2026, CORESTEMCHEMON Inc. stated that it had proposed a mutual rescission of its convertible bond issuance agreement with the underwriter, citing uncertainty in the underwriter's proposed funding and investment plans and additional financial burden on the company. The underwriter did not reply within the deadline, and the board of directors then resolved to withdraw the convertible bond issuance decision, which was originally filed on Nov 30, 2026. The corrected filing deletes the original issuance terms in their entirety.",
+  "key_numbers": [
+   {
+    "label": "Original report filing date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Correction filing date",
+    "value": "Dec 8, 2026"
+   },
+   {
+    "label": "Status of issuance decision",
+    "value": "Withdrawn by board resolution"
+   }
+  ],
+  "why_it_matters": "A withdrawn convertible bond issuance means the previously announced possibility of new shares from conversion will not occur under this decision, and the company's capital structure is not changed by it. Shareholders typically watch such withdrawals for signs of how the company plans to fund itself and whether any underwriter disputes are ongoing.",
+  "company_short": "CORESTEMCHEMON"
+ }
+}

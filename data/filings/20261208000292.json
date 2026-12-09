@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000292",
+ "rcept_dt": "20261208",
+ "corp_code": "00602279",
+ "corp_name": "그린플러스",
+ "corp_name_eng": "GREEN PLUS Co., Ltd.",
+ "stock_code": "186230",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000292",
+ "summary": {
+  "headline": "GREEN PLUS amends KRW 10bn convertible bond issue; maturity moved to Jan 15, 2030",
+  "what_happened": "GREEN PLUS Co., Ltd. filed a corrected major-matters report (convertible bond issuance decision) dated Dec 8, 2026, amending the earlier Oct 26, 2026 filing for its 6th series non-guaranteed private convertible bonds with a face value of KRW 10bn. The corrections, which the filing attributes to a change in the payment date, move the maturity, payment, subscription and board resolution dates by about one month, and revise the conversion price and related figures.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (6th series)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Maturity date (after correction)",
+    "value": "Jan 15, 2030"
+   },
+   {
+    "label": "Conversion price (after correction, per share)",
+    "value": "KRW 4,073"
+   },
+   {
+    "label": "Conversion shares (after correction)",
+    "value": "2,455,192 shares (18.00% of total shares)"
+   },
+   {
+    "label": "Surface interest rate",
+    "value": "2.0%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected convertible bond filings like this one generally signal that terms such as dates, conversion price or share counts changed after the original disclosure, so shareholders typically compare the corrected terms against the original. Convertible bonds can dilute existing shareholders if converted into new common shares, and their conversion prices often adjust under the contractual formulas set out in the filing.",
+  "company_short": "GREEN PLUS"
+ }
+}

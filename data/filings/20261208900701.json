@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900701",
+ "rcept_dt": "20261208",
+ "corp_code": "00144650",
+ "corp_name": "유신",
+ "corp_name_eng": "Yooshin Engineering Corporation",
+ "stock_code": "054930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900701",
+ "summary": {
+  "headline": "Yooshin Engineering amends KRW 40.0bn waste treatment facility contract; completion confirmed Dec 8, 2026",
+  "what_happened": "Yooshin Engineering Corporation filed a corrected disclosure on Dec 8, 2026 for its supply contract for construction of a waste comprehensive treatment facility in Gyeongju, South Gyeongsang Province. The contract period end date was revised from Dec 30, 2026 to Dec 8, 2026, as the final completion procedures were completed, with completion certificate issued and final completion payment received.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 40.04bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Apr 22, 2025"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 8, 2026"
+   },
+   {
+    "label": "Cumulative payments received",
+    "value": "KRW 40.04bn (100% of contract amount)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "11.79% (based on KRW 339.58bn latest revenue)"
+   }
+  ],
+  "why_it_matters": "Corrective disclosures on major supply contracts in Korea typically update the contract terms, such as the period, amount or conditions, as originally reported to shareholders. Such updates help investors track whether previously announced contract milestones and payments have been met.",
+  "company_short": "Yooshin Engineering"
+ }
+}

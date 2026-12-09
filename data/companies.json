@@ -4118,5 +4118,205 @@
   "est_dt": "19590416",
   "hm_url": "www.orientbio.co.kr/",
   "induty_code": "212"
+ },
+ "00365590": {
+  "corp_name": "에이치엘비생명과학(주)",
+  "corp_name_eng": "HLB Life Science CO.,LTD.",
+  "stock_code": "067630",
+  "corp_cls": "K",
+  "ceo_nm": "백윤기",
+  "est_dt": "19980724",
+  "hm_url": "www.hlb-ls.com",
+  "induty_code": "213"
+ },
+ "01409022": {
+  "corp_name": "페니트리움바이오사이언스(주)",
+  "corp_name_eng": "Penetrium Bioscience Inc.",
+  "stock_code": "187660",
+  "corp_cls": "K",
+  "ceo_nm": "조원동, 진근우(공동 대표이사)",
+  "est_dt": "20031031",
+  "hm_url": "hdadmbio.com",
+  "induty_code": "70113"
+ },
+ "01089378": {
+  "corp_name": "(주)디와이디",
+  "corp_name_eng": "DYD Co.,LTD.",
+  "stock_code": "219550",
+  "corp_cls": "K",
+  "ceo_nm": "정화청",
+  "est_dt": "20150422",
+  "hm_url": "dydbio.com",
+  "induty_code": "464"
+ },
+ "00364403": {
+  "corp_name": "(주)쏠리드",
+  "corp_name_eng": "Solid, Inc.",
+  "stock_code": "050890",
+  "corp_cls": "K",
+  "ceo_nm": "정준, 이승희 (각자대표이사)",
+  "est_dt": "19981105",
+  "hm_url": "www.solid.co.kr",
+  "induty_code": "2642"
+ },
+ "00406037": {
+  "corp_name": "(주)씨에스에이코스믹",
+  "corp_name_eng": "CSA COSMIC CO., LTD.",
+  "stock_code": "083660",
+  "corp_cls": "K",
+  "ceo_nm": "양종옥",
+  "est_dt": "19891107",
+  "hm_url": "www.csacosmic.com",
+  "induty_code": "204"
+ },
+ "01299203": {
+  "corp_name": "(주)그리드위즈",
+  "corp_name_eng": "Gridwiz Co.,Ltd",
+  "stock_code": "453450",
+  "corp_cls": "K",
+  "ceo_nm": "김구환",
+  "est_dt": "20130305",
+  "hm_url": "www.gridwiz.com",
+  "induty_code": "739"
+ },
+ "00945457": {
+  "corp_name": "아이진(주)",
+  "corp_name_eng": "EyeGene,Inc",
+  "stock_code": "185490",
+  "corp_cls": "K",
+  "ceo_nm": "최석근",
+  "est_dt": "20000623",
+  "hm_url": "www.eyegene.co.kr",
+  "induty_code": "70113"
+ },
+ "01214743": {
+  "corp_name": "(주)더네이쳐홀딩스",
+  "corp_name_eng": "THE NATURE HOLDINGS CO., LTD",
+  "stock_code": "298540",
+  "corp_cls": "K",
+  "ceo_nm": "박영준",
+  "est_dt": "20040220",
+  "hm_url": "www.thenatureholdings.co.kr",
+  "induty_code": "144"
+ },
+ "01091054": {
+  "corp_name": "(주)쎄노텍",
+  "corp_name_eng": "CENOTEC Co., Ltd",
+  "stock_code": "222420",
+  "corp_cls": "K",
+  "ceo_nm": "이승호, 이주성(각자)",
+  "est_dt": "20150527",
+  "hm_url": "www.cenotec.com",
+  "induty_code": "23993"
+ },
+ "00252269": {
+  "corp_name": "(주)아이에이",
+  "corp_name_eng": "iA, Inc.",
+  "stock_code": "038880",
+  "corp_cls": "K",
+  "ceo_nm": "한성용",
+  "est_dt": "19930805",
+  "hm_url": "www.ia-inc.kr",
+  "induty_code": "262"
+ },
+ "01028933": {
+  "corp_name": "멜콘 주식회사",
+  "corp_name_eng": "MELCON Co., Ltd.",
+  "stock_code": "179880",
+  "corp_cls": "K",
+  "ceo_nm": "김성일",
+  "est_dt": "20031216",
+  "hm_url": "www.melcon.co.kr",
+  "induty_code": "292"
+ },
+ "01010615": {
+  "corp_name": "(주)세나테크놀로지",
+  "corp_name_eng": "Sena Technologies Co., Ltd.",
+  "stock_code": "061090",
+  "corp_cls": "K",
+  "ceo_nm": "김태용",
+  "est_dt": "19980713",
+  "hm_url": "www.sena.co.kr",
+  "induty_code": "26429"
+ },
+ "01267222": {
+  "corp_name": "(주)에피소드컴퍼니",
+  "corp_name_eng": "Episode Company Co., Ltd.",
+  "stock_code": "317530",
+  "corp_cls": "K",
+  "ceo_nm": "김동하",
+  "est_dt": "20141030",
+  "hm_url": "www.carriesoft.com",
+  "induty_code": "59111"
+ },
+ "01182578": {
+  "corp_name": "(주)디에이치오토리드",
+  "corp_name_eng": "DH AUTOLEAD Co.,Ltd.",
+  "stock_code": "290120",
+  "corp_cls": "K",
+  "ceo_nm": "이석근",
+  "est_dt": "20161004",
+  "hm_url": "www.dhautolead.co.kr",
+  "induty_code": "30399"
+ },
+ "00657224": {
+  "corp_name": "(주)아이스크림미디어",
+  "corp_name_eng": "i-Scream Media CO., LTD.",
+  "stock_code": "461300",
+  "corp_cls": "K",
+  "ceo_nm": "허주환, 현준우(각자대표)",
+  "est_dt": "20020222",
+  "hm_url": "www.i-screammedia.com",
+  "induty_code": "582"
+ },
+ "00397191": {
+  "corp_name": "(주)팬엔터테인먼트",
+  "corp_name_eng": "PANENTERTAINMENTCO.,LTD.",
+  "stock_code": "068050",
+  "corp_cls": "K",
+  "ceo_nm": "박영석",
+  "est_dt": "19980403",
+  "hm_url": "www.thepan.co.kr",
+  "induty_code": "59114"
+ },
+ "01544468": {
+  "corp_name": "이엔셀(주)",
+  "corp_name_eng": "ENCell Co., Ltd.",
+  "stock_code": "456070",
+  "corp_cls": "K",
+  "ceo_nm": "장종욱",
+  "est_dt": "20180321",
+  "hm_url": "www.encellinc.com/",
+  "induty_code": "211"
+ },
+ "00169048": {
+  "corp_name": "에이치엘비글로벌(주)",
+  "corp_name_eng": "HLB GLOBAL Co., Ltd.",
+  "stock_code": "003580",
+  "corp_cls": "Y",
+  "ceo_nm": "김광재",
+  "est_dt": "19620924",
+  "hm_url": "www.hlbglobal.co.kr",
+  "induty_code": "471"
+ },
+ "00459871": {
+  "corp_name": "(주)농심홀딩스",
+  "corp_name_eng": "Nongshim Holdings",
+  "stock_code": "072710",
+  "corp_cls": "Y",
+  "ceo_nm": "황청용",
+  "est_dt": "20030710",
+  "hm_url": "www.nongshimholdings.com",
+  "induty_code": "64992"
+ },
+ "00145552": {
+  "corp_name": "(주)이수화학                             ",
+  "corp_name_eng": "ISU CHEMICAL CO.,LTD",
+  "stock_code": "005950",
+  "corp_cls": "Y",
+  "ceo_nm": "김동민, 주봉진",
+  "est_dt": "19690117",
+  "hm_url": "www.isuchemical.co.kr",
+  "induty_code": "20111"
  }
 }

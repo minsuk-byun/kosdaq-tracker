@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208800258",
+ "rcept_dt": "20261208",
+ "corp_code": "01437186",
+ "corp_name": "ESR켄달스퀘어리츠",
+ "corp_name_eng": "ESR Kendall Square REIT Co., Ltd.",
+ "stock_code": "365550",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800258",
+ "summary": {
+  "headline": "ESR Kendall Square REIT to acquire 100% of subsidiary's shares for KRW 34.5bn in cash",
+  "what_happened": "On Dec 8, 2026, the board of ESR Kendall Square REIT Co., Ltd. approved the acquisition of 6,900,000 newly issued shares of ESR Kendall Square Asset No.2 REIT Co., Ltd. for a total of KRW 34.5bn in cash, through a paid-in capital increase by the subsidiary. The acquisition is scheduled for Dec 14, 2026, and after it the company will hold 99,070,200 shares, or 100% of the issuer. The stated purpose is to repay the subsidiary's secured loans.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 34.5bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "6,900,000 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "3.03%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "Share acquisitions of this kind, in which a listed company subscribes to a paid-in capital increase at a subsidiary, are generally used to fund that subsidiary's operations or debt repayment, and they can change the capital structure of the group. For shareholders, the effects depend on how the funds are used and on the terms of the subsidiary's financing.",
+  "company_short": "ESR Kendall Square REIT"
+ }
+}

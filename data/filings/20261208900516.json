@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900516",
+ "rcept_dt": "20261208",
+ "corp_code": "01292291",
+ "corp_name": "파두",
+ "corp_name_eng": "FADU INC.",
+ "stock_code": "440110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900516",
+ "summary": {
+  "headline": "FADU Inc. signs KRW 50.0bn supply contract for enterprise SSD controllers",
+  "what_happened": "FADU Inc. disclosed a single supply contract for enterprise SSD controllers, with a fixed contract amount of KRW 50,011,705,000 (USD 34,010,000) and a contract period from May 5, 2026 to Dec 8, 2026. The counterparty is an overseas NAND flash memory manufacturer, whose identity was withheld at its request for business confidentiality, and the contract is supplied by outsourced production.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 50.01bn (USD 34,010,000)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "54.11% of KRW 92.42bn (2025 consolidated revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 5, 2026 to Dec 8, 2026"
+   },
+   {
+    "label": "Advance payment",
+    "value": "10% (USD 3,401,000), received Dec 2, 2025"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Payment within 30 days after delivery"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed under Korean rules typically indicate a material change in a company's expected sales volume, and investors often use them to gauge near-term revenue relative to recent results. The filing also notes that the buyer may cancel, with compensation tied to a 0.5% cancellation fee or the supplier's direct costs, whichever is lower.",
+  "company_short": "FADU"
+ }
+}

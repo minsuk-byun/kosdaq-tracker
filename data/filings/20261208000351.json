@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000351",
+ "rcept_dt": "20261208",
+ "corp_code": "00406037",
+ "corp_name": "CSA 코스믹",
+ "corp_name_eng": "CSA COSMIC CO., LTD.",
+ "stock_code": "083660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000351",
+ "summary": {
+  "headline": "CSA Cosmic amends KRW 5bn convertible bond issuance; conversion price revised to KRW 2,966",
+  "what_happened": "CSA COSMIC CO., LTD. filed a corrected report on its convertible bond issuance decision, dated Dec 8, 2026, with the original filing submitted on Jun 11, 2026. The correction reflects a reverse stock split taking effect Dec 8, 2026, which changed the conversion price from KRW 1,483 to KRW 2,966 and the number of shares issuable on conversion from 3,405,259 to 1,702,629.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (issuance)",
+    "value": "KRW 5.05bn"
+   },
+   {
+    "label": "Conversion price (corrected)",
+    "value": "KRW 2,966 per share (previously KRW 1,483)"
+   },
+   {
+    "label": "Shares issuable on conversion (corrected)",
+    "value": "1,702,629 (previously 3,405,259)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 22, 2029"
+   },
+   {
+    "label": "Ratio to total issued shares after conversion (corrected)",
+    "value": "15.45% (previously 16.35%)"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond filings like this one typically signal that existing shareholders may face potential dilution if bonds are converted into new shares, and that conversion terms can be adjusted by stock splits, reverse splits, or share price movements. Investors usually review the conversion price, share count and any early redemption or call option terms described in such filings.",
+  "company_short": "CSA Cosmic"
+ }
+}

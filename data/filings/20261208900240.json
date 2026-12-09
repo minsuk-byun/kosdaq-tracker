@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900240",
+ "rcept_dt": "20261208",
+ "corp_code": "01142075",
+ "corp_name": "핑거",
+ "corp_name_eng": "Finger Inc.",
+ "stock_code": "163730",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900240",
+ "summary": {
+  "headline": "Finger Inc. subsidiary FG Investment No.1 approves rights offering worth KRW 12.19bn",
+  "what_happened": "On Dec 8, 2026, the board-equivalent resolution of FG Investment No.1, a subsidiary of Finger Inc., approved a rights offering of 121,946 common shares at KRW 100,000 per share, allocated to shareholders at a ratio of 12.1946 new shares per existing share. The sole shareholder, Finger Inc., will subscribe to all the new shares, with payment made by offsetting a loan receivable of KRW 12.19bn against the subscription obligation, with payment and new shares dated Dec 10 and Dec 11, 2026, respectively.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "121,946 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 100,000"
+   },
+   {
+    "label": "Debt repayment funding (offset amount)",
+    "value": "KRW 12.19bn"
+   },
+   {
+    "label": "Shareholder allotment ratio",
+    "value": "12.1946 new shares per 1 existing share"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "A rights offering by a subsidiary, especially one fully subscribed by its parent through debt offset, typically restructures the subsidiary's capital and can affect how the parent's loans to it are settled. For minority shareholders, such offerings often raise questions about dilution if they do not take up their allotment, but this filing states the parent holds the subsidiary's sole shareholding.",
+  "company_short": "Finger"
+ }
+}

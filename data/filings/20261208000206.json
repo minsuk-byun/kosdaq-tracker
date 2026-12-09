@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000206",
+ "rcept_dt": "20261208",
+ "corp_code": "01267222",
+ "corp_name": "에피소드컴퍼니",
+ "corp_name_eng": "Episode Company Co., Ltd.",
+ "stock_code": "317530",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000206",
+ "summary": {
+  "headline": "Episode Company signs KRW 1bn share buyback trust deal with Yuanta Securities, starting Dec 9, 2026",
+  "what_happened": "On Dec 8, 2026, Episode Company's board resolved to enter into a share buyback trust contract worth KRW 1bn with Eugene Investment & Securities, with a contract period from Dec 9, 2026 to Jun 9, 2027, for the stated purpose of stabilizing the share price and enhancing shareholder value. The filing states the company plans to cancel the acquired shares within one year of acquisition as a principle, subject to applicable law, and that no other buyback trust contracts exist as of the report date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 9, 2026 to Jun 9, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "386,847 common shares"
+   },
+   {
+    "label": "Indicative acquisition price",
+    "value": "KRW 2,585 per common share"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract means the company entrusts a securities firm to purchase its own shares over a set period, which can reduce shares outstanding if the shares are cancelled. Such filings are generally disclosed to inform shareholders of a potential change in the company's share count and market support activity, while the actual quantity and price depend on market movements.",
+  "company_short": "Episode Company"
+ }
+}

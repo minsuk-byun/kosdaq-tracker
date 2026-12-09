@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900278",
+ "rcept_dt": "20261208",
+ "corp_code": "00397191",
+ "corp_name": "팬엔터테인먼트",
+ "corp_name_eng": "PANENTERTAINMENTCO.,LTD.",
+ "stock_code": "068050",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900278",
+ "summary": {
+  "headline": "PAN Entertainment signs KRW 35bn-revenue drama supply deal with Studio S for SBS series 'Dash'",
+  "what_happened": "On Dec 8, 2026, PAN Entertainment (팬엔터테인먼트) signed a single supply contract to produce the SBS drama 'Dash' (대시) for counterparty Studio S (스튜디오에스), covering domestic and overseas sales. The contract period runs from Dec 8, 2026 to Jul 31, 2027, and the filing states that the broadcast is expected in the first half of 2027, subject to change at the broadcaster's discretion. The contract amount total was not disclosed in the filing, citing business confidentiality until Dec 7, 2031.",
+  "key_numbers": [
+   {
+    "label": "Company's most recent revenue (2025 year-end, consolidated)",
+    "value": "KRW 35.18bn"
+   },
+   {
+    "label": "Counterparty's most recent revenue (2025 year-end, separate)",
+    "value": "KRW 240.53bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 8, 2026"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Jul 31, 2027"
+   },
+   {
+    "label": "Contract total amount",
+    "value": "Not disclosed (confidentiality until Dec 7, 2031)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts in Korea are disclosed to inform shareholders of new production or sales commitments, and their significance depends on the contract amount relative to the company's revenue, which here was not disclosed. Investors typically look at whether the contract value is disclosed and how it compares with reported sales when assessing such filings.",
+  "company_short": "PAN Entertainment"
+ }
+}

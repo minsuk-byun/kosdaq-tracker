@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900710",
+ "rcept_dt": "20261208",
+ "corp_code": "00276083",
+ "corp_name": "피노",
+ "corp_name_eng": "FINO INC.",
+ "stock_code": "033790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900710",
+ "summary": {
+  "headline": "FINO INC. completes KRW 26.8bn cash investment, making Indonesian SPV PT Cakrawala Barokah Energi BARU a 51% subsidiary",
+  "what_happened": "On Dec 8, 2026, FINO INC. reported that the capital contribution had been fully paid, bringing PT Cakrawala Barokah Energi BARU into consolidation as a 51%-owned subsidiary of FINO NEW ENERGY, a wholly owned subsidiary of FINO INC. The acquisition was made in cash, and the filing states the SPV was set up to establish governance over the PT ABEB nickel resource project in Indonesia. This correction changed the expected acquisition date from Dec 31, 2026 to Dec 8, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 26.8bn"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "51%"
+   },
+   {
+    "label": "Acquisition as % of consolidated total assets",
+    "value": "16.40%"
+   },
+   {
+    "label": "Consolidated total assets (FY2025)",
+    "value": "KRW 163.7bn"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Nov 6, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type typically report a company's investment in another entity, which can affect the group's asset base, consolidation scope, and exposure to the new business. Shareholders usually look at the size of the investment relative to group assets and the stated business purpose.",
+  "company_short": "FINO"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000313",
+ "rcept_dt": "20261208",
+ "corp_code": "00945457",
+ "corp_name": "아이진",
+ "corp_name_eng": "EyeGene,Inc",
+ "stock_code": "185490",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000313",
+ "summary": {
+  "headline": "EyeGene Inc. to issue 3,367,004 shares to Korea BMI for KRW 5bn third-party rights offering",
+  "what_happened": "On Dec 8, 2026, EyeGene's board resolved a third-party allotment rights offering of 3,367,004 common shares at KRW 1,485 per share, with payment due Dec 17, 2026. The entire allocation goes to (주)한국비엠아이, the company's largest shareholder, and the shares are subject to a one-year lock-up; the proceeds are designated for in vivo CAR-T R&D and operating funds.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "3,367,004 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,485"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 17, 2026"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "10%"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea typically mean new shares are sold to a selected investor rather than offered to all existing shareholders pro rata, which can dilute existing holders' stakes and shift control dynamics depending on the recipient. Lock-up requirements mean the new shares generally cannot be sold for a set period after listing.",
+  "company_short": "EyeGene"
+ }
+}

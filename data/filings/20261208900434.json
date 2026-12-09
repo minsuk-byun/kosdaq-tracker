@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208900434",
+ "rcept_dt": "20261208",
+ "corp_code": "01028933",
+ "corp_name": "멜콘",
+ "corp_name_eng": "MELCON Co., Ltd.",
+ "stock_code": "179880",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900434",
+ "summary": {
+  "headline": "MELCON signs KRW 6.1bn supply contract with SK hynix for XPS purifier system",
+  "what_happened": "On Dec 8, 2026, MELCON Co., Ltd. disclosed a single supply contract for its XPS (Extreme Purifier System) ultra-precision purification control system with SK hynix Inc., to be delivered to SK hynix's Yongin plant. The confirmed contract amount is KRW 6.1bn (excluding VAT), equal to 14.62% of MELCON's most recent revenue, and the contract period runs from Jan 29, 2027 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 6.1bn (excl. VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.62%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 29, 2027 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% within 30 days after equipment delivery"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are made when a contract is large relative to a company's revenue, so they give shareholders information on the company's order flow and customer relationships. Such filings describe contract scope and timing but do not by themselves indicate the eventual profitability of the contract.",
+  "company_short": "MELCON"
+ }
+}

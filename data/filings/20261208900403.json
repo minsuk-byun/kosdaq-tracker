@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900403",
+ "rcept_dt": "20261208",
+ "corp_code": "01010615",
+ "corp_name": "세나테크놀로지",
+ "corp_name_eng": "Sena Technologies Co., Ltd.",
+ "stock_code": "061090",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900403",
+ "summary": {
+  "headline": "Sena Technologies to cancel 48,876 treasury shares, worth KRW 1.50bn, on Dec 15, 2026",
+  "what_happened": "On Dec 8, 2026, the board of Sena Technologies Co., Ltd. resolved to cancel 48,876 common shares that the company had previously acquired as treasury stock. The scheduled cancellation date is Dec 15, 2026, and the estimated amount is KRW 1,499,631,150, based on the book value of the shares as of the board resolution date. The filing states the cancellation does not reduce the company's capital, and that it is intended to stabilize the share price and enhance shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "48,876 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "5,478,550 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 1.50bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the number of shares outstanding, which can change each remaining shareholder's proportional ownership, and such cancellations are often described by companies as aimed at share price stability or shareholder value. Under the Commercial Act, cancellations of this kind are typically made from distributable earnings and do not by themselves reduce registered capital.",
+  "company_short": "Sena Technologies"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208000228",
+ "rcept_dt": "20261208",
+ "corp_code": "00136402",
+ "corp_name": "신송홀딩스",
+ "corp_name_eng": "SINGSONGHOLDINGS",
+ "stock_code": "006880",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000228",
+ "summary": {
+  "headline": "Singsong Holdings to buy back 60,000 common shares for KRW 264.9m on the KRX market",
+  "what_happened": "On Dec 8, 2026, Singsong Holdings' board resolved to acquire up to 60,000 common shares for a planned amount of KRW 264.9m through on-exchange purchases via NH Investment & Securities, during the period from Dec 9, 2026 to Mar 8, 2027. The company stated the purpose is share price stabilization and enhancing shareholder value, and that shares acquired will be fully cancelled after the buyback is completed.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition (common shares)",
+    "value": "60,000 shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 264.9m"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 9, 2026 to Mar 8, 2027"
+   },
+   {
+    "label": "Treasury shares held before resolution",
+    "value": "1,195,720 shares (10.11%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "6,000 common shares"
+   }
+  ],
+  "why_it_matters": "Share buybacks executed on the exchange and followed by cancellation generally reduce the number of shares outstanding and are commonly announced to support the share price or return value to shareholders. The actual amount and number of shares acquired may differ from the planned figures depending on share price movements.",
+  "company_short": "Singsong Holdings"
+ }
+}

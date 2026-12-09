@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208000341",
+ "rcept_dt": "20261208",
+ "corp_code": "01299203",
+ "corp_name": "그리드위즈",
+ "corp_name_eng": "Gridwiz Co.,Ltd",
+ "stock_code": "453450",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000341",
+ "summary": {
+  "headline": "Gridwiz Co.,Ltd to buy back shares worth KRW 2.4bn for employee RSU awards",
+  "what_happened": "On Dec 8, 2026, Gridwiz Co.,Ltd's board resolved to acquire 243,407 common shares on the KOSDAQ through direct market purchases via NH Investment & Securities, with an expected acquisition period from Dec 10, 2026 to Mar 8, 2027. The planned acquisition amount is KRW 2.4bn, and the company states the purpose is to fund restricted stock units (RSUs) for employees.",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire",
+    "value": "243,407 common shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 2.4bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 10, 2026 to Mar 8, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "24,340 shares"
+   },
+   {
+    "label": "Planned RSU recipients",
+    "value": "74 persons"
+   },
+   {
+    "label": "Acquisition amount limit (distributable profit)",
+    "value": "KRW 12.6bn"
+   }
+  ],
+  "why_it_matters": "Share buybacks in Korea are generally used for purposes such as employee compensation, shareholder returns, or capital management, and shares not used for these purposes are typically cancelled under the Commercial Act. For shareholders, buybacks reduce the number of shares available in the market if the shares are cancelled, while the planned use of treasury shares for employee awards may dilute or be neutral to per-share value depending on how they are ultimately disposed of.",
+  "company_short": "Gridwiz"
+ }
+}

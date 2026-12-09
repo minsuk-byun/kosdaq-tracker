@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208900625",
+ "rcept_dt": "20261208",
+ "corp_code": "00989664",
+ "corp_name": "코아스템켐온",
+ "corp_name_eng": "CORESTEMCHEMON Inc.",
+ "stock_code": "166480",
+ "corp_cls": "K",
+ "report_nm": "기타주요경영사항              (제5회 무기명식 무보증 사모 전환사채권 발행결정 철회)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900625",
+ "summary": {
+  "headline": "CORESTEMCHEMON withdraws KRW 35bn convertible bond issue decided Nov 30, 2026",
+  "what_happened": "On Dec 8, 2026, CORESTEMCHEMON's board resolved to withdraw its decision to issue the 5th unregistered, unsecured private convertible bonds, which had been approved by the board on Nov 30, 2026. The company said it proposed mutual termination of the agreement after considering the uncertainty of the subscriber's funding and investment plans, but received no reply within the deadline, so no agreement was reached.",
+  "key_numbers": [
+   {
+    "label": "Face value of withdrawn bonds",
+    "value": "KRW 35bn"
+   },
+   {
+    "label": "Original board resolution date",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Withdrawal board resolution date",
+    "value": "Dec 8, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "A withdrawal of a convertible bond issue means the planned dilution from conversion of those bonds will not occur, and the company will not receive the planned funding from the issue. Shareholders typically watch such withdrawals for signs of changes in the company's financing plans and for any effect on the terms of the counterparty relationship.",
+  "company_short": "CORESTEMCHEMON"
+ }
+}

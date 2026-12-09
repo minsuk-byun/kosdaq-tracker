@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208800511",
+ "rcept_dt": "20261208",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800511",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction amends KRW 211.3bn gas power plant construction contract in Gongju",
+  "what_happened": "KUMHO Engineering & Construction Co., Ltd. filed a corrected disclosure for a single supply contract to build a 500MW natural gas power plant in Nam-Gongju General Industrial Complex, Chungcheongnam-do, for Korea Western Power Co., Ltd. The correction, based on a subsequent change to the subcontract, raised the contract amount from KRW 206.55bn to KRW 211.30bn, and the total project contract value from KRW 295.1bn to KRW 301.9bn (VAT included), with the company's 70% construction share corresponding to the stated amount. The contract period runs from May 1, 2024 to April 30, 2027, and the company notes that amounts and periods may change during construction due to design changes or other conditions.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 70% share)",
+    "value": "KRW 211.30bn"
+   },
+   {
+    "label": "Previous contract amount (before correction)",
+    "value": "KRW 206.55bn"
+   },
+   {
+    "label": "Total project contract value (VAT included)",
+    "value": "KRW 301.9bn"
+   },
+   {
+    "label": "Revised contract amount as % of recent revenue",
+    "value": "10.32%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 1, 2024 to Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type generally inform shareholders of the size and timing of construction orders relative to a company's revenue, and corrections typically reflect scope or amount changes agreed after the original filing. Such contract amounts and periods are commonly subject to revision during project execution.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

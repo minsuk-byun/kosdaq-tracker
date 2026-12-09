@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208900321",
+ "rcept_dt": "20261208",
+ "corp_code": "00657224",
+ "corp_name": "아이스크림미디어",
+ "corp_name_eng": "i-Scream Media CO., LTD.",
+ "stock_code": "461300",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900321",
+ "summary": {
+  "headline": "i-Scream Media to cancel 192,317 treasury common shares, worth KRW 3.27bn, on Dec 17, 2026",
+  "what_happened": "i-Scream Media CO., LTD. approved at a board meeting on Dec 8, 2026 the cancellation of 192,317 common shares it already holds as treasury stock. The planned cancellation amount is KRW 3,271,483,263, with the cancellation scheduled for Dec 17, 2026, subject to possible change through coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "192,317 shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 3.27bn"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "13,365,433 shares"
+   },
+   {
+    "label": "Total issued common shares after cancellation (expected)",
+    "value": "13,173,116 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation reduces the total number of issued shares without reducing share capital, so each remaining shareholder's proportional stake in the company may increase. Such filings typically confirm that previously repurchased shares are being retired rather than resold.",
+  "company_short": "i-Scream Media"
+ }
+}

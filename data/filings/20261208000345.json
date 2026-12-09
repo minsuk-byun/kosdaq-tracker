@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208000345",
+ "rcept_dt": "20261208",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000345",
+ "summary": {
+  "headline": "DAVOLINK Inc. amends convertible bond issuance: KRW 3bn 4th-round CB, conversion price KRW 314",
+  "what_happened": "DAVOLINK Inc. filed a corrected material-event report on its convertible bond issuance decision, dated Dec 8, 2026, which amends the original report filed on Jul 16, 2026. The corrections relate to changes in the subscriber and payment date, and update the maturity date to Dec 28, 2029, the conversion price to KRW 314 per share, and the number of shares issuable on conversion to 9,554,140 (17.81% of total shares).",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount (4th round, private placement)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Conversion price (corrected)",
+    "value": "KRW 314 per share"
+   },
+   {
+    "label": "Shares issuable on conversion (corrected)",
+    "value": "9,554,140 shares (17.81% of total shares)"
+   },
+   {
+    "label": "Maturity date (corrected)",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Early redemption (Put Option) rate, first exercise date after 1 year",
+    "value": "100% of principal"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and conversion price adjustment clauses can affect how many shares are ultimately issued. Corrected filings typically update terms such as dates, conversion prices, or share counts, so readers may wish to compare the corrected figures with the original filing.",
+  "company_short": "DAVOLINK"
+ }
+}

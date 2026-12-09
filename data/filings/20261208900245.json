@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900245",
+ "rcept_dt": "20261208",
+ "corp_code": "01142075",
+ "corp_name": "핑거",
+ "corp_name_eng": "Finger Inc.",
+ "stock_code": "163730",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900245",
+ "summary": {
+  "headline": "Finger Inc. to acquire 121,946 shares of FG Investment No.1 via debt-to-equity swap for KRW 12.19bn",
+  "what_happened": "Finger Inc. decided on Dec 8, 2026 to acquire 121,946 new shares of its consolidated subsidiary, 주식회사 에프지투자1호 (FG Investment No.1), by converting loans it had extended to the subsidiary into equity (debt-equity swap, offsetting claims against share-subscription payment obligations). The acquisition amount is KRW 12.19bn, and after the acquisition Finger Inc. would hold 131,946 shares, or 100.00%, of the subsidiary; the scheduled acquisition date is Dec 10, 2026, and the stated purpose is to improve the subsidiary's financial structure.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 12.19bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "121,946 shares"
+   },
+   {
+    "label": "Shareholding after acquisition",
+    "value": "131,946 shares (100.00%)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "14.31%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a debt-to-equity conversion involving a subsidiary generally means the parent converts claims it holds into ownership of more shares, which can change the subsidiary's capital structure and the parent's stake in it without new cash leaving the group. Such filings are typically disclosed so shareholders can see how group funds and balances between parent and subsidiary are being restructured.",
+  "company_short": "Finger Inc."
+ }
+}

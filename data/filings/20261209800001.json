@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800001",
+ "rcept_dt": "20261209",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800001",
+ "summary": {
+  "headline": "KolonGlobal amends Samsung Electronics wastewater plant contract to KRW 263.8bn, extends term to Oct 2028",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its supply contract for the Pyeongtaek Godeok Public Wastewater Treatment Facility Phase 4 construction project with Samsung Electronics Co., Ltd. The correction reflects an increased construction contract amount and a change in the construction period, with the contract end date moved from Jul 31, 2027 to Oct 31, 2028.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (excl. VAT)",
+    "value": "KRW 263.8bn (previously KRW 148.8bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.14% (previously 5.72%)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Oct 31, 2028 (previously Jul 31, 2027)"
+   },
+   {
+    "label": "Construction start date",
+    "value": "Nov 1, 2023"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jul 11, 2023"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts in Korea typically reflect changes in contract value or schedule that the company must disclose to shareholders, and such amendments can indicate changes in the expected scale or timing of a company's project revenue. Construction contract changes are often driven by project scope or progress and may be adjusted as work proceeds.",
+  "company_short": "KolonGlobal"
+ }
+}

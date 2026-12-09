@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900268",
+ "rcept_dt": "20261208",
+ "corp_code": "01544468",
+ "corp_name": "이엔셀",
+ "corp_name_eng": "ENCell Co., Ltd.",
+ "stock_code": "456070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900268",
+ "summary": {
+  "headline": "ENCell amends supply contract: value revised to KRW 1.02bn (14.20% of sales)",
+  "what_happened": "ENCell Co., Ltd. filed a corrected disclosure for a single supply contract for advanced bio-pharmaceutical manufacturing, correcting the contract amount following changes to contract details. The amended confirmed contract amount is KRW 1,024,076,000 (excluding VAT), with the contract running from Jul 1, 2025 to Aug 31, 2027 and domestic supply in South Korea.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 1.02bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "14.20%"
+   },
+   {
+    "label": "Recent sales (FY2024)",
+    "value": "KRW 7.21bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2025 to Aug 31, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "May 28, 2025"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect revisions to contract value or terms agreed with the counterparty, which can affect the expected revenue scale of the deal as reported to shareholders. Investors usually compare the contract value with the company's recent sales to gauge its relative significance.",
+  "company_short": "ENCell"
+ }
+}

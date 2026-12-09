@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261208900751",
+ "rcept_dt": "20261208",
+ "corp_code": "01409022",
+ "corp_name": "페니트리움바이오",
+ "corp_name_eng": "Penetrium Bioscience Inc.",
+ "stock_code": "187660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900751",
+ "summary": {
+  "headline": "Penetrium Bioscience extends KRW 1.32bn Non-Interventional Study deal with Hanlim Teva to Dec 8, 2028",
+  "what_happened": "Penetrium Bioscience Inc. filed a corrected disclosure extending the contract period of its Non-Interventional Study Agreement with 주식회사 한독테바 (Hanok Teva, a pharmaceutical sales company in Seoul's Gangnam-gu) from Dec 8, 2026 to Dec 8, 2028. The contract, originally signed Dec 8, 2020 and amended on Feb 9, 2022, has a total contract value of KRW 1.317bn, equal to 10.0% of the company's recent revenue as stated in the filing.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 1.317bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.0%"
+   },
+   {
+    "label": "Recent revenue (FY2020, consolidated)",
+    "value": "KRW 13.12bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 8, 2028 (previously Dec 8, 2026)"
+   }
+  ],
+  "why_it_matters": "Disclosures of contract period extensions for supply or service agreements generally indicate that the existing arrangement is continuing for a longer term, which can be relevant to shareholders when assessing a company's expected future revenue visibility. Such filings often reflect updates to target schedules rather than changes in contract value.",
+  "company_short": "Penetrium Bioscience"
+ }
+}

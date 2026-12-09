@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208800328",
+ "rcept_dt": "20261208",
+ "corp_code": "00145552",
+ "corp_name": "이수화학",
+ "corp_name_eng": "ISU CHEMICAL CO.,LTD",
+ "stock_code": "005950",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800328",
+ "summary": {
+  "headline": "ISU Chemical's subsidiary ISU Abxis plans KRW 20bn rights offering to Yisu, a third-party allotment",
+  "what_happened": "The board of ISU Abxis Co., Ltd., a subsidiary of ISU Chemical Co., Ltd., on Dec 7, 2026 resolved to issue 6,201,550 new common shares at KRW 3,225 per share through a third-party allotment to Yisu Co., Ltd., the largest shareholder of ISU Chemical's largest shareholder. Payment is scheduled for Dec 15, 2026, and the shares will be subject to a one-year lock-up from the share certificate issuance date.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "6,201,550 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,225"
+   },
+   {
+    "label": "Planned operating fund raise",
+    "value": "KRW 20bn (KRW 19,999,998,750)"
+   },
+   {
+    "label": "Subsidiary total assets (end of FY2025)",
+    "value": "KRW 158.9bn"
+   },
+   {
+    "label": "Share of consolidated assets",
+    "value": "17.70%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings at a subsidiary level typically bring new capital into the subsidiary, which can affect the funding position and ownership structure of the listed parent, depending on the parent's stake. Shareholders often review the issue price, the allottee's relationship to the company, and any lock-up terms when assessing such filings.",
+  "company_short": "ISU Chemical"
+ }
+}

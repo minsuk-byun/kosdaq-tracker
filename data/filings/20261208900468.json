@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900468",
+ "rcept_dt": "20261208",
+ "corp_code": "00363246",
+ "corp_name": "우원개발",
+ "corp_name_eng": "Woowon Development Co., Ltd.",
+ "stock_code": "046940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900468",
+ "summary": {
+  "headline": "Woowon Development amends KRW 69.6bn road construction contract with Doosan Enerbility; end date extended to Jul 31, 2027",
+  "what_happened": "Woowon Development Co., Ltd. filed a corrected disclosure for a single supply contract for the construction of the Sejong–Anseong section (Lot 10) of National Expressway No. 29, with Doosan Enerbility Co., Ltd. as the counterparty. The correction changes the contract period end date from Dec 31, 2026 to Jul 31, 2027, and the reason given is a change in the contract period. The filing states the contract was signed on Dec 29, 2020, with a total contract amount of KRW 69.6bn (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 69.6bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jul 31, 2027"
+   },
+   {
+    "label": "Previous contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Recent revenue (Dec 31, 2019 consolidated basis)",
+    "value": "KRW 290.2bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "23.99%"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to supply contract disclosures usually indicate changes to the timing or terms of an existing contract rather than a new order, so shareholders typically look at whether the schedule change affects expected revenue recognition. Such filings are generally informational and do not by themselves indicate a change in the company's overall financial position.",
+  "company_short": "Woowon Development"
+ }
+}

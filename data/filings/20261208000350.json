@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261208000350",
+ "rcept_dt": "20261208",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000350",
+ "summary": {
+  "headline": "DAVOLINK Inc. issues KRW 15bn private convertible bonds, due Dec 28, 2029",
+  "what_happened": "DAVOLINK Inc. (다보링크) resolved on Dec 8, 2026 to issue its 5th series of unsecured, private convertible bonds with a total face value of KRW 15bn, to be paid in cash on Dec 28, 2026. The bonds carry a 0% coupon, mature on Dec 28, 2029, and are allocated to BM Investment Fund (비엠투자조합), with the proceeds designated for debt repayment.",
+  "key_numbers": [
+   {
+    "label": "Total bond face value",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 314"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "47,770,700"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Debt repayment, KRW 15bn"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can allow holders to convert debt into new shares, which may dilute existing shareholders' ownership and per-share value if conversion occurs. Such filings also typically show how a company intends to use the raised funds and may include put options or price-adjustment terms that affect the bondholders' rights.",
+  "company_short": "DAVOLINK"
+ }
+}

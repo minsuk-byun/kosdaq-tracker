@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261208900712",
+ "rcept_dt": "20261208",
+ "corp_code": "00364403",
+ "corp_name": "쏠리드",
+ "corp_name_eng": "Solid, Inc.",
+ "stock_code": "050890",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900712",
+ "summary": {
+  "headline": "Solid, Inc. to take 100% of SOLiD Gear, Inc. via KRW 31.6bn in-kind share return from subsidiary capital reduction",
+  "what_happened": "On Dec 8, 2026, Solid, Inc.'s board approved acquiring 28,000 shares, a 100% stake, in SOLiD Gear, Inc. (US), currently held by its subsidiary SOLiD GEAR PTE. LTD., as consideration for a cash-free in-kind capital reduction of that subsidiary. The filing states the acquisition is part of a governance restructuring to improve the efficiency of subsidiary operations, and after completion Solid will hold SOLiD Gear, Inc. directly rather than indirectly.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 31.59bn"
+   },
+   {
+    "label": "Shares acquired / stake after acquisition",
+    "value": "28,000 shares / 100%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "8.9%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "5.9%"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Dec 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type (acquisition of other companies' shares or equity securities) typically disclose a company's investment or restructuring decisions, which shareholders often review to understand changes in group ownership structure and the scale of the transaction relative to equity. Transactions structured as in-kind returns of shares within a corporate group can alter how subsidiaries are held.",
+  "company_short": "Solid"
+ }
+}
