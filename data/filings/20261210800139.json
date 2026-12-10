@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800139",
+ "rcept_dt": "20261210",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800139",
+ "summary": {
+  "headline": "Namkwang E&C amends Songsan Green City construction contract to KRW 46.6bn (10.35% of revenue)",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for its construction contract for the Songsan Green City West District Phase 1, Section 2 development works, with Korea Water Resources Corporation (K-water) in Hwaseong, Gyeonggi-do. The contract amount was revised from KRW 45.35bn to KRW 46.62bn, equal to 10.35% of recent revenue as stated in the filing, and the company's 20% share of the total contract value of KRW 233.12bn (including VAT). The filing states the contract period runs from Mar 6, 2024 to Apr 29, 2030, and the company attributes the change to a construction contract modification.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 20% share, incl. VAT)",
+    "value": "KRW 46.62bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 45.35bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "10.35%"
+   },
+   {
+    "label": "Total contract value (100%)",
+    "value": "KRW 233.12bn"
+   },
+   {
+    "label": "Recent revenue (2022 year-end consolidated, as stated)",
+    "value": "KRW 450.38bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 6, 2024 to Apr 29, 2030"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply or construction contract disclosures typically reflect changes to previously reported contract amounts or terms, which can affect the expected scale of a company's order backlog. Shareholders often review such amendments to understand revisions to revenue expectations, though actual amounts may change as construction progresses.",
+  "company_short": "Namkwang E&C"
+ }
+}

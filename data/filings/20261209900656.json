@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900656",
+ "rcept_dt": "20261209",
+ "corp_code": "00663669",
+ "corp_name": "폴라리스우노",
+ "corp_name_eng": "POLARIS UNO, Inc.",
+ "stock_code": "114630",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900656",
+ "summary": {
+  "headline": "POLARIS UNO: Lumens Bios becomes largest shareholder via stake purchase and CB conversion, KRW 57.3bn",
+  "what_happened": "On Dec 9, 2026, Lumens Bios (Co., Ltd.) became the largest shareholder of POLARIS UNO, Inc., replacing Polaris Sewon (Co., Ltd.). The change followed the acquisition of existing shares and the conversion of the 4th series convertible bonds, with the stated purpose of management participation. The filing states the acquisition funds were KRW 57.3bn, paid from own funds.",
+  "key_numbers": [
+   {
+    "label": "Lumens Bios stake after change",
+    "value": "8,498,066 shares (36.57%)"
+   },
+   {
+    "label": "Polaris Sewon stake before change",
+    "value": "6,044,920 shares (35.07%)"
+   },
+   {
+    "label": "Acquisition funds (own funds)",
+    "value": "KRW 57.3bn"
+   },
+   {
+    "label": "Shares from 4th series CB conversion",
+    "value": "6,000,000 shares"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder generally signals a possible shift in control or management direction, and Korean rules require disclosure of the new holder's identity, funding and purpose. Shareholders often watch such filings for subsequent board or executive changes, though the filing itself does not specify any planned executive appointments.",
+  "company_short": "POLARIS UNO"
+ }
+}

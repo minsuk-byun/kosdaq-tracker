@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900205",
+ "rcept_dt": "20261210",
+ "corp_code": "00408266",
+ "corp_name": "유니온바이오메트릭스",
+ "corp_name_eng": "UNION biometrics Co., Ltd.",
+ "stock_code": "203450",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900205",
+ "summary": {
+  "headline": "UNION biometrics declares KRW 110 per share cash dividend, total KRW 1.32bn",
+  "what_happened": "On Dec 10, 2026, UNION biometrics Co., Ltd.'s board resolved a year-end cash dividend of KRW 110 per common share, with a dividend record date of Dec 31, 2026. The proposal will be put to the 27th regular shareholders' meeting and may be changed during that meeting's resolution process.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 110"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1.32bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "4.3%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares receiving dividend",
+    "value": "11,970,703"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision of this type is a board proposal that generally becomes payable only after shareholder approval at the annual general meeting, and shareholders on the record date are typically the ones entitled to receive it. Investors usually check the record date, the per-share amount, and whether the shareholder meeting approves the proposal as stated.",
+  "company_short": "UNION biometrics"
+ }
+}

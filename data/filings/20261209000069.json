@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000069",
+ "rcept_dt": "20261209",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(교환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
+ "summary": {
+  "headline": "Kolon Corp. sets KRW 100bn private exchangeable bond (EB) issuance, exchangeable into Kolon TissueGene KDRs",
+  "what_happened": "On Dec 9, 2026, Kolon Corporation's board resolved to issue its 260th private exchangeable bond with a total face value of KRW 100bn, sold to a single investor, Pipe Solution 7 Limited, a special purpose company set up by IMM Credit & Solution for the subscription. The bonds carry a 0.00% coupon, mature on Feb 26, 2032, and are exchangeable into 11,453,441 Kolon TissueGene KDRs at an initial exchange price of KRW 8,731 per share; the proceeds are stated for debt repayment.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Feb 26, 2032"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.00%"
+   },
+   {
+    "label": "Initial exchange price",
+    "value": "KRW 8,731 per share"
+   },
+   {
+    "label": "Underlying KDRs (Kolon TissueGene)",
+    "value": "11,453,441"
+   },
+   {
+    "label": "Use of proceeds (debt repayment)",
+    "value": "KRW 100bn"
+   }
+  ],
+  "why_it_matters": "Exchangeable bonds give holders the right to convert the debt into shares of another listed company, so their issuance can lead to future dilution or changes in holdings for shareholders of the underlying shares if exchange rights are exercised. Early redemption rights and forced-redemption clauses in such bonds also determine when and how the issuer may need to pay cash.",
+  "company_short": "Kolon"
+ }
+}

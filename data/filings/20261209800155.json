@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800155",
+ "rcept_dt": "20261209",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800155",
+ "summary": {
+  "headline": "Kolon acquires 2,290,688 shares of Kolon TissueGene for KRW 100bn in rights offering",
+  "what_happened": "Kolon Corporation's board approved on Dec 9, 2026 the acquisition of 2,290,688 common shares of Kolon TissueGene, Inc. (US) through a third-party rights offering, paid in cash for a total of KRW 99,999,984,640. After the acquisition, Kolon will hold 8,935,057 shares, a 46.05% stake, with the acquisition scheduled for Dec 22, 2026. The stated purpose is to secure funds for the follow-on development of TG-C and for operating capital.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 100bn (KRW 99,999,984,640)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "2,290,688"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "46.05% (8,935,057 shares)"
+   },
+   {
+    "label": "Share issue price",
+    "value": "KRW 43,655 per share (KRW 8,731 per DR)"
+   },
+   {
+    "label": "Share of Kolon's equity",
+    "value": "4.13%"
+   }
+  ],
+  "why_it_matters": "Acquisitions of shares in a subsidiary or affiliate through a capital increase generally indicate that the parent is committing capital to fund the affiliate's operations or development, and can affect the parent's consolidated financial position and exposure to the affiliate. Shareholders typically review the size of the outlay relative to equity and the stake obtained, as these determine how the transaction may affect the parent's finances.",
+  "company_short": "Kolon"
+ }
+}

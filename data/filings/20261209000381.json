@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000381",
+ "rcept_dt": "20261209",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000381",
+ "summary": {
+  "headline": "DAVOLINK Inc. decides KRW 15bn private convertible bond issue, 5th series, due Dec 28, 2029",
+  "what_happened": "DAVOLINK Inc. (다보링크) filed a corrected material-event report on Dec 9, 2026 for its decision to issue the 5th series of unregistered, non-guaranteed private convertible bonds with a total face value of KRW 15bn, approved by its board on Dec 8, 2026. The bonds carry a 0% coupon, mature on Dec 28, 2029, and are payable in cash on Dec 28, 2026, with the stated purpose including KRW 15bn for debt repayment; the sole named subscriber is 비엠투자조합 (BM Investment Fund). The corrections concern the wording of the put option and the issuance method, now stated as 'electronic registration amount' and 'transaction-unit electronic registration amount'.",
+  "key_numbers": [
+   {
+    "label": "Total issue amount (face value)",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 314 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "47,770,700 shares"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to new shares being issued if bondholders convert, which may dilute existing shareholders' ownership percentage and may adjust conversion terms if share prices or share counts change. Investors typically review the conversion price, put options, and cumulative outstanding convertible securities disclosed in such filings.",
+  "company_short": "DAVOLINK"
+ }
+}

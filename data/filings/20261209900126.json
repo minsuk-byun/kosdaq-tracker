@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900126",
+ "rcept_dt": "20261209",
+ "corp_code": "01099861",
+ "corp_name": "에이텍모빌리티",
+ "corp_name_eng": "ATEC MOBILITY Co., Ltd",
+ "stock_code": "224110",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900126",
+ "summary": {
+  "headline": "ATEC MOBILITY signs KRW 17.15bn supply deal for B800 bus terminals with T-money",
+  "what_happened": "ATEC MOBILITY Co., Ltd signed a single supply contract to supply next-generation bus terminals (B800) to T-money Co., Ltd, with a fixed contract amount of KRW 17,154,752,500 excluding VAT, equal to 26.69% of the company's recent revenue. The contract period runs from Dec 31, 2024 to Dec 31, 2027, and the filing states that this change agreement was signed on Dec 9, 2026, after an earlier contract was amended.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 17.15bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "26.69%"
+   },
+   {
+    "label": "Recent revenue (2025, standalone)",
+    "value": "KRW 64.28bn"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 17.22bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2024 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of a company's new or amended sales agreements, which can indicate changes in its order flow relative to its revenue size. Amended contracts may also reflect revised terms or timelines that investors typically review against the original agreement.",
+  "company_short": "ATEC Mobility"
+ }
+}

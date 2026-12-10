@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800347",
+ "rcept_dt": "20261210",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800347",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 70.7bn Gukhoe-daero underpass construction contract",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure of its single supply contract for the Gukhoe-daero underground road and upper park construction project (Phase 1), which was revised to reflect a change in contract amount. The company's share of the total construction cost (51%) was revised from KRW 68.19bn to KRW 70.70bn, with the total project cost now stated as KRW 138.63bn, up from KRW 133.70bn. The contract is with the Seoul Metropolitan Government's Urban Infrastructure Headquarters and is scheduled to run from Aug 8, 2018 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 70.70bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 68.19bn"
+   },
+   {
+    "label": "Total construction cost (revised)",
+    "value": "KRW 138.63bn"
+   },
+   {
+    "label": "Share of recent revenue (2022 consolidated)",
+    "value": "5.8%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 8, 2018 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts in Korea are typically filed when a revised contract value crosses the disclosure threshold or changes materially from the originally disclosed amount, giving shareholders updated information on the size of a company's order backlog. Such changes may reflect scope adjustments or ongoing construction progress and are subject to further change as work proceeds, according to the filing.",
+  "company_short": "Hanshin Construction"
+ }
+}

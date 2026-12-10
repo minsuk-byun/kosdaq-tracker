@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800559",
+ "rcept_dt": "20261209",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800559",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon Global amends Seoul road tunnel contract, raising value to KRW 86.6bn",
+  "what_happened": "Kolon Global, a subsidiary of Kolon Corporation, filed a correction to a previously disclosed supply contract for the second phase of the Gukhoe-daero underground tunnel and upper park construction project (Lot 1) with the Seoul Metropolitan Government's Urban Infrastructure Headquarters. The contract amount was increased from KRW 84.78bn to KRW 86.65bn due to a change in construction contract value, and the correction was made after an amended agreement exceeded the disclosure threshold. The project runs from Jan 15, 2021 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (Kolon Global)",
+    "value": "KRW 86.65bn"
+   },
+   {
+    "label": "Previous contract amount (Kolon Global)",
+    "value": "KRW 84.78bn"
+   },
+   {
+    "label": "Total project contract amount (incl. VAT)",
+    "value": "KRW 169.9bn"
+   },
+   {
+    "label": "Kolon's stake in the project",
+    "value": "51%"
+   },
+   {
+    "label": "Share of Kolon Global's revenue (as stated)",
+    "value": "3.33%"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea generally inform shareholders about the size and scope of a company's or its subsidiary's contracted projects relative to revenue. Corrections to contract amounts typically reflect changes in project value under amended agreements.",
+  "company_short": "Kolon"
+ }
+}

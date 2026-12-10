@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900293",
+ "rcept_dt": "20261209",
+ "corp_code": "00144650",
+ "corp_name": "유신",
+ "corp_name_eng": "Yooshin Engineering Corporation",
+ "stock_code": "054930",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900293",
+ "summary": {
+  "headline": "Yooshin Engineering wins KRW 58bn Vietnam high-speed rail feasibility and basic design contract",
+  "what_happened": "On Dec 9, 2026, Yooshin Engineering Corporation disclosed a confirmed supply contract for a feasibility study and basic design project for Vietnam's North-South high-speed railway, with the counterparty listed as the Thang Long Project Management Unit (TL-PMU) under Vietnam's Ministry of Construction. The contract period runs from Dec 2, 2026 to Jun 1, 2029, and the filing notes that the company has no prior relationship with the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 57.97bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "15.04%"
+   },
+   {
+    "label": "Recent revenue (end-2025 basis)",
+    "value": "KRW 385.50bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 2, 2026 to Jun 1, 2029 (30 months from start)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "15%, payable within 7 days after the contract takes effect"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically material to a company's order backlog and future revenue, and they may be relevant to shareholders evaluating the company's business pipeline. The amounts and timing are subject to change as projects progress, as the filing itself notes.",
+  "company_short": "Yooshin Engineering"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900498",
+ "rcept_dt": "20261209",
+ "corp_code": "00259934",
+ "corp_name": "예림당",
+ "corp_name_eng": "YeaRimDang Publishing Co., Ltd.",
+ "stock_code": "036000",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900498",
+ "summary": {
+  "headline": "YeaRimDang to acquire 99.42% stake in Puru Advanced Materials New Tech Investment Fund No.3 for KRW 20.5bn",
+  "what_happened": "On Dec 9, 2026, YeaRimDang Publishing Co., Ltd. decided to acquire 20,500 units in Puru Advanced Materials New Tech Investment Fund No.3 for KRW 20.5bn through new capital contribution as a limited partner, with the acquisition scheduled for Dec 9, 2026. Following the acquisition, the company would hold 20,500 units, a 99.42% ownership stake, and the stated purpose is investment returns.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 20.5bn"
+   },
+   {
+    "label": "Units acquired",
+    "value": "20,500 units"
+   },
+   {
+    "label": "Post-acquisition ownership stake",
+    "value": "99.42%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "8.01%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "6.82%"
+   }
+  ],
+  "why_it_matters": "Equity-investment filings like this generally indicate that a Korean listed company is committing capital to an investment vehicle, which can affect its cash position and exposure to the fund's performance. The size of the commitment relative to the company's equity and assets is typically what shareholders focus on when assessing its financial impact.",
+  "company_short": "YeaRimDang Publishing"
+ }
+}

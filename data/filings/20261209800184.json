@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209800184",
+ "rcept_dt": "20261209",
+ "corp_code": "00197759",
+ "corp_name": "미래산업",
+ "corp_name_eng": "MIRAE CORPORATION",
+ "stock_code": "025560",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800184",
+ "summary": {
+  "headline": "Mirae Corporation signs KRW 13.6bn semiconductor inspection equipment supply deal with NEXMEMORY",
+  "what_happened": "On Dec 8, 2026, Mirae Corporation signed a supply contract for semiconductor inspection equipment with NEXMEMORY Technology Co., LTD, with delivery in China. The contract period runs from Dec 8, 2026 to Feb 1, 2028, and payment is 100% due within 30 days before shipment, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 13.6bn (USD 10,340,935, excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "26.78% of KRW 50.8bn (2025 consolidated revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Feb 1, 2028"
+   },
+   {
+    "label": "Exchange rate used",
+    "value": "KRW 1,315.20 per USD (Dec 8, 2026 base rate)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed on Korean exchanges are typically reported when their size relative to recent revenue is significant, giving shareholders information about upcoming sales volume. Contract amounts and terms may be subject to change through negotiation with the counterparty, as the filing notes.",
+  "company_short": "Mirae Corporation"
+ }
+}

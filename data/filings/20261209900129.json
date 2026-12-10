@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900129",
+ "rcept_dt": "20261209",
+ "corp_code": "00110875",
+ "corp_name": "대신정보통신",
+ "corp_name_eng": "DaishinInformation",
+ "stock_code": "020180",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900129",
+ "summary": {
+  "headline": "DaishinInformation wins KRW 36.95bn NHIS infrastructure and IT system contract (Dec 8, 2026)",
+  "what_happened": "DaishinInformation disclosed a supply contract for the 2026 Aging Infrastructure Replacement and IT System Upgrade project for the National Health Insurance Service, awarded through general competitive bidding on Dec 8, 2026, with the Public Procurement Service as the counterparty. The contract amount is KRW 36,951,808,000 excluding VAT, reflecting the company's 40% stake in a KRW 92,379,520,000 consortium contract in which it acts as lead representative among five companies. The contract period runs from Dec 8, 2026 to Mar 29, 2028, with work to be performed in Wonju, Gangwon Province.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 36.95bn"
+   },
+   {
+    "label": "Total consortium contract",
+    "value": "KRW 92.38bn"
+   },
+   {
+    "label": "Company's share of consortium",
+    "value": "40%"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "14.23%"
+   },
+   {
+    "label": "Latest revenue (FY ended Mar 31, 2026)",
+    "value": "KRW 259.55bn"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean rules typically signal a meaningful new revenue commitment for the contracting company and are reported so shareholders can assess the scale of the order relative to recent sales. Such filings usually describe the contract's terms, counterparty and period, but do not by themselves indicate future profitability.",
+  "company_short": "DaishinInformation"
+ }
+}

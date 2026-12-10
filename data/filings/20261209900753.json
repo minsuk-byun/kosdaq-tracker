@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209900753",
+ "rcept_dt": "20261209",
+ "corp_code": "01472930",
+ "corp_name": "오브젠",
+ "corp_name_eng": "OBZEN Inc.",
+ "stock_code": "417860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900753",
+ "summary": {
+  "headline": "OBZEN revises KB Kookmin Card AI marketing contract to KRW 3.54bn, down from KRW 3.60bn",
+  "what_happened": "OBZEN Inc. filed a corrected disclosure for its single supply contract for an integrated AI marketing system (AIMs2.0) with KB Kookmin Card, reducing the contract amount (a downward revision). The confirmed contract value was revised from KRW 3,596,379,209 to KRW 3,543,879,209, and the contract period runs from Nov 17, 2025 to Dec 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (confirmed)",
+    "value": "KRW 3.54bn (previously KRW 3.60bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "23.31% (previously 23.66%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 17, 2025 to Dec 16, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 10, 2025"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically show the size of a company's individual deals relative to its revenue, and corrections like this one indicate a change in previously reported contract terms. Shareholders usually use such filings to gauge the scale of new business and any revisions to expected revenue.",
+  "company_short": "OBZEN"
+ }
+}

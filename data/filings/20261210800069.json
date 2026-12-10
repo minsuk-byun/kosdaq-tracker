@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800069",
+ "rcept_dt": "20261210",
+ "corp_code": "00145163",
+ "corp_name": "파미셀",
+ "corp_name_eng": "Pharmicell Co.,Ltd.",
+ "stock_code": "005690",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800069",
+ "summary": {
+  "headline": "Pharmicell signs KRW 9.6bn electronic materials supply deal with Doosan",
+  "what_happened": "On Dec 10, 2026, Pharmicell Co., Ltd. disclosed a supply contract for electronic materials with Doosan (Korea), with a contract amount of KRW 9,600,467,501. The contract period runs from Dec 9, 2026 to Feb 28, 2027, with no advance payment and payment due by bill issuance on the 12th of the following month, 60 days from the tax invoice date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 9.6bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 year-end basis)",
+    "value": "KRW 114.06bn"
+   },
+   {
+    "label": "Revenue ratio",
+    "value": "8.42%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 9, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 7,290,756 (at KRW 1,316.80/USD, Dec 9, 2026)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules show a company's recent order flow and its size relative to annual sales, which investors often use to gauge business activity. The filing itself does not indicate the contract's effect on future profit.",
+  "company_short": "Pharmicell"
+ }
+}

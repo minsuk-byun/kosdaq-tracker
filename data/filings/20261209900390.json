@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209900390",
+ "rcept_dt": "20261209",
+ "corp_code": "00287812",
+ "corp_name": "에코심플렉스",
+ "corp_name_eng": "EcoSimplex Co., Ltd",
+ "stock_code": "038870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900390",
+ "summary": {
+  "headline": "EcoSimplex amends supply contract for Sudogwon landfill operations; first-year value cut to KRW 476m",
+  "what_happened": "EcoSimplex Co., Ltd filed a corrected disclosure on Dec 9, 2026 for a single supply contract with Sudokwon Landfill Site Management Corporation for operation and management services for power generation and ancillary facilities at the Sudogwon landfill site (first phase). The contract was received on Nov 24, 2026, and the correction changed the contract period start to Dec 1, 2026 and reduced the confirmed first-phase contract amount from KRW 953m to KRW 476m (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (first phase, excl. VAT)",
+    "value": "KRW 476m (previously KRW 953m)"
+   },
+   {
+    "label": "Total contract amount through Dec 3, 2028 (excl. VAT)",
+    "value": "KRW 24.26bn (previously KRW 24.74bn)"
+   },
+   {
+    "label": "Share of recent revenue (per filing)",
+    "value": "2.76% (previously 5.53%)"
+   },
+   {
+    "label": "Contract period (first phase)",
+    "value": "Dec 1, 2026 to Feb 2, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures and corrections of this type typically indicate changes in expected order value and timing, which investors may use to gauge a company's future revenue visibility. Corrections to contract amounts or periods are generally disclosed so shareholders can update their understanding of the contract's scale.",
+  "company_short": "EcoSimplex"
+ }
+}

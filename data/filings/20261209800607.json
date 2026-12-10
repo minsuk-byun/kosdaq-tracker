@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800607",
+ "rcept_dt": "20261209",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800607",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering amends supply contract value to KRW 60.55bn for Siheung-Ansan power tunnel work",
+  "what_happened": "Dong-Ah Geological Engineering Company LTD. amended a major supply contract filing, changing the contract amount from KRW 60,526,400,000 to KRW 60,550,820,000. The contract, a civil works award for part of the Siheung-Ansan regional power cable tunnel project (Gwangseok branch), is with Kolon Global Corporation and covers the Seonbu-dong area of Ansan, Gyeonggi Province, for the period from Aug 4, 2022 to Jul 24, 2027.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 60.55bn (VAT included)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 60.53bn"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated basis)",
+    "value": "KRW 289.48bn"
+   },
+   {
+    "label": "Contract revenue as share of recent revenue",
+    "value": "20.9%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 4, 2022 to Jul 24, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size and term of large contracts so shareholders can gauge a company's order backlog and future revenue visibility. Amendments to contract values are typically disclosed to correct or update previously reported figures, and the filing notes that amounts and periods may change as construction progresses.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

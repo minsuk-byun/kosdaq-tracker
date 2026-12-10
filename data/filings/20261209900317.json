@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900317",
+ "rcept_dt": "20261209",
+ "corp_code": "00256043",
+ "corp_name": "비씨월드제약",
+ "corp_name_eng": "BCWORLDPHARM Co., Ltd.",
+ "stock_code": "200780",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900317",
+ "summary": {
+  "headline": "BCWORLDPHARM declares KRW 100/share year-end cash dividend, total KRW 1.02bn",
+  "what_happened": "On Dec 9, 2026, the board of BCWORLDPHARM Co., Ltd. decided on a year-end cash dividend of KRW 100 per common share, for a total dividend amount of KRW 1,022,076,000. The record date is Dec 31, 2026, and the dividend is subject to approval at the 47th annual general meeting for fiscal 2026, which has not yet been scheduled and may change during the shareholder resolution process.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 1.02bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "3.47%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Dividend payment",
+    "value": "Within 1 month after the shareholders' meeting (date not yet fixed)"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend declared by the board is typically subject to shareholder approval at the annual general meeting, so it becomes binding only after that vote; shareholders on the record date generally receive the payment if approved. Dividend notices like this give investors the per-share amount, total payout and timing, which they can use to assess the company's distribution policy.",
+  "company_short": "BCWORLDPHARM"
+ }
+}

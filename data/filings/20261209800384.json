@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800384",
+ "rcept_dt": "20261209",
+ "corp_code": "00878915",
+ "corp_name": "iM금융지주",
+ "corp_name_eng": "iM Financial Group Co., Ltd.",
+ "stock_code": "139130",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(자회사의 주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800384",
+ "summary": {
+  "headline": "iM Financial Group: subsidiary iM Bank approves rights offering of 400,000 common shares, KRW 20bn for operating funds",
+  "what_happened": "On Dec 9, 2026, the board of iM Bank, a subsidiary of iM Financial Group, resolved to carry out a rights offering (shareholder allotment) of 400,000 common shares at KRW 50,000 per share. The proceeds are designated for operating funds. The payment date and the subscription date for existing shareholders are both Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "400,000 shares"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 50,000"
+   },
+   {
+    "label": "Total amount designated for operating funds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Shares outstanding before the offering",
+    "value": "146,125,000 common shares"
+   },
+   {
+    "label": "Subsidiary's share of group total assets",
+    "value": "53.92% (as of Dec 31, 2025)"
+   }
+  ],
+  "why_it_matters": "In general, a rights offering gives existing shareholders the first opportunity to subscribe to new shares in proportion to their holdings, and the issuance increases the total number of shares outstanding. Shareholders who do not subscribe may see their ownership percentage diluted, depending on the terms and their participation.",
+  "company_short": "iM Financial Group"
+ }
+}

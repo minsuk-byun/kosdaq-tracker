@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000141",
+ "rcept_dt": "20261210",
+ "corp_code": "01214743",
+ "corp_name": "더네이쳐홀딩스",
+ "corp_name_eng": "THE NATURE HOLDINGS CO., LTD",
+ "stock_code": "298540",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000141",
+ "summary": {
+  "headline": "The Nature Holdings signs KRW 2bn share buyback trust deal, runs Dec 10, 2026 to Jun 9, 2027",
+  "what_happened": "The Nature Holdings Co., Ltd. resolved on Dec 10, 2026 to enter into a new trust contract for acquiring its own shares, with a contract amount of KRW 2bn, through Korea Investment & Securities, for a stated purpose of stabilizing the share price and enhancing shareholder value. The contract period runs from Dec 10, 2026 to Jun 9, 2027, and the company plans to acquire 381,679 common shares at an expected price of KRW 5,240 per share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Jun 9, 2027"
+   },
+   {
+    "label": "Planned common shares to acquire",
+    "value": "381,679"
+   },
+   {
+    "label": "Expected acquisition price per share",
+    "value": "KRW 5,240"
+   },
+   {
+    "label": "Board approval date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts generally mean a company entrusts shares purchases to a securities firm, which typically buys shares in the market over a set period; acquired shares are usually cancelled or held for later use, which can affect the number of shares outstanding. The filing states that the actual amount and share count may vary with share price movements.",
+  "company_short": "The Nature Holdings"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209000047",
+ "rcept_dt": "20261209",
+ "corp_code": "01245062",
+ "corp_name": "코오롱티슈진",
+ "corp_name_eng": "Kolon TissueGene, Inc.",
+ "stock_code": "950160",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
+ "summary": {
+  "headline": "Kolon TissueGene allots 2,290,688 common shares to Kolon Corp. for KRW 100bn via third-party offering",
+  "what_happened": "On Dec 9, 2026, Kolon TissueGene's board approved a third-party rights offering of 2,290,688 common shares to Kolon Corp. (the largest shareholder), at a fixed issue price of KRW 43,655 per share (KRW 8,731 per DR). The stated purpose is to fund operating capital for an additional Phase 3 clinical trial, with payment due Dec 22, 2026 and the new shares scheduled for listing on Jan 14, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "2,290,688"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 43,655 (KRW 8,731 per DR)"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 100bn (KRW 99,999,984,640)"
+   },
+   {
+    "label": "Shares held by Kolon Corp. after offering lock-up",
+    "value": "1-year lock-up on 2,290,688 shares"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Jan 14, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotments of new shares can dilute existing shareholders' ownership percentage and are often used to raise funds or strengthen a major shareholder's stake. Shareholders typically look at the issue price relative to the market price and at how the proceeds are to be used.",
+  "company_short": "Kolon TissueGene"
+ }
+}

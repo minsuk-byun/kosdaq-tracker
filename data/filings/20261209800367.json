@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800367",
+ "rcept_dt": "20261209",
+ "corp_code": "01128613",
+ "corp_name": "화승엔터프라이즈",
+ "corp_name_eng": "HWASEUNG ENTERPRISE CO.,LTD",
+ "stock_code": "241590",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800367",
+ "summary": {
+  "headline": "Hwaseung Enterprise's Indonesian unit PT. Hwaseung Indonesia declares cash dividend of KRW 2.93bn",
+  "what_happened": "On Dec 9, 2026, the board of PT. Hwaseung Indonesia, a subsidiary in which Hwaseung Enterprise holds a 99.99% stake, resolved a year-end cash dividend of USD 2,222,225 (about KRW 2.93bn) through a written resolution of all shareholders. The per-share dividend is USD 4.44 (KRW 5,847), with Dec 9, 2026 set as the record date and Dec 15, 2026 as the expected payment date, which may change.",
+  "key_numbers": [
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 2.93bn (USD 2,222,225)"
+   },
+   {
+    "label": "Dividend per share",
+    "value": "KRW 5,847 (USD 4.44)"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 9, 2026"
+   },
+   {
+    "label": "Expected payment date",
+    "value": "Dec 15, 2026"
+   },
+   {
+    "label": "Subsidiary ownership by Hwaseung Enterprise",
+    "value": "99.99%"
+   }
+  ],
+  "why_it_matters": "Dividend decisions by a subsidiary generally indicate how much cash the subsidiary is distributing up to its parent company, which can affect the parent's cash flow from that business. For the listed parent's shareholders, the direct effect depends on how the parent itself uses or distributes the received amount.",
+  "company_short": "Hwaseung Enterprise"
+ }
+}

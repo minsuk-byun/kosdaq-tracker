@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800250",
+ "rcept_dt": "20261209",
+ "corp_code": "00140946",
+ "corp_name": "한솔로지스틱스",
+ "corp_name_eng": "Hansol Logistics CO., Ltd",
+ "stock_code": "009180",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800250",
+ "summary": {
+  "headline": "Hansol Logistics approves KRW 140 per share cash dividend totaling KRW 3.94bn",
+  "what_happened": "On Dec 9, 2026, Hansol Logistics' board decided a year-end cash dividend of KRW 140 per common share, with a record date of Dec 31, 2026, subject to shareholder meeting approval. The total dividend amount is KRW 3,940,878,760, calculated on 28,149,134 shares outstanding after excluding treasury shares. The company states the decision was made to provide early dividend certainty given its 2026 expected results.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 140"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 3.94bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.8%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Total 2026 annual dividend per common share (incl. interim)",
+    "value": "KRW 200"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision like this typically means the company will pay shareholders a set amount per share if approved at the shareholder meeting, with eligibility determined by holding shares on the record date. Such decisions are generally subject to approval by shareholders and may be adjusted after the external audit.",
+  "company_short": "Hansol Logistics"
+ }
+}

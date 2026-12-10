@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800531",
+ "rcept_dt": "20261209",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800531",
+ "summary": {
+  "headline": "KolonGlobal amends Seoul Gugyeongdae underpass contract to KRW 86.6bn (3.33% of revenue)",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its single supply contract with the Seoul Metropolitan Government's Urban Infrastructure Headquarters for the second-phase construction of the Gukhoe-daero underground road and upper park, Lot 1. The contract amount was revised upward from KRW 84.78bn to KRW 86.65bn due to a construction price increase, and the correction reflects the company's 51% share of the total contract value of KRW 169.9bn. The contract runs from Jan 15, 2021 to Dec 31, 2027, with payment on a progress-billing basis.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 86.65bn"
+   },
+   {
+    "label": "Previous contract amount (incl. VAT)",
+    "value": "KRW 84.78bn"
+   },
+   {
+    "label": "Total contract value (100%)",
+    "value": "KRW 169.9bn"
+   },
+   {
+    "label": "Share of revenue (as stated)",
+    "value": "3.33%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 15, 2021 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are generally required when a contract exceeds a set share of a company's revenue, and corrections like this usually reflect changes in contract value after amendments. Such filings give shareholders visibility into changes in a company's large project pipeline.",
+  "company_short": "KolonGlobal"
+ }
+}

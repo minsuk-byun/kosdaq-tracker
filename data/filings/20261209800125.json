@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800125",
+ "rcept_dt": "20261209",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800125",
+ "summary": {
+  "headline": "Development Advance Solution signs KRW 35.1bn construction contract for Yongin apartment project",
+  "what_happened": "Development Advance Solution Co., Ltd. signed a single supply contract for a construction project, the new construction of an apartment complex in Seongbok-dong, Suji-gu, Yongin-si, Gyeonggi-do, with counterparty Ji Development Co., Ltd. The contract was dated Dec 9, 2026, with the contract period running from Sep 15, 2027 to Sep 30, 2030, and the filing states the amount and period may change depending on progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 35.1bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.85%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 273.19bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 15, 2027 to Sep 30, 2030"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply or construction contracts disclosed in Korea show the size of a company's newly won orders relative to its revenue and typically indicate expected future revenue, though amounts and schedules can change as projects progress. The filing discloses the contract size, counterparty and payment terms as required under Korean disclosure rules.",
+  "company_short": "Development Advance Solution"
+ }
+}

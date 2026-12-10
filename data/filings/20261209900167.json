@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900167",
+ "rcept_dt": "20261209",
+ "corp_code": "00367455",
+ "corp_name": "현우산업",
+ "corp_name_eng": "HYUNWOOINDUSTRIALCO.,LTD",
+ "stock_code": "092300",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900167",
+ "summary": {
+  "headline": "Hyunwoo Industrial to cancel 375,227 treasury common shares, KRW 1.35bn book value",
+  "what_happened": "On Dec 9, 2026, Hyunwoo Industrial's board resolved to cancel 375,227 common shares that the company had already acquired as treasury stock. The scheduled cancellation date is Dec 23, 2026, and the filing states that the cancellation does not reduce capital, as it is made from distributable earnings under Article 343(1) of the Commercial Act.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "375,227"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "20,149,871"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "19,774,644"
+   },
+   {
+    "label": "Scheduled book value of cancellation (acquisition cost)",
+    "value": "KRW 1.35bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of outstanding shares, which changes each remaining share's proportional stake in the company. Such cancellations do not normally change the company's registered capital when they are carried out from distributable earnings, and the scheduled date may be changed depending on coordination with authorities.",
+  "company_short": "Hyunwoo Industrial"
+ }
+}

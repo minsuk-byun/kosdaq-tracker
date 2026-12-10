@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800440",
+ "rcept_dt": "20261209",
+ "corp_code": "00878915",
+ "corp_name": "iM금융지주",
+ "corp_name_eng": "iM Financial Group Co., Ltd.",
+ "stock_code": "139130",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800440",
+ "summary": {
+  "headline": "iM Financial Group: subsidiary iM Bank declares KRW 300bn interim cash dividend (Dec 9, 2026)",
+  "what_happened": "On Dec 9, 2026, the board of directors of iM Bank, a subsidiary of iM Financial Group, resolved to pay an interim cash dividend of KRW 2,054 per common share, totaling KRW 300,140,750,000. The record date is Nov 26, 2026, and the dividend is expected to be paid within one month of the board resolution. The filing states that the full amount will be received by iM Financial Group, which holds a 53.92% stake in iM Bank as of Dec 31, 2025.",
+  "key_numbers": [
+   {
+    "label": "Interim cash dividend per common share",
+    "value": "KRW 2,054"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 300.14bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Nov 26, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 9, 2026"
+   },
+   {
+    "label": "Parent's stake in iM Bank",
+    "value": "53.92% (as of Dec 31, 2025)"
+   }
+  ],
+  "why_it_matters": "Dividend decisions at subsidiaries are typically disclosed so that investors can see how cash flows from a subsidiary to its parent company. For a listed holding company, dividends received from subsidiaries are one source of funds the parent may use for its own shareholder returns or other purposes.",
+  "company_short": "iM Financial Group"
+ }
+}

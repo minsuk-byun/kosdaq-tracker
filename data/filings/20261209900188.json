@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900188",
+ "rcept_dt": "20261209",
+ "corp_code": "01513440",
+ "corp_name": "파이버프로",
+ "corp_name_eng": "FIBERPRO, Inc.",
+ "stock_code": "368770",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900188",
+ "summary": {
+  "headline": "FIBERPRO signs KRW 2.87bn supply deal with Hanwha Aerospace for Cheongung-II inertial sensor materials",
+  "what_happened": "FIBERPRO, Inc. filed a corrected disclosure on Dec 9, 2026 for a single supply contract to Hanwha Aerospace for inertial measurement unit materials used in the Cheongung-II export program (2026 production). The contract was signed on Jul 14, 2023, and the filing states the contract period end date was extended from Dec 10, 2026 to Jan 29, 2027 following agreement with the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 2.87bn"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated) and ratio",
+    "value": "KRW 18.83bn; 15.23% of revenue"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Jan 29, 2027 (previously Dec 10, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jul 14, 2023"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Cash, 10 days after tax invoice issuance; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are typically reported when they exceed a set share of a company's revenue, so shareholders can gauge the size of a company's order backlog and customer relationships. Amendments such as period extensions usually reflect negotiated changes in delivery timing rather than a change in the core commitment.",
+  "company_short": "FIBERPRO"
+ }
+}

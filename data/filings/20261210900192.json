@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900192",
+ "rcept_dt": "20261210",
+ "corp_code": "00867098",
+ "corp_name": "티로보틱스",
+ "corp_name_eng": "T-Robotics co., Ltd.",
+ "stock_code": "117730",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900192",
+ "summary": {
+  "headline": "T-Robotics signs KRW 13.3bn AGV (forklift) supply contract with Ford Energy Battery LLC",
+  "what_happened": "On Dec 10, 2026, T-Robotics disclosed a single supply contract for AGV (forklift) units with Ford Energy Battery LLC, a counterparty engaged in battery energy storage system (BESS) supply, with delivery in the United States. The contract period runs from Dec 10, 2026 to Dec 10, 2028, and the filing states the contract amount is unconditional and equals USD 10,066,000 converted at KRW 1,320.00 per USD.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 13.29bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "30.33%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 43.81bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 10,066,000"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Dec 10, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a company's significant individual orders, their size relative to recent revenue, and their terms, which helps shareholders gauge the scale of a specific business deal. Such filings do not by themselves indicate the company's overall financial performance or future results.",
+  "company_short": "T-Robotics"
+ }
+}

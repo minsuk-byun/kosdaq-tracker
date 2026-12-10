@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800264",
+ "rcept_dt": "20261209",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800264",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering amends supply contract value to KRW 126.3bn (33.2% of sales)",
+  "what_happened": "Dong-Ah Geological Engineering filed a correction to its May 29, 2026 single supply contract disclosure, changing the contract amount from KRW 116.2bn to KRW 126.3bn. The contract is a civil works order for the Gimpo-Paju Expressway Section 2 construction (boring grouting and TBM tunnel construction) with Hyundai E&C, running from Jul 30, 2020 to Dec 31, 2027. The filing states the amount is VAT-inclusive and that the contract period and amount may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 126.3bn (previously KRW 116.2bn)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "33.2% (previously 30.5%)"
+   },
+   {
+    "label": "Recent revenue (FY2019 consolidated)",
+    "value": "KRW 380.9bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 30, 2020 to Dec 31, 2027"
+   },
+   {
+    "label": "Counterparty",
+    "value": "Hyundai E&C"
+   }
+  ],
+  "why_it_matters": "Correction filings of this type generally indicate a revision to the value of a previously disclosed contract, which can affect how investors assess the size of a company's order backlog and its dependence on individual projects. Contract values and periods in such filings may also change as construction progresses, as the filing itself notes.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

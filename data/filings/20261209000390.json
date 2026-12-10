@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000390",
+ "rcept_dt": "20261209",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000390",
+ "summary": {
+  "headline": "DAVOLINK plans KRW 8bn third-party rights offering of 9,346,200 common shares at KRW 856",
+  "what_happened": "On May 28, 2026, DAVOLINK's board resolved a third-party allotment rights offering of 9,346,200 common shares at KRW 856 per share, with payment originally scheduled for Dec 9, 2026. This amended filing (Dec 9, 2026) moves the payment date to Dec 23, 2026 and the planned listing date of the new shares to Jan 15, 2027. The sole allottee is 뉴머티리얼즈 신기술투자조합 1호 (NewMaterials New Technology Investment Fund No. 1), which will hold 1,869,240 shares subject to a one-year lock-up; the filing states the funds are for new product development and raw material purchases.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "9,346,200 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 856"
+   },
+   {
+    "label": "Operating funds to be raised",
+    "value": "KRW 8bn (KRW 8,000,347,200)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "52,062,772 shares"
+   },
+   {
+    "label": "Revised payment date",
+    "value": "Dec 23, 2026 (previously Dec 9, 2026)"
+   },
+   {
+    "label": "Revised listing date for new shares",
+    "value": "Jan 15, 2027 (previously Dec 23, 2026)"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing shareholders' ownership and may change the company's major shareholder structure once payment is completed. Amended filings like this one typically reflect changes to payment or listing schedules agreed with regulators and counterparties.",
+  "company_short": "DAVOLINK"
+ }
+}

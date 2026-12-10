@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900223",
+ "rcept_dt": "20261209",
+ "corp_code": "01405451",
+ "corp_name": "알체라",
+ "corp_name_eng": "Alchera Inc.",
+ "stock_code": "347860",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900223",
+ "summary": {
+  "headline": "Alchera signs KRW 898m deep-learning data supply deal with Hyundai Mobis",
+  "what_happened": "On Dec 9, 2026, Alchera Inc. disclosed a single supply contract for deep-learning training data acquisition and processing, with Hyundai Mobis Co., Ltd. as the counterparty. The contract is unconditional, runs from Dec 14, 2026 to Apr 30, 2027 (the end date is a delivery date that may be changed later), and covers supply within South Korea. Payment is in three installments of 30%, 30% and 40%, each settled by 60-day electronic bills after a tax invoice is received.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excluding VAT)",
+    "value": "KRW 898m"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "6.07%"
+   },
+   {
+    "label": "Latest revenue (end-2025 consolidated)",
+    "value": "KRW 14.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Apr 30, 2027"
+   },
+   {
+    "label": "Counterparty latest revenue",
+    "value": "KRW 61.1tn"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically made so shareholders can gauge the size of a specific order relative to a company's revenue, and they are generally one-off orders rather than indicators of long-term results. Investors usually look at such filings alongside the company's overall financial statements and any other announced contracts.",
+  "company_short": "Alchera"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210000176",
+ "rcept_dt": "20261210",
+ "corp_code": "00625942",
+ "corp_name": "한솔아이원스",
+ "corp_name_eng": "Hansol IONES Co., Ltd.",
+ "stock_code": "114810",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000176",
+ "summary": {
+  "headline": "Hansol IONES announces KRW 44.2bn rights offering; 6,579,000 new shares at KRW 6,720 (preliminary)",
+  "what_happened": "Hansol IONES Co., Ltd. has resolved on a rights offering of 6,579,000 new common shares, with the funds to be used for facility investment. The corrected filing, dated Dec 10, 2026, updates the facility funding amount from KRW 60.0bn to KRW 44.2bn following the confirmation of the first issue price, while the preliminary issue price is KRW 6,720 per share. The offering combines an employee stock ownership association allocation, a shareholder allocation with a fallback to a general public offering, and rights certificates that are planned to be listed on the Korea Exchange.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "6,579,000"
+   },
+   {
+    "label": "Facility funding (corrected)",
+    "value": "KRW 44.2bn (previously KRW 60.0bn)"
+   },
+   {
+    "label": "Preliminary issue price per common share",
+    "value": "KRW 6,720 (previously KRW 9,120 at the preliminary stage)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "28,143,174"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled shareholder subscription",
+    "value": "Jan 21, 2027 to Jan 22, 2027"
+   }
+  ],
+  "why_it_matters": "A rights offering gives existing shareholders the first opportunity to subscribe to new shares in proportion to their holdings, which can limit dilution if they participate, but shareholders who do not subscribe may see their ownership percentage reduced. Issue prices in Korean rights offerings are typically set at a discount to the market price, and the final price and allocation terms are often confirmed only near the subscription date.",
+  "company_short": "Hansol IONES"
+ }
+}

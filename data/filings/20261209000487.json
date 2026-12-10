@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000487",
+ "rcept_dt": "20261209",
+ "corp_code": "00110884",
+ "corp_name": "엠젠솔루션",
+ "corp_name_eng": "MGEN SOLUTIONS CO., LTD.",
+ "stock_code": "032790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000487",
+ "summary": {
+  "headline": "MGEN Solutions issues KRW 10bn convertible bonds (25th... 26th series) with conversion price revised to KRW 1,352",
+  "what_happened": "MGEN Solutions Co., Ltd. filed a corrected notice on Dec 9, 2026 for its KRW 10bn 26th-series private, unsecured convertible bond issuance, originally approved by the board on Nov 17, 2026. The corrections move the payment date to Jan 14, 2027 (from Dec 9, 2026), which changes the maturity to Jan 14, 2030 and the conversion price to KRW 1,352 (from KRW 1,046), reducing the shares issuable on conversion to 7,396,449 from 9,560,229.",
+  "key_numbers": [
+   {
+    "label": "Bond principal (face value)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price (revised)",
+    "value": "KRW 1,352 per share (previously KRW 1,046)"
+   },
+   {
+    "label": "Shares issuable on conversion (revised)",
+    "value": "7,396,449 shares (previously 9,560,229)"
+   },
+   {
+    "label": "Payment date (revised)",
+    "value": "Jan 14, 2027 (previously Dec 9, 2026)"
+   },
+   {
+    "label": "Maturity date (revised)",
+    "value": "Jan 14, 2030 (previously Dec 9, 2029)"
+   },
+   {
+    "label": "Coupon / yield to maturity",
+    "value": "2% coupon / 6% yield to maturity"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and the conversion price and share count determine the potential extent of that dilution. Corrections to such filings, including changes to the conversion price, payment date, or maturity, are typically disclosed so investors can reassess the terms.",
+  "company_short": "MGEN Solutions"
+ }
+}

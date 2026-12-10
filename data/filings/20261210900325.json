@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210900325",
+ "rcept_dt": "20261210",
+ "corp_code": "00270113",
+ "corp_name": "멕아이씨에스",
+ "corp_name_eng": "MEKICS Co., Ltd",
+ "stock_code": "058110",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900325",
+ "summary": {
+  "headline": "MEKICS signs KRW 1.68bn supply contract for HFT750U units to US customer",
+  "what_happened": "On Dec 10, 2026, MEKICS Co., Ltd disclosed a single supply contract to supply high-flow nasal therapy devices (HFT750U) and dedicated carts to a counterparty in the United States, with a contract period from Dec 9, 2026 to Apr 2, 2027. The total contract amount is KRW 1.68bn, unconditional, and is the aggregate of two purchase orders received on the same date, each for USD 639,000. The company stated the contract equals 14.91% of its recent revenue, with the counterparty's identity withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 1.68bn (KRW 1,682,870,400)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.91% (recent revenue KRW 11.29bn, per 2025 consolidated statements)"
+   },
+   {
+    "label": "Total USD value of two purchase orders",
+    "value": "USD 1,278,000 (USD 639,000 each)"
+   },
+   {
+    "label": "Exchange rate used",
+    "value": "KRW 1,316.8 per USD (Seoul FX reference rate on contract date)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 9, 2026 to Apr 2, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "25% on shipment, 75% on arrival at customer's distribution center; no deposit or advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the scale of a company's product orders and can indicate changes in its sales pipeline. Investors usually weigh the size relative to recent revenue, the payment terms, and the duration of the contract when assessing the disclosure.",
+  "company_short": "MEKICS"
+ }
+}

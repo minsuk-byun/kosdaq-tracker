@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900628",
+ "rcept_dt": "20261209",
+ "corp_code": "00170026",
+ "corp_name": "시공테크",
+ "corp_name_eng": "SIGONG TECH Co.,Ltd.",
+ "stock_code": "020710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900628",
+ "summary": {
+  "headline": "SIGONG TECH amends end date of KRW 15.0bn museum exhibition contract to Jul 21, 2027",
+  "what_happened": "SIGONG TECH filed a corrected report on Dec 9, 2026 for its supply contract with the Ministry of Land, Infrastructure and Transport (국토교통부) for exhibition design and exhibit production and installation at the National Museum of Urban and Architecture in Sejong. The only change is the contract end date, moved from Jun 21, 2027 to Jul 21, 2027; the contract start date is Aug 22, 2022.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 15.05bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.3%"
+   },
+   {
+    "label": "Total joint contract amount (3 firms)",
+    "value": "KRW 25.08bn"
+   },
+   {
+    "label": "Company share in joint contract",
+    "value": "60%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jul 21, 2027 (previously Jun 21, 2027)"
+   }
+  ],
+  "why_it_matters": "Corrections to end dates in supply contract filings in Korea usually reflect schedule changes in the underlying project rather than a change in contract value, and they are required so that the disclosed terms match the actual agreement. Contract amounts and periods can also be altered as work progresses, as the filing itself notes.",
+  "company_short": "SIGONG TECH"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900124",
+ "rcept_dt": "20261210",
+ "corp_code": "01540453",
+ "corp_name": "에이직랜드",
+ "corp_name_eng": "ASICLAND Co.,Ltd",
+ "stock_code": "445090",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900124",
+ "summary": {
+  "headline": "ASICLAND signs KRW 21.8bn chip design contract with Dinotitia, 29.9% of recent revenue",
+  "what_happened": "ASICLAND Co.,Ltd disclosed a single supply contract for the design and development of custom (ASIC) semiconductors with Dinotitia Co., Ltd, a domestic company engaged in AI semiconductor technology development. The contract is unconditional, carries a confirmed amount of KRW 21.8bn excluding VAT, and runs from Dec 10, 2026 to Dec 29, 2028, with payment on a billing basis.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 21.8bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "29.9%"
+   },
+   {
+    "label": "Recent revenue (based on FY2025 consolidated statements)",
+    "value": "KRW 72.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Dec 29, 2028"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported when they reach a materially significant share of a company's revenue, giving shareholders information on the scale of new business relative to recent sales. Contract terms such as amounts and periods may change during the design process, as the filing itself notes.",
+  "company_short": "ASICLAND"
+ }
+}

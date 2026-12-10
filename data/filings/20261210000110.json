@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000110",
+ "rcept_dt": "20261210",
+ "corp_code": "00403793",
+ "corp_name": "바이브컴퍼니",
+ "corp_name_eng": "VAIV company Inc.",
+ "stock_code": "301300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000110",
+ "summary": {
+  "headline": "VAIV Company: KRW 3bn rights offering to third party at KRW 1,636 per share, listing Dec 21, 2026",
+  "what_happened": "On Nov 12, 2026, VAIV Company's board approved a third-party allotment rights offering of 1,827,628 common shares at KRW 1,636 per share, with the subscription on Nov 17, 2026 and payment on Nov 20, 2026. The filing is a corrected version (dated Dec 10, 2026) that changes the planned listing date of the new shares from Dec 15, 2026 to Dec 21, 2026, and the allottee is Keyway Global Value-Up No. 2 Investment Partnership, which must hold the shares for six months.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,827,628 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,636"
+   },
+   {
+    "label": "Funds for other-company securities acquisition",
+    "value": "KRW 2,989,999,408"
+   },
+   {
+    "label": "Planned listing date of new shares (corrected)",
+    "value": "Dec 21, 2026 (previously Dec 15, 2026)"
+   },
+   {
+    "label": "Discount applied to reference price",
+    "value": "10%"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake in the company if they do not take part. Corrections to listing dates usually reflect coordination with regulators or exchange procedures and change only the timing of the new shares' trading.",
+  "company_short": "VAIV Company"
+ }
+}

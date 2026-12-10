@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000510",
+ "rcept_dt": "20261209",
+ "corp_code": "01764099",
+ "corp_name": "링크솔루션",
+ "corp_name_eng": "LINCSOLUTION CO., LTD.",
+ "stock_code": "474650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000510",
+ "summary": {
+  "headline": "LINCSOLUTION issues KRW 2.02bn convertible bonds (corrected filing, Dec 9, 2026)",
+  "what_happened": "LINCSOLUTION CO., LTD. filed a corrected disclosure on Dec 9, 2026 for its 3rd series of unlisted, private-placement convertible bonds, reducing the total face value from KRW 4bn to KRW 2.02bn. The bonds are to be issued to two investment funds at face value, with a conversion price of KRW 16,154 per share and a maturity date of Dec 24, 2031. The stated purpose is operating funds, mainly for a Ministry of SMEs and Startups Deep Tech Challenge Project.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds (corrected)",
+    "value": "KRW 2.02bn (previously KRW 4bn)"
+   },
+   {
+    "label": "Conversion price per share (corrected)",
+    "value": "KRW 16,154 (previously KRW 16,770)"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "125,046 shares, 2.12% of total shares"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 24, 2031"
+   },
+   {
+    "label": "Subscription and payment date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond issuances can lead to future dilution of existing shareholders if the bonds are converted into new shares, and conversion price adjustment clauses can change the number of shares issued. Filings of this type also disclose put and call options, which determine when holders may require early redemption or the company may repurchase the bonds.",
+  "company_short": "LINCSOLUTION"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900276",
+ "rcept_dt": "20261210",
+ "corp_code": "00991191",
+ "corp_name": "앱클론",
+ "corp_name_eng": "AbClon Inc.",
+ "stock_code": "174900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900276",
+ "summary": {
+  "headline": "AbClon Inc. amends supply contract with Korea's food safety agency; contract value KRW 824m",
+  "what_happened": "AbClon Inc. filed a corrected disclosure for its single supply contract with the Food and Drug Safety Evaluation Institute under the Ministry of Food and Drug Safety, for pesticide residue reference materials and related items under a 2026 second-half public tender. The correction changes the contract end date from Dec 31, 2026 to Dec 10, 2026, which the company says reflects completion of contract performance; the contract start date is Aug 4, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 824m"
+   },
+   {
+    "label": "Recent revenue (2025 audited, separate basis)",
+    "value": "KRW 4.71bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "17.5%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 4, 2026 to Dec 10, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Paid upon delivery (per each invoice number after delivery completion); no down payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed in Korea show the size of a company's order relative to its recent revenue and can indicate the scale of its business with a given customer. Corrections to filed contract details, such as changes to dates, are typically made to keep disclosed information accurate and do not by themselves indicate a change in the underlying business.",
+  "company_short": "AbClon"
+ }
+}

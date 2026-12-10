@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800262",
+ "rcept_dt": "20261209",
+ "corp_code": "00706715",
+ "corp_name": "미원홀딩스",
+ "corp_name_eng": "Miwon Holdings Co.,Ltd.",
+ "stock_code": "107590",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)(자회사의 주요경영사항)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800262",
+ "summary": {
+  "headline": "Dongnam Chemical (Miwon Holdings subsidiary) plans buyback of 8,000 shares, KRW 232.8m",
+  "what_happened": "Dongnam Chemical Co., Ltd., a subsidiary disclosed in this filing under Miwon Holdings' name, decided on Dec 9, 2026 to buy back up to 8,000 common shares on the KOSPI market (유가증권시장) via NH Investment & Securities, for an expected amount of KRW 232.8m, during the period from Dec 10, 2026 to Mar 9, 2027. The stated purpose is cancellation and transfer to the employee stock ownership association (우리사주조합).",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire",
+    "value": "8,000 common shares"
+   },
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 232.8m"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 10, 2026 to Mar 9, 2027"
+   },
+   {
+    "label": "Treasury shares held before decision",
+    "value": "193,799 common shares (5.5%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "800 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback by a listed company generally reduces the number of shares outstanding if the shares are cancelled, which can change each remaining shareholder's proportional stake. Buybacks used for employee stock ownership plans are typically aimed at employee compensation rather than directly at shareholder returns.",
+  "company_short": "Miwon Holdings (subsidiary: Dongnam Chemical)"
+ }
+}

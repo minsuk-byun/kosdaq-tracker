@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800203",
+ "rcept_dt": "20261209",
+ "corp_code": "01510489",
+ "corp_name": "프레스티지바이오파마",
+ "corp_name_eng": "Prestige BioPharma Limited",
+ "stock_code": "950210",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800203",
+ "summary": {
+  "headline": "Prestige BioPharma signs KRW 1.5bn HD201 supply deal with Russia's Pharmapark LLC",
+  "what_happened": "On Dec 9, 2026, Prestige BioPharma signed a supply contract to provide HD201 (trastuzumab) drug substance to Pharmapark LLC in Russia, for a contract period from Dec 9, 2026 to Jan 8, 2027. The contract amount is equivalent to USD 1,139,523, converted at the Dec 9, 2026 exchange rate of 1,316.80 KRW/USD, and payment is due within 30 days after delivery is completed. The filing also notes that the agreement includes a separate royalty payable to the company under a license agreement signed on Apr 20, 2019, based on the counterparty's sales of finished products.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.5bn (KRW 1,500,523,886)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 1,139,523"
+   },
+   {
+    "label": "Recent revenue (as of end-June 2026, consolidated)",
+    "value": "KRW 26.07bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.76%"
+   },
+   {
+    "label": "Exchange rate applied (Dec 9, 2026)",
+    "value": "1,316.80 KRW/USD"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type are commercial agreements to sell products or ingredients to a buyer, and their size relative to a company's recent revenue indicates how material they are to its business. Shareholders in Korea typically look at the contract value against recent sales and at any ongoing royalty or license terms to gauge the potential effect on revenue.",
+  "company_short": "Prestige BioPharma"
+ }
+}

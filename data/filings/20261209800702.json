@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209800702",
+ "rcept_dt": "20261209",
+ "corp_code": "00117337",
+ "corp_name": "동양",
+ "corp_name_eng": "TONGYANG Inc",
+ "stock_code": "001520",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800702",
+ "summary": {
+  "headline": "TONGYANG Inc amends construction contract value to KRW 66.26bn for Seoul's Gukhoe-daero underpass project",
+  "what_happened": "TONGYANG Inc filed a corrected disclosure on Dec 9, 2026 for a single supply contract for the second phase of the Gukhoe-daero underpass and upper park construction in Seoul, Lot 1. The contract value was increased from KRW 64.83bn to KRW 66.26bn due to an increase in the construction contract amount, and the counterparty is the Seoul Metropolitan Government Urban Infrastructure Headquarters. The contract period runs from Jan 15, 2021 to Dec 31, 2027, and the contract was signed on Jan 14, 2021.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 66.26bn (previously KRW 64.83bn)"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "12.29%"
+   },
+   {
+    "label": "Recent revenue (FY2019 consolidated)",
+    "value": "KRW 539.09bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 15, 2021 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Contract amendments disclosed under Korean exchange rules typically reflect changes to the value or terms of an existing project, such as scope or cost adjustments, and are reported so shareholders can track changes to previously disclosed orders. The filing notes that contract values and periods may change depending on project progress or conditions set in the construction agreement.",
+  "company_short": "TONGYANG"
+ }
+}

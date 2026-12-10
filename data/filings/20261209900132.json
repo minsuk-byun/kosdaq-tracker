@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900132",
+ "rcept_dt": "20261209",
+ "corp_code": "00447760",
+ "corp_name": "미래컴퍼니",
+ "corp_name_eng": "meerecompanyIncorporated",
+ "stock_code": "049950",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900132",
+ "summary": {
+  "headline": "Meere Company signs KRW 6.4bn semiconductor equipment supply deal with Samsung Electronics",
+  "what_happened": "Meere Company announced a single supply contract to supply semiconductor manufacturing equipment to Samsung Electronics in Korea, with a fixed contract value of KRW 6.409bn, equal to 15.67% of its recent revenue. The contract period runs from Dec 8, 2026 to Jul 1, 2027, though the end date may change by agreement between the parties, and the order was received on Dec 8, 2026.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 6.409bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "15.67%"
+   },
+   {
+    "label": "Recent revenue (consolidated, end-2025)",
+    "value": "KRW 40.90bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Jul 1, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% on equipment arrival, 10% after setup completion; no advance payment"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when they reach a set percentage of a company's revenue, giving shareholders information on the size and timing of major customer orders. Such filings usually indicate the scale of a specific order rather than the company's overall financial outlook.",
+  "company_short": "Meere Company"
+ }
+}

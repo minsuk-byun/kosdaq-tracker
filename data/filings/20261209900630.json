@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209900630",
+ "rcept_dt": "20261209",
+ "corp_code": "00874803",
+ "corp_name": "AP위성",
+ "corp_name_eng": "Asia Pacific Satellite lnc.",
+ "stock_code": "211270",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900630",
+ "summary": {
+  "headline": "AP위성 wins KRW 21.0bn contract from KARI for lunar lander onboard computing unit",
+  "what_happened": "AP위성 (Asia Pacific Satellite) signed a single supply contract with the Korea Aerospace Research Institute (한국항공우주연구원) to develop an integrated onboard computing and management unit for a lunar lander. The contract was signed on Dec 8, 2026, with a period running from Dec 8, 2026 to Dec 31, 2032, and is a fixed (non-conditional) contract to be produced in-house within Korea.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 21.04bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "44%"
+   },
+   {
+    "label": "Recent revenue (FY2025, separate statements)",
+    "value": "KRW 47.81bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Dec 31, 2032"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts relative to a company's revenue are disclosed under Korean rules so shareholders can gauge the size of new business and its effect on future sales. Contract amounts are often announced before revenue is recognized, and the actual timing of revenue depends on the contract schedule.",
+  "company_short": "AP Satellite (AP위성)"
+ }
+}

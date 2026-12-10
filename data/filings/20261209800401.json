@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209800401",
+ "rcept_dt": "20261209",
+ "corp_code": "01430475",
+ "corp_name": "코람코라이프인프라리츠",
+ "corp_name_eng": "KORAMCO LIFE INFRA REIT CO.,LTD",
+ "stock_code": "357120",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800401",
+ "summary": {
+  "headline": "KORAMCO Life Infra REIT: largest shareholder changes to Shinhan Bank-held TIGER fund at 13.87%",
+  "what_happened": "According to the filing, the largest shareholder of KORAMCO Life Infra REIT changed from Standard Chartered Bank Korea (Mirae Asset Asset Management) to Shinhan Bank (Mirae Asset TIGER Real Estate Infrastructure High Dividend Mixed Asset ETF, fund-of-funds type), with the reason given as on-exchange and off-hours trades. The change date is recorded as Nov 30, 2026, and the change was confirmed on Dec 9, 2026.",
+  "key_numbers": [
+   {
+    "label": "New largest shareholder stake",
+    "value": "13,505,253 shares (13.87%)"
+   },
+   {
+    "label": "Former largest shareholder stake",
+    "value": "11,775,373 shares (12.10%)"
+   },
+   {
+    "label": "Total shares outstanding",
+    "value": "97,335,354 shares"
+   },
+   {
+    "label": "Change date",
+    "value": "Nov 30, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder generally signals a shift in which holder has the largest voting stake in the company, which can affect shareholder influence over decisions. Investors typically monitor such filings to understand changes in ownership concentration.",
+  "company_short": "KORAMCO Life Infra REIT"
+ }
+}

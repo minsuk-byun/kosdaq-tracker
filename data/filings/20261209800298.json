@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209800298",
+ "rcept_dt": "20261209",
+ "corp_code": "00163673",
+ "corp_name": "한진중공업홀딩스",
+ "corp_name_eng": "HANJIN HEAVY IND. & CONST. HOLDINGS CO., LTD",
+ "stock_code": "003480",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800298",
+ "summary": {
+  "headline": "Hanjin Heavy Industries & Construction Holdings unit signs KRW 87.7bn fuel-cell gas supply deal",
+  "what_happened": "Hanjin Heavy Industries & Construction Holdings reported that its subsidiary DAERYUN E&S Co., Ltd. (주)대륜이엔에스 signed a supply contract on Dec 9, 2026 to supply city gas for fuel cells to Yangju Green Energy No.1 Co., Ltd. at Gwangjeok-myeon, Yangju-si, Gyeonggi-do. The filing classifies it as an other sales/supply contract, with supply starting Apr 1, 2027 and running for 240 months from commercial operation, which is expected in September 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 87.7bn (estimate, subject to change)"
+   },
+   {
+    "label": "Recent revenue of subsidiary",
+    "value": "KRW 784.0bn"
+   },
+   {
+    "label": "Contract amount as % of revenue",
+    "value": "11.2%"
+   },
+   {
+    "label": "Supply start date",
+    "value": "Apr 1, 2027"
+   },
+   {
+    "label": "Contract term",
+    "value": "240 months from commercial operation (expected Sep 2027)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "None"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are typically long-term sales agreements that can add to a subsidiary's future revenue, but the contract amount is an estimate and may change with actual supply volumes and government-approved gas prices. Shareholders usually look at such filings for their scale relative to recent revenue and for any changes disclosed later, such as the confirmed commercial operation date.",
+  "company_short": "Hanjin Heavy Industries & Construction Holdings"
+ }
+}

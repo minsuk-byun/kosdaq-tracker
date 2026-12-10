@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900119",
+ "rcept_dt": "20261209",
+ "corp_code": "00231044",
+ "corp_name": "우리기술",
+ "corp_name_eng": "Woori Technology, Incorporation",
+ "stock_code": "032820",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900119",
+ "summary": {
+  "headline": "Woori Technology amends Brazil São Paulo Metro PSD supply deal; contract end date extended to May 7, 2028, value KRW 49.7bn",
+  "what_happened": "Woori Technology filed a corrected disclosure for a single supply contract with São Paulo Metro (Companhia do Metropolitano de São Paulo) in Brazil for PSD equipment on Lines 1, 2 and 3. The correction changes the contract end date from Dec 13, 2026 to May 7, 2028, while the contract start date is May 29, 2019. The company states the contract is a fixed-amount deal of KRW 49.7bn, carried out as a consortium, with the amount calculated by consortium share.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 49.7bn"
+   },
+   {
+    "label": "Contract amount in USD (supply value)",
+    "value": "USD 41,879,482.72"
+   },
+   {
+    "label": "Exchange rate at contract date",
+    "value": "1,187.60"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "176.42%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "May 7, 2028 (previously Dec 13, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections to them typically indicate the size and timing of a company's order backlog and revenue visibility, and corrections like date changes can affect when related revenue is expected to be recognized. Investors usually compare the contract size with the company's recent revenue to gauge materiality.",
+  "company_short": "Woori Technology"
+ }
+}

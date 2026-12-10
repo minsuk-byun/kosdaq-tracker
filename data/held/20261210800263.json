@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800263",
+ "rcept_dt": "20261210",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800263",
+ "text": "HJ중공업/단일판매ㆍ공급계약체결/(2026.12.10)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-10\n1. 정정관련 공시서류\n단일판매ㆍ공급계약 체결\n2. 정정관련 공시서류제출일\n2026-05-06\n3. 정정사유\n변경계약 체결\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역 - 계약금액(원)\n80,559,458,400\n92,180,880,000\n2. 계약내역 - 매출액대비(%)\n4.51\n5.16\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n강원지역 전기공급시설 전력구공사\n2. 계약내역\n계약금액(원)\n92,180,880,000\n최근매출액(원)\n1,788,163,740,001\n매출액대비(%)\n5.16\n대규모법인여부\n해당\n3. 계약상대\n한국전력공사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n강원도 정선군 남면 광덕리, 정선읍 귤암리일원\n5. 계약기간\n시작일\n2023-07-13\n종료일\n2027-11-30\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2023-06-23\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n1. 공사개요\n- 위 치 : 강원도 정선군 남면 광덕리 산5 ~ 정선읍 귤암리 산70\n- 공사규모 : 전력구 총연장(L)=4,004m(동강유역 생태경관보전지역 횡단)\n- 주요공사 : Shield TBM(3,967m), 수직구 4개소(가설1개소), 진입도로(3,235m) 외 2. 상기 금액은 부가가치세 포함이며, 당사 지분 80% 금액입니다. 3. 상기 \"최근매출액(원)\"은 2022년말 연결재무제표 기준입니다. 4. 상기 계약기간은 실제 공사기간입니다. 5. 공사도급계약서에서 규정하는 조건 등에 따라 공사기간 및 공사금액 등은 추후 변동될 수 있습니다.\n※ 관련공시\n2026-05-06 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends KEPCO power cable contract to KRW 92.2bn (5.16% of revenue)",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure for a supply contract, reporting a change in contract amount from KRW 80.56bn to KRW 92.18bn due to a modification agreement. The contract is for the Gangwon power cable construction project with Korea Electric Power Corporation, with the contract period running from Jul 13, 2023 to Nov 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 92.18bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 80.56bn"
+   },
+   {
+    "label": "Ratio to revenue (revised)",
+    "value": "5.16%"
+   },
+   {
+    "label": "Recent revenue (end-2022 consolidated)",
+    "value": "KRW 1.79tn"
+   },
+   {
+    "label": "Power cable total length",
+    "value": "4,004m"
+   }
+  ],
+  "why_it_matters": "Corrections to large contract disclosures usually indicate that the value or terms of an existing contract have changed, often through an amendment, and they update investors on the revised expected revenue from that contract. Changes in large contracts can affect a company's future order backlog and revenue visibility.",
+  "company_short": "HJ Shipbuilding & Construction"
+ },
+ "held_reasons": [
+  "number not in source: 4,004m"
+ ]
+}

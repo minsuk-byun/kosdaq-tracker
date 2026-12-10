@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209000369",
+ "rcept_dt": "20261209",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000369",
+ "summary": {
+  "headline": "DAVOLINK Inc. issues KRW 3bn private convertible bond due Dec 28, 2029",
+  "what_happened": "DAVOLINK Inc. (다보링크) filed a corrected report on its convertible bond issuance decision (4th series), placing a private, non-interest-bearing convertible bond with a total face value of KRW 3bn with BM Investment Fund (비엠투자조합), with payment due Dec 28, 2026. The corrections amend the repayment and early-redemption wording from face value (권면금액) to electronically registered amount (전자등록금액), and the bond matures on Dec 28, 2029.",
+  "key_numbers": [
+   {
+    "label": "Total bond issuance (face value)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Conversion price (KRW per share)",
+    "value": "KRW 314"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Early redemption (put option) first date",
+    "value": "Dec 28, 2027 at 100% of the amount"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can dilute existing shareholders if the bonds are converted into new shares, and the conversion price and any adjustment terms determine how many shares may be issued. Private placements of this kind are generally used by Korean companies to raise funds quickly from selected investors, and the terms of conversion and redemption rights are typically what shareholders should review.",
+  "company_short": "DAVOLINK"
+ }
+}

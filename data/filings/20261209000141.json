@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209000141",
+ "rcept_dt": "20261209",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000141",
+ "summary": {
+  "headline": "MSDI Co.,Ltd amends rights offering: 877,192 new shares at KRW 2,280, raising KRW 2.0bn",
+  "what_happened": "MSDI Co.,Ltd filed a correction to its earlier third-party allotment rights offering disclosure after the issue price was fixed at KRW 2,280 per share, based on a reference price of KRW 2,533 less a 10% discount. The corrected filing sets the number of new common shares at 877,192 (up from 709,975), all allotted to KE Investment Fund (케이연투자조합), with proceeds of KRW 1,999,997,760 for operating funds. Payment is scheduled for Dec 14, 2026, with subscription on Dec 11, 2026, and listing of the new shares expected on Jan 4, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "877,192"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,280"
+   },
+   {
+    "label": "Reference price per share",
+    "value": "KRW 2,533 (10% discount applied)"
+   },
+   {
+    "label": "Proceeds for operating funds",
+    "value": "KRW 2.0bn (KRW 1,999,997,760)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings generally increase the number of shares outstanding and can dilute existing shareholders' ownership percentages, while the issue price and purpose of funds are disclosed so investors can assess the terms. Corrections to such filings typically reflect updates to the final issue price and share count once the pricing formula is applied.",
+  "company_short": "MSDI"
+ }
+}

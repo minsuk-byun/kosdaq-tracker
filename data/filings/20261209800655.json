@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800655",
+ "rcept_dt": "20261209",
+ "corp_code": "00129679",
+ "corp_name": "녹십자",
+ "corp_name_eng": "GC Biopharma Corp.",
+ "stock_code": "006280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800655",
+ "summary": {
+  "headline": "GC Biopharma amends China supply deal with Anhui Boya; contract value KRW 42.9bn (2.64% of sales)",
+  "what_happened": "GC Biopharma Corp. filed a corrected disclosure for a single supply contract for blood products and hemophilia treatment finished goods to be exported to China, originally signed on Jul 17, 2024. The filing confirms the final contract value at KRW 42,919,901,640 (2.64% of recent sales), down from the originally reported KRW 85,390,281,900 (5.25%), and changes the counterparty name from Anhui Green Cross Pharmaceutical to Anhui Boya Pharmaceutical, with the contracting entity unchanged. The contract period runs from Jul 17, 2024 to Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract value",
+    "value": "KRW 42,919,901,640 (USD 30,966,740)"
+   },
+   {
+    "label": "Originally reported contract value",
+    "value": "KRW 85,390,281,900 (USD 61,609,150)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "2.64% (previously 5.25%)"
+   },
+   {
+    "label": "Recent sales (2023 consolidated)",
+    "value": "KRW 1,626,643,815,820"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 17, 2024 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures usually reflect updated final values, exchange rate treatment, or counterparty name changes, and they help shareholders keep the reported size of a contract accurate. Values in such contracts are often subject to change based on agreed unit prices and minimum purchase volumes.",
+  "company_short": "GC Biopharma"
+ }
+}

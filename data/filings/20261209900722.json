@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900722",
+ "rcept_dt": "20261209",
+ "corp_code": "00139719",
+ "corp_name": "와이지-원",
+ "corp_name_eng": "YG-1 CO.,LTD",
+ "stock_code": "019210",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900722",
+ "summary": {
+  "headline": "YG-1 releases 7 share pledge contracts (1,893,004 shares, KRW 8.79bn) after largest shareholder change",
+  "what_happened": "On Dec 9, 2026, YG-1 CO.,LTD disclosed the release and cancellation of share pledge contracts linked to the change of its largest shareholder, covering 7 contracts, 1,893,004 shares and a pledged amount of KRW 8.79bn. The filing states the release reflects the disclosure obligation being resolved, and that the underlying share pledge contracts remain in effect. The filing lists 31.03% held by the largest shareholder, (주)와이지-원, as of the disclosure date.",
+  "key_numbers": [
+   {
+    "label": "Pledge contracts released",
+    "value": "7"
+   },
+   {
+    "label": "Pledged shares released",
+    "value": "1,893,004 shares"
+   },
+   {
+    "label": "Pledged amount released",
+    "value": "KRW 8.79bn"
+   },
+   {
+    "label": "Largest shareholder stake",
+    "value": "31.03% (11,542,233 shares)"
+   },
+   {
+    "label": "Release date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type generally concern the clearing of disclosure requirements that apply after a change in a company's largest shareholder, and they show how shares held by that shareholder are encumbered. Such a release does not by itself change the existing pledge arrangements, which the filing says remain in place.",
+  "company_short": "YG-1"
+ }
+}

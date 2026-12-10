@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800120",
+ "rcept_dt": "20261209",
+ "corp_code": "00148461",
+ "corp_name": "제일연마",
+ "corp_name_eng": "CHEIL GRINDING WHEEL IND CO.,LTD",
+ "stock_code": "001560",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800120",
+ "summary": {
+  "headline": "Cheil Grinding Wheel to cancel 600,000 treasury shares worth KRW 4.24bn",
+  "what_happened": "On Dec 9, 2026, the board of CHEIL GRINDING WHEEL IND CO.,LTD resolved to cancel 600,000 common shares that it already holds as treasury stock. The estimated cancellation amount is KRW 4.24bn, based on book value at the board resolution date, and the scheduled cancellation date is Dec 29, 2026, which may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "600,000 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "7,600,000 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 4.24bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the number of shares outstanding, while the company's capital stock is typically unchanged when the cancellation is funded from distributable profits, as this filing states. Shareholders' percentage ownership may therefore rise slightly, but the cancellation does not by itself change the company's capital.",
+  "company_short": "Cheil Grinding Wheel"
+ }
+}

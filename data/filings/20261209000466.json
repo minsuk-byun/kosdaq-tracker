@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209000466",
+ "rcept_dt": "20261209",
+ "corp_code": "00391197",
+ "corp_name": "하이퍼코퍼레이션",
+ "corp_name_eng": "Hyper Corporation Inc.",
+ "stock_code": "065650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000466",
+ "summary": {
+  "headline": "Hyper Corporation Inc. approves KRW 5bn third-party rights offering at KRW 1,317 per share",
+  "what_happened": "Hyper Corporation Inc. resolved on Oct 13, 2026 to issue 8,352,315 new common shares via a third-party allotment to AI Value Creation New Technology Investment Partnership. The payment date was later amended from Dec 23, 2026 to Dec 30, 2026, and the listing date of the new shares from Jan 13, 2027 to Jan 20, 2027. The company states the new shares will be locked up for one year and that the largest shareholder will change upon completion of payment.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "8,352,315 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,317"
+   },
+   {
+    "label": "Payment date (as amended)",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Planned listing date of new shares (as amended)",
+    "value": "Jan 20, 2027"
+   },
+   {
+    "label": "Total funds (operating + other)",
+    "value": "KRW 6bn + KRW 5bn (approx. KRW 5bn for other funds, KRW 6bn for operating funds)"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings can add new shares to the market and may dilute existing shareholders' stakes, and a change in largest shareholder can affect control of the company. Shareholders typically review the issue price relative to the market reference price and the stated use of proceeds.",
+  "company_short": "Hyper Corporation"
+ }
+}

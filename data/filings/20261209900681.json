@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900681",
+ "rcept_dt": "20261209",
+ "corp_code": "00105466",
+ "corp_name": "KCC건설",
+ "corp_name_eng": "KCC ENGINEERING & CONSTRUCTION CO., LTD.",
+ "stock_code": "021320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900681",
+ "summary": {
+  "headline": "KCC Engineering & Construction amends KRW 116.1bn construction contract for Sejong 6-2 Living Zone project",
+  "what_happened": "KCC Engineering & Construction Co., Ltd. filed a corrected disclosure of a single supply contract for the 행정중심복합도시 6-2생활권 조성공사 (Administrative Capital Complex 6-2 Living Zone development works) in Sejong Special Self-Governing City. The correction, made because of a change to the contract, raises the contract amount from KRW 108.5bn to KRW 116.1bn, with the counterparty being Korea Land and Housing Corporation (한국토지주택공사). The contract was signed on Aug 19, 2024, with a period running from Sep 2, 2024 to Feb 6, 2029.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 116.1bn (previously KRW 108.5bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "6.08% (previously 5.68%)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Aug 19, 2024"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 2, 2024 to Feb 6, 2029"
+   },
+   {
+    "label": "Company's share of contract",
+    "value": "90%"
+   }
+  ],
+  "why_it_matters": "Contract disclosures of this type generally inform shareholders about the size of a company's order backlog and how a given project compares with its recent revenue. Amendments to previously disclosed contracts are typically reported so that investors can update their view of the contract's value.",
+  "company_short": "KCC E&C"
+ }
+}

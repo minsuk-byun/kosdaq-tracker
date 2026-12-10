@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000109",
+ "rcept_dt": "20261210",
+ "corp_code": "00173795",
+ "corp_name": "신흥",
+ "corp_name_eng": "SHINHUNG CO.,LTD",
+ "stock_code": "004080",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000109",
+ "summary": {
+  "headline": "Shinhung to buy back 100,000 common shares for KRW 1.39bn from Dec 11, 2026",
+  "what_happened": "On Dec 10, 2026, Shinhung Co., Ltd. resolved to acquire 100,000 common shares through direct purchase on the KOSPI market, with an expected acquisition amount of KRW 1.39bn, for the stated purpose of enhancing shareholder value. The acquisition period runs from Dec 11, 2026 to Mar 10, 2027, with Mirae Asset Securities as the brokerage. Before this decision, the company held 29,059 treasury shares (0.32%).",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire",
+    "value": "100,000 common shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 1.39bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 11, 2026 to Mar 10, 2027"
+   },
+   {
+    "label": "Treasury shares held before decision",
+    "value": "29,059 shares (0.32%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "10,000 shares"
+   }
+  ],
+  "why_it_matters": "Share buyback filings in Korea generally indicate that a company plans to purchase its own shares on the open market, which can reduce the number of shares outstanding and is often described as a way to support shareholder value. The actual number of shares bought and amount spent may differ from the planned figures depending on share price movements.",
+  "company_short": "Shinhung"
+ }
+}

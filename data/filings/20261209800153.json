@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261209800153",
+ "rcept_dt": "20261209",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800153",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon TissueGene announces KRW 100bn third-party rights offering",
+  "what_happened": "On Dec 9, 2026, the board of Kolon TissueGene, Inc., a subsidiary of Kolon Corporation, resolved a third-party rights offering in which Kolon Corporation will subscribe for 2,290,688 common shares. The funds, KRW 100bn, are to be used as operating funds, specifically for preparation of an additional Phase 3 clinical trial, with payment due on Dec 22, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total proceeds (operating funds)",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "New common shares issued to Kolon Corporation",
+    "value": "2,290,688 shares"
+   },
+   {
+    "label": "Issue price per common share",
+    "value": "KRW 43,655"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Lock-up period for new shares",
+    "value": "1 year"
+   },
+   {
+    "label": "Subsidiary's total assets vs. parent's consolidated assets",
+    "value": "KRW 424bn vs. KRW 7.45tn (5.69%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering by a subsidiary typically means the parent company is injecting capital into the subsidiary, which can affect the parent's funding obligations and the subsidiary's financial position. Shareholders often examine the issue price, the purpose of funds, and any lock-up terms to understand the capital structure and dilution implications for existing holders.",
+  "company_short": "Kolon"
+ }
+}

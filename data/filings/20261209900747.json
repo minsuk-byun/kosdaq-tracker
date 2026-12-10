@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261209900747",
+ "rcept_dt": "20261209",
+ "corp_code": "01297898",
+ "corp_name": "마음AI",
+ "corp_name_eng": "MAUM.AI, INC.",
+ "stock_code": "377480",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900747",
+ "summary": {
+  "headline": "MAUM.AI signs KRW 1.12bn VLA-based loader PoC contract with Doosan Bobcat",
+  "what_happened": "MAUM.AI, INC. amended a disclosure on a single supply contract for a VLA-based loader end-to-end autonomy solution PoC with Doosan Bobcat Inc., signed on Jun 19, 2026 and running Jun 17, 2026 to Dec 31, 2026. The amendment extended the contract period from Dec 9, 2026 to Dec 31, 2026 because the final payment is expected after the counterparty's final inspection.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.12bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated) as % of contract",
+    "value": "11.45%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 17, 2026 to Dec 31, 2026 (amended from Dec 9, 2026)"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "30% advance; 15% at M2; 15% at M3; 40% at M4"
+   }
+  ],
+  "why_it_matters": "Amendments to supply contract disclosures in Korea typically indicate changes to contract terms such as period or payment timing, which investors often review to understand the timing of expected revenue recognition. The size of a contract relative to the company's recent revenue is commonly used by investors to gauge its significance.",
+  "company_short": "MAUM.AI"
+ }
+}

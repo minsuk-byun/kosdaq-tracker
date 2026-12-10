@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900199",
+ "rcept_dt": "20261209",
+ "corp_code": "00524786",
+ "corp_name": "비엠티",
+ "corp_name_eng": "BMTCo.,Ltd.",
+ "stock_code": "086670",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900199",
+ "summary": {
+  "headline": "BMTCo.,Ltd. approves KRW 600 per share year-end cash dividend, KRW 5.96bn total",
+  "what_happened": "On Dec 9, 2026, BMTCo.,Ltd.'s board approved a year-end cash dividend of KRW 600 per common share, totaling KRW 5,955,531,000 (KRW 5.96bn). The record date is Dec 31, 2026, and the dividend is subject to approval at the 27th regular shareholders' meeting, whose date has not yet been determined.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 600"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 5.96bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "3.51%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 9, 2026"
+   }
+  ],
+  "why_it_matters": "A dividend decision filing indicates the amount a company intends to pay to shareholders per share and in total, along with the record date that determines who receives it. Such payments remain subject to shareholder approval and may change after the external audit and the meeting.",
+  "company_short": "BMT Co., Ltd."
+ }
+}

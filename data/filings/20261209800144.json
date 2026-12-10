@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800144",
+ "rcept_dt": "20261209",
+ "corp_code": "00129420",
+ "corp_name": "까뮤이앤씨",
+ "corp_name_eng": "CAMUS ENGINEERING & CONSTRUCTION Inc.",
+ "stock_code": "013700",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800144",
+ "summary": {
+  "headline": "CAMUS E&C wins KRW 20bn Ulsan industrial complex construction contract",
+  "what_happened": "CAMUS Engineering & Construction signed a construction contract on Dec 8, 2026, for the Ulsan Automobile General Industrial Complex development works, ordered by the Public Procurement Service (Ulsan Metropolitan City Urban Development Corporation). The company is the lead partner in a joint bid with Sungdo Engineering & Construction and three other firms, holding a 54% stake, and the contract period runs from Dec 18, 2026 to Nov 26, 2030.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 20.04bn"
+   },
+   {
+    "label": "Total joint contract amount (excl. VAT)",
+    "value": "KRW 37.11bn"
+   },
+   {
+    "label": "Company stake in joint venture",
+    "value": "54%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "6.7%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 297.45bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report newly won orders that can contribute to a construction company's future revenue over the contract period. Such filings also note that amounts and periods may change as works progress.",
+  "company_short": "CAMUS Engineering & Construction"
+ }
+}

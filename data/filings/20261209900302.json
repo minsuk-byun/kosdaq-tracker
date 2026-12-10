@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900302",
+ "rcept_dt": "20261209",
+ "corp_code": "00136925",
+ "corp_name": "신원종합개발",
+ "corp_name_eng": "ShinwonConstruction",
+ "stock_code": "017000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900302",
+ "summary": {
+  "headline": "ShinwonConstruction amends KRW 44.35bn road construction supply contract (Chuncheon-Hwacheon road, Gangwon)",
+  "what_happened": "ShinwonConstruction filed a corrected disclosure (dated Dec 9, 2026) for its single supply contract for the National Road No. 5 Chuncheon-Hwacheon 1 road construction project in Wonju, Gangwon Province, with the Wonju Regional Land Management Office under the Ministry of Land, Infrastructure and Transport. The correction changed the contract amount, which the filing states as KRW 44,354,393,294 (31.90% of recent revenue), up from KRW 41,567,124,958 (29.89%) in the original filing of Oct 28, 2026. The filing states the contract period runs from Feb 14, 2022 to Mar 16, 2027, with payment on a progress-billing basis (100%).",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 44.35bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 41.57bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "31.90%"
+   },
+   {
+    "label": "Company's stake in total contract value",
+    "value": "48.98%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 14, 2022 to Mar 16, 2027"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts disclosed in Korea typically indicate a contractor's order backlog and the scale of a single project relative to its revenue; amendments usually reflect revised contract values, and the filing notes that amounts may change further under the construction contract terms.",
+  "company_short": "ShinwonConstruction"
+ }
+}

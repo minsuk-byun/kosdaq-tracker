@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209000099",
+ "rcept_dt": "20261209",
+ "corp_code": "00173698",
+ "corp_name": "신일전자",
+ "corp_name_eng": "SHINIL ELECTRONICS CO.,LTD",
+ "stock_code": "002700",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000099",
+ "summary": {
+  "headline": "Shinil Electronics to buy back up to KRW 1bn of its common shares via open market purchases",
+  "what_happened": "On Dec 1, 2026, Shinil Electronics' board resolved to acquire 1,068,376 common shares for an expected amount of KRW 999,999,936 through on-exchange purchases, with the acquisition period running from Dec 2, 2026 to Feb 26, 2027. The stated purpose is share price stabilization and enhancing shareholder value, with Korea Investment & Securities as the brokerage. This filing is a corrected version (amended Dec 9, 2026) that adds a note that, per a Financial Services Commission decision, the daily purchase order limit may be expanded to the expected number of shares from Nov 24, 2026 to Feb 23, 2027 (subject to the expected amount).",
+  "key_numbers": [
+   {
+    "label": "Expected shares to acquire",
+    "value": "1,068,376 common shares"
+   },
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 1bn (KRW 999,999,936)"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 2, 2026 to Feb 26, 2027"
+   },
+   {
+    "label": "Shares held before the decision",
+    "value": "4,250,409 common shares (6.20%)"
+   },
+   {
+    "label": "Daily purchase order limit",
+    "value": "106,837 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback decision generally signals that a company intends to repurchase its own stock on the open market, which can reduce the number of shares outstanding or support the share price, depending on how the shares are subsequently used. Buyback announcements are typically disclosed so that shareholders can see the planned scale and timing of such purchases.",
+  "company_short": "Shinil Electronics"
+ }
+}

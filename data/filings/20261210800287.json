@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800287",
+ "rcept_dt": "20261210",
+ "corp_code": "00872984",
+ "corp_name": "이마트",
+ "corp_name_eng": "E-MART Inc.",
+ "stock_code": "139480",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800287",
+ "summary": {
+  "headline": "E-MART to acquire 90% of Shinsegae EastSeoul Project REIT for KRW 750.6bn in cash",
+  "what_happened": "E-MART Inc.'s board approved on Dec 10, 2026 the acquisition of 1,094,670 shares of (Shinsegae EastSeoul Project REIT Co., Ltd.) for KRW 750,553,302,497 in cash, from (Shinsegae Property Co., Ltd.), which holds the stake. After the acquisition, E-MART would hold 1,155,485 shares, a 95.00% stake, with the acquisition scheduled for Dec 23, 2026. The filing states the company plans a mixed-use development of the East Seoul bus terminal into offices, a shopping mall and a terminal.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 750.55bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "1,094,670"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "95.00%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Equity capital as % of acquisition amount (company's equity)",
+    "value": "5.48%"
+   },
+   {
+    "label": "Acquisition as % of total assets (FY2025)",
+    "value": "2.24%"
+   }
+  ],
+  "why_it_matters": "Share acquisitions of this kind are typically disclosed as major transactions, and they can affect a company's asset base, cash position and future earnings from the acquired entity. Shareholders usually watch the price paid, the cash source, and whether the target's projects and dividends meet expectations.",
+  "company_short": "E-MART"
+ }
+}

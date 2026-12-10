@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209900546",
+ "rcept_dt": "20261209",
+ "corp_code": "00657002",
+ "corp_name": "에이디테크놀로지",
+ "corp_name_eng": "ADTechnology Co., Ltd.",
+ "stock_code": "200710",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900546",
+ "summary": {
+  "headline": "ADTechnology signs KRW 27.36bn ASIC chip supply contract with Euclyd Netherlands",
+  "what_happened": "On Dec 9, 2026, ADTechnology Co., Ltd. disclosed a single supply contract for development of ASIC custom semiconductors with Euclyd Netherlands B.V., an AI accelerator developer and seller. The contract was signed on Dec 8, 2026, runs from Dec 8, 2026 to Dec 31, 2028, and is not conditional. Payment is due within 30 days after payment conditions are met, and an advance payment applies.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 27.36bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 20,804,000"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.63% (recent revenue KRW 164.51bn, 2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Dec 31, 2028"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,315.20 per USD (Dec 8, 2026 Seoul FX brokerage rate)"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules typically show the size of a company's announced order backlog and can indicate how significant a deal is relative to recent revenue. Contract amounts and periods may change depending on project progress or contract terms.",
+  "company_short": "ADTechnology"
+ }
+}

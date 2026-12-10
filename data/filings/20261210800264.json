@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800264",
+ "rcept_dt": "20261210",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800264",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends Boryeong power plant contract to KRW 266.25bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure on Dec 10, 2026, reporting a change to the contract for the Boryeong Shinbokhap Unit 1 construction project with Korea Midland Power Co., Ltd. The contract amount was revised from KRW 264.40bn to KRW 266.25bn, following a change agreement signed on Nov 24, 2026. The project covers construction of one 500MW-class combined-cycle thermal power plant in Boryeong, Chungcheong Nam-do.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 266.25bn (previously KRW 264.40bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.89% (previously 14.80%)"
+   },
+   {
+    "label": "Recent revenue (2022 year-end consolidated)",
+    "value": "KRW 1.79tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 18, 2023 to Mar 31, 2027"
+   },
+   {
+    "label": "Plant capacity",
+    "value": "500MW-class combined-cycle unit"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes to contract value or terms after an original agreement, which can affect expected revenue from the project. Such amendments are generally disclosed so shareholders can track changes to a company's order backlog.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

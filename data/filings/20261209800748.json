@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261209800748",
+ "rcept_dt": "20261209",
+ "corp_code": "00148896",
+ "corp_name": "OCI홀딩스",
+ "corp_name_eng": "OCI Holdings Company Ltd.",
+ "stock_code": "010060",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정(자회사의 주요경영사항)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800748",
+ "summary": {
+  "headline": "OCI Holdings' subsidiary OCI cancels 99,868 treasury shares worth KRW 10bn",
+  "what_happened": "OCI Co., Ltd., a subsidiary of OCI Holdings Company Ltd., resolved on Dec 9, 2026 to cancel 99,868 common shares acquired as treasury stock under a trust contract running from Feb 10, 2026 to Aug 9, 2026. The cancellation is scheduled for Dec 14, 2026, with a planned amount of KRW 9,999,987,000 based on book value, and the filing states that the cancellation does not reduce share capital.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "99,868"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 10bn (KRW 9,999,987,000)"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "8,952,495"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation of treasury stock typically reduces the number of outstanding shares, which can change each remaining shareholder's proportional ownership, while cancellations that do not reduce share capital are generally made to return repurchased shares to the company's pool of distributable value. Investors usually review the cancellation date and the terms of the underlying buyback to understand the effect on share count.",
+  "company_short": "OCI Holdings"
+ }
+}
