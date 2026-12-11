@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900404",
+ "rcept_dt": "20261210",
+ "corp_code": "01286476",
+ "corp_name": "RF시스템즈",
+ "corp_name_eng": "RF Systems Co., Ltd.",
+ "stock_code": "474610",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900404",
+ "summary": {
+  "headline": "RF Systems signs KRW 4.2bn domestic supply contract for naval radar equipment",
+  "what_happened": "RF Systems Co., Ltd. disclosed a corrected filing for a single supply contract with a counterparty for naval multifunction radar (MFR) environmental control equipment and related supplies, to be supplied in South Korea. The contract was signed on Dec 8, 2025, with a period from Dec 4, 2025 to Apr 19, 2027, and the correction changed the counterparty's name (now LIG Defense & Aerospace Co., Ltd.) and the contract end date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.2bn (excluding VAT)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 8, 2025"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Apr 19, 2027"
+   },
+   {
+    "label": "Company's recent revenue (2024, separate statements)",
+    "value": "KRW 32,672,118,780"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "12.85%"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of a specific order's size relative to the company's recent revenue, which can indicate near-term business volume. Corrections like this one typically update counterparty details or contract terms, and the filing notes that contract content may change as the project progresses.",
+  "company_short": "RF Systems"
+ }
+}

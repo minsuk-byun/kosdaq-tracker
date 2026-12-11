@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000653",
+ "rcept_dt": "20261210",
+ "corp_code": "00530413",
+ "corp_name": "더코디",
+ "corp_name_eng": "THE CODI Co., LTD.",
+ "stock_code": "224060",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000653",
+ "summary": {
+  "headline": "THE CODI announces KRW 500m private placement of 106,022 new shares at KRW 4,716 (amended)",
+  "what_happened": "THE CODI Co., LTD. resolved on Aug 27, 2026 to issue 106,022 new common shares via a third-party allotment to 주식회사파워엠엔터테인먼트 (Power M Entertainment), with an issue price of KRW 4,716 per share, set at a 10% discount to the reference price. This amended filing (dated Dec 10, 2026) revises the payment date to Jan 19, 2027, the new-share dividend start date to Jan 1, 2027, the listing date to Feb 11, 2027, and the subscription date to Jan 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "106,022 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 4,716"
+   },
+   {
+    "label": "Funds raised for operating purposes",
+    "value": "KRW 499,999,752 (approx. KRW 500m)"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "5,160,722 common shares"
+   },
+   {
+    "label": "Amended payment date",
+    "value": "Jan 19, 2027 (previously Dec 21, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering lets a listed company raise capital by issuing new shares to a selected investor rather than to existing shareholders, which can dilute existing holdings in proportion to the new shares issued. Amendments to payment, listing or dividend dates typically shift when the new shares take effect and begin trading.",
+  "company_short": "THE CODI"
+ }
+}

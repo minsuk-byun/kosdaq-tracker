@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800925",
+ "rcept_dt": "20261210",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800925",
+ "summary": {
+  "headline": "KUMHO E&C wins KRW 209.6bn Jeju public sewage plant upgrade contract (amended filing)",
+  "what_happened": "KUMHO Engineering & Construction filed an amended disclosure for a construction contract with Korea Environment Corporation to modernize and expand the Jeju public sewage treatment facility in Jeju City. The amendment raised the contract amount from KRW 207.06bn to KRW 209.57bn, and the total project value from KRW 414.1bn to KRW 419.1bn (VAT included), with the company's stake being 50%. The filing states the contract amounts and period may change during construction due to design changes or other business conditions.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (company's 50% share)",
+    "value": "KRW 209.57bn"
+   },
+   {
+    "label": "Previous contract amount as filed",
+    "value": "KRW 207.06bn"
+   },
+   {
+    "label": "Total project contract value (VAT included)",
+    "value": "KRW 419.1bn"
+   },
+   {
+    "label": "Ratio to recent revenue, as stated in the filing",
+    "value": "10.23%"
+   },
+   {
+    "label": "Contract period (construction period, 1,736 days from start)",
+    "value": "Apr 28, 2023 to Jan 27, 2028"
+   }
+  ],
+  "why_it_matters": "Amended supply contract disclosures in Korea typically update the value or terms of a previously reported contract, which can affect the revenue expected to be recognized from that project. Shareholders generally use such filings to track changes in a company's order backlog and the scale of individual projects.",
+  "company_short": "KUMHO E&C"
+ }
+}

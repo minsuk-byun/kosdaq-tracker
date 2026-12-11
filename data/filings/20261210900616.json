@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900616",
+ "rcept_dt": "20261210",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900616",
+ "summary": {
+  "headline": "TSI Co., Ltd. amends supply contract for battery mixing systems, end date moved to Apr 30, 2027 (KRW 28.36bn)",
+  "what_happened": "TSI Co., Ltd. filed a corrected disclosure on Dec 10, 2026 for a single supply contract for secondary battery mixing systems with an overseas secondary battery company. The correction changes the contract period end date from Dec 31, 2026 to Apr 30, 2027, and the filing notes the final acceptance (SAT) date may change depending on construction schedules.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 28.36bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 19.8m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.4%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Oct 28, 2025"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract periods in Korean filings typically indicate a change in the expected schedule for delivery or acceptance, which can affect the timing of revenue recognition for shareholders. Contract amounts and end dates are the key items investors usually track in such filings.",
+  "company_short": "TSI"
+ }
+}

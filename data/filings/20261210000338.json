@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000338",
+ "rcept_dt": "20261210",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000338",
+ "summary": {
+  "headline": "DAVOLINK Inc. issues KRW 3bn private convertible bond (amended filing, conversion price KRW 314)",
+  "what_happened": "DAVOLINK Inc. resolved on Jul 16, 2026 to issue a KRW 3bn private convertible bond (Series 4), with the amended filing dated Dec 10, 2026 updating the conversion price and related figures. The bond carries no interest, matures on Dec 28, 2029, and is subscribed by BM Investment Fund, with the stated purpose of funding raw material purchases as operating capital.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (private placement)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Conversion price (per share)",
+    "value": "KRW 314"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "9,554,140 shares"
+   },
+   {
+    "label": "Ratio to total issued shares after conversion (as amended)",
+    "value": "43.38%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bonds allow holders to convert debt into new shares at a set price, so their issuance can lead to dilution of existing shareholders' stake if conversion occurs. Private placements of this kind are typically subject to transfer restrictions and conversion timing terms set out in the filing.",
+  "company_short": "DAVOLINK"
+ }
+}

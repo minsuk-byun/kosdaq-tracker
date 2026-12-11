@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900552",
+ "rcept_dt": "20261211",
+ "corp_code": "00550082",
+ "corp_name": "빅텐츠",
+ "corp_name_eng": "Victory Contents Co.,Ltd.",
+ "stock_code": "210120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900552",
+ "summary": {
+  "headline": "Victory Contents: KRW 750m investment-fund stake revised after failure to meet capital payment obligation",
+  "what_happened": "Victory Contents Co., Ltd. filed a corrected report on its decision to acquire an equity interest in the Daegyo K-Content Scale-up No. 2 Investment Fund, a fund for which its CEO is the managing partner. The correction states that the company was automatically removed from the fund after failing to meet its additional capital contribution obligation, following payment of the initial KRW 750m; the post-acquisition stake is therefore shown as 750 units (2.0%) rather than the originally planned 3,000 units (8.0%).",
+  "key_numbers": [
+   {
+    "label": "Total planned investment (original filing)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Amount paid and acquired (after correction)",
+    "value": "KRW 750m"
+   },
+   {
+    "label": "Post-acquisition stake (after correction)",
+    "value": "2.0%"
+   },
+   {
+    "label": "Originally planned stake",
+    "value": "8.0%"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Oct 20, 2025"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to share or equity acquisition filings typically indicate that the planned investment amount, timing, or ownership percentage has changed, which can affect the scale of a company's exposure to an investment vehicle. Investors generally review such corrections to understand how the company's commitments and holdings differ from what was originally disclosed.",
+  "company_short": "Victory Contents"
+ }
+}

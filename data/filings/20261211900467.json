@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900467",
+ "rcept_dt": "20261211",
+ "corp_code": "00112721",
+ "corp_name": "대창스틸",
+ "corp_name_eng": "DaeChang Steel CO., LTD.",
+ "stock_code": "140520",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900467",
+ "summary": {
+  "headline": "DaeChang Steel to cancel 1,407 treasury common shares, KRW 4.92m book value, on Dec 18, 2026",
+  "what_happened": "DaeChang Steel's board approved on Dec 11, 2026 the cancellation of 1,407 common shares that the company had already acquired as treasury stock. The cancellation is scheduled for Dec 18, 2026, and is subject to change depending on consultations with relevant authorities. The filing states that only the total number of issued shares decreases, with no change to share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,407 shares"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "21,109,243 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation (as stated)",
+    "value": "21,107,836 shares"
+   },
+   {
+    "label": "Expected cancellation book value",
+    "value": "KRW 4.92m"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   }
+  ],
+  "why_it_matters": "A treasury share cancellation of this type generally reduces the total number of issued shares without changing share capital, so each remaining share represents a slightly larger proportion of the company. Such cancellations are often reported alongside a disposal of treasury stock, which this filing states it replaces.",
+  "company_short": "DaeChang Steel"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800945",
+ "rcept_dt": "20261210",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800945",
+ "summary": {
+  "headline": "Sempio Co. to merge with Sempio Foods via absorption; merger ratio 1:2.0881235, KRW 21,050 per share price basis",
+  "what_happened": "Sempio Foods Co. (surviving company) will absorb Sempio Co. (dissolving company) in a merger with an effective date of Mar 1, 2027, per the amended major-matter filing dated Dec 10, 2026. Sempio Co. shareholders will receive 2.0881235 Sempio Foods common shares per share, and shareholders may exercise appraisal (share purchase) rights at an expected price of KRW 29,797, with the shareholder meeting planned for Jan 22, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sempio Foods : Sempio Co.)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Sempio Foods merger price (per share)",
+    "value": "KRW 21,050"
+   },
+   {
+    "label": "Sempio Co. merger price (per share)",
+    "value": "KRW 43,955"
+   },
+   {
+    "label": "Expected appraisal share purchase price",
+    "value": "KRW 29,797"
+   },
+   {
+    "label": "New Sempio Foods common shares to be issued",
+    "value": "4,208,546 shares"
+   }
+  ],
+  "why_it_matters": "In Korean mergers, shareholders typically receive shares of the surviving company at a set exchange ratio and may have appraisal rights to demand a cash buyout if they dissent, subject to statutory deadlines and conditions. Such filings also commonly indicate changes in ownership structure and whether the merger requires shareholder approval.",
+  "company_short": "Sempio"
+ }
+}

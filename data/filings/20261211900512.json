@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900512",
+ "rcept_dt": "20261211",
+ "corp_code": "00624509",
+ "corp_name": "디바이스",
+ "corp_name_eng": "DEVICE CO.,Ltd",
+ "stock_code": "187870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900512",
+ "summary": {
+  "headline": "DEVICE CO.,Ltd amends supply contract with Samsung Electronics for semiconductor cleaning equipment, KRW 7.8bn",
+  "what_happened": "DEVICE CO.,Ltd amended a single supply contract for semiconductor cleaning equipment with Samsung Electronics Co., Ltd., changing the contract amount at the customer's request. The revised confirmed contract amount is KRW 7.8bn, down from KRW 8.67bn in the original filing, and the contract period runs from Jul 28, 2026 to Aug 1, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 7.8bn (originally KRW 8.67bn)"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "9.28% (originally 10.31%)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 84.08bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 28, 2026 to Aug 1, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after setup; no advance payment"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to major supply contracts disclosed to the exchange typically indicate changes to the value or terms of previously announced business with a customer, which can affect expected revenue from that deal. Investors generally use such filings to update their understanding of a company's order pipeline and customer relationships.",
+  "company_short": "DEVICE Co., Ltd"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900475",
+ "rcept_dt": "20261211",
+ "corp_code": "00456218",
+ "corp_name": "모두투어",
+ "corp_name_eng": "MODETOURNETWORKINC.",
+ "stock_code": "080160",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900475",
+ "summary": {
+  "headline": "Modetour Network declares KRW 250 per share cash dividend, total KRW 4.725bn, record date Dec 31, 2026",
+  "what_happened": "On Dec 11, 2026, Modetour Network's board of directors resolved a year-end cash dividend of KRW 250 per common share, with a total dividend payout of KRW 4.725bn. The record date is Dec 31, 2026, and the dividend is subject to approval at a shareholders' meeting whose date has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 4.725bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "2.49%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision by the board typically means shareholders on the record date may receive the declared per-share amount, provided the shareholders' meeting approves it. The total payout and yield can change if shares are issued or treasury shares are acquired or disposed of before the record date, and the final terms may be revised after the audit and shareholder approval process.",
+  "company_short": "Modetour Network"
+ }
+}

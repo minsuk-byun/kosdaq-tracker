@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210901028",
+ "rcept_dt": "20261210",
+ "corp_code": "01284751",
+ "corp_name": "시지트로닉스",
+ "corp_name_eng": "Sigetronics, Inc.",
+ "stock_code": "429270",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901028",
+ "summary": {
+  "headline": "Sigetronics: largest shareholder changes to (주)케이앤인터내셔널 at 24.74% stake, Dec 10, 2026",
+  "what_happened": "On Dec 10, 2026, the largest shareholder of Sigetronics, Inc. changed from 심규환 and one related party to (주)케이앤인터내셔널 and one related party. The change followed a third-party allotment rights offering in which (주)케이앤인터내셔널 acquired 762,195 new shares, along with the share transfer agreements signed on Oct 29, 2026 and Dec 10, 2026. The filing states the acquisition purpose is to gain management control.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's ownership after change",
+    "value": "24.74% (1,967,611 shares)"
+   },
+   {
+    "label": "Largest shareholder's ownership before change",
+    "value": "17.85% (1,283,721 shares)"
+   },
+   {
+    "label": "Total consideration for share transfer agreement",
+    "value": "KRW 2bn (400,000 shares)"
+   },
+   {
+    "label": "Funds used for acquisition (self-funded)",
+    "value": "KRW 4bn (3,999,999,680 won)"
+   },
+   {
+    "label": "Extraordinary shareholders' meeting for director appointments",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a shift in who controls the company, which can affect management decisions, board composition and strategy. Shareholders in Korea typically watch these filings for changes in control and any planned changes to executives.",
+  "company_short": "Sigetronics"
+ }
+}

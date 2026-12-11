@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211800208",
+ "rcept_dt": "20261211",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800208",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends Namyangju Yangjeong civil works contract to KRW 75.4bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure on Dec 11, 2026, reporting that it signed a contract amendment for the Namyangju Yangjeong Station-area urban development site formation project, with the contract amount revised from KRW 66.2bn to KRW 75.4bn. The counterparty is Korea Land & Housing Corporation, the work is located in Sampae-dong, Namyangju-si, Gyeonggi-do, and the actual construction period runs from Feb 5, 2024 to May 4, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 75.4bn (previously KRW 66.2bn)"
+   },
+   {
+    "label": "Share of revenue (as corrected)",
+    "value": "4.22% (previously 3.70%)"
+   },
+   {
+    "label": "Latest annual revenue used as base (end-2022, consolidated)",
+    "value": "KRW 1.79tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "Feb 5, 2024 to May 4, 2029"
+   },
+   {
+    "label": "Company's equity stake in project",
+    "value": "55%"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically update the value or terms of a previously disclosed contract, so shareholders can see the current size of the order relative to the company's revenue. Amendments like this are usually disclosed because the change in contract value is material under exchange disclosure rules.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

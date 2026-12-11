@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000713",
+ "rcept_dt": "20261210",
+ "corp_code": "01429840",
+ "corp_name": "아이티아이즈",
+ "corp_name_eng": "ITEYES Inc.",
+ "stock_code": "372800",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000713",
+ "summary": {
+  "headline": "ITEYES plans rights offering of 1,466,992 new shares at KRW 2,045 per share (KRW 3.0bn)",
+  "what_happened": "On Dec 10, 2026, ITEYES Inc.'s board resolved a general public rights offering of 1,466,992 common shares at an issue price of KRW 2,045 per share, set at a 25% discount to a reference price of KRW 2,720.96. The subscription period runs from Dec 14 to Dec 15, 2026, with payment due on Dec 18, 2026, and listing of the new shares expected on Jan 5, 2027. The offering is being made under the small-scale public offering exemption, so no securities registration statement was filed.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,466,992"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,045"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "25%"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 3.0bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "7,037,189"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering to the general public adds new shares to the company's share count, which can dilute the ownership percentage of existing shareholders who do not subscribe. Such offerings are often used to raise operating or other funds, and the issue price is typically set at a discount to the market reference price.",
+  "company_short": "ITEYES Inc."
+ }
+}

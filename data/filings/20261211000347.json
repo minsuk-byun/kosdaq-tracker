@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000347",
+ "rcept_dt": "20261211",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000347",
+ "summary": {
+  "headline": "MSDI Co.,Ltd amends KRW 20bn convertible bond issuance; subscription and payment dates moved to Dec 2026",
+  "what_happened": "MSDI Co.,Ltd filed a corrected material-event report on its 7th-series unsecured private convertible bond issuance of KRW 20bn, which had been first decided on May 12, 2026. The corrections move the subscription date to Dec 23, 2026 and the payment date to Dec 24, 2026, and shift the maturity, interest, put option and conversion dates accordingly, with maturity now Dec 24, 2029.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (total)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Coupon rate / yield to maturity",
+    "value": "2.0% / 6.0% (quarterly compounding)"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,579 per share"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 24, 2029"
+   },
+   {
+    "label": "Ratio of shares outstanding after conversion as stated",
+    "value": "59.53% before the conversion-price adjustment; 60.60% after the adjustment"
+   }
+  ],
+  "why_it_matters": "Convertible bond filings in Korea generally signal that a company may raise capital through debt that can later convert into new shares, which can dilute existing shareholders if conversion occurs. Corrections to dates and terms are typical when issuance schedules change, and investors usually review the conversion price, put-option terms and resulting share-count changes stated in the filing.",
+  "company_short": "MSDI"
+ }
+}

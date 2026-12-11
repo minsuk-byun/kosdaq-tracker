@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211900681",
+ "rcept_dt": "20261211",
+ "corp_code": "00108001",
+ "corp_name": "남화토건",
+ "corp_name_eng": "Nam Hwa Construction Company, Limited",
+ "stock_code": "091590",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900681",
+ "summary": {
+  "headline": "Nam Hwa Construction amends KRW 14.8bn supply contract; end date extended to Feb 1, 2027",
+  "what_happened": "Nam Hwa Construction Company, Limited filed a corrected major supply contract disclosure dated Dec 11, 2026, for the '23-U-Water Purification Facility Relocation Construction (5010)' in Jinhae, Gyeongnam, with the counterparty listed as the Korean military's central contracting office. The correction changed the contract period end date from Dec 15, 2026 to Feb 1, 2027, and the filing states the contract was entered into on Dec 28, 2023.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 14.8bn"
+   },
+   {
+    "label": "Recent revenue (K-IFRS consolidated, 2022)",
+    "value": "KRW 90.8bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "16.31%"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Feb 1, 2027 (previously Dec 15, 2026)"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea let shareholders see the size of a company's new or ongoing contracts relative to its revenue. Corrections to contract terms, such as changes to the end date, are typically filed so that investors have accurate information about the project timeline.",
+  "company_short": "Nam Hwa Construction"
+ }
+}

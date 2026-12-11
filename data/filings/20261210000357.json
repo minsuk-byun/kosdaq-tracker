@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000357",
+ "rcept_dt": "20261210",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000357",
+ "summary": {
+  "headline": "DAVOLINK plans KRW 8bn third-party rights issue of 9,346,200 shares at KRW 856",
+  "what_happened": "DAVOLINK Inc. resolved on May 28, 2026 to issue 9,346,200 common shares via a third-party allotment to NewMaterials New Technology Investment Fund No. 1, at KRW 856 per share, with payment scheduled for Dec 23, 2026. The shares will be held in custody for one year, and the filing, a simple correction dated Dec 10, 2026, states that the company's largest shareholder is expected to change from TeraScience Co., Ltd. to this fund once payment is completed.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "9,346,200 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 856"
+   },
+   {
+    "label": "Funds allocated to operating capital",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "52,062,772 common shares"
+   }
+  ],
+  "why_it_matters": "A third-party allotment is a new share issue sold to selected investors rather than offered pro rata to existing shareholders, so it can dilute existing holders and may change the largest shareholder once the issue is paid. Investors typically watch the issue price, the purpose of funds, and any lock-up terms stated in such filings.",
+  "company_short": "DAVOLINK"
+ }
+}

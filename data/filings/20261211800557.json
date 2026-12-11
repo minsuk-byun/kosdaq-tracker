@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211800557",
+ "rcept_dt": "20261211",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800557",
+ "summary": {
+  "headline": "Kye-Ryong Construction wins KRW 75.5bn Hansung apartment redevelopment contract in Seoul",
+  "what_happened": "On Dec 11, 2026, Kye-Ryong Construction Industrial signed a construction contract for the Hansung Apartment small-scale redevelopment project in Gocheok-dong, Guro-gu, Seoul, with the Hansung Apartment redevelopment association. The project covers 184 apartment units in four buildings (3 basement floors, 20 above ground) plus ancillary facilities, with a construction period of 33 months from actual groundbreaking, excluding demolition. The contract was disclosed because a change agreement signed on Dec 11, 2026 raised the amount above the disclosure threshold, though the original contract signed on Mar 8, 2024 was below it.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 75.5bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2,887.4bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "2.61%"
+   },
+   {
+    "label": "Construction period",
+    "value": "33 months (from actual groundbreaking, excluding demolition)"
+   },
+   {
+    "label": "Housing units",
+    "value": "184 units"
+   }
+  ],
+  "why_it_matters": "Large supply contract disclosures in Korea are required when a contract exceeds a set share of a company's recent revenue, and they give shareholders information on the scale of new construction orders. Contract amounts may change under the final construction agreement, and the filing notes that periods and amounts can vary.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

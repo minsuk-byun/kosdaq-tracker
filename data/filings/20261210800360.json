@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800360",
+ "rcept_dt": "20261210",
+ "corp_code": "00480455",
+ "corp_name": "STX엔진",
+ "corp_name_eng": "STX Engine Co,.Ltd",
+ "stock_code": "077970",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800360",
+ "summary": {
+  "headline": "STX Engine signs KRW 62.5bn engine repair supply deal with Hyundai Rotem through 2029",
+  "what_happened": "STX Engine Co., Ltd. disclosed on Dec 10, 2026 that it signed a supply contract with Hyundai Rotem Co., Ltd. for the 2026 K1E1 tank engine overhaul and repair work, among other items. The contract runs from Dec 10, 2026 to Dec 30, 2029, and the filing states the contract amount as KRW 62.5bn excluding VAT. The filing notes that the contract amount and period may change as the project progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 62.5bn"
+   },
+   {
+    "label": "Recent revenue (consolidated, end-2025)",
+    "value": "KRW 789.3bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "7.92%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Dec 30, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Disclosures of major supply contracts in Korea are required when a deal is large relative to a company's revenue, and they give shareholders a view of the company's order pipeline. Contract amounts and periods in such filings can change during project execution, so the stated figures are not guaranteed final outcomes.",
+  "company_short": "STX Engine"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000512",
+ "rcept_dt": "20261210",
+ "corp_code": "00803425",
+ "corp_name": "코리아에프티",
+ "corp_name_eng": "KOREA FUEL-TECH CORPORATION",
+ "stock_code": "123410",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000512",
+ "summary": {
+  "headline": "Korea Fuel-Tech signs KRW 5bn share buyback trust contract, runs Dec 21, 2026 to Jun 20, 2027",
+  "what_happened": "Korea Fuel-Tech Corporation's board on Dec 10, 2026 resolved to enter a new trust contract for treasury share acquisition with Korea Investment & Securities, with a contract amount of KRW 5bn. The contract period runs from Dec 21, 2026 to Jun 20, 2027, and the stated purpose is stock price stabilization and enhancing shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jun 20, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "922,509 common shares"
+   },
+   {
+    "label": "Reference share price",
+    "value": "KRW 5,420 (closing price on Dec 9, 2026)"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "1,770,155 common shares (6.4%) acquired within distributable profit limits, plus 5 common shares acquired by other means"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract means the company entrusts a securities firm to repurchase its own shares over a set period, and the repurchased shares are typically cancelled after the contract ends. For shareholders, this generally reduces the number of shares outstanding, though the actual number acquired may differ from the planned figure depending on share price movements.",
+  "company_short": "Korea Fuel-Tech"
+ }
+}

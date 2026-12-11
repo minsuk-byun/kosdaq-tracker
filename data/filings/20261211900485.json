@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900485",
+ "rcept_dt": "20261211",
+ "corp_code": "00257732",
+ "corp_name": "한국정밀기계",
+ "corp_name_eng": "HNK MACHINE TOOL CO.,LTD.",
+ "stock_code": "101680",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900485",
+ "summary": {
+  "headline": "HNK Machine Tool signs KRW 2.82bn CNC turning machine supply deal with Turkey's TEI; end date revised to Aug 10, 2027",
+  "what_happened": "HNK Machine Tool Co., Ltd. filed a corrected disclosure for a single supply contract to deliver a CNC vertical turning machine (mid-size) to TEI in Turkey, with a total contract value of KRW 2,818,687,720 and a contract date of Sep 10, 2026. The company received an advance payment on Dec 11, 2026, and the contract end date was revised from May 9, 2027 to Aug 10, 2027, eight months after the advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract value",
+    "value": "KRW 2,818,687,720"
+   },
+   {
+    "label": "Share of 2025 revenue",
+    "value": "9.22%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 10, 2026 to Aug 10, 2027"
+   },
+   {
+    "label": "Advance payment received",
+    "value": "35% of USD 2,010,000 (excluding USD 96,800 option amount)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "35% advance (against bank guarantee), 50% before shipment, 15% after final inspection"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of a company's order intake and the size of a deal relative to recent revenue, which can indicate the scale of its business pipeline. Corrections to contract terms, such as changes to end dates after advance payments, are typically disclosed so investors can track the timing of expected revenue recognition.",
+  "company_short": "HNK Machine Tool"
+ }
+}

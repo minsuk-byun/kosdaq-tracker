@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000483",
+ "rcept_dt": "20261210",
+ "corp_code": "01419135",
+ "corp_name": "이노진",
+ "corp_name_eng": "INNOGENE Co., Ltd.",
+ "stock_code": "344860",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000483",
+ "summary": {
+  "headline": "INNOGENE to buy back up to 850,340 common shares for KRW 1.0bn via KOSDAQ",
+  "what_happened": "INNOGENE Co., Ltd. decided on Dec 10, 2026 to acquire 850,340 common shares through direct on-market purchases on KOSDAQ, with an expected acquisition period from Dec 11, 2026 to Mar 10, 2027, via Hana Securities as the brokerage. The stated purpose is share price stabilization and enhancing shareholder value, and the company plans to hold the shares for at least six months after the final acquisition date.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition (common shares)",
+    "value": "850,340 shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 1bn (KRW 999,999,840)"
+   },
+   {
+    "label": "Treasury shares held before decision",
+    "value": "2,155,897 shares (incl. 72,000 other acquisitions)"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 11, 2026 to Mar 10, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "85,034 shares"
+   }
+  ],
+  "why_it_matters": "Share buybacks in Korea are typically announced to support the share price or improve shareholder returns, and the shares acquired may later be cancelled or retained as treasury stock. Investors often watch the actual execution against the planned amount and period, since buybacks are not always completed in full.",
+  "company_short": "INNOGENE"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800797",
+ "rcept_dt": "20261210",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800797",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 93.1bn airport relocation construction contract, up from KRW 91.4bn",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure of its single supply contract for the 00 Airport Integrated Relocation Construction Project in Sejong, with the client Korea Land and Housing Corporation. The company's share of the contract amount was revised from KRW 91.4bn to KRW 93.1bn, as the total construction amount changed from KRW 101.0bn to KRW 102.9bn following a contract amendment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 93.1bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 91.4bn"
+   },
+   {
+    "label": "Revised total construction amount",
+    "value": "KRW 102.9bn"
+   },
+   {
+    "label": "Contract share of recent revenue",
+    "value": "7.6%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2021 to Dec 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of supply contracts in Korea typically reflect amendments to contract values, which can alter the expected scale of a company's order backlog. Shareholders generally use such filings to track changes in disclosed contract size relative to recent revenue.",
+  "company_short": "Hanshin Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000610",
+ "rcept_dt": "20261210",
+ "corp_code": "00530413",
+ "corp_name": "더코디",
+ "corp_name_eng": "THE CODI Co., LTD.",
+ "stock_code": "224060",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000610",
+ "summary": {
+  "headline": "THE CODI announces amended rights offering: 318,066 shares to Power M&E Entertainment, KRW 1.5bn raised, payment moved to Jan 19, 2027",
+  "what_happened": "THE CODI Co., LTD. filed a correction to its earlier third-party allotment rights offering disclosure, under which 318,066 new common shares at KRW 4,716 per share are to be allotted to (주)파워엠엔터테인먼트. The payment date has been changed from Dec 21, 2026 to Jan 19, 2027, with the subscription date now Jan 15, 2027, and the listing date for the new shares now Feb 11, 2027. The offering proceeds are earmarked for operating funds, with KRW 1,499,999,256 allocated to that purpose.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "318,066 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 4,716 (10% discount to reference price of KRW 5,240)"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 1.5bn"
+   },
+   {
+    "label": "Payment date (revised)",
+    "value": "Jan 19, 2027 (previously Dec 21, 2026)"
+   },
+   {
+    "label": "Scheduled listing date (revised)",
+    "value": "Feb 11, 2027 (previously Jan 13, 2027)"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing holdings in proportion to the new share count relative to shares already outstanding. Corrections that change payment and listing dates typically reflect timing adjustments with the allottee and do not by themselves alter the terms of the offering.",
+  "company_short": "THE CODI"
+ }
+}

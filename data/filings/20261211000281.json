@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000281",
+ "rcept_dt": "20261211",
+ "corp_code": "00528791",
+ "corp_name": "제일엠앤에스",
+ "corp_name_eng": "JEIL M&S CO., LTD",
+ "stock_code": "412540",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000281",
+ "summary": {
+  "headline": "JEIL M&S to issue 31,000,000 new shares to F&G Investment 3 for KRW 15.5bn",
+  "what_happened": "JEIL M&S's board (deemed approved by the Suwon Bankruptcy Court's rehabilitation plan approval on Oct 8, 2026) decided a third-party rights offering of 31,000,000 common shares at KRW 500 per share, with payment due Oct 14, 2026, to be made as part of the court-approved rehabilitation M&A. The new shares are to be allocated to F&G Investment 3 (주식회사 에프지투자3호), which the filing says will become the largest shareholder, and are subject to a one-year lock-up from listing; the filing also states the listing date is expected Dec 30, 2026 and may change under court procedures.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "31,000,000 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Funds to be raised (rehabilitation M&A / debt repayment)",
+    "value": "KRW 15.5bn"
+   },
+   {
+    "label": "Common shares outstanding before offering (as corrected)",
+    "value": "7,793,818 shares"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering issues new shares to a designated investor rather than existing shareholders, which can dilute existing holders and may change the largest shareholder. Filings tied to court-supervised rehabilitation plans also mean the board and shareholder approvals are replaced by court approval, and listing timing can be revised by the court process.",
+  "company_short": "JEIL M&S"
+ }
+}

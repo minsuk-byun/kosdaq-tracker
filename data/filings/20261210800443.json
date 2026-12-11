@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800443",
+ "rcept_dt": "20261210",
+ "corp_code": "00157399",
+ "corp_name": "한솔테크닉스",
+ "corp_name_eng": "Hansol Technics Co., Ltd",
+ "stock_code": "004710",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800443",
+ "summary": {
+  "headline": "Hansol Technics: subsidiary Hansol IONES plans rights offering of 6,579,000 shares, KRW 44.2bn",
+  "what_happened": "The filing is a corrected disclosure by Hansol Technics about its subsidiary Hansol IONES Co., Ltd., which resolved on Oct 23, 2026 to conduct a rights offering of 6,579,000 common shares. The correction, dated Dec 10, 2026, reflects the finalization of the first offering price, lowering the expected issue price to KRW 6,720 from KRW 9,120 and reducing the planned facility funding to KRW 44.2bn from KRW 60.0bn.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "6,579,000 shares"
+   },
+   {
+    "label": "Planned facility funding (corrected)",
+    "value": "KRW 44.2bn (previously KRW 60.0bn)"
+   },
+   {
+    "label": "Expected issue price (corrected)",
+    "value": "KRW 6,720 per share (previously KRW 9,120)"
+   },
+   {
+    "label": "Shareholder record date",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Subsidiary's total assets (2025 year-end)",
+    "value": "KRW 254.4bn"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings give existing shareholders the first right to subscribe to new shares, usually at a discount to market price, and the issue price and share count can dilute holdings if shareholders do not participate. Corrections to offering terms, such as a change in issue price, typically reflect the final pricing mechanism set out in the offering rules and may be followed by a securities registration statement with full subscription details.",
+  "company_short": "Hansol Technics"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211800659",
+ "rcept_dt": "20261211",
+ "corp_code": "00138260",
+ "corp_name": "SIMPAC",
+ "corp_name_eng": "SIMPACInc",
+ "stock_code": "009160",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800659",
+ "summary": {
+  "headline": "SIMPAC to cancel 5,370,968 treasury shares worth KRW 19.6bn, scheduled for Dec 17, 2026",
+  "what_happened": "On Dec 11, 2026, SIMPAC's board approved the cancellation of 5,370,968 common shares that the company had already acquired as treasury stock, with an expected cancellation amount of KRW 19.6bn. The scheduled cancellation date is Dec 17, 2026, which the filing says may change depending on coordination with relevant authorities. The company states the purpose is to enhance shareholder value, and that the cancellation reduces the total number of issued shares without reducing capital stock.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "5,370,968"
+   },
+   {
+    "label": "Total issued shares before cancellation",
+    "value": "65,370,968"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 19.6bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations generally reduce the total number of issued shares, so each remaining share represents a larger proportion of the company, and they are often disclosed as a shareholder-value measure. Such cancellations do not change the company's capital stock.",
+  "company_short": "SIMPAC"
+ }
+}

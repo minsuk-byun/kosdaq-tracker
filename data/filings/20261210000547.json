@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000547",
+ "rcept_dt": "20261210",
+ "corp_code": "01689266",
+ "corp_name": "케이쓰리아이",
+ "corp_name_eng": "K3I. Co., Ltd.",
+ "stock_code": "431190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000547",
+ "summary": {
+  "headline": "K3I Co., Ltd. amends rights offering: KRW 3.0bn third-party allotment, payment date moved to Mar 11, 2027",
+  "what_happened": "K3I Co., Ltd. filed a corrected material-matters report on a third-party allotment rights offering of 784,050 common shares at KRW 3,825 per share, with proceeds designated for operating funds. The correction moves the payment date from Dec 10, 2026 to Mar 11, 2027, the listing date of new shares from Dec 30, 2026 to Apr 5, 2027, and the dividend start date from Jan 1, 2026 to Jan 1, 2027, as well as updating the investor-entity financial details.",
+  "key_numbers": [
+   {
+    "label": "New shares offered",
+    "value": "784,050 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,825"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 2,998,991,250 (about KRW 3.0bn)"
+   },
+   {
+    "label": "Revised payment date",
+    "value": "Mar 11, 2027 (previously Dec 10, 2026)"
+   },
+   {
+    "label": "Revised new share listing date",
+    "value": "Apr 5, 2027 (previously Dec 30, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing holders' ownership and may affect the share price depending on the issue price relative to market price. Corrections to payment and listing dates are common when the timing of the financing changes, and shareholders typically watch them for when new shares will enter circulation.",
+  "company_short": "K3I"
+ }
+}

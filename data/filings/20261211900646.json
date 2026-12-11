@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900646",
+ "rcept_dt": "20261211",
+ "corp_code": "01366000",
+ "corp_name": "태성",
+ "corp_name_eng": "TAESUNG CO.,LTD.",
+ "stock_code": "323280",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900646",
+ "summary": {
+  "headline": "TAESUNG signs KRW 4.59bn supply contract for Via Fill plating equipment with Simtech",
+  "what_happened": "On Dec 10, 2026, TAESUNG CO.,LTD. entered into a single supply contract to supply Via Fill copper plating equipment for PCB manufacturing to Simtech Co., Ltd. (주식회사 심텍), a domestic PCB maker. The contract is unconditional, runs from Dec 10, 2026 to Sep 3, 2027, and represents 12.13% of the company's most recent revenue as stated in the filing.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.59bn"
+   },
+   {
+    "label": "Ratio to recent revenue (per filing)",
+    "value": "12.13%"
+   },
+   {
+    "label": "Recent revenue (consolidated, FY2025)",
+    "value": "KRW 37.86bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% (paid the month after the end of the contract-signing month)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Sep 3, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of a specific order and its scale relative to recent sales, which helps them gauge near-term business activity. The filing's timing and payment terms are typically noted for their potential effect on cash flow and revenue recognition, and the end date may change depending on delivery and inspection schedules.",
+  "company_short": "TAESUNG"
+ }
+}

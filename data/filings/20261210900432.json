@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261210900432",
+ "rcept_dt": "20261210",
+ "corp_code": "01676642",
+ "corp_name": "사피엔반도체",
+ "corp_name_eng": "Sapien Semiconductors Inc.",
+ "stock_code": "452430",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900432",
+ "summary": {
+  "headline": "Sapien Semiconductors extends display driver chip supply deal, KRW 14.5bn total contract value",
+  "what_happened": "Sapien Semiconductors Inc. filed a corrected disclosure for its display driver IC co-development and supply contract with a California-based counterparty, changing the contract period end date from Dec 11, 2026 to Dec 31, 2026. The contract, signed May 27, 2026 (initial contract dated Aug 25, 2024), has a confirmed value of KRW 14,515,149,876, equal to about 84% of the company's 2025 revenue as stated in the filing, and covers supply to the Americas region.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 14.5bn (USD 9,591,720)"
+   },
+   {
+    "label": "Share of latest revenue (FY2025)",
+    "value": "84%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Dec 31, 2026 (previously Dec 11, 2026)"
+   },
+   {
+    "label": "Increase vs. prior contract (Aug 29, 2025)",
+    "value": "USD 974,000"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are filed when a contract is large relative to a company's revenue, giving shareholders information on the scale and timing of expected sales. Corrections such as changes to contract end dates are usually made to reflect updated timelines agreed between the parties.",
+  "company_short": "Sapien Semiconductors"
+ }
+}

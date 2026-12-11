@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900519",
+ "rcept_dt": "20261210",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900519",
+ "summary": {
+  "headline": "DongwonDevelopment extends KRW 54.3bn Daegu apartment construction contract to Jun 30, 2029",
+  "what_happened": "DongwonDevelopment filed a corrected disclosure of a single supply contract for construction of an apartment complex and ancillary facilities in Daegu's Nam-gu district, counterparty Daemyeong-dong Idong-dong regional housing association. The correction changes the contract period end date from Dec 10, 2026 to Jun 30, 2029; the corrected filing was dated Dec 8, 2026 and the original was submitted Dec 11, 2023.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 54.25bn"
+   },
+   {
+    "label": "Recent revenue (2019, separate financials)",
+    "value": "KRW 642.63bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "8.44%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Jun 30, 2029"
+   },
+   {
+    "label": "Contract period start",
+    "value": "Dec 11, 2023"
+   }
+  ],
+  "why_it_matters": "Corrections to contract periods in supply-contract disclosures generally indicate that schedule or timing terms have changed, which can affect when expected revenue is recognized by shareholders' companies. Such filings are typically informational updates rather than new business wins.",
+  "company_short": "DongwonDevelopment"
+ }
+}

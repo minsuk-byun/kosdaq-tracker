@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900445",
+ "rcept_dt": "20261211",
+ "corp_code": "01090471",
+ "corp_name": "SFA넥셀",
+ "corp_name_eng": "SFA NEXEL Co., Ltd.",
+ "stock_code": "222080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900445",
+ "summary": {
+  "headline": "SFA NEXEL amends Canada battery electrode equipment supply deal; end date moved to Dec 31, 2027",
+  "what_happened": "SFA NEXEL Co., Ltd. filed a corrected report on a single supply contract for secondary battery electrode process manufacturing equipment to be supplied in Canada. The correction extends the contract end date from Dec 31, 2026 to Dec 31, 2027 at the customer's request; the filing states the contract start date is Dec 10, 2023, and the amount has been withheld at the counterparty's request until after Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract end date (revised)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 10, 2023"
+   },
+   {
+    "label": "Supply region",
+    "value": "Canada"
+   },
+   {
+    "label": "Most recent revenue (2022 consolidated, as referenced)",
+    "value": "KRW 159.36bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% of contract value"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically give shareholders information on a company's order pipeline and revenue visibility, and corrections to dates or terms can affect expected timing of revenue recognition. Filings that withhold the contract amount at a counterparty's request mean the size of the deal cannot be assessed from this report alone.",
+  "company_short": "SFA NEXEL"
+ }
+}

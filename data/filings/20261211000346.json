@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000346",
+ "rcept_dt": "20261211",
+ "corp_code": "01170962",
+ "corp_name": "GRT",
+ "corp_name_eng": "Great Rich Technologies Limited",
+ "stock_code": "900290",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000346",
+ "summary": {
+  "headline": "Great Rich Technologies Limited (GRT) issues 15,009,000 shares to third parties for KRW 42.03bn stake purchase",
+  "what_happened": "Great Rich Technologies Limited (GRT) decided on Nov 18, 2026 to carry out a third-party rights offering of 15,009,000 common shares at KRW 2,800 per share, with payment due on Nov 26, 2026. The offering is a contribution in kind used to acquire a 35% stake in China Polymer Thin Film Supply Chain Limited, valued at KRW 42,025,200,000. A corrected filing dated Dec 11, 2026 changed the planned listing date of the new shares from Dec 18, 2026 to Jan 8, 2027, citing coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "New shares issued (third-party allotment)",
+    "value": "15,009,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,800"
+   },
+   {
+    "label": "Value of in-kind contribution (35% stake)",
+    "value": "KRW 42.03bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Nov 26, 2026"
+   },
+   {
+    "label": "Revised planned listing date of new shares",
+    "value": "Jan 8, 2027 (previously Dec 18, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party rights offerings can dilute existing shareholders' ownership and, when paid in kind, shift the company's assets through share issuance rather than cash, and lock-up restrictions typically limit the recipients from selling the new shares for a set period. Shareholders usually review the issue price, the valuation basis and the share count relative to shares outstanding when assessing such filings.",
+  "company_short": "Great Rich Technologies (GRT)"
+ }
+}

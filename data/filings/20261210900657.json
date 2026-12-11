@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210900657",
+ "rcept_dt": "20261210",
+ "corp_code": "00407814",
+ "corp_name": "CG인바이츠",
+ "corp_name_eng": "CG Invites Co., Ltd.",
+ "stock_code": "083790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900657",
+ "summary": {
+  "headline": "CG Invites amends KRW 5.74bn bio big-data supply contract, extends end date to Apr 30, 2027",
+  "what_happened": "CG Invites Co., Ltd. filed a corrected disclosure for its single supply contract with the Korea Research Institute of Bioscience and Biotechnology (한국생명공학연구원) for genome and transcriptome data production and basic analysis for a national integrated bio big-data project. The correction was made because the contract terms changed, extending the contract period end date from Dec 15, 2026 to Apr 30, 2027, while the third-year contract amount remained unchanged. The contract was signed on Dec 7, 2024.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 5.74bn"
+   },
+   {
+    "label": "Recent revenue (as stated in filing)",
+    "value": "KRW 4.88bn"
+   },
+   {
+    "label": "Revenue ratio stated in filing",
+    "value": "117.59%"
+   },
+   {
+    "label": "Contract period (amended)",
+    "value": "Dec 3, 2024 to Apr 30, 2027"
+   },
+   {
+    "label": "Third-year contract amount",
+    "value": "KRW 2.75bn"
+   },
+   {
+    "label": "Consortium total contract value (excl. VAT)",
+    "value": "KRW 38.248bn (CG Invites' share: 15.00%)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when they exceed a set percentage of a company's recent revenue, and amendments like this one usually signal changes in timing or terms rather than a new business win. For shareholders, such filings are generally informative about the scale and duration of a company's contracted work.",
+  "company_short": "CG Invites"
+ }
+}

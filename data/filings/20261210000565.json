@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210000565",
+ "rcept_dt": "20261210",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000565",
+ "summary": {
+  "headline": "MSDI Co.,Ltd sets terms for KRW 20bn private convertible bond issuance (7th series)",
+  "what_happened": "MSDI Co.,Ltd filed a corrected major-matters report on a KRW 20bn private placement of 7th-series unsecured convertible bonds, with the subscription date moved to Jan 6, 2027 and the payment date to Jan 7, 2027. The bonds carry a 2.0% coupon and a 6.0% yield to maturity, mature on Jan 7, 2030, and are convertible at KRW 2,579 per share, with conversion possible from Jan 7, 2028 to Dec 7, 2029.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 2,579"
+   },
+   {
+    "label": "Shares issuable on full conversion",
+    "value": "7,754,943 shares"
+   },
+   {
+    "label": "Coupon / yield to maturity",
+    "value": "2.0% / 6.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 7, 2030"
+   },
+   {
+    "label": "Ratio of diluted shares to existing shares",
+    "value": "59.53%"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can dilute existing shareholders if holders convert into new shares, and early redemption (put) rights can create cash obligations for the issuer. Shareholders typically review conversion price adjustment terms and the total share count that could be issued relative to shares outstanding.",
+  "company_short": "MSDI"
+ }
+}

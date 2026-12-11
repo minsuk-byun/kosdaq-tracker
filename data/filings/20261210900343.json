@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210900343",
+ "rcept_dt": "20261210",
+ "corp_code": "00390365",
+ "corp_name": "토비스",
+ "corp_name_eng": "TOVISCo.,LTD",
+ "stock_code": "051360",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900343",
+ "summary": {
+  "headline": "TOVIS Co., Ltd. resolves to cancel 98,786 treasury common shares, KRW 1.03bn planned amount",
+  "what_happened": "On Dec 10, 2026, TOVIS Co., Ltd.'s board resolved to cancel 98,786 common shares held as treasury stock, with a planned cancellation amount of KRW 1.03bn. The shares are to be acquired on the open market through KB Securities between Dec 14, 2026 and Jan 29, 2027, with the planned cancellation date set for Feb 12, 2027. The filing states the cancellation reduces the number of shares only and does not reduce capital, and that it is part of the company's three-year (2026–2028) shareholder return policy announced Dec 3, 2025.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "98,786"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 1.03bn"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "9,360,612"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 14, 2026 to Jan 29, 2027"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Feb 12, 2027"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of shares outstanding without changing capital, and companies often present them as a shareholder-return measure. Such filings may be subject to change depending on share price movements and the agreement of relevant authorities.",
+  "company_short": "TOVIS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000528",
+ "rcept_dt": "20261210",
+ "corp_code": "00475718",
+ "corp_name": "이엠앤아이",
+ "corp_name_eng": "EMnI Co., Ltd.",
+ "stock_code": "083470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000528",
+ "summary": {
+  "headline": "EMnI Co. amends rights offering: KRW 6bn third-party allotment, payment date moved to Dec 30, 2026",
+  "what_happened": "EMnI Co., Ltd. filed a corrected disclosure for its board-approved third-party allotment rights offering of 7,263,922 common shares at KRW 826 per share, with the purpose stated as operating funds of KRW 6bn. The correction moves the payment date from Dec 11, 2026 to Dec 30, 2026 and the new-share listing date from Dec 30, 2026 to Jan 20, 2027, with subscription and payment also changed to Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares (third-party allotment)",
+    "value": "7,263,922 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 826"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 6bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 30, 2026 (previously Dec 11, 2026)"
+   },
+   {
+    "label": "Scheduled listing of new shares (corrected)",
+    "value": "Jan 20, 2027 (previously Dec 30, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a selected investor rather than existing shareholders, which can dilute existing holders' stakes and may be accompanied by a change in the largest shareholder. Corrections to payment and listing dates are generally administrative adjustments to the schedule, and investors typically review the stated issue price, lock-up terms and related ownership changes in the full filing.",
+  "company_short": "EMnI"
+ }
+}

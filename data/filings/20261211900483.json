@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900483",
+ "rcept_dt": "20261211",
+ "corp_code": "01258428",
+ "corp_name": "프레스티지바이오로직스",
+ "corp_name_eng": "Prestige Biologics Co., Ltd.",
+ "stock_code": "334970",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900483",
+ "summary": {
+  "headline": "Prestige Biologics amends supply contract, raises confirmed value to KRW 2.75bn (21.93% of sales)",
+  "what_happened": "Prestige Biologics filed a correction to its earlier supply contract disclosure to reflect an increase in the contract amount. The confirmed contract value is now KRW 2,748,575,861 (USD 1,842,456 at the initial exchange rate), up from KRW 2,612,619,176 previously, and the contract is for technology-transfer-based API contract manufacturing with a period from May 14, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 2.75bn"
+   },
+   {
+    "label": "Previous confirmed contract amount",
+    "value": "KRW 2.61bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "21.93% (previously 20.85%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 14, 2026 to Mar 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% on signing, 70% on completion of work"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures of this kind are required when a contract reaches a size threshold relative to a company's sales, and amendments typically signal changes in the expected value or scope of previously announced business. Shareholders generally use such filings to gauge the revenue visibility of the company's contract pipeline, while noting that contract terms and end dates may be adjusted by the parties.",
+  "company_short": "Prestige Biologics"
+ }
+}

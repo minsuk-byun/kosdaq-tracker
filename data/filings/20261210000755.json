@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000755",
+ "rcept_dt": "20261210",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000755",
+ "summary": {
+  "headline": "MSDI Co.,Ltd amends rights offering: payment date moved to Dec 18, 2026, KRW 20bn raised",
+  "what_happened": "MSDI Co.,Ltd filed a correction to its earlier material-event report on a third-party allotment rights offering first submitted on May 12, 2026. The payment date for the new shares was postponed from Dec 10, 2026 to Dec 18, 2026, with the subscription date moved to Dec 17, 2026 and the planned listing date of the new shares moved from Dec 30, 2026 to Jan 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "Shares to be issued (third-party allotment)",
+    "value": "11,166,945 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,791"
+   },
+   {
+    "label": "Planned funds raised (operating funds)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Revised payment date",
+    "value": "Dec 18, 2026 (previously Dec 10, 2026)"
+   },
+   {
+    "label": "Revised planned listing date of new shares",
+    "value": "Jan 8, 2027 (previously Dec 30, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction that postpones the payment and listing dates of a rights offering typically means the timetable for raising capital and adding new shares to the market has shifted; shareholders generally look at the new issue price, number of shares, and any lock-up terms described in the filing.",
+  "company_short": "MSDI"
+ }
+}

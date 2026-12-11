@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800995",
+ "rcept_dt": "20261210",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800995",
+ "summary": {
+  "headline": "DL Holdings' DL Chemical to acquire 50% of Yeochun NCC for KRW 1.17tn in Yeosu restructuring",
+  "what_happened": "DL Chemical Co., Ltd., a subsidiary of DL Holdings, decided on Dec 10, 2026 to acquire 62,136,846 newly issued common shares of Yeochun NCC Co., Ltd. through cash and in-kind contributions, raising its stake to 50.00%. The acquisition is part of a Yeosu petrochemical business restructuring, with the expected acquisition date set for Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 1.17tn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "62,136,846"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "50.00%"
+   },
+   {
+    "label": "Cash contribution",
+    "value": "KRW 272.5bn"
+   },
+   {
+    "label": "In-kind contribution (appraised)",
+    "value": "KRW 901.7bn"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Large investments in other companies or business contributions like this one generally commit significant capital and can change a group company's ownership structure and future earnings profile, which shareholders in Korea typically review for its effect on the group's financial position. The filing notes the amount may be adjusted during the court approval process and the timing may shift depending on regulatory approvals.",
+  "company_short": "DL Holdings"
+ }
+}

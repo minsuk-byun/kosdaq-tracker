@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900638",
+ "rcept_dt": "20261210",
+ "corp_code": "00803425",
+ "corp_name": "코리아에프티",
+ "corp_name_eng": "KOREA FUEL-TECH CORPORATION",
+ "stock_code": "123410",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900638",
+ "summary": {
+  "headline": "Korea Fuel-Tech cancels 1,770,160 treasury shares worth KRW 10bn (book value)",
+  "what_happened": "On Dec 10, 2026, the board of Korea Fuel-Tech Corporation resolved to cancel 1,770,160 common shares that the company had previously acquired as treasury stock. The scheduled cancellation date is Dec 17, 2026, and the filing states the stated purpose is 'stabilizing the share price and enhancing shareholder value'. The filing notes that the cancellation reduces total issued shares but does not reduce capital stock.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "1,770,160"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "27,841,064"
+   },
+   {
+    "label": "Scheduled cost/book value of cancelled shares",
+    "value": "KRW 10bn (10,000,151,415 won)"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares typically reduces the total number of issued shares, which changes each remaining shareholder's proportional ownership, while capital stock itself usually remains unchanged. The scheduled date can be adjusted depending on coordination with relevant authorities.",
+  "company_short": "Korea Fuel-Tech"
+ }
+}

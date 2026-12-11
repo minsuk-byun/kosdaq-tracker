@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900935",
+ "rcept_dt": "20261210",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900935",
+ "summary": {
+  "headline": "KUMYANG GREEN POWER amends Shaheen ethylene plant contract to KRW 33.0bn in Ulsan",
+  "what_happened": "KUMYANG GREEN POWER CO., Ltd. filed a corrected disclosure of a single supply contract for electrical installation works (Package 1, Division 1) of the Shaheen Ethylene Facility construction project in Ulsan, South Korea, with counterparty Hyundai E&C Co., Ltd. The contract amount was revised from KRW 34.12bn to KRW 33.01bn following the 11th change agreement signed on Jul 2, 2026, and the company stated the original contract was not disclosed earlier because it was below its disclosure threshold at signing on Apr 15, 2024.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 33.01bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 34.12bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.47%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 22, 2024 to Mar 31, 2027"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Apr 15, 2024"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract exceeds a company's disclosure threshold, and corrections or change agreements can alter the reported value and timing of a company's expected revenue. Investors typically use such filings to track changes in contract size and project duration relative to company revenue.",
+  "company_short": "Kumyang Green Power"
+ }
+}

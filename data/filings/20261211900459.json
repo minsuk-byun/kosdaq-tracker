@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900459",
+ "rcept_dt": "20261211",
+ "corp_code": "00176516",
+ "corp_name": "금화피에스시",
+ "corp_name_eng": "GEUMHWA PSC CO.,LTD.",
+ "stock_code": "036190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900459",
+ "summary": {
+  "headline": "GEUMHWA PSC amends mechanical piping contract with Hyundai E&C to KRW 78.4bn (23.23% of sales)",
+  "what_happened": "GEUMHWA PSC filed a corrected disclosure for its single supply contract for mechanical piping installation work (subcon-8), updating the total contract amount from KRW 76.6bn to KRW 78.4bn following a change agreement. The counterparty is Hyundai E&C Co., Ltd., the client for the work at Onsan-eup, Ulju-gun, Ulsan, with the contract period running from Oct 7, 2024 to Feb 28, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 78.4bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 76.6bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "23.23%"
+   },
+   {
+    "label": "Recent sales (2023 consolidated, company)",
+    "value": "KRW 337.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 7, 2024 to Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to previously disclosed supply contracts usually reflect changes in scope or price agreed with the counterparty, and they help shareholders track updates to a company's order backlog. Contract size relative to sales is commonly used to gauge how material a contract is to the company's revenue.",
+  "company_short": "GEUMHWA PSC"
+ }
+}

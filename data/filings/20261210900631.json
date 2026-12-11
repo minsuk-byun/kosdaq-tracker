@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900631",
+ "rcept_dt": "20261210",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900631",
+ "summary": {
+  "headline": "TSI Co., Ltd. amends supply contract for 2차전지 mixing system, KRW 27.51bn; end date moved to Jan 31, 2027",
+  "what_happened": "TSI Co., Ltd. filed a corrected disclosure on Dec 10, 2026, changing the contract period end date for its single supply contract for a secondary battery mixing system from Dec 31, 2026 to Jan 31, 2027. The contract, with an overseas secondary battery company, has a confirmed value of KRW 27,510,120,000 (USD 19,800,000 at the Sep 12, 2025 rate), signed Sep 12, 2025, and the filing notes the end date reflects the final acceptance test and may change with construction schedules.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 27.51bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.1%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 271.99bn"
+   },
+   {
+    "label": "New contract end date",
+    "value": "Jan 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% deposit, 60% interim, 10% balance"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report large contracts relative to a company's revenue, and corrections to contract periods can signal changes in project timing that shareholders may want to track. The filing also notes that certain contract details are withheld for confidentiality and that contract changes or cancellations are possible.",
+  "company_short": "TSI"
+ }
+}

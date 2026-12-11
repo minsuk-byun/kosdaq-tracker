@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000130",
+ "rcept_dt": "20261211",
+ "corp_code": "00161383",
+ "corp_name": "한미반도체",
+ "corp_name_eng": "HANMI Semiconductor CO., LTD.",
+ "stock_code": "042700",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
+ "summary": {
+  "headline": "HANMI Semiconductor signs KRW 20bn share buyback trust contract, runs to Jun 11, 2027",
+  "what_happened": "On Dec 11, 2026, HANMI Semiconductor's board resolved to enter into a share buyback trust contract worth KRW 20bn with Samsung Securities, running from Dec 11, 2026 to Jun 11, 2027. The stated purpose is to enhance shareholder value through share price stabilization. The company expects to acquire 117,371 common shares at a reference price of KRW 170,400 per share, which the filing notes is based on the Dec 10, 2026 KRX closing price and may change with share price movements.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Jun 11, 2027"
+   },
+   {
+    "label": "Expected common shares to be acquired",
+    "value": "117,371 shares"
+   },
+   {
+    "label": "Reference acquisition price per common share",
+    "value": "KRW 170,400"
+   },
+   {
+    "label": "Common shares held before contract",
+    "value": "459,198 shares (0.48%)"
+   }
+  ],
+  "why_it_matters": "Share buyback trust contracts generally mean a company entrusts a securities firm to repurchase its own shares over a set period, often to support the share price or return value to shareholders. Repurchased shares may later be cancelled, which reduces the total number of shares outstanding.",
+  "company_short": "HANMI Semiconductor"
+ }
+}

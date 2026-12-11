@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211900230",
+ "rcept_dt": "20261211",
+ "corp_code": "01584183",
+ "corp_name": "퀄리타스반도체",
+ "corp_name_eng": "QUALITAS SEMICONDUCTOR CO., LTD.",
+ "stock_code": "432720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900230",
+ "summary": {
+  "headline": "Qualitas Semiconductor signs KRW 1.44bn chip IP licence deal with Chinese firm",
+  "what_happened": "Qualitas Semiconductor disclosed a single supply contract for a semiconductor design IP licence with a semiconductor company located in China, dated Dec 12, 2025, running until Dec 11, 2026. The counterparty's identity has been withheld at the customer's request for confidentiality, and the filing is a correction that updates the disclosure-deferral deadline.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.44bn (USD 980,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "23.71%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 12, 2025 to Dec 11, 2026"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "Three instalments of USD 392,000, USD 294,000 and USD 294,000"
+   }
+  ],
+  "why_it_matters": "In Korea, a single supply contract disclosure reports a company's specific business deal, and its size relative to recent revenue helps shareholders gauge its significance. Where a counterparty's identity is deferred for confidentiality, investors typically have less detail to assess the deal's full context.",
+  "company_short": "Qualitas Semiconductor"
+ }
+}

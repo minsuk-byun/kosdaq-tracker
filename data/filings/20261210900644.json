@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900644",
+ "rcept_dt": "20261210",
+ "corp_code": "00367871",
+ "corp_name": "인바이오",
+ "corp_name_eng": "ENBIOCO., LTD.",
+ "stock_code": "352940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900644",
+ "summary": {
+  "headline": "ENBIOCO revises supply contract with NH Agricultural Cooperative to KRW 6.08bn from KRW 9.31bn",
+  "what_happened": "ENBIOCO.,LTD. filed a corrected disclosure for its single supply contract with NH Agricultural Cooperative Group Co., Ltd. (농협경제지주), citing the finalization of the supply price and sales discounts, which changed the contract amount from KRW 9.31bn to KRW 6.08bn. The contract period end date was also changed from Dec 31, 2026 to Dec 10, 2026, and the contract was originally signed on Feb 13, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT, after sales discounts)",
+    "value": "KRW 6.08bn"
+   },
+   {
+    "label": "Previous contract amount (excl. VAT, before sales discounts)",
+    "value": "KRW 9.31bn"
+   },
+   {
+    "label": "Revised share of recent sales",
+    "value": "17.04%"
+   },
+   {
+    "label": "Previous share of recent sales",
+    "value": "26.11%"
+   },
+   {
+    "label": "Contract period (revised)",
+    "value": "Feb 13, 2026 to Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect final adjustments to pricing or discounts after a contract is signed, and they generally indicate that previously disclosed contract values have been updated. Shareholders often review such corrections to understand the revised scale of a company's contracted revenue.",
+  "company_short": "ENBIOCO"
+ }
+}

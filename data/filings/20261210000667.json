@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000667",
+ "rcept_dt": "20261210",
+ "corp_code": "00560122",
+ "corp_name": "한울소재과학",
+ "corp_name_eng": "HanWool Materials Science, Inc.",
+ "stock_code": "091440",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000667",
+ "summary": {
+  "headline": "HanWool Materials Science rights offering: 3,667,481 new shares at KRW 818 each, KRW 3bn total",
+  "what_happened": "HanWool Materials Science, Inc. decided on Dec 7, 2026 to issue 3,667,481 new common shares through a general public rights offering, with a confirmed issue price of KRW 818 per share after a 30% discount to the reference price. The filing is a correction that updated the share count and issue price from the provisional figures (2,680,965 shares at KRW 1,119) and states that subscription runs Dec 14–15, 2026, with payment due Dec 17, 2026 and listing scheduled for Jan 6, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "3,667,481"
+   },
+   {
+    "label": "Confirmed issue price per share",
+    "value": "KRW 818"
+   },
+   {
+    "label": "Funds for debt repayment",
+    "value": "KRW 2.2bn"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 800m"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "37,122,980 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering to the public adds new shares, which can dilute the ownership percentage of existing shareholders and changes the company's share count and capital. Shareholders typically look at the issue price relative to the market price and how the raised funds will be used, as stated in the filing.",
+  "company_short": "HanWool Materials Science"
+ }
+}

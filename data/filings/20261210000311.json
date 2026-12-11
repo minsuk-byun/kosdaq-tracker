@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000311",
+ "rcept_dt": "20261210",
+ "corp_code": "00390365",
+ "corp_name": "토비스",
+ "corp_name_eng": "TOVISCo.,LTD",
+ "stock_code": "051360",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000311",
+ "summary": {
+  "headline": "TOVIS Co., Ltd. decides KRW 1bn share buyback for cancellation, to run Dec 14, 2026 to Jan 29, 2027",
+  "what_happened": "TOVIS Co., Ltd. resolved on Dec 10, 2026 to acquire common shares on the open market, with a planned acquisition amount of KRW 1bn and up to 95,785 shares, over the period Dec 14, 2026 to Jan 29, 2027. The stated purpose is cancellation of the shares to enhance shareholder value, as a step in its three-year (2026–2028) shareholder return policy announced Dec 3, 2025. The buyback is executed through KB Securities.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Planned acquisition shares (common)",
+    "value": "95,785"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 14, 2026 to Jan 29, 2027"
+   },
+   {
+    "label": "Reference closing price (Dec 9, 2026)",
+    "value": "KRW 10,440"
+   },
+   {
+    "label": "Treasury shares held before decision",
+    "value": "1,190,271 common shares (incl. 3,001 other-class shares)"
+   }
+  ],
+  "why_it_matters": "In Korea, share buybacks followed by cancellation generally reduce the number of shares outstanding, which can raise each remaining shareholder's proportional stake, and such filings are typically part of a company's shareholder return commitments. Actual quantities and amounts may differ from planned figures depending on share price movements.",
+  "company_short": "TOVIS"
+ }
+}

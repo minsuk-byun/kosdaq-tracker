@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000717",
+ "rcept_dt": "20261210",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000717",
+ "summary": {
+  "headline": "Sempio Company to absorb Sempio Foods via merger; key figure: 1 : 2.0881235 share ratio",
+  "what_happened": "Sempio Company's board approved a merger in which Sempio Company will be absorbed by Sempio Foods (the surviving company), with Sempio Company dissolving. The merger ratio is 1 : 2.0881235, with the merger consideration paid in Sempio Foods common shares, and the filing states the merger was valued by an external evaluator with the ratio found appropriate. The filing was amended several times at the request of the Financial Supervisory Service.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Sempio Company : Sempio Foods common shares)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Expected post-merger largest shareholder stake in Sempio Foods (Park Jin-seon)",
+    "value": "31.51% (amended filing; the earlier version stated 23.41%)"
+   },
+   {
+    "label": "Shareholder record date for appraisal rights",
+    "value": "Dec 21, 2026"
+   },
+   {
+    "label": "Appraisal right exercise period",
+    "value": "Jan 22, 2027 to Feb 11, 2027"
+   },
+   {
+    "label": "Scheduled appraisal payment date",
+    "value": "Feb 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings like this typically set out the exchange ratio, the timetable, and shareholder rights such as appraisal rights, which allow dissenting shareholders who meet the conditions to ask the company to buy their shares. They also describe changes in the largest shareholder and how the company's governance procedures were carried out.",
+  "company_short": "Sempio"
+ }
+}

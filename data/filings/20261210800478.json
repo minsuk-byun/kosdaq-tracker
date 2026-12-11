@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261210800478",
+ "rcept_dt": "20261210",
+ "corp_code": "00171636",
+ "corp_name": "한솔홀딩스",
+ "corp_name_eng": "Hansol Holdings Co., Ltd.",
+ "stock_code": "004150",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800478",
+ "summary": {
+  "headline": "Hansol Holdings' subsidiary Hansol IONES revises rights offering; proceeds cut to KRW 44.2bn",
+  "what_happened": "On Dec 10, 2026, Hansol Holdings filed a corrected disclosure on a rights offering by its subsidiary Hansol IONES Co., Ltd., revising the offering price after the first issue price was fixed. The planned facility-funding amount was reduced from KRW 60.0bn to KRW 44.2bn, and the expected offering price per common share was changed from KRW 9,120 to KRW 6,720. The offering covers 6,579,000 new common shares, with a shareholder record date of Dec 14, 2026 and payment on Jan 29, 2027.",
+  "key_numbers": [
+   {
+    "label": "Facility funding (corrected, from KRW 60.0bn)",
+    "value": "KRW 44.2bn"
+   },
+   {
+    "label": "Expected issue price per common share (corrected, from KRW 9,120)",
+    "value": "KRW 6,720"
+   },
+   {
+    "label": "New common shares offered",
+    "value": "6,579,000 shares"
+   },
+   {
+    "label": "Shareholder record date",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Subsidiary share of consolidated assets (2025)",
+    "value": "28.61%"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings by a subsidiary can affect the parent's stake and funding structure, and the final issue price and amounts are often set after the initial board decision, as happened here. Shareholders typically receive subscription rights and must decide whether to exercise them, sell them, or let them lapse within the stated subscription periods.",
+  "company_short": "Hansol Holdings"
+ }
+}

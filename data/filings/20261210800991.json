@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800991",
+ "rcept_dt": "20261210",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "영업양도결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800991",
+ "summary": {
+  "headline": "DL Holdings' subsidiary DL Chemical to transfer PE business to Yeochun NCC for KRW 901.7bn",
+  "what_happened": "On Dec 10, 2026, DL Chemical Co., Ltd., a subsidiary of DL Holdings, decided to transfer its PE business division to Yeochun NCC Co., Ltd. through an in-kind contribution. DL Chemical will receive newly issued common shares of Yeochun NCC as consideration, with no cash exchanged, and the transfer is scheduled with an asset transfer base date of Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Transfer price",
+    "value": "KRW 901.7bn"
+   },
+   {
+    "label": "Transferred business's share of parent's total assets (per filing)",
+    "value": "7.40%"
+   },
+   {
+    "label": "Transferred business's share of parent's total sales (per filing)",
+    "value": "12.67%"
+   },
+   {
+    "label": "Subsidiary's total assets",
+    "value": "KRW 7.39tn"
+   },
+   {
+    "label": "Board-approved extraordinary shareholder meeting date",
+    "value": "Dec 10, 2026"
+   }
+  ],
+  "why_it_matters": "Business transfers between group companies or with third parties are typically disclosed so shareholders can assess changes to a company's asset base and operating scope, often as part of industry restructuring. Outcomes can depend on pending procedures such as court approval and merger-related regulatory clearances, which may change the timing.",
+  "company_short": "DL Holdings"
+ }
+}

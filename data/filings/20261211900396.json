@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211900396",
+ "rcept_dt": "20261211",
+ "corp_code": "00346610",
+ "corp_name": "시지메드텍",
+ "corp_name_eng": "CG MedTech Co.,Ltd.",
+ "stock_code": "056090",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900396",
+ "summary": {
+  "headline": "CG MedTech cancels 2,595 treasury common shares, worth KRW 15.8m, on Dec 17, 2026",
+  "what_happened": "On Dec 11, 2026, the board of CG MedTech Co., Ltd. resolved to cancel 2,595 common shares it already holds as treasury stock, with a scheduled cancellation date of Dec 17, 2026. The filing states the shares were acquired during the odd-lot share disposal following the share consolidation approved by the board on Jun 30, 2026, and that the cancellation is made without a capital reduction, so the total number of issued shares falls while share capital does not change.",
+  "key_numbers": [
+   {
+    "label": "Treasury common shares to be cancelled",
+    "value": "2,595 shares"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 15.8m"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "20,651,807 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation (as stated)",
+    "value": "20,649,212 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares, which can change each remaining shareholder's proportional stake, while share capital is unchanged when no capital reduction procedure is used. The scheduled date may change depending on coordination with authorities and internal processing.",
+  "company_short": "CG MedTech"
+ }
+}

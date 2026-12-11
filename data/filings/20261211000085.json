@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000085",
+ "rcept_dt": "20261211",
+ "corp_code": "00922304",
+ "corp_name": "아셈스",
+ "corp_name_eng": "ASSEMS INC.",
+ "stock_code": "136410",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000085",
+ "summary": {
+  "headline": "ASSEMS INC. signs KRW 1bn share buyback trust contract with NH Investment & Securities",
+  "what_happened": "ASSEMS INC.'s board resolved on Dec 11, 2026 to enter into a share buyback trust contract worth KRW 1bn with NH Investment & Securities, with a contract period from Dec 11, 2026 to Jun 11, 2027. The stated purpose is price stabilization and enhancing shareholder value, and the company plans to acquire 331,674 common shares at KRW 3,015 per share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "331,674 common shares"
+   },
+   {
+    "label": "Planned acquisition price per share",
+    "value": "KRW 3,015"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "544,628 common shares (4.9%)"
+   },
+   {
+    "label": "Shares outstanding",
+    "value": "11,019,106 shares"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Jun 11, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts are typically entered into to stabilize share prices or boost shareholder value, and acquired shares are generally cancelled within a set period, which can reduce the total number of outstanding shares. The actual number of shares acquired may differ from the planned figure depending on future share price movements.",
+  "company_short": "ASSEMS"
+ }
+}

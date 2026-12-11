@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000003",
+ "rcept_dt": "20261211",
+ "corp_code": "00545734",
+ "corp_name": "아미코젠",
+ "corp_name_eng": "Amicogen, Inc.",
+ "stock_code": "092040",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
+ "summary": {
+  "headline": "Amicogen to issue 7,200,720 shares via third-party rights offering, KRW 8bn total",
+  "what_happened": "Amicogen's board on Dec 10, 2026 approved a third-party rights offering of 7,200,720 common shares at KRW 1,111 per share, with payment due Dec 21, 2026 and listing expected Jan 15, 2027. The total issuance amount is KRW 8bn, of which KRW 2bn is a debt-to-equity conversion of existing borrowings and about KRW 6bn is in cash, to be used for debt repayment and operating funds. The filing states that the company's largest shareholder is expected to change once payment is completed.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "7,200,720 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,111"
+   },
+   {
+    "label": "Total issuance amount",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Cash portion for debt repayment",
+    "value": "KRW 5.4bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering allots new shares to selected investors rather than existing shareholders, which can dilute existing holders' stakes and, when completed, may change the controlling shareholder. Such filings often also disclose a lock-up period on the new shares and the purpose of the funds raised.",
+  "company_short": "Amicogen"
+ }
+}

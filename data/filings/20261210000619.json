@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000619",
+ "rcept_dt": "20261210",
+ "corp_code": "01047707",
+ "corp_name": "포톤",
+ "corp_name_eng": "PHOTON CO., LTD",
+ "stock_code": "208710",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000619",
+ "summary": {
+  "headline": "Photon Co., Ltd announces KRW 3bn rights offering at KRW 2,105 per share",
+  "what_happened": "Photon Co., Ltd's board resolved on Dec 10, 2026 to issue 1,425,178 new common shares via a general public rights offering, priced at KRW 2,105 per share (a 20% discount to the reference price). Subscriptions run from Dec 14 to Dec 15, 2026, with payment due Dec 18, 2026, and the new shares are scheduled to list on Jan 4, 2027. The offering is a small public offering, so no securities registration statement or prospectus is filed.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,425,178 shares"
+   },
+   {
+    "label": "Offering price per share",
+    "value": "KRW 2,105"
+   },
+   {
+    "label": "Funds raised for facilities",
+    "value": "KRW 3bn (KRW 2,999,999,690)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "13,180,132 common shares"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "20%"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering to the general public issues new shares that can dilute existing shareholders' ownership and per-share value, and the offering price is often set at a discount to the market price. Small public offerings below KRW 3bn are exempt from filing a full securities registration statement, so investors typically rely on the company's disclosure filings on DART.",
+  "company_short": "Photon Co., Ltd"
+ }
+}

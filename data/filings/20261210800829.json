@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800829",
+ "rcept_dt": "20261210",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800829",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction wins KRW 125.8bn Hamyang power plant yard contract",
+  "what_happened": "KUMHO Engineering & Construction Co., Ltd. corrected a previously filed single supply contract, amending the contract value from KRW 125.33bn to KRW 125.82bn following a change to the subcontract. The contract is for the yard construction works of the Hamyang combined-cycle power plant, a subsidiary construction project for a 500MW LNG power station in the Gunbuk General Industrial Complex, Gyeongsangnam-do, awarded by Korea Midland Power Co., Ltd., with a construction period from Sep 30, 2025 to Sep 15, 2028.",
+  "key_numbers": [
+   {
+    "label": "Amended contract value",
+    "value": "KRW 125.82bn (previously KRW 125.33bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.57% (previously 6.55%)"
+   },
+   {
+    "label": "Recent revenue (FY2024 consolidated)",
+    "value": "KRW 1.91tn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Sep 11, 2025"
+   },
+   {
+    "label": "Construction period",
+    "value": "Sep 30, 2025 to Sep 15, 2028 (1,082 days)"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts disclosed in Korea show the value and duration of a company's order backlog, and amendments to contract value or terms are disclosed so shareholders can track changes to expected future revenue. Such amounts may also be revised during construction due to design changes or other project conditions.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800802",
+ "rcept_dt": "20261210",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800802",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends Mokgam Stream river works contract to KRW 100.4bn (3.37% of revenue)",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure on Dec 10, 2026 changing the contract amount for the Mokgamcheon river maintenance project from KRW 99.8bn to KRW 100.4bn, with the ratio to revenue revised from 3.35% to 3.37%. The company's 70% stake in the project is covered by the amount, which includes VAT; the total contract value was revised from KRW 142.6bn to KRW 143.4bn. The contract, awarded by the Public Procurement Service for the Ministry of Environment's Han River Basin Environmental Office, runs from Apr 15, 2024 to Apr 13, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 100.4bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 99.8bn"
+   },
+   {
+    "label": "Revised total contract value",
+    "value": "KRW 143.4bn"
+   },
+   {
+    "label": "Ratio to recent revenue (revised)",
+    "value": "3.37%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 15, 2024 to Apr 13, 2029"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically update the value of a previously disclosed contract, which can reflect changes in scope or price during the project. Such amendments are generally relevant to shareholders as updates to the expected size and duration of a company's backlog.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

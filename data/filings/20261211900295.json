@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900295",
+ "rcept_dt": "20261211",
+ "corp_code": "00576798",
+ "corp_name": "디아이티",
+ "corp_name_eng": "DIT Corp.",
+ "stock_code": "110990",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900295",
+ "summary": {
+  "headline": "DIT Corp. signs KRW 47.88bn semiconductor equipment supply deal with SK hynix",
+  "what_happened": "DIT Corp. disclosed a single supply contract for semiconductor manufacturing equipment with SK hynix Inc., with a fixed contract amount of KRW 47.88bn excluding VAT. The contract was signed on Dec 10, 2026 and runs from Dec 10, 2026 to Jan 26, 2028, with payment due 90% within 30 days after equipment delivery and 10% within 30 days after inspection, and no advance payment. The filing states the end date reflects the payment claim period and may change by agreement between the parties.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 47.88bn"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 107.91bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "44.37%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Jan 26, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery (within 30 days), 10% after inspection (within 30 days)"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are made when a contract is large enough to be considered material to a company's business, and they give shareholders information on the contract's size relative to recent revenue and its payment and delivery terms. The actual impact on earnings depends on how revenue is recognized over the contract period and on delivery and acceptance timing.",
+  "company_short": "DIT Corp."
+ }
+}

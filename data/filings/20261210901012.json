@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210901012",
+ "rcept_dt": "20261210",
+ "corp_code": "01689266",
+ "corp_name": "케이쓰리아이",
+ "corp_name_eng": "K3I. Co., Ltd.",
+ "stock_code": "431190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901012",
+ "summary": {
+  "headline": "K3I Co., Ltd. amends supply contract end date to May 11, 2027; contract value KRW 911.8m",
+  "what_happened": "K3I Co., Ltd. filed a corrected disclosure for its single supply contract for digital content construction at a child comprehensive support center in Dongnae-gu, Busan, changing the contract end date to May 11, 2027. The company states the change follows the client's notice of expected completion, that the end date may change depending on the schedule for lifting the suspension, and that the contract is currently suspended pending the client's administrative procedures and had not been lifted as of the original filing date.",
+  "key_numbers": [
+   {
+    "label": "Contract value (total, excl. VAT)",
+    "value": "KRW 911.8m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 14, 2026 to May 11, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jan 9, 2026"
+   },
+   {
+    "label": "Share of 2024 consolidated revenue",
+    "value": "6.56%"
+   },
+   {
+    "label": "2024 consolidated revenue",
+    "value": "KRW 13.9bn"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures of this kind typically inform shareholders of the size and timing of a specific order relative to recent revenue, and corrections to end dates or suspension status can affect when the associated revenue is expected to be recognized. Investors usually review such filings alongside the company's broader revenue and order backlog disclosures.",
+  "company_short": "K3I Co., Ltd."
+ }
+}

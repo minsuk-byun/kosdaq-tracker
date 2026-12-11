@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000363",
+ "rcept_dt": "20261211",
+ "corp_code": "01755259",
+ "corp_name": "피스피스스튜디오",
+ "corp_name_eng": "PIECE PEACE STUDIO Co., Ltd.",
+ "stock_code": "0117P0",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000363",
+ "summary": {
+  "headline": "PIECE PEACE STUDIO to acquire 509,160 own shares via gratuitous donation and cancel them",
+  "what_happened": "On Dec 11, 2026, PIECE PEACE STUDIO decided to acquire 509,160 common shares as a gratuitous donation (무상수증) from its largest shareholder, with the stated aim of enhancing shareholder value and strengthening shareholder returns. The company stated it plans to cancel all of these shares within one month of the donation date, following a board resolution, consistent with a commitment made in its June 8, 2026 securities registration statement for its KOSDAQ listing to cancel them within 12 months of listing.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be acquired",
+    "value": "509,160 shares"
+   },
+   {
+    "label": "Acquisition consideration",
+    "value": "None (gratuitous donation; no acquisition price)"
+   },
+   {
+    "label": "Acquisition and board decision date",
+    "value": "Dec 11, 2026"
+   },
+   {
+    "label": "Distributable profit limit for own-share acquisitions (per filing)",
+    "value": "KRW 59,356m"
+   },
+   {
+    "label": "Board attendance",
+    "value": "3 independent directors attended"
+   }
+  ],
+  "why_it_matters": "Share buybacks and cancellations in Korea generally reduce the total number of outstanding shares, which can change each remaining shareholder's proportional ownership, and are typically disclosed as part of shareholder-return measures. This filing describes a transfer of shares from the largest shareholder to the company followed by cancellation, rather than a cash purchase in the market.",
+  "company_short": "PIECE PEACE STUDIO"
+ }
+}

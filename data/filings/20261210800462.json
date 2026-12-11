@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210800462",
+ "rcept_dt": "20261210",
+ "corp_code": "00159218",
+ "corp_name": "한전KPS",
+ "corp_name_eng": "KEPCO Plant Service & Engineering Co., Ltd",
+ "stock_code": "051600",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800462",
+ "summary": {
+  "headline": "KEPCO Plant Service wins KRW 240bn Czech Dukovany nuclear commissioning contract from KHNP",
+  "what_happened": "KEPCO Plant Service & Engineering Co., Ltd signed a supply contract on Dec 10, 2026 for commissioning maintenance work on Units 5 and 6 of the Dukovany nuclear power plant in the Czech Republic. The counterparty is Korea Hydro & Nuclear Power Co., Ltd, which the filing identifies as an affiliated company. The contract runs from Dec 10, 2026 to Apr 17, 2040.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 240bn (KRW 240,059,160,000)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "15.23%"
+   },
+   {
+    "label": "Recent revenue (2025, consolidated)",
+    "value": "KRW 1.58tn (KRW 1,576,516,811,328)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2026 to Apr 17, 2040"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Monthly progress billing tied to payment milestones; 100% paid within 30 days of invoice receipt; no advance payment"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules show the size of a new order relative to recent annual revenue and can indicate future work volume for the company. Contract amounts and periods may change as construction progresses, so the disclosed figures are not final.",
+  "company_short": "KEPCO Plant Service & Engineering"
+ }
+}

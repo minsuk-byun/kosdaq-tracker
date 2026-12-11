@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210900357",
+ "rcept_dt": "20261210",
+ "corp_code": "00298377",
+ "corp_name": "아이씨디",
+ "corp_name_eng": "ICD Co.,Ltd",
+ "stock_code": "040910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900357",
+ "summary": {
+  "headline": "ICD Co.,Ltd amends FPD equipment supply contract with Hefei Visionox; total KRW 36.66bn",
+  "what_happened": "ICD Co.,Ltd filed a correction to its single supply contract disclosure, changing the contract end date from Dec 10, 2026 to Aug 19, 2027. The contract, with China-based Hefei Visionox Technology Co., Ltd., covers FPD manufacturing equipment for a total amount of KRW 36,660,897,532, signed on Feb 24, 2026, with a contract period starting Feb 10, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 36.66bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "24.83%"
+   },
+   {
+    "label": "Recent revenue (FY2024 consolidated)",
+    "value": "KRW 147.62bn"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Aug 19, 2027 (previously Dec 10, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% interim payment after FOB; 10% balance after final inspection or 180 days after B/L issuance"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's large orders relative to its recent revenue, and corrections to contract terms such as end dates or payment conditions are filed so investors can track changes to expected timing. The contract amount is subject to exchange rate fluctuations and may change as the project progresses.",
+  "company_short": "ICD Co., Ltd"
+ }
+}

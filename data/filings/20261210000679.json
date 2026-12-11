@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261210000679",
+ "rcept_dt": "20261210",
+ "corp_code": "00561732",
+ "corp_name": "아스플로",
+ "corp_name_eng": "ASFLOW CO.,LTD.",
+ "stock_code": "159010",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000679",
+ "summary": {
+  "headline": "ASFLOW CO.,LTD. resolves to issue KRW 50bn convertible bonds, due Dec 18, 2031",
+  "what_happened": "On Dec 10, 2026, ASFLOW CO.,LTD.'s board resolved to issue its 1st unsecured, non-guaranteed, private placement convertible bond with a total face value of KRW 50bn. The bonds carry a 0.0% coupon, mature on Dec 18, 2031, and are convertible into common shares at an initial conversion price of KRW 30,784 per share, with a subscription and payment date of Dec 18, 2026. The filing states the proceeds are for operating funds (KRW 30bn) and debt repayment (KRW 20bn).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 50bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 30,784 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,624,220 common shares (10.86% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Operating funds KRW 30bn; debt repayment KRW 20bn"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 18, 2031"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution for existing shareholders if the bonds are converted into new shares, and the conversion price may be adjusted under terms set out in the filing. Investors typically review the conversion terms, put and call option provisions, and the stated use of proceeds when assessing such filings.",
+  "company_short": "ASFLOW"
+ }
+}

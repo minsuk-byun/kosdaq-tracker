@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900594",
+ "rcept_dt": "20261211",
+ "corp_code": "00624509",
+ "corp_name": "디바이스",
+ "corp_name_eng": "DEVICE CO.,Ltd",
+ "stock_code": "187870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900594",
+ "summary": {
+  "headline": "DEVICE CO.,Ltd signs KRW 7.8bn semiconductor cleaning equipment supply deal with Samsung Electronics",
+  "what_happened": "DEVICE CO.,Ltd disclosed a single supply contract for semiconductor cleaning equipment with Samsung Electronics Co., Ltd., with a contract period from Jul 28, 2026 to Aug 1, 2027. The contract amount is KRW 7.80bn, equal to 9.28% of the company's recent revenue, and is payable 90% after delivery and 10% after setup. This filing is a correction of an earlier disclosure, with the reason stated as a clerical error.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, excl. VAT)",
+    "value": "KRW 7.80bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.28%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 84.08bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 28, 2026 to Aug 1, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after setup; no advance payment"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of a company's large customer orders relative to its revenue, which can indicate changes in business volume over the contract period. Corrections to such filings are typically made to fix errors in previously disclosed details.",
+  "company_short": "DEVICE Co., Ltd"
+ }
+}
