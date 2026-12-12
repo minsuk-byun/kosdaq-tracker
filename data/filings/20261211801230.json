@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211801230",
+ "rcept_dt": "20261211",
+ "corp_code": "00534598",
+ "corp_name": "한컴라이프케어",
+ "corp_name_eng": "Hancom Lifecare Inc.",
+ "stock_code": "372910",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801230",
+ "summary": {
+  "headline": "Hancom Lifecare revises supply contract end date to Jun 30, 2027; KRW 86.56bn laser target-designator deal",
+  "what_happened": "Hancom Lifecare Inc. filed a corrected disclosure for its single supply contract with the Defense Acquisition Program Administration (DAPA) for the second phase of a ground laser target designator project. The filing states the reason for the correction as a change in delivery schedule and end date, with the contract end date moved from Dec 15, 2026 to Jun 30, 2027. The contract period runs from Jun 23, 2023 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 86.56bn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Jun 30, 2027 (previously Dec 15, 2026)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 100.12bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "86.5%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to single supply contract disclosures usually reflect changes in delivery schedules or contract terms agreed with the counterparty, and they indicate the timing of expected revenue recognition rather than a change in the contract's value. Investors typically review such filings to understand how contract timing may affect future reported results.",
+  "company_short": "Hancom Lifecare"
+ }
+}

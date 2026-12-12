@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211801328",
+ "rcept_dt": "20261211",
+ "corp_code": "00219574",
+ "corp_name": "코스맥스비티아이",
+ "corp_name_eng": "COSMAX BTI, INC.",
+ "stock_code": "044820",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801328",
+ "summary": {
+  "headline": "COSMAX BTI unit converts KRW 34.3bn of loans to equity in COSMAX WEST subsidiary",
+  "what_happened": "On Dec 11, 2026, the board of COSMAX BTI, through its subsidiary COSMAX Co., Ltd., resolved to acquire equity in COSMAX WEST CORPORATION (US) by converting a loan into capital, with a scheduled acquisition date of Dec 22, 2026. The filing states the transaction involves no separate cash outflow, no new share issuance, and no change in the 100.0% ownership stake, with the stated purpose of improving the subsidiary's financial structure.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 34.3bn"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "5.6%"
+   },
+   {
+    "label": "Post-acquisition ownership",
+    "value": "100.0% (8,800 shares)"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Subsidiary paid-in capital",
+    "value": "KRW 116.1bn"
+   }
+  ],
+  "why_it_matters": "Filings of this type, where a parent or group company converts intercompany loans into equity in a subsidiary, generally reflect restructuring of a subsidiary's balance sheet rather than new cash investment; shareholders typically look at whether such moves change ownership or require outside funding, which the filing states they do not.",
+  "company_short": "COSMAX BTI"
+ }
+}

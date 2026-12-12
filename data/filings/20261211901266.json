@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901266",
+ "rcept_dt": "20261211",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901266",
+ "summary": {
+  "headline": "MSDI Co.,Ltd: Largest shareholder changes to SNDCO No.1 Fund after KRW 10bn rights issue (19.15%)",
+  "what_happened": "On Dec 11, 2026, the largest shareholder of MSDI Co.,Ltd changed from Withwin Investment Fund No. 91 (9.6% before the payment) to SNDCO No. 1 Fund, which now holds 5,583,472 shares, or 19.15%, after acquiring new shares through a third-party allotment rights issue. The filing states the purpose of the stake acquisition is to participate in management, funded with the acquirer's own capital.",
+  "key_numbers": [
+   {
+    "label": "New largest shareholder's stake",
+    "value": "5,583,472 shares (19.15%)"
+   },
+   {
+    "label": "Previous largest shareholder's stake",
+    "value": "1,939,801 shares (9.6%)"
+   },
+   {
+    "label": "Acquisition funding (own capital)",
+    "value": "KRW 9,999,998,352 (approx. KRW 10bn)"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 11, 2026"
+   },
+   {
+    "label": "Shares outstanding after rights issue",
+    "value": "29,149,881"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder in Korea is typically disclosed because the party with the largest stake can influence management decisions and board composition, and third-party allotment rights issues are often used to bring in new strategic or investing shareholders. The filing itself does not state any planned changes to executives or directors.",
+  "company_short": "MSDI"
+ }
+}

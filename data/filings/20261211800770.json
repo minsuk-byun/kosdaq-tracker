@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211800770",
+ "rcept_dt": "20261211",
+ "corp_code": "00564562",
+ "corp_name": "엠씨넥스",
+ "corp_name_eng": "MCNEX CO.,LTD",
+ "stock_code": "097520",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800770",
+ "summary": {
+  "headline": "MCNEX CO.,LTD declares annual cash dividend of KRW 500 per share, KRW 7.86bn total",
+  "what_happened": "On Dec 11, 2026, the board of MCNEX CO.,LTD resolved a year-end cash dividend of KRW 500 per common share, with a total dividend amount of KRW 7,862,650,500. The record date is Dec 31, 2026, and the dividend is subject to approval at a shareholders' meeting, with the payment expected within one month of that meeting.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 7.86bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "3.08%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind means the company intends to pay a set amount per share to shareholders on the record date, but it typically becomes final only after shareholder approval, and the total payout can change if shares are issued or treasury shares are traded before the record date.",
+  "company_short": "MCNEX"
+ }
+}

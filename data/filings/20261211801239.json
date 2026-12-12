@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211801239",
+ "rcept_dt": "20261211",
+ "corp_code": "01009789",
+ "corp_name": "코스맥스",
+ "corp_name_eng": "COSMAX, INC.",
+ "stock_code": "192820",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801239",
+ "summary": {
+  "headline": "COSMAX to convert KRW 34.3bn loan to US subsidiary COSMAX WEST into equity",
+  "what_happened": "On Dec 11, 2026, COSMAX's board approved acquiring 100% of COSMAX WEST CORPORATION, a US-based wholly owned subsidiary, by converting a loan receivable into equity (in-kind contribution). The transaction is scheduled for Dec 22, 2026, and is intended to improve the subsidiary's financial structure, with no cash outflow and no new shares issued.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 34.3bn"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "100.0%"
+   },
+   {
+    "label": "Share of equity (self-capital)",
+    "value": "5.6%"
+   },
+   {
+    "label": "Scheduled completion date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Subsidiary's paid-in capital",
+    "value": "KRW 116.1bn"
+   }
+  ],
+  "why_it_matters": "Debt-to-equity conversions within a corporate group are typically used to strengthen a subsidiary's balance sheet and generally do not involve new cash outlays or dilution of existing shareholders. Shareholders usually look at such filings for changes in group capital allocation and the financial health of subsidiaries.",
+  "company_short": "COSMAX"
+ }
+}

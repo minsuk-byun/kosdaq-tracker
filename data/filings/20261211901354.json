@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901354",
+ "rcept_dt": "20261211",
+ "corp_code": "00201432",
+ "corp_name": "비츠로시스",
+ "corp_name_eng": "VitzroSys., Co. LTD",
+ "stock_code": "054220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901354",
+ "summary": {
+  "headline": "VitzroSys amends KRW 25.4bn supply contract with Korea's National Railway Authority for Gyeongbu Line platform screen doors",
+  "what_happened": "VitzroSys filed a corrected disclosure on Dec 11, 2026 for a single supply contract to manufacture and install electrical equipment for platform screen doors (PSD) at four stations on the Gyeongbu Line, including Geumjeong Station. The contract counterparty is the Korea National Railway Authority, and the confirmed contract amount was revised upward from KRW 25.30bn to KRW 25.45bn, with the contract period running from Feb 25, 2026 to Oct 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 25.45bn (previously KRW 25.30bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "99.2% (previously 98.6%)"
+   },
+   {
+    "label": "Recent revenue used by filing",
+    "value": "KRW 25.65bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 25, 2026 to Oct 30, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "Feb 25, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when they reach a set share of annual revenue, so shareholders can see the scale of a company's large orders. Amendments such as contract value changes are usually disclosed to keep the market informed of updated terms and amounts.",
+  "company_short": "VitzroSys"
+ }
+}

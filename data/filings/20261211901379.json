@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901379",
+ "rcept_dt": "20261211",
+ "corp_code": "00663669",
+ "corp_name": "폴라리스우노",
+ "corp_name_eng": "POLARIS UNO, Inc.",
+ "stock_code": "114630",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901379",
+ "summary": {
+  "headline": "POLARIS UNO to acquire 51.03% of TS Trillion for KRW 30.5bn in cash",
+  "what_happened": "On Dec 11, 2026, POLARIS UNO's board approved the acquisition of shares in TS Trillion, a manufacturer of other chemical products, under a share and management-rights purchase agreement signed the same day. The deal combines purchase of existing shares from ALS Co. and four others with participation in a third-party paid-in capital increase, for a total of 5,358,941 shares. The expected acquisition date is Jan 7, 2027, and the stated purpose is securing management control and participating in management.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 30.5bn"
+   },
+   {
+    "label": "Shares acquired (total)",
+    "value": "5,358,941"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "51.03%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "20.67%"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Jan 7, 2027"
+   }
+  ],
+  "why_it_matters": "Acquisitions of a controlling stake in another company are typically disclosed so shareholders can see the cost, the share of the buyer's equity involved, and the expected change in control of the target. Such deals can affect a company's capital structure and management focus, and the filing notes that closing timing may change depending on procedures with authorities.",
+  "company_short": "POLARIS UNO"
+ }
+}

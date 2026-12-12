@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000443",
+ "rcept_dt": "20261211",
+ "corp_code": "01042650",
+ "corp_name": "큐리언트",
+ "corp_name_eng": "Qurient Co., Ltd.",
+ "stock_code": "115180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000443",
+ "summary": {
+  "headline": "Qurient Co., Ltd. issues KRW 4bn 5th-round private convertible bond, 0.0% coupon, maturing Dec 11, 2031",
+  "what_happened": "On December 3, 2026, Qurient Co., Ltd. decided to issue its 5th series of unsecured private convertible bonds, with a total face value (electronic registration amount) of KRW 4bn, maturing on Dec 11, 2031. The bonds carry a 0.0% coupon, a 2.0% maturity yield, and are to be placed with two named investors, (주)상상인저축은행 and NH Investment & Securities, each for KRW 2bn. This December 11, 2026 filing is a corrected version (기재정정) of the original report, amending the procedure for filing early-redemption requests with the Korea Securities Depository (한국예탁결제원) in the Put Option section.",
+  "key_numbers": [
+   {
+    "label": "Total bond issue amount",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 19,061 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "209,852 shares (0.55% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 11, 2031"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "0.0% coupon; 2.0% maturity yield"
+   },
+   {
+    "label": "Repayment at maturity",
+    "value": "110.4895% of face value"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances of this type generally give bondholders the option to convert debt into new shares, which can dilute existing shareholders' ownership if conversion occurs, and may include put and call options that affect the timing of repayment or share transfers. Corrections filed to an earlier disclosure typically clarify procedural details without changing the core terms of the issuance.",
+  "company_short": "Qurient"
+ }
+}

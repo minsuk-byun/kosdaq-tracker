@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211801183",
+ "rcept_dt": "20261211",
+ "corp_code": "00983040",
+ "corp_name": "한진칼",
+ "corp_name_eng": "HANJINKAL",
+ "stock_code": "180640",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801183",
+ "summary": {
+  "headline": "HANJINKAL: Largest shareholder changes to Cho Won-tae et al. (21.07%) after off-market share sale",
+  "what_happened": "On Dec 10, 2026, the largest shareholder of Hanjin KAL changed from Hoban Construction and 3 others (20.71% stake) to Cho Won-tae and 18 related parties (21.07% stake). The change followed the completion of an off-market share purchase transaction, and the filing notes the stake acquisition was made for management control purposes.",
+  "key_numbers": [
+   {
+    "label": "Previous largest shareholder stake",
+    "value": "20.71% (13,824,542 shares)"
+   },
+   {
+    "label": "New largest shareholder stake",
+    "value": "21.07% (14,063,919 shares)"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 10, 2026"
+   },
+   {
+    "label": "Stake held by Cho Won-tae (new largest shareholder)",
+    "value": "5.79% before, 6.28% after"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder in Korea typically signals a shift in control or influence over the company's management, and such filings usually disclose the buyer's purpose and funding sources. Investors often review these disclosures to understand whether governance direction or board composition may change.",
+  "company_short": "Hanjin KAL"
+ }
+}

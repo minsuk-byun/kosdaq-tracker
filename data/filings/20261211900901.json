@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900901",
+ "rcept_dt": "20261211",
+ "corp_code": "00392691",
+ "corp_name": "포니링크",
+ "corp_name_eng": "PonyLink Co., Ltd.",
+ "stock_code": "064800",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900901",
+ "summary": {
+  "headline": "PonyLink to cancel 169,563 treasury shares worth KRW 1.24bn, scheduled for Dec 28, 2026",
+  "what_happened": "PonyLink Co., Ltd.'s board approved on Dec 11, 2026 the cancellation of 169,563 common shares that the company had already acquired as treasury stock, under Article 343(1) of the Korean Commercial Act and within distributable earnings. The estimated cancellation amount is KRW 1.24bn, based on the book value of the treasury shares as of the board resolution date, and the scheduled cancellation date is Dec 28, 2026, which may change depending on coordination with relevant authorities. The filing states that the issued share count will decrease but share capital will not, and that the stated purpose is to enhance shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "169,563"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 1.24bn"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "25,561,459"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "25,391,896"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares, which can change each remaining shareholder's proportional stake, while share capital typically stays the same. Such cancellations are generally a capital-structure step that companies describe as a way to return value to shareholders, and the outcome depends on the company's broader decisions and actual execution.",
+  "company_short": "PonyLink"
+ }
+}

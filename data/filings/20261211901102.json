@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901102",
+ "rcept_dt": "20261211",
+ "corp_code": "00488244",
+ "corp_name": "원일티엔아이",
+ "corp_name_eng": "WONILTNI CO., LTD.",
+ "stock_code": "136150",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901102",
+ "summary": {
+  "headline": "WONILTNI signs KRW 8.93bn supply contract with SK Ecoplant for Yongin energy project",
+  "what_happened": "WONILTNI CO., LTD. filed a corrected disclosure for a single supply contract with SK Ecoplant Co., Ltd. to supply equipment for the Yongin district energy project (GOVERNOR STATION). The correction was made because the confirmed contract amount was increased from KRW 8.91bn to KRW 8.93bn and the payment terms were changed, with the contract dated Feb 9, 2026 and running to Jan 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected, excl. VAT)",
+    "value": "KRW 8.93bn"
+   },
+   {
+    "label": "Previous confirmed contract amount (before correction)",
+    "value": "KRW 8.91bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "21.17%"
+   },
+   {
+    "label": "Company recent revenue (FY2024 separate statements)",
+    "value": "KRW 42.19bn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "10% advance payment, 40% interim payment, 50% balance"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are typically reported because their size relative to a company's revenue is material to investors. Corrections of this kind usually reflect changes in contract value or payment terms agreed with the counterparty during execution.",
+  "company_short": "WONILTNI"
+ }
+}

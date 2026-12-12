@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901326",
+ "rcept_dt": "20261211",
+ "corp_code": "01353024",
+ "corp_name": "TS트릴리온",
+ "corp_name_eng": "TS Trillion Co., Ltd.",
+ "stock_code": "317240",
+ "corp_cls": "K",
+ "report_nm": "최대주주인명목회사·조합등의최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901326",
+ "summary": {
+  "headline": "TS Trillion: largest shareholder changes to Kim Yong-ju via share transfer; 60% stake (Dec 11, 2026)",
+  "what_happened": "TS Trillion Co., Ltd. reported that its largest shareholder changed on Dec 11, 2026, due to a share sale and purchase agreement. The filing states that the largest shareholder of the company, a nominee company/fund, changed from Park Ju-hoon to Kim Yong-ju, with both holding 12,000 shares equal to 60% of 20,000 total issued shares. The filing states the change date and confirmation date are both Dec 11, 2026, the date the sale proceeds were paid and closing was confirmed.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder (before and after)",
+    "value": "12,000 shares"
+   },
+   {
+    "label": "Ownership stake (before and after)",
+    "value": "60%"
+   },
+   {
+    "label": "Total issued shares (basis for stake)",
+    "value": "20,000 shares"
+   },
+   {
+    "label": "Change and confirmation date",
+    "value": "Dec 11, 2026"
+   },
+   {
+    "label": "Kim Yong-ju's position at TS Trillion",
+    "value": "Inside director since Mar 31, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder in Korea generally indicates a transfer of control or significant ownership between parties, typically via a share sale agreement. Shareholders often watch such filings for possible changes in management direction or governance, though the filing itself does not state any such plans.",
+  "company_short": "TS Trillion"
+ }
+}

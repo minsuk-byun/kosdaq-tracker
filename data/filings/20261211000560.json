@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000560",
+ "rcept_dt": "20261211",
+ "corp_code": "00657987",
+ "corp_name": "KX",
+ "corp_name_eng": "KX Innovation Co., Ltd.",
+ "stock_code": "122450",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000560",
+ "summary": {
+  "headline": "KX Innovation to absorb wholly owned unit KX Enco in small merger, no new shares issued",
+  "what_happened": "KX Innovation Co., Ltd. decided on Dec 11, 2026 to absorb its wholly owned subsidiary KX Enco Co., Ltd. through a small-scale merger, with KX Innovation surviving and KX Enco dissolving. The merger ratio is 1.0000000:0.0000000 and no new shares will be issued; the merger is planned for completion on Feb 24, 2027. The stated aim is to consolidate real estate and investment asset management to reduce costs and improve efficiency.",
+  "key_numbers": [
+   {
+    "label": "KX Enco total assets (FY2025)",
+    "value": "KRW 15,637m"
+   },
+   {
+    "label": "KX Enco net income (FY2025)",
+    "value": "KRW 141m"
+   },
+   {
+    "label": "KX Enco total equity (FY2025)",
+    "value": "KRW 6,817m"
+   },
+   {
+    "label": "Ownership of KX Enco by KX Innovation",
+    "value": "100%"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Feb 24, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger of a wholly owned subsidiary typically proceeds without new share issuance and with board approval in place of a shareholder meeting, and shareholders generally have no appraisal (share purchase) rights; shareholders with at least 20% of shares can object within two weeks of the notice, which would prevent the small-merger route.",
+  "company_short": "KX Innovation"
+ }
+}

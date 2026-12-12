@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000592",
+ "rcept_dt": "20261211",
+ "corp_code": "01344336",
+ "corp_name": "신테카바이오",
+ "corp_name_eng": "SyntekaBio,Inc.",
+ "stock_code": "226330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000592",
+ "summary": {
+  "headline": "SyntekaBio amends rights offering: 2,275,312 new shares to (주)루츠 at KRW 879 for KRW 2.0bn",
+  "what_happened": "SyntekaBio, Inc. filed a corrected report (정정신고) on its August 31, 2026 board resolution for a third-party allotment rights offering (제3자배정 유상증자) of 2,275,312 common shares at an issue price of KRW 879 per share, with the purpose stated as operating funds. The amended filing revises the subscription date to December 24, 2026, the payment date to December 29, 2026, and the listing date of the new shares to January 18, 2027, and names (주)루츠 as the allottee in place of the earlier allottees; the company notes that the schedule has been revised more than five times.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "2,275,312"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 879"
+   },
+   {
+    "label": "Funds raised for operating funds",
+    "value": "KRW 2.0bn (KRW 1,999,999,248)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute the ownership percentage of existing shareholders. Such filings also typically set the issue price relative to a reference share price and specify a lock-up period for the new shares, so shareholders often check the allottee identity, price and timing.",
+  "company_short": "SyntekaBio"
+ }
+}

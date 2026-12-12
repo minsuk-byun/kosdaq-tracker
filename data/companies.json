@@ -4988,5 +4988,135 @@
   "est_dt": "19660820",
   "hm_url": "www.hansoltechnics.com",
   "induty_code": "26299"
+ },
+ "01353024": {
+  "corp_name": "(주)티에스트릴리온",
+  "corp_name_eng": "TS Trillion Co., Ltd.",
+  "stock_code": "317240",
+  "corp_cls": "K",
+  "ceo_nm": "김용채",
+  "est_dt": "20190111",
+  "hm_url": "www.tstrillion.co.kr",
+  "induty_code": "204"
+ },
+ "00143226": {
+  "corp_name": "(주)엠투엔",
+  "corp_name_eng": "M2N Co.,Ltd",
+  "stock_code": "033310",
+  "corp_cls": "K",
+  "ceo_nm": "이승건",
+  "est_dt": "19651210",
+  "hm_url": "www.dkdni.co.kr",
+  "induty_code": "26299"
+ },
+ "00488244": {
+  "corp_name": "(주)원일티엔아이",
+  "corp_name_eng": "WONILTNI CO., LTD.",
+  "stock_code": "136150",
+  "corp_cls": "K",
+  "ceo_nm": "이정빈, 이승준(공동대표)",
+  "est_dt": "19980924",
+  "hm_url": "www.woniltni.co.kr/",
+  "induty_code": "291"
+ },
+ "00657987": {
+  "corp_name": "(주)케이엑스이노베이션",
+  "corp_name_eng": "KX Innovation Co., Ltd.",
+  "stock_code": "122450",
+  "corp_cls": "K",
+  "ceo_nm": "이강봉",
+  "est_dt": "20001019",
+  "hm_url": "www.kxgroup.co.kr",
+  "induty_code": "60221"
+ },
+ "01505186": {
+  "corp_name": "(주)하이딥",
+  "corp_name_eng": "HiDeep Inc.",
+  "stock_code": "365590",
+  "corp_cls": "K",
+  "ceo_nm": "고범규",
+  "est_dt": "20200909",
+  "hm_url": "www.hideep.com",
+  "induty_code": "261"
+ },
+ "00392691": {
+  "corp_name": "(주)포니링크",
+  "corp_name_eng": "PonyLink Co., Ltd.",
+  "stock_code": "064800",
+  "corp_cls": "K",
+  "ceo_nm": "황정일",
+  "est_dt": "20000406",
+  "hm_url": "www.gemvaxlink.com",
+  "induty_code": "474"
+ },
+ "00642541": {
+  "corp_name": "(주)제이에스링크",
+  "corp_name_eng": "JS Link, Inc.",
+  "stock_code": "127120",
+  "corp_cls": "K",
+  "ceo_nm": "박진수",
+  "est_dt": "20000315",
+  "hm_url": "www.dnalink.com",
+  "induty_code": "70111"
+ },
+ "00116268": {
+  "corp_name": "동성제약(주)",
+  "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+  "stock_code": "002210",
+  "corp_cls": "Y",
+  "ceo_nm": "최용석",
+  "est_dt": "19571125",
+  "hm_url": "dongsung-pharm.co.kr",
+  "induty_code": "212"
+ },
+ "01009789": {
+  "corp_name": "코스맥스(주)",
+  "corp_name_eng": "COSMAX, INC.",
+  "stock_code": "192820",
+  "corp_cls": "Y",
+  "ceo_nm": "최경, 이병만",
+  "est_dt": "20140303",
+  "hm_url": "www.cosmax.com",
+  "induty_code": "20423"
+ },
+ "00219574": {
+  "corp_name": "코스맥스비티아이(주)",
+  "corp_name_eng": "COSMAX BTI, INC.",
+  "stock_code": "044820",
+  "corp_cls": "Y",
+  "ceo_nm": "이병주",
+  "est_dt": "19921112",
+  "hm_url": "www.cosmax.com",
+  "induty_code": "64992"
+ },
+ "00534598": {
+  "corp_name": "주식회사 한컴라이프케어",
+  "corp_name_eng": "Hancom Lifecare Inc.",
+  "stock_code": "372910",
+  "corp_cls": "Y",
+  "ceo_nm": "김선영",
+  "est_dt": "19711221",
+  "hm_url": "www.hancomlifecare.com",
+  "induty_code": "27199"
+ },
+ "00158316": {
+  "corp_name": "(주)NICE홀딩스",
+  "corp_name_eng": "NICE Holdings Co., Ltd",
+  "stock_code": "034310",
+  "corp_cls": "Y",
+  "ceo_nm": "신종철",
+  "est_dt": "19860911",
+  "hm_url": "www.nice.co.kr",
+  "induty_code": "715"
+ },
+ "00101433": {
+  "corp_name": "(주)경농",
+  "corp_name_eng": "KYUNGNONG CORPORATION",
+  "stock_code": "002100",
+  "corp_cls": "Y",
+  "ceo_nm": "이병만,이용진",
+  "est_dt": "19570712",
+  "hm_url": "www.knco.co.kr",
+  "induty_code": "2032"
  }
 }

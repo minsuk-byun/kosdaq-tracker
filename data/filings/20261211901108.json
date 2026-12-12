@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211901108",
+ "rcept_dt": "20261211",
+ "corp_code": "00143226",
+ "corp_name": "엠투엔",
+ "corp_name_eng": "M2N Co.,Ltd",
+ "stock_code": "033310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901108",
+ "summary": {
+  "headline": "M2N Co.,Ltd: Largest shareholder DK Marine pledges shares in new collateral deal, stake after full enforcement 3.92%",
+  "what_happened": "On December 11, 2026, M2N Co.,Ltd filed a corrected disclosure on a share pledge contract tied to a change of largest shareholder. The correction followed partial repayment of borrowings, changes in the number of pledged shares, and extension of an existing contract. The largest shareholder, DK Marine Co., Ltd, holds 8,402,961 shares (21.02%) as of the filing date, and would hold 1,567,841 shares (3.92%) if all pledges were enforced.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder stake (as of filing date)",
+    "value": "21.02% (8,402,961 shares)"
+   },
+   {
+    "label": "Stake if all pledges enforced",
+    "value": "3.92% (1,567,841 shares)"
+   },
+   {
+    "label": "Total borrowings secured",
+    "value": "KRW 8.95bn"
+   },
+   {
+    "label": "Total secured amount",
+    "value": "KRW 12.95bn"
+   },
+   {
+    "label": "Cumulative shares pledged",
+    "value": "6,835,120 shares across 8 contracts"
+   }
+  ],
+  "why_it_matters": "Share pledge disclosures of this kind in Korea typically show that a major shareholder has used its shares as collateral for loans; if the borrower defaults, lenders may enforce the pledge, which could reduce the shareholder's stake and potentially lead to a change in control. The filing itself only reports the terms and amounts of these arrangements.",
+  "company_short": "M2N"
+ }
+}

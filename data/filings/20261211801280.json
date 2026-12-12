@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211801280",
+ "rcept_dt": "20261211",
+ "corp_code": "00983040",
+ "corp_name": "한진칼",
+ "corp_name_eng": "HANJINKAL",
+ "stock_code": "180640",
+ "corp_cls": "Y",
+ "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801280",
+ "summary": {
+  "headline": "Hanjin KAL: Largest shareholder changes to Cho Won-tae group; Cho Won-tae holds 6.23% after Dec 10, 2026 purchase",
+  "what_happened": "On Dec 11, 2026, Hanjin KAL filed a report stating that the largest shareholder was changed, with the reporting party's holding of common shares rising from 20.53% to 20.54% of the total issued shares (the filing shows the group's combined position). Cho Won-tae (a company director and executive at an affiliate) bought 325,000 common shares off-market on Dec 10, 2026, raising his holding from 3,866,745 to 4,191,745 shares.",
+  "key_numbers": [
+   {
+    "label": "Cho Won-tae common shares after Dec 10, 2026 purchase",
+    "value": "4,191,745 shares (6.28%)"
+   },
+   {
+    "label": "Cho Won-tae off-market purchase on Dec 10, 2026",
+    "value": "325,000 shares"
+   },
+   {
+    "label": "Total holdings of new largest shareholder group, all share classes",
+    "value": "14,078,820 shares (20.92%)"
+   },
+   {
+    "label": "Holdings of former largest shareholder group (Ho-Ban) per filing",
+    "value": "13,824,542 shares (20.54%)"
+   },
+   {
+    "label": "Total issued shares (common + preferred)",
+    "value": "67,292,572 shares"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder filing reports a shift in which party holds the largest stake in a listed company, which can affect control, governance and the company's strategic direction. Shareholders typically watch such filings for changes in voting influence and any related disclosures that follow.",
+  "company_short": "Hanjin KAL"
+ }
+}

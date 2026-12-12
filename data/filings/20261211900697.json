@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900697",
+ "rcept_dt": "20261211",
+ "corp_code": "01641600",
+ "corp_name": "에이럭스",
+ "corp_name_eng": "ALUX Co., Ltd.",
+ "stock_code": "475580",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900697",
+ "summary": {
+  "headline": "ALUX Co., Ltd. amends KRW 8.45bn defense education drone supply contract with Army (corrected value KRW 8.45bn)",
+  "what_happened": "ALUX Co., Ltd. filed a corrected disclosure on Dec 11, 2026 for a single supply contract for educational commercial drones (ll) with the Army Central Contracting Office, a domestic counterparty unrelated to the company. The correction revised the confirmed contract amount from KRW 8,445,818,182 to KRW 8,448,045,455, and the contract period runs from Jul 30, 2026 to Dec 27, 2026.",
+  "key_numbers": [
+   {
+    "label": "Corrected confirmed contract amount (excl. VAT)",
+    "value": "KRW 8.45bn (8,448,045,455 won)"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 8.45bn (8,445,818,182 won)"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 63.02bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.40%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 30, 2026 to Dec 27, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are typically disclosed so shareholders can gauge the scale of a company's order backlog relative to revenue, and corrections usually reflect adjustments to contract values or terms. Payment terms, such as advance payments and balances due after inspection, determine the timing of cash receipts.",
+  "company_short": "ALUX"
+ }
+}

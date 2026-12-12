@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211800735",
+ "rcept_dt": "20261211",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800735",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering amends road construction contract; value raised to KRW 31.5bn",
+  "what_happened": "Dong-Ah Geological Engineering Company LTD. filed a corrected disclosure for its supply contract with Korea Expressway Corporation for the Sejong-Anseong highway construction project (Section 6). The filing states the contract amount was changed from KRW 30.66bn to KRW 31.52bn and the contract period end date was extended from Dec 31, 2026 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT incl.)",
+    "value": "KRW 31.52bn (previously KRW 30.66bn)"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "8.7% (previously 8.5%)"
+   },
+   {
+    "label": "Company's stake in total project cost",
+    "value": "10.70% of KRW 294.50bn total (VAT incl.)"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 27, 2019"
+   }
+  ],
+  "why_it_matters": "Corrections to construction contract amounts and periods are typically filed when the scope or schedule of a project changes, and the filing notes these figures may change again as work progresses. For shareholders in Korea, such disclosures generally provide updates on the timing and value of a company's order backlog.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000520",
+ "rcept_dt": "20261211",
+ "corp_code": "01505186",
+ "corp_name": "하이딥",
+ "corp_name_eng": "HiDeep Inc.",
+ "stock_code": "365590",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000520",
+ "summary": {
+  "headline": "HiDeep plans KRW 3bn third-party rights offering at KRW 1,269 per share to repay debt",
+  "what_happened": "HiDeep Inc.'s board on Dec 11, 2026 decided a third-party rights offering of 2,364,066 common shares at KRW 1,269 per share, with payment due Dec 21, 2026 and listing expected Jan 11, 2027. The filing states that KRW 2,999,999,754 of the proceeds will be used to repay debt, specifically part of a KRW 10bn 3rd convertible bond issue, and that the offering was not subject to a securities registration statement.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "2,364,066 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,269 (10% discount to reference price of KRW 1,410)"
+   },
+   {
+    "label": "Proceeds allocated to debt repayment",
+    "value": "KRW 3bn (KRW 2,999,999,754)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 21, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 11, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party rights offerings in Korea issue new shares to selected investors rather than existing shareholders, which can dilute the ownership stake of existing holders depending on the number of shares issued relative to total shares outstanding. Such offerings are often used to raise funds quickly, and investors typically review the stated purpose, the issue price relative to the market, and the allocation list in the filing.",
+  "company_short": "HiDeep"
+ }
+}

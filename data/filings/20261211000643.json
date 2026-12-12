@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000643",
+ "rcept_dt": "20261211",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000643",
+ "summary": {
+  "headline": "MSDI Co.,Ltd announces KRW 2bn third-party rights offering (877,192 new shares)",
+  "what_happened": "MSDI Co.,Ltd's board approved a third-party allotment rights offering of 877,192 common shares at KRW 2,280 per share, with proceeds designated for operating funds. The filing is a corrected version of the report originally submitted on Sep 29, 2026, with the subscription date changed to Dec 18, 2026, the payment date to Dec 21, 2026, and the listing date of the new shares to Jan 8, 2027; the allottee was changed from 케이연투자조합 to 강성오 (an individual), with 케이연투자조합 listed as the allottee in the prior version.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "877,192 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,280 (10% discount to KRW 2,533 reference price)"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Subscription date (corrected)",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute the holdings of existing shareholders in proportion to the new shares issued. The issue price relative to the market reference price and the identity of the allottee are typically the points shareholders review when assessing such filings.",
+  "company_short": "MSDI"
+ }
+}

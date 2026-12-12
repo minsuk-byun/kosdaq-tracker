@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211900861",
+ "rcept_dt": "20261211",
+ "corp_code": "01237540",
+ "corp_name": "이녹스첨단소재",
+ "corp_name_eng": "INNOX Advanced Materials Co., Ltd.",
+ "stock_code": "272290",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900861",
+ "summary": {
+  "headline": "INNOX Advanced Materials' subsidiary INNOX Lithium plans KRW 69.8bn rights offering via third-party allotment",
+  "what_happened": "On Dec 11, 2026, the board of INNOX Lithium Co., Ltd., a subsidiary of INNOX Advanced Materials Co., Ltd., resolved to issue 317,272 new common shares at KRW 220,000 per share through a third-party allotment. The filing states the funds will be used for operating capital, with KRW 19.8bn of the offering for raw material purchases and operating funds and the balance settled via debt-to-equity conversion of loans. Payment is scheduled for Dec 28, 2026, and the offering is not subject to a securities registration statement because the issuer is unlisted.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "317,272 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 220,000"
+   },
+   {
+    "label": "Total operating funds raised",
+    "value": "KRW 69.8bn"
+   },
+   {
+    "label": "Cash operating funds (excl. debt conversion)",
+    "value": "KRW 19.8bn"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 592.5bn"
+   },
+   {
+    "label": "Share of consolidated total assets",
+    "value": "54.46%"
+   }
+  ],
+  "why_it_matters": "Rights offerings and third-party allotments by a subsidiary typically bring in new capital that can strengthen its finances, but they can also dilute the ownership share of existing shareholders who do not participate. Debt-to-equity conversions generally reduce a subsidiary's liabilities while increasing its equity.",
+  "company_short": "INNOX Advanced Materials"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211801376",
+ "rcept_dt": "20261211",
+ "corp_code": "00116268",
+ "corp_name": "동성제약",
+ "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "002210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801376",
+ "summary": {
+  "headline": "Dongsung Pharmaceutical amends Vietnam distribution contract; contract period ends Dec 12, 2026, KRW 9.38bn total value",
+  "what_happened": "Dongsung Pharmaceutical filed a correction to its single-sales and supply contract with DONG NAM DUOC NHI THIEN DUONG JOINT STOCK COMPANY in Vietnam, changing the contract period end date to Dec 12, 2026. As of the filing date, sales achieved under the contract were about KRW 47m, and the company said it is negotiating with the counterparty on whether to extend or end the contract and will disclose promptly once decided.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (3-year guaranteed sales)",
+    "value": "KRW 9.38bn"
+   },
+   {
+    "label": "Contract end date (as amended)",
+    "value": "Dec 12, 2026"
+   },
+   {
+    "label": "Sales achieved as of filing date",
+    "value": "About KRW 47m"
+   },
+   {
+    "label": "Share of latest revenue (2022 basis)",
+    "value": "10.05%"
+   }
+  ],
+  "why_it_matters": "Corrections changing contract periods and disclosures that a contract may be extended or terminated are typically relevant to shareholders because they affect the expected duration and value of revenue from a supply agreement. Investors usually watch for the follow-up disclosure on whether the contract is renewed or ended.",
+  "company_short": "Dongsung Pharmaceutical"
+ }
+}

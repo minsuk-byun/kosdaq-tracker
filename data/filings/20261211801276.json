@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211801276",
+ "rcept_dt": "20261211",
+ "corp_code": "00158316",
+ "corp_name": "NICE",
+ "corp_name_eng": "NICE Holdings Co., Ltd",
+ "stock_code": "034310",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801276",
+ "summary": {
+  "headline": "NICE Holdings to invest KRW 60bn in Omega7 LP for IT&M Semiconductor capital raise",
+  "what_happened": "NICE Holdings Co., Ltd decided on Dec 11, 2026 to acquire 7,500,000 shares (9.68% stake) of Omega7 Co., Ltd, an investment vehicle, for KRW 60bn in cash, with the acquisition scheduled for Dec 22, 2026. The funds are to be used for Omega7's participation in IT&M Semiconductor's rights offering and subscription of private convertible bonds.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 60bn"
+   },
+   {
+    "label": "Shares acquired / post-acquisition stake",
+    "value": "7,500,000 shares / 9.68%"
+   },
+   {
+    "label": "Share of equity capital (2025 year-end consolidated)",
+    "value": "4.27%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Additional capital commitment (maximum)",
+    "value": "KRW 60bn"
+   }
+  ],
+  "why_it_matters": "Acquisitions of equity in other companies by listed firms are typically reported so shareholders can see the size of the investment relative to equity and how it is funded. Put and call options, co-sale rights and additional capital commitments disclosed in such filings can create future financial obligations or affect the timing of share disposals.",
+  "company_short": "NICE Holdings"
+ }
+}

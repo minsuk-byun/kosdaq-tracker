@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000557",
+ "rcept_dt": "20261211",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000557",
+ "summary": {
+  "headline": "ITM Semiconductor sets KRW 15.0m-share third-party rights offering at KRW 5,654 per share",
+  "what_happened": "On Dec 11, 2026, ITM Semiconductor's board approved a third-party allotment rights offering of 15,033,604 common shares at KRW 5,654 per share, with payment due Dec 23, 2026 and listing expected Jan 12, 2027. The filing states the target allottee is Omega 7 Co., Ltd., which is expected to become the largest shareholder, and the same board meeting approved a KRW 45bn private convertible bond issuance to the same party. The shares will be held in custody by Korea Securities Depository for one year from listing.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "15,033,604 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 5,654"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "22,682,934 shares"
+   },
+   {
+    "label": "Planned facility funding",
+    "value": "KRW 56.45bn"
+   },
+   {
+    "label": "Planned debt repayment funding",
+    "value": "KRW 21.55bn"
+   },
+   {
+    "label": "Planned operating funds",
+    "value": "KRW 7bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a selected investor rather than existing shareholders, which can dilute existing holders and may change control if the investor becomes the largest shareholder. Filings of this type typically disclose the issue price, the basis for pricing, and the intended use of funds so shareholders can assess the dilution and the stated purpose.",
+  "company_short": "ITM Semiconductor"
+ }
+}

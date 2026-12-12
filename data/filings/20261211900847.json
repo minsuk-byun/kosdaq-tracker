@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211900847",
+ "rcept_dt": "20261211",
+ "corp_code": "00494476",
+ "corp_name": "이녹스",
+ "corp_name_eng": "INNOXCorporation",
+ "stock_code": "088390",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900847",
+ "summary": {
+  "headline": "INNOX acquires 227,272 new shares in subsidiary INNOX Lithium for KRW 50bn via debt-to-equity conversion",
+  "what_happened": "On Dec 11, 2026, the board of INNOX Corporation approved the acquisition of 227,272 new shares of INNOX Lithium Co., Ltd., a subsidiary, for a total of KRW 50bn, to be completed on Dec 28, 2026. The shares are acquired by converting an existing loan to INNOX Lithium into equity, with the stated purpose of securing additional management control; after the acquisition, INNOX would hold 1,727,272 shares, or 58.30%.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "227,272"
+   },
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 50bn (49,999,840,000 won)"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "58.30% (1,727,272 shares)"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "4.60%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "9.39%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Acquisitions of additional shares in a subsidiary, especially through debt-to-equity conversion, are generally disclosed to show how a parent company is strengthening its control over, or funding, a subsidiary. Shareholders typically look at the size of the amount relative to the parent's equity and total assets and at whether the transaction is financed by existing loans.",
+  "company_short": "INNOX"
+ }
+}

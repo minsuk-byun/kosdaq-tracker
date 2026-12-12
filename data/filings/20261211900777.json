@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211900777",
+ "rcept_dt": "20261211",
+ "corp_code": "01237540",
+ "corp_name": "이녹스첨단소재",
+ "corp_name_eng": "INNOX Advanced Materials Co., Ltd.",
+ "stock_code": "272290",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900777",
+ "summary": {
+  "headline": "INNOX Advanced Materials to acquire KRW 50bn of new shares in subsidiary INNOX Lithium, lifting stake to 58.30%",
+  "what_happened": "On Dec 11, 2026, INNOX Advanced Materials' board resolved to acquire 227,272 new shares of its subsidiary INNOX Lithium Co., Ltd. for KRW 50bn, via conversion of an existing loan into equity, with the acquisition scheduled for Dec 28, 2026. After the acquisition, the company would hold 1,727,272 shares, a 58.30% stake, with the stated purpose of securing additional management control.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 50bn (49,999,840,000 won)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "227,272"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "58.30% (1,727,272 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "9.39%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type, where a listed company acquires or increases its stake in a subsidiary or other company, generally signal a change in ownership or control arrangements and may involve capital injected into the subsidiary, which shareholders typically review for its effect on the parent's financial position and group structure.",
+  "company_short": "INNOX Advanced Materials"
+ }
+}

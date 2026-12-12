@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000600",
+ "rcept_dt": "20261211",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000600",
+ "summary": {
+  "headline": "MSDI Co.,Ltd amends third-party rights offering: 8,934,114 new shares, KRW 16.0bn funding",
+  "what_happened": "MSDI Co.,Ltd filed a corrected notice (정정신고) on Dec 11, 2026 to its rights offering decision originally filed on May 12, 2026. The corrected filing reduces the offering to 8,934,114 new common shares from the original 11,166,945, with the operating-fund allocation changed from KRW 20.0bn to KRW 16.0bn, and the payment date moved to Dec 11, 2026. The new shares are allocated by third-party placement to SNDCo No. 1 Investment Partnership (5,583,472 shares) and Hiwon Investment Partnership (3,350,642 shares), each subject to a one-year lock-up.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "8,934,114 shares (originally 11,166,945)"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,791"
+   },
+   {
+    "label": "Operating funds (corrected)",
+    "value": "KRW 16.0bn (originally KRW 19.999bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 11, 2026 (originally Dec 18, 2026)"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 4, 2027 (originally Jan 8, 2027)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering increases the number of issued shares and can dilute existing shareholders' ownership, with the allocation decided by the board rather than offered pro rata to existing holders. Corrections to such filings typically reflect changes in size, timing or allottees, and the lock-up conditions on placed shares restrict their resale for a set period.",
+  "company_short": "MSDI"
+ }
+}

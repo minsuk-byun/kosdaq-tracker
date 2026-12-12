@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211000521",
+ "rcept_dt": "20261211",
+ "corp_code": "01235296",
+ "corp_name": "셀리드",
+ "corp_name_eng": "Cellid Co., Ltd.",
+ "stock_code": "299660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000521",
+ "summary": {
+  "headline": "Cellid to issue 5,753,739 new shares via third-party allotment, raising KRW 10bn",
+  "what_happened": "Cellid Co., Ltd. decided on a third-party allotment rights offering of 5,753,739 common shares at KRW 1,738 per share, with payment scheduled for Feb 2, 2027 and listing planned for Feb 25, 2027. The allottee was changed to Insight Investment Fund No. 1 after an injunction and appeal affected the original allottee, and the filing states Insight Investment Fund No. 1 is expected to become the largest shareholder (for management participation purposes) once payment is completed.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "5,753,739"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,738"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 9,999,998,382 (KRW 10bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 2, 2027"
+   },
+   {
+    "label": "Planned listing date of new shares",
+    "value": "Feb 25, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing holdings and may change the controlling shareholder when the allottee becomes the largest holder. Such filings often also involve lock-up periods and timeline changes that shareholders should track.",
+  "company_short": "Cellid"
+ }
+}

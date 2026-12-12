@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211801340",
+ "rcept_dt": "20261211",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]회사분할결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801340",
+ "summary": {
+  "headline": "DL Holdings: Cariflex split off polyisoprene rubber unit into new subsidiary, effective Dec 1, 2026 (KRW 1.05tn assets)",
+  "what_happened": "Cariflex Pte. Ltd., a subsidiary of DL Holdings, approved a物적 (non-cash) split on Nov 6, 2026, transferring its synthetic rubber (polyisoprene rubber and latex) business to a newly established 100% subsidiary, Cariflex Polymer Pte. Ltd., with the split effective Dec 1, 2026. Cariflex Pte. Ltd. will remain as a holding company for investment and subsidiary management and will not be listed after the split.",
+  "key_numbers": [
+   {
+    "label": "Split effective date",
+    "value": "Dec 1, 2026"
+   },
+   {
+    "label": "Total assets of new entity Cariflex Polymer (as of Dec 1, 2026)",
+    "value": "KRW 1.05tn"
+   },
+   {
+    "label": "Total assets of surviving Cariflex Pte. Ltd. (as of Dec 1, 2026)",
+    "value": "KRW 395.7bn"
+   },
+   {
+    "label": "Revenue of spun-off business (latest fiscal year)",
+    "value": "KRW 242.0bn"
+   },
+   {
+    "label": "Subsidiary total assets (end-2025)",
+    "value": "KRW 1.31tn"
+   },
+   {
+    "label": "Share of parent's consolidated assets (end-2025)",
+    "value": "10.74%"
+   }
+  ],
+  "why_it_matters": "Internal corporate splits of subsidiaries generally reorganize group structure, separating operating businesses from holding functions, and typically do not change the parent's consolidated financial statements. Shareholders are usually affected mainly through changes in how group businesses are held and reported, and any future external investment in the new entity would be disclosed separately under applicable rules.",
+  "company_short": "DL Holdings"
+ }
+}

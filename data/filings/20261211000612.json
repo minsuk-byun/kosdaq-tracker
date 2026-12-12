@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000612",
+ "rcept_dt": "20261211",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000612",
+ "summary": {
+  "headline": "ITM Semiconductor sets private convertible bond issue of KRW 25bn (8th series)",
+  "what_happened": "On Dec 11, 2026, ITM Semiconductor's board approved the issue of its 8th series unsecured, private, bearer convertible bonds (신종자본증권) with a total face value of KRW 25bn. The bonds carry a 4.6% coupon, mature on Dec 23, 2056, and are convertible into 3,946,952 common shares at a conversion price of KRW 6,334 per share; the sole listed allottee is NICE Payments Co., Ltd., a related company of the largest shareholder. The filing states proceeds are for KRW 17bn of debt repayment and KRW 8bn of operating funds.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 25bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.6% / 4.60%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 6,334 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,946,952 shares (14.82% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 17bn debt repayment; KRW 8bn operating funds"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can be converted into new shares at a set price, which may dilute existing shareholders' ownership if conversion occurs, and the terms (including any interest deferral rights and early redemption options held by the issuer) determine how the obligation affects shareholders. Private placements of this kind are typically sold to selected investors and are not subject to a public securities registration statement.",
+  "company_short": "ITM Semiconductor"
+ }
+}

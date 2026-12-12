@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211000611",
+ "rcept_dt": "20261211",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000611",
+ "summary": {
+  "headline": "ITM Semiconductor issues KRW 45bn private convertible bonds (7th series)",
+  "what_happened": "On Dec 11, 2026, ITM Semiconductor Co., Ltd's board resolved to issue its 7th series of unnamed, unguaranteed private convertible bonds (신종자본증권) totaling KRW 45bn, with a 4.6% coupon and a maturity date of Dec 23, 2056. The bonds are convertible into common shares at KRW 6,334 per share, and the subscriber is Omega 7 Yugenkaisha, with proceeds earmarked for operating funds (KRW 15bn) and repayment of debt (KRW 30bn).",
+  "key_numbers": [
+   {
+    "label": "Total bond issue amount",
+    "value": "KRW 45bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.6% / 4.60%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 6,334 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "7,104,515 shares (23.85% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 15bn operating funds; KRW 30bn debt repayment"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 23, 2056"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances of this type can lead to dilution for existing shareholders if bondholders convert into new shares, and the filing shows that conversion price adjustments may occur under certain events. Issuers may also have discretion to defer interest payments under terms like those described in this filing, which can affect bondholder cash flows.",
+  "company_short": "ITM Semiconductor"
+ }
+}

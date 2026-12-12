@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211800994",
+ "rcept_dt": "20261211",
+ "corp_code": "00101433",
+ "corp_name": "경농",
+ "corp_name_eng": "KYUNGNONG CORPORATION",
+ "stock_code": "002100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800994",
+ "summary": {
+  "headline": "Kyungnong signs KRW 105bn pesticide supply deal with NH Economic Holdings, amended from KRW 133bn",
+  "what_happened": "Kyungnong Corporation filed a corrected disclosure for a pesticide purchase and supply contract with NH Economic Holdings Co., Ltd., a domestic counterparty, with a contract period from Feb 5, 2026 to Dec 31, 2026. The filing states the contract amount was revised from KRW 132,747,049,200 (40.82% of revenue) to KRW 104,940,420,490 (32.27% of revenue), and that the amount may change further at the buyer's request, with a corrective filing planned if the final amount varies by 10% or more.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 104.94bn"
+   },
+   {
+    "label": "Original contract amount (before correction)",
+    "value": "KRW 132.75bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "32.27%"
+   },
+   {
+    "label": "Recent revenue (FY2024 consolidated basis)",
+    "value": "KRW 325.19bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 5, 2026 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed in Korea show a company's expected sales from a specific customer and period, and changes to the amount can indicate revised order volumes or pricing. Shareholders typically use such filings to gauge the scale of recurring business relative to overall revenue.",
+  "company_short": "Kyungnong"
+ }
+}

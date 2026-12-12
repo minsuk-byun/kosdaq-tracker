@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261211901089",
+ "rcept_dt": "20261211",
+ "corp_code": "00488244",
+ "corp_name": "원일티엔아이",
+ "corp_name_eng": "WONILTNI CO., LTD.",
+ "stock_code": "136150",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901089",
+ "summary": {
+  "headline": "WONILTNI signs KRW 4.71bn supply contract for Yongin district energy project",
+  "what_happened": "On Feb 10, 2026, WONILTNI CO., LTD. entered into a single supply contract with SK Ecoplant Co., Ltd. for the OBL gas supply system for the Yongin district energy project, to be delivered in South Korea from Feb 10, 2026 to Jan 30, 2027. This filing is a corrected version of an Aug 28, 2026 disclosure, reflecting a change in the counterparty's payment terms and an increase in the confirmed contract amount from KRW 4.44bn to KRW 4.71bn.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 4.71bn (excl. VAT)"
+   },
+   {
+    "label": "Previous confirmed contract amount",
+    "value": "KRW 4.44bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "10.53%"
+   },
+   {
+    "label": "Company recent revenue",
+    "value": "KRW 42.19bn (end-2024, separate financials)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "10% advance, 40% interim, 50% balance"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 10, 2026 to Jan 30, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed in Korea are typically reported so shareholders can gauge a company's order flow and the scale of individual deals relative to its revenue. Corrections like this one usually indicate changes to contract value or terms that investors may wish to review in the original and corrected filings.",
+  "company_short": "WONILTNI"
+ }
+}

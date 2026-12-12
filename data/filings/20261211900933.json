@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261211900933",
+ "rcept_dt": "20261211",
+ "corp_code": "00642541",
+ "corp_name": "제이에스링크",
+ "corp_name_eng": "JS Link, Inc.",
+ "stock_code": "127120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900933",
+ "summary": {
+  "headline": "JS Link: Korean-genome sequencing supply contract completed, KRW 2.49bn share (Dec 11, 2026 amendment)",
+  "what_happened": "JS Link, Inc. amended its filing on Dec 11, 2026 regarding a single supply contract with the National Institute of Health under the Korea Disease Control and Prevention Agency for sequencing information production for a Korean population reference genome. The contract period ran from May 13, 2026 to Dec 30, 2026, and the client has confirmed completion of performance; the amendment adds that final contract payment is expected by Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (company share, 73%)",
+    "value": "KRW 2.49bn"
+   },
+   {
+    "label": "Total contract amount (joint venture, ex-VAT)",
+    "value": "KRW 3.41bn"
+   },
+   {
+    "label": "Contract amount as % of latest revenue",
+    "value": "12.88% of KRW 19.32bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 13, 2026 – Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a contract relative to a company's recent revenue and its performance timeline, which helps shareholders gauge the contract's significance to the business. Amended filings like this one typically update the status or end date of an already-disclosed contract.",
+  "company_short": "JS Link"
+ }
+}

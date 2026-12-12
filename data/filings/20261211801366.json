@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261211801366",
+ "rcept_dt": "20261211",
+ "corp_code": "01009789",
+ "corp_name": "코스맥스",
+ "corp_name_eng": "COSMAX, INC.",
+ "stock_code": "192820",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801366",
+ "summary": {
+  "headline": "COSMAX: Subsidiary COSMAX West approves capital increase via debt-to-equity conversion of USD 26m",
+  "what_happened": "On Dec 11, 2026, the board of COSMAX West Corporation, a subsidiary of COSMAX, Inc., resolved a capital increase in which COSMAX, Inc.'s loan of USD 26,000,000 to the subsidiary is converted into equity, with no new shares issued. The payment date is Dec 22, 2026.",
+  "key_numbers": [
+   {
+    "label": "Amount raised (debt-to-equity conversion)",
+    "value": "USD 26,000,000 (KRW 34.31bn)"
+   },
+   {
+    "label": "Exchange rate used (Dec 11, 2026)",
+    "value": "USD 1 = KRW 1,319.60"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 161.42bn"
+   },
+   {
+    "label": "Share of COSMAX consolidated total assets",
+    "value": "7.6%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Debt-to-equity conversions within a corporate group generally restructure how a subsidiary is funded, converting a loan from its parent into equity without new shares being issued to outside investors. Such filings are typically disclosed so shareholders can track changes in intra-group financing and the capital structure of major subsidiaries.",
+  "company_short": "COSMAX"
+ }
+}
