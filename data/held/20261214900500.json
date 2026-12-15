@@ -1,0 +1,49 @@
+{
+ "rcept_no": "20261214900500",
+ "rcept_dt": "20261214",
+ "corp_code": "01551042",
+ "corp_name": "애드포러스",
+ "corp_name_eng": "ADforus Co., Ltd.",
+ "stock_code": "397810",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900500",
+ "text": "애드포러스/주식소각 결정/(2026.12.14)주식소각 결정\n주식소각 결정\n1. 소각할 주식의 종류와 수\n보통주식(주)\n136,067\n종류주식(주)\n-\n2. 발행주식총수\n보통주식(주)\n5,160,770\n종류주식(주)\n-\n3. 1주당 가액(원)\n500\n4. 소각예정금액(원)\n1,007,944,590\n5. 소각을 위한 자기주식 취득 예정기간\n시작일\n-\n종료일\n-\n6. 소각할 주식의 취득방법\n기취득 자기주식\n7. 소각 예정일\n2026-12-18\n8. 자기주식 취득 위탁 투자중개업자\n-\n9. 이사회결의일\n2026-12-14\n-사외이사 참석여부\n참석(명)\n3\n불참(명)\n0\n-감사(감사위원) 참석여부\n참석\n10. 공정거래위원회 신고대상 여부\n미해당\n11. 기타 투자판단에 참고할 사항\n- 상기 주식 소각은 2026년 3월 6일 시행된 개정 상법 제343조(주식의 소각) 제1항 단서 조항에 따라 취득사유 관계없이 회사가 보유 중인 자기주식을 자본금 감소 절차 없이 이사회 결의로 소각하는 건입니다. - 상기 '2. 발행주식총수'는 주식 소각 전 주식수이며, 소각 완료 후 발행주식 총수는 보통주 5,160,770주에서 5,024,703주로 변경될 예정입니다. - 상기 '3. 1주당 가액(원)'은 액면가입니다. - 상기 '4. 소각예정금액(원)'은 이사회 결의일 현재 소각대상 자기주식의 장부가액을 기준으로 산정하였습니다. - 상기 '7. 소각 예정일'은 관계기관과의 협의 등에 따라 변경될 수 있습니다. - 기취득한 자기주식을 소각하는 경우이므로 본 공시로 자기주식처분 공시를 갈음합니다.\n※관련공시\n-",
+ "summary": {
+  "headline": "ADforus cancels 136,067 treasury common shares, worth KRW 1.0bn, on Dec 18, 2026",
+  "what_happened": "ADforus Co., Ltd.'s board of directors approved on Dec 14, 2026 the cancellation of 136,067 common shares it already holds as treasury stock, with a scheduled cancellation date of Dec 18, 2026. The filing states the scheduled cancellation amount is KRW 1,007,944,590, calculated from the book value of the treasury shares as of the board resolution date, and that the par value per share is KRW 500. The filing notes the cancellation is carried out under a revised Commercial Act provision without a capital reduction procedure, and that the total issued common shares will change from 5,160,770 to 5,024,703 after cancellation.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "136,067"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "5,160,770"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "5,024,703"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 1,007,944,590 (about KRW 1.0bn)"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of issued shares, which can change each remaining shareholder's proportional ownership. Such filings are typically informational and the scheduled date may change depending on coordination with authorities, as this filing notes.",
+  "company_short": "ADforus"
+ },
+ "held_reasons": [
+  "number not in source: 1.0bn"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214800448",
+ "rcept_dt": "20261214",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800448",
+ "summary": {
+  "headline": "HJ Shipbuilding wins KRW 170.79bn Navy ship-building contract for Batch-II follow-on vessels",
+  "what_happened": "HJ Shipbuilding & Construction disclosed on Dec 14, 2026 that it signed a single supply contract, classified as a construction order, with the Defense Acquisition Program Administration (Republic of Korea Navy) to build follow-on ships 17 and 18 of the Gumdoksuri Batch-II program. The contract runs from Dec 14, 2026 to Dec 30, 2030, and includes an advance payment, with payments made under defense-industry down-payment and interim-payment rules.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 170.79bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.54%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.00tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Dec 30, 2030"
+   }
+  ],
+  "why_it_matters": "Single large supply contracts disclosed under Korean exchange rules are typically reported because their size relative to recent revenue may affect a company's future earnings and order backlog. Such filings often note that contract details, such as delivery schedules, may change as construction progresses.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

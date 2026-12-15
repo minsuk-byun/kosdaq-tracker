@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901700",
+ "rcept_dt": "20261215",
+ "corp_code": "00602279",
+ "corp_name": "그린플러스",
+ "corp_name_eng": "GREEN PLUS Co., Ltd.",
+ "stock_code": "186230",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901700",
+ "summary": {
+  "headline": "GREEN PLUS amends Yecheon smart farm construction contract to KRW 10.09bn, term extended to Mar 26, 2027",
+  "what_happened": "GREEN PLUS Co., Ltd. filed a corrected disclosure for its single supply contract for the Yecheon region leased smart farm construction project (civil, architectural and mechanical works) in Gyeongsangbuk-do. The contract amount was increased from KRW 9.85bn to KRW 10.09bn and the contract end date was extended from Dec 16, 2026 to Mar 26, 2027, which the company attributed to changes in the construction scope. The counterparties are Hana Construction and Asan Construction, and the contract was signed on Sep 30, 2025.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 10.09bn (previously KRW 9.85bn)"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "11.50% (previously 11.23%)"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Mar 26, 2027 (previously Dec 16, 2026)"
+   },
+   {
+    "label": "Company recent revenue (consolidated, 2024)",
+    "value": "KRW 87.68bn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Sep 30, 2025"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures show a company's order backlog and the scale of contracts relative to revenue, and amendments to contract value or duration indicate changes in project scope or schedule. For shareholders in Korea, such filings are generally used to track the company's contracted business and execution timing.",
+  "company_short": "GREEN PLUS"
+ }
+}

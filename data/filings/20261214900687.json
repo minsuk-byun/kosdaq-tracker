@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900687",
+ "rcept_dt": "20261214",
+ "corp_code": "00963976",
+ "corp_name": "SG",
+ "corp_name_eng": "SG CO., LTD.",
+ "stock_code": "255220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900687",
+ "summary": {
+  "headline": "SG Co., Ltd. extends Ukraine asphalt supply contract to Dec 31, 2029; KRW 17.77bn value",
+  "what_happened": "SG Co., Ltd. filed a corrected disclosure on Dec 14, 2026 stating that its single supply contract with LLC Eurobud Plus of Ukraine has been extended to Dec 31, 2029, due to the continuing Ukraine-Russia war. The company states that no contract performance amount exists as of the corrected filing date, and that after the war ends it plans to prioritize outsourced production with Ecosteel Ascon before moving to in-house production.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 17.77bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "19.78%"
+   },
+   {
+    "label": "Recent revenue (2022 year-end, consolidated)",
+    "value": "KRW 89.86bn"
+   },
+   {
+    "label": "New contract end date",
+    "value": "Dec 31, 2029"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Single large supply contract disclosures in Korea are required when a contract exceeds a set share of recent revenue, and corrections like extensions show changes in contract terms or duration that shareholders can use to track the company's pipeline. Extensions of this kind generally indicate that the contract's timing has changed, not necessarily its economic terms.",
+  "company_short": "SG Co., Ltd."
+ }
+}

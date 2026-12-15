@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800913",
+ "rcept_dt": "20261215",
+ "corp_code": "00105606",
+ "corp_name": "금호에이치티",
+ "corp_name_eng": "Kumho HT, Inc.",
+ "stock_code": "214330",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800913",
+ "summary": {
+  "headline": "Kumho HT declares KRW 300 per share cash dividend, total KRW 3.0bn",
+  "what_happened": "On Dec 15, 2026, Kumho HT's board approved a year-end cash dividend of KRW 300 per common share, with a record date of Dec 31, 2026. The total dividend amount is KRW 3,005,799,600, calculated on 10,019,332 shares outstanding after excluding treasury shares. The dividend is subject to shareholder approval at a general meeting, the date of which is yet to be determined.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 300"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 3.0bn (KRW 3,005,799,600)"
+   },
+   {
+    "label": "Market dividend yield",
+    "value": "4.3%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares eligible for dividend",
+    "value": "10,019,332 (after excluding 437,597 treasury shares)"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind means the board has proposed a cash payment to shareholders registered on the record date, which typically requires approval at a shareholder meeting before payment; payment is generally made within one month of that approval. Shareholders on the register as of the record date are the ones entitled to the payout.",
+  "company_short": "Kumho HT"
+ }
+}

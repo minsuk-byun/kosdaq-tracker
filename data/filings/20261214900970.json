@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900970",
+ "rcept_dt": "20261214",
+ "corp_code": "00488244",
+ "corp_name": "원일티엔아이",
+ "corp_name_eng": "WONILTNI CO., LTD.",
+ "stock_code": "136150",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900970",
+ "summary": {
+  "headline": "WONILTNI signs KRW 7.3bn supply contract for hydrogen recovery equipment; payment terms amended",
+  "what_happened": "WONILTNI CO., LTD. filed a corrected disclosure (dated Dec 14, 2026) for a single supply contract, originally reported on Jun 10, 2026, to manufacture and install hydrogen recovery supply equipment for a clean hydrogen test and evaluation center in Pyeongtaek, Gyeonggi Province, with the counterparty Korea Gas Technology Corporation. The correction changed the payment schedule, reflecting that the first 30% advance payment has been received and a second 40% advance payment is expected in December 2026; the contract period runs from Jun 9, 2026 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 7.3bn"
+   },
+   {
+    "label": "Recent revenue of the company (2025 year-end, standalone)",
+    "value": "KRW 29,616,648,801"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "24.65%"
+   },
+   {
+    "label": "Second advance payment (expected)",
+    "value": "40% (expected in Dec 2026)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 9, 2026 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Disclosures of major supply contracts in Korea inform shareholders of new orders that may affect a company's future revenue and operations, and the size of a contract relative to recent revenue helps indicate its significance. Corrections to such filings, such as changes to payment terms, are typically made to keep disclosed details accurate and up to date.",
+  "company_short": "WONILTNI"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214801066",
+ "rcept_dt": "20261214",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214801066",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial: amended KRW 37.35bn boiler maintenance contract with KOWEPO, end date extended to Jun 30, 2027",
+  "what_happened": "Korea Electronic Power Industrial Development filed a corrected disclosure for its supply contract for boiler equipment routine maintenance at Taean units 9 and 10, awarded by Korea Western Power Co., Ltd. The amendment raises the contract amount from KRW 35.53bn to KRW 37.35bn and extends the contract period end date from Dec 31, 2026 to Jun 30, 2027. The company's share of the total contract value is stated as 32%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 37.35bn (previously KRW 35.53bn)"
+   },
+   {
+    "label": "Revised % of recent revenue",
+    "value": "9.47% (previously 9.00%)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 116.73bn"
+   },
+   {
+    "label": "Company's share of total contract",
+    "value": "32%"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to supply contracts are disclosed because changes in contract value or duration can affect a company's expected revenue and order backlog. Shareholders generally read such filings to understand the scale and timing of contracted work, which may change as project progress evolves.",
+  "company_short": "Korea Electronic Power Industrial Development"
+ }
+}

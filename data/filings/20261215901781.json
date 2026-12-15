@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901781",
+ "rcept_dt": "20261215",
+ "corp_code": "01573381",
+ "corp_name": "레이저쎌",
+ "corp_name_eng": "Laserssel Co. Ltd.",
+ "stock_code": "412350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901781",
+ "summary": {
+  "headline": "Laserssel signs KRW 1.56bn semiconductor equipment supply contract; term extended to Apr 16, 2027",
+  "what_happened": "Laserssel Co. Ltd. filed a corrected disclosure (amendment) for a single supply contract to supply semiconductor equipment to a domestic semiconductor manufacturer. The filing states the contract amount is KRW 1.56bn excluding VAT, with the contract period running from Apr 23, 2026 to Apr 16, 2027; the correction reflects an extension of the contract period, which the filing says resulted from an agreement between the company and the customer on further changes to the equipment payment dates.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 1.56bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 23, 2026 to Apr 16, 2027"
+   },
+   {
+    "label": "Original contract end date (as corrected)",
+    "value": "Dec 15, 2026 changed to Apr 16, 2027"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "33.30% (recent revenue KRW 4.68bn, based on 2025 financial statements)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Deposit 50% within 30 days of tax invoice issuance (paid); balance 50% within 60 days of tax invoice issuance"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea typically inform shareholders of a specific sales order relative to a company's recent revenue, and corrections to contract periods or payment terms can signal changes in timing or conditions that may affect expected revenue recognition. The filing itself notes that contract details were partly withheld for confidentiality and that terms may change during execution.",
+  "company_short": "Laserssel"
+ }
+}

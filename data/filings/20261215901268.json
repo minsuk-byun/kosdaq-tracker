@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261215901268",
+ "rcept_dt": "20261215",
+ "corp_code": "00447502",
+ "corp_name": "바이오톡스텍",
+ "corp_name_eng": "BiotoxtechCo.,Ltd.",
+ "stock_code": "086040",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901268",
+ "summary": {
+  "headline": "BiotoxtechCo.,Ltd. subsidiary KEYPRIME Research to issue 419,999 shares via third-party allotment, KRW 4.2bn",
+  "what_happened": "On Dec 15, 2026, the board of KEYPRIME Research Co., Ltd., a subsidiary of BiotoxtechCo.,Ltd., resolved a third-party allotment rights offering of 419,999 common shares at KRW 10,000 per share, with payment due Dec 30, 2026. The filing states the offering converts intercompany loans from BiotoxtechCo.,Ltd. into equity by set-off, with the remaining KRW 7,448 of the loan to be returned in cash.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "419,999 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 10,000"
+   },
+   {
+    "label": "Amount used for debt repayment (set-off)",
+    "value": "KRW 4.2bn (4,199,990,000 won)"
+   },
+   {
+    "label": "Subsidiary share of consolidated total assets",
+    "value": "35.63%"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings by a company or its subsidiary are often used to strengthen capital or restructure debt, and they can dilute existing shareholders' ownership depending on the number of new shares relative to shares outstanding. Filings like this also disclose related-party funding arrangements that investors may wish to review.",
+  "company_short": "BiotoxtechCo.,Ltd."
+ }
+}

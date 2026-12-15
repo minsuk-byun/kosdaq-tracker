@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800716",
+ "rcept_dt": "20261214",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800716",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends Changwon prison relocation contract to KRW 98.56bn",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure for its supply contract for the new construction of the Changwon prison relocation project, with the contract amount revised from KRW 95.02bn to KRW 98.56bn. The filing states the amendment was due to a change in the contract amount, and that the company's 75% share is included in the reported figure, with the total contract amount revised from KRW 126.69bn to KRW 131.41bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's share)",
+    "value": "KRW 98.56bn"
+   },
+   {
+    "label": "Previous contract amount (company's share)",
+    "value": "KRW 95.02bn"
+   },
+   {
+    "label": "Revised total contract amount",
+    "value": "KRW 131.41bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "3.31%"
+   },
+   {
+    "label": "Recent revenue (2023 year-end consolidated)",
+    "value": "KRW 2.98tn"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected disclosures on major supply contracts typically reflect updated contract values, which can change the scale of a project relative to a company's revenue and can be revised as construction progresses. Shareholders generally use such filings to track changes in a company's order backlog and contract terms.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901021",
+ "rcept_dt": "20261215",
+ "corp_code": "00261373",
+ "corp_name": "마크로젠",
+ "corp_name_eng": "Macrogen, Inc.",
+ "stock_code": "038290",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901021",
+ "summary": {
+  "headline": "Macrogen extends KRW 18.0bn bio big-data supply contract to Apr 30, 2027",
+  "what_happened": "Macrogen, Inc. amended a single supply contract with the Korea Research Institute of Bioscience and Biotechnology for genome and transcriptome data production and basic analysis under a national integrated bio big-data project. The contract period was extended from December 15, 2026 to April 30, 2027, as stated in the amendment filed on December 15, 2026. The filing states the contract amount is KRW 17,976,587,345 (VAT excluded), with the stated sales ratio of 13.54% against recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (total, excl. VAT)",
+    "value": "KRW 17,976,587,345 (about KRW 18.0bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "13.54%"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Dec 15, 2026"
+   },
+   {
+    "label": "Amended contract end date",
+    "value": "Apr 30, 2027"
+   },
+   {
+    "label": "Macrogen's stake in total contract",
+    "value": "47%"
+   }
+  ],
+  "why_it_matters": "Amendments to supply contracts in Korea typically indicate changes to the schedule or scope of an existing deal rather than a new order, and disclosures like this help shareholders track the timing of expected revenue. Figures in such filings may change as projects progress.",
+  "company_short": "Macrogen"
+ }
+}

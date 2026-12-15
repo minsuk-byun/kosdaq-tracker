@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801076",
+ "rcept_dt": "20261215",
+ "corp_code": "01190568",
+ "corp_name": "에이피알",
+ "corp_name_eng": "APR Co., Ltd.",
+ "stock_code": "278470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801076",
+ "summary": {
+  "headline": "APR Co. to absorb subsidiary APR Factory in small merger; merger date set for Jun 30, 2027",
+  "what_happened": "APR Co., Ltd.'s subsidiary, APR Factory Co., Ltd., disclosed that its parent, APR Co., Ltd., will absorb it through a small merger, with APR Co. as the surviving company and APR Factory dissolved. The merger date was revised to Jun 30, 2027 (previously Dec 31, 2026), with the merger registration expected on Jul 7, 2027, and the board approved the decision on Sep 9, 2026.",
+  "key_numbers": [
+   {
+    "label": "Parent (APR Co.) total assets, FY2025",
+    "value": "KRW 734.3bn"
+   },
+   {
+    "label": "Subsidiary (APR Factory) total assets",
+    "value": "KRW 85.9bn"
+   },
+   {
+    "label": "Subsidiary share of consolidated assets",
+    "value": "11.12%"
+   },
+   {
+    "label": "Merger date (revised)",
+    "value": "Jun 30, 2027"
+   },
+   {
+    "label": "Merger ratio",
+    "value": "1.0000000 : 0.0000000 (no new shares issued)"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger of a wholly owned subsidiary into its parent (often structured as a small merger) typically streamlines group structure without issuing new shares, so shareholders of the listed parent are generally not diluted. Such filings also usually note shareholder rights, such as appraisal rights, and any shareholder objections that could prevent the simplified procedure.",
+  "company_short": "APR Co."
+ }
+}

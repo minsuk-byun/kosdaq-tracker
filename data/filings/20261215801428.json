@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801428",
+ "rcept_dt": "20261215",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801428",
+ "summary": {
+  "headline": "KOLON CORPORATION subsidiary Kolon Global wins KRW 142.62bn railway civil works contract (amended)",
+  "what_happened": "KOLON CORPORATION disclosed, through a correction filing dated Dec 15, 2026, an amendment to a single supply contract held by its subsidiary Kolon Global Corp. The contract is for the Yeoju–Wonju double-track railway section 2 subgrade construction, awarded by the Korea National Railway as a construction order, with a contract period from Dec 26, 2023 to Dec 23, 2028. The amendment raised the contract amount from KRW 140.01bn to KRW 142.62bn due to an increase in the construction price.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (Kolon Global share, VAT incl.)",
+    "value": "KRW 142.62bn"
+   },
+   {
+    "label": "Previous contract amount (Kolon Global share)",
+    "value": "KRW 140.01bn"
+   },
+   {
+    "label": "Total contract amount (VAT incl.)",
+    "value": "KRW 330.79bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "5.48%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 26, 2023 to Dec 23, 2028"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts typically reflect changes in contract value, such as price adjustments, and shareholders in Korea generally receive them as updates to the scale of a company's disclosed orders. Such filings are often used by investors to track changes in a company's order backlog and the scope of its subsidiaries' major projects.",
+  "company_short": "Kolon"
+ }
+}

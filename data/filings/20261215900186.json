@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215900186",
+ "rcept_dt": "20261215",
+ "corp_code": "00136165",
+ "corp_name": "스페코",
+ "corp_name_eng": "Speco",
+ "stock_code": "013810",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900186",
+ "summary": {
+  "headline": "Speco wins KRW 5.95bn supply contract for naval ship steering gears from Hanwha Ocean",
+  "what_happened": "Speco signed a single supply contract on Dec 14, 2026 to supply steering gears and related equipment for naval ships to Hanwha Ocean Co., Ltd., a domestic counterparty. The contract runs from Dec 14, 2026 to Jun 30, 2032, and is not conditional, with a fixed contract value of KRW 5.95bn excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 5.95bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "15.67%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Jun 30, 2032"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% (KRW 1.79bn), due within 14 days of receiving the shipowner's down payment"
+   },
+   {
+    "label": "Interim payment",
+    "value": "60% (KRW 3.57bn), due after equipment delivery"
+   },
+   {
+    "label": "Final payment",
+    "value": "10% (KRW 0.59bn), due after final confirmation of technical support"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korea's major contract rules are typically reported when their value is significant relative to a company's recent revenue, giving shareholders insight into the company's order pipeline. Contract terms, including schedule and payment conditions, may be adjusted during project execution, as the filing itself notes.",
+  "company_short": "Speco"
+ }
+}

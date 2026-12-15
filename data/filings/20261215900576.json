@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900576",
+ "rcept_dt": "20261215",
+ "corp_code": "00136925",
+ "corp_name": "신원종합개발",
+ "corp_name_eng": "ShinwonConstruction",
+ "stock_code": "017000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900576",
+ "summary": {
+  "headline": "ShinwonConstruction amends KRW 108.3bn power-cable supply contract with KEPCO; end date extended to Feb 25, 2029",
+  "what_happened": "ShinwonConstruction (신원종합개발) filed a correction to its single supply contract disclosure, amending the contract amount from KRW 108.71bn to KRW 108.29bn and extending the contract period end date from Feb 22, 2028 to Feb 25, 2029. The contract is for the power-facility cable tunnel work (Shinga­pyeong–Dongseoul, phase 1) in Gyeonggi Province with Korea Electric Power Corporation (KEPCO), with the stated reason for the correction being a change in contract amount and period.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 108.29bn (previously KRW 108.71bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "34.96% (previously 35.10%)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Feb 25, 2029 (previously Feb 22, 2028)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Nov 18, 2024"
+   },
+   {
+    "label": "Construction period from commencement",
+    "value": "1,449 days"
+   }
+  ],
+  "why_it_matters": "Supply or construction contract disclosures in Korea inform shareholders of significant contracts relative to a company's revenue, and corrections to amounts or periods usually reflect changes agreed under the underlying contract terms. Investors typically review such amendments against the company's overall order book and revenue profile.",
+  "company_short": "ShinwonConstruction"
+ }
+}

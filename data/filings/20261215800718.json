@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800718",
+ "rcept_dt": "20261215",
+ "corp_code": "00111421",
+ "corp_name": "휴니드테크놀러지스",
+ "corp_name_eng": "HUNEED TECHNOLOGIES",
+ "stock_code": "005870",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800718",
+ "summary": {
+  "headline": "HUNEID Technologies signs KRW 17.6bn aircraft wiring harness supply deal with Boeing",
+  "what_happened": "On Dec 14, 2026, HUNEED Technologies signed a single supply contract to supply aircraft wire harnesses to The Boeing Company, a major shareholder of the company, for delivery in the United States. The contract period runs from Dec 14, 2026 to Aug 8, 2029, with payment due within 30 days after delivery and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 17.6bn (USD 13,322,069.69)"
+   },
+   {
+    "label": "Recent revenue (2025)",
+    "value": "KRW 137.2bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "12.83%"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,321.50 per USD"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Aug 8, 2029"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed because they can indicate changes in a company's order backlog and future revenue, and their size relative to recent sales helps shareholders gauge their potential significance. Amounts and terms may change as the project progresses, as the filing notes.",
+  "company_short": "HUNEED Technologies"
+ }
+}

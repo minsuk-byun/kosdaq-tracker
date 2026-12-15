@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901162",
+ "rcept_dt": "20261215",
+ "corp_code": "00492894",
+ "corp_name": "젬백스",
+ "corp_name_eng": "GemVax & KAEL Co.,Ltd.",
+ "stock_code": "082270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901162",
+ "summary": {
+  "headline": "GemVax & KAEL: largest shareholder pledges shares as collateral for KRW 44.6bn of borrowings (amended filing)",
+  "what_happened": "GemVax & KAEL Co., Ltd. filed an amended disclosure on Dec 15, 2026 concerning a share pledge agreement involving its largest shareholder, (주)젬앤컴퍼니, which holds 5,433,132 shares (11.95%). The amendment extends the pledge period for an individual lender's arrangement (item 8) from Dec 15, 2026 to Feb 28, 2027, with the latest pledge agreement dated Dec 15, 2026. The filing lists 11 cumulative pledge contracts covering 5,429,489 shares.",
+  "key_numbers": [
+   {
+    "label": "Total borrowings secured by the pledges",
+    "value": "KRW 44.64bn"
+   },
+   {
+    "label": "Total pledge amount set",
+    "value": "KRW 66.77bn"
+   },
+   {
+    "label": "Largest shareholder's shareholding",
+    "value": "5,433,132 shares (11.95%)"
+   },
+   {
+    "label": "Cumulative pledge contracts",
+    "value": "11 contracts covering 5,429,489 shares"
+   },
+   {
+    "label": "Shares held if all pledged rights were enforced",
+    "value": "3,643 shares (0.01%)"
+   }
+  ],
+  "why_it_matters": "Share pledges generally indicate that a major shareholder has used its stock as collateral for loans; if the borrower defaults or collateral becomes insufficient, pledged shares may be sold or transferred, which can affect ownership concentration and share prices. Filings of this kind are commonly made to inform shareholders of potential changes in the largest shareholder's holdings.",
+  "company_short": "GemVax & KAEL"
+ }
+}

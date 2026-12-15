@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000446",
+ "rcept_dt": "20261215",
+ "corp_code": "01113718",
+ "corp_name": "올릭스",
+ "corp_name_eng": "OliX Pharmaceuticals, Inc.",
+ "stock_code": "226950",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000446",
+ "summary": {
+  "headline": "OliX Pharmaceuticals: KRW 4.3bn third-party rights offering to BOLD at KRW 94,395/share",
+  "what_happened": "On Dec 15, 2026, OliX Pharmaceuticals' board resolved a third-party allotment rights offering of 45,651 new common shares at KRW 94,395 per share, a 10.0% discount to the reference price. The new shares are allocated to BOLD (Business Opportunities for L'Oreal Development), with payment due Dec 23, 2026 and listing expected Jan 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "45,651"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 94,395"
+   },
+   {
+    "label": "Funds for R&D (operating funds)",
+    "value": "KRW 4.3bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "22,877,508 common shares"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "10.0%"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake and proportional voting rights, and the issue price relative to market prices affects per-share value. Shareholders typically assess the purpose of the funds and any lock-up terms on the new shares.",
+  "company_short": "OliX Pharmaceuticals"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801306",
+ "rcept_dt": "20261215",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801306",
+ "summary": {
+  "headline": "Namkwang E&C wins KRW 85bn housing redevelopment contract in Seoul's Gangbuk-gu",
+  "what_happened": "On Dec 15, 2026, Namkwang Engineering & Construction signed a single supply contract for construction work on the Samheung Yeonrip redevelopment project, with the Samheung Yeonrip housing reconstruction project cooperative as counterparty. The project covers a site at 486-2 Suyu-dong, Gangbuk-gu, Seoul, with 193 apartment units across three buildings, and the contract is payable on a progress-payment basis with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 85bn"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "23.78%"
+   },
+   {
+    "label": "Latest annual revenue (2025, consolidated)",
+    "value": "KRW 357bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "42 months from actual construction start"
+   },
+   {
+    "label": "Apartment units",
+    "value": "193 units"
+   }
+  ],
+  "why_it_matters": "Large construction contracts like this one are generally a disclosed indicator of a company's order backlog and future revenue visibility. Under Korean disclosure rules, such filings let shareholders track how contract wins relate to annual sales, though amounts can change as construction progresses.",
+  "company_short": "Namkwang E&C"
+ }
+}

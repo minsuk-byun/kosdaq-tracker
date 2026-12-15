@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900316",
+ "rcept_dt": "20261214",
+ "corp_code": "00162832",
+ "corp_name": "한일단조",
+ "corp_name_eng": "HanilForgingIndustrial",
+ "stock_code": "024740",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900316",
+ "summary": {
+  "headline": "HanilForgingIndustrial amends KRW 15.07bn supply contract for M107 155MM shells (10.81% of sales)",
+  "what_happened": "HanilForgingIndustrial filed a corrected disclosure for a single supply contract for M107 155MM complete shell rounds with counterparty Daeshin Corporation, covering domestic supply in South Korea from Jan 1, 2026 to Dec 31, 2026. The correction reduces the total contract amount from KRW 17.42bn to KRW 15.07bn, as stated in the filing, which attributes the change to an amendment in the contract amount. The contract was signed on Dec 5, 2025.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 15.07bn (previously KRW 17.42bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "10.81% (previously 12.50%)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 10.24m (as stated in the filing)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "70% within 15 days after shipment; 30% within 40 days after arrival at importer's plant"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's large sales agreements relative to recent revenue, and corrections like this one indicate a revised contract value that is updated in the official record. Such filings are generally used by shareholders to track the scale and terms of a company's contracted business.",
+  "company_short": "HanilForgingIndustrial"
+ }
+}

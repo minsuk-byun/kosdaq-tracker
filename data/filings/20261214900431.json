@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900431",
+ "rcept_dt": "20261214",
+ "corp_code": "00231044",
+ "corp_name": "우리기술",
+ "corp_name_eng": "Woori Technology, Incorporation",
+ "stock_code": "032820",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900431",
+ "summary": {
+  "headline": "Woori Technology cancels 1,588 treasury shares, carrying value KRW 3.9m, effective Dec 17, 2026",
+  "what_happened": "On Dec 14, 2026, the board of Woori Technology resolved to cancel 1,588 common shares that it had previously acquired as treasury stock, with an expected cancellation date of Dec 17, 2026. The company states the purpose is to enhance shareholder value, and that the cancellation reduces the total number of issued shares without changing share capital. The filing notes the expected cancellation date may change depending on progress with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,588 shares"
+   },
+   {
+    "label": "Total issued shares before cancellation",
+    "value": "175,570,993 shares"
+   },
+   {
+    "label": "Total issued shares after cancellation",
+    "value": "175,569,405 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 3.92m"
+   },
+   {
+    "label": "Expected cancellation date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations in Korea generally reduce the total number of issued shares, which changes each shareholder's proportional ownership, while leaving share capital unchanged when the cancelled shares were previously acquired treasury stock. Such filings are typically made to return or retire shares the company already holds.",
+  "company_short": "Woori Technology"
+ }
+}

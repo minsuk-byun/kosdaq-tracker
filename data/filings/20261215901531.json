@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901531",
+ "rcept_dt": "20261215",
+ "corp_code": "00250137",
+ "corp_name": "와이어블",
+ "corp_name_eng": "Wiable Corp.",
+ "stock_code": "065530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901531",
+ "summary": {
+  "headline": "Wiable Corp. amends supply contract with National Railway Authority to KRW 9.63bn",
+  "what_happened": "Wiable Corp. filed a corrected disclosure on Dec 15, 2026 for its single supply contract for IP-MPLS transmission equipment for the general railway southern region, with the National Railway Authority as counterparty. The filing states the reason for correction as a change in contract amount, with the confirmed contract amount revised from KRW 9.29bn to KRW 9.63bn. The contract period runs from Dec 26, 2024 to Dec 30, 2028, and the contract date is Dec 26, 2024.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised)",
+    "value": "KRW 9.63bn"
+   },
+   {
+    "label": "Confirmed contract amount (previous)",
+    "value": "KRW 9.29bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "13.27%"
+   },
+   {
+    "label": "Recent revenue (K-IFRS 2023, consolidated)",
+    "value": "KRW 72.57bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 26, 2024 to Dec 30, 2028"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a contract relative to recent revenue and any corrections to its terms, which helps shareholders gauge changes in a company's order backlog. Corrections to contract amounts can reflect changes during project execution, so shareholders typically look at the revised figures and the stated reason for the change.",
+  "company_short": "Wiable Corp."
+ }
+}

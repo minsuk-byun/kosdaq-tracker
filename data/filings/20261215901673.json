@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901673",
+ "rcept_dt": "20261215",
+ "corp_code": "00186452",
+ "corp_name": "광무",
+ "corp_name_eng": "Kwangmu Co.,Ltd.",
+ "stock_code": "029480",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901673",
+ "summary": {
+  "headline": "Kwangmu to cancel 3,859,995 treasury shares, carrying value KRW 5.06bn, on Dec 22, 2026",
+  "what_happened": "On Dec 15, 2026, Kwangmu Co.,Ltd.'s board approved the cancellation of 3,859,995 common shares, all previously acquired treasury shares, with a scheduled cancellation date of Dec 22, 2026. The estimated cancellation amount is KRW 5,055,442,876 based on the book value of the shares as of the board resolution date, and the filing states the company's purpose is 'shareholder return policy to enhance corporate value.' The cancellation reduces the total number of issued shares but does not reduce share capital, and the scheduled date may change depending on consultations with authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "3,859,995"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "59,719,132"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 5.06bn"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation generally reduces the total number of issued shares, so each remaining share represents a proportionally larger stake in the company, while share capital is typically unchanged when cancellation is done by board resolution without a capital reduction procedure. Such filings are usually made to return value to shareholders by retiring shares the company already holds.",
+  "company_short": "Kwangmu"
+ }
+}

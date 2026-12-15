@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901505",
+ "rcept_dt": "20261215",
+ "corp_code": "00366137",
+ "corp_name": "KG에코솔루션",
+ "corp_name_eng": "KG Eco Solution Co., Ltd.",
+ "stock_code": "151860",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901505",
+ "summary": {
+  "headline": "KG Eco Solution's subsidiary KG Steel declares annual cash dividend of KRW 200 per common share, total KRW 20.0bn",
+  "what_happened": "On Dec 15, 2026, the board of KG Steel Co., Ltd., a subsidiary of KG Eco Solution, approved a year-end cash dividend. The dividend is KRW 200 per common share and KRW 250 per preferred share, with a total payout of KRW 20,014,956,150, calculated on 100,061,604 issued shares. The record date is Dec 31, 2026, and payment is scheduled within one month of the shareholders' meeting, which has yet to be scheduled and may still change during shareholder approval.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 200"
+   },
+   {
+    "label": "Dividend per preferred share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 20,014,956,150 (approx. KRW 20.0bn)"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.5%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "A cash dividend declared by a subsidiary's board is typically subject to shareholder approval and may change before it is finalized; for shareholders, it sets the record date and expected payment timing. Market dividend yield figures indicate the dividend relative to the recent share price, as defined in the filing.",
+  "company_short": "KG Eco Solution"
+ }
+}

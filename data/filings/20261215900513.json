@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900513",
+ "rcept_dt": "20261215",
+ "corp_code": "00297448",
+ "corp_name": "플래스크",
+ "corp_name_eng": "Flask Co., Ltd.",
+ "stock_code": "041590",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900513",
+ "summary": {
+  "headline": "Flask Co., Ltd. cancels 4,862 treasury shares worth KRW 11.5m, effective Dec 22, 2026",
+  "what_happened": "On Dec 15, 2026, Flask Co., Ltd.'s board approved the cancellation of 4,862 common shares that the company had already acquired and held as treasury stock. The planned cancellation amount is KRW 11.5m, based on the book value of the shares as of the board resolution date, and the scheduled cancellation date is Dec 22, 2026.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "4,862 shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 11.5m"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "48,972,158 shares"
+   },
+   {
+    "label": "Issued shares after cancellation (expected)",
+    "value": "48,967,296 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation reduces the total number of issued shares, so each remaining shareholder's proportional stake can rise, while share capital is unchanged. The filing states that the scheduled date may change depending on coordination with authorities and related procedures.",
+  "company_short": "Flask"
+ }
+}

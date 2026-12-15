@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000234",
+ "rcept_dt": "20261215",
+ "corp_code": "01190568",
+ "corp_name": "에이피알",
+ "corp_name_eng": "APR Co., Ltd.",
+ "stock_code": "278470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000234",
+ "summary": {
+  "headline": "APR Co. to absorb wholly owned unit APR Factory in no-share-issue merger; effective date Jun 30, 2027",
+  "what_happened": "APR Co., Ltd. (parent) will absorb its 100%-owned subsidiary APR Factory Co., Ltd. through a small-scale merger in which no new shares are issued; APR Co. survives and APR Factory is dissolved. The board approved the merger on Sep 9, 2026, and the filing was corrected to move the merger effective date from Dec 31, 2026 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger effective date (corrected)",
+    "value": "Jun 30, 2027"
+   },
+   {
+    "label": "Merger ratio (APR Co. : APR Factory)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "APR Factory total assets (FY2025)",
+    "value": "KRW 85.9bn"
+   },
+   {
+    "label": "APR Factory revenue (FY2025)",
+    "value": "KRW 118.7bn"
+   },
+   {
+    "label": "APR Factory net income (FY2025)",
+    "value": "KRW 14.0bn"
+   }
+  ],
+  "why_it_matters": "In Korea, mergers like this, especially small-scale absorptions of wholly owned subsidiaries without new share issuance, typically do not change the number of shares outstanding or the controlling shareholder, but shareholders may still have objection rights if holders of 20% or more of shares object within the notice period. Changes to the merger timetable are common and are generally disclosed through corrected filings.",
+  "company_short": "APR"
+ }
+}

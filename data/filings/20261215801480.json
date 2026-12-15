@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801480",
+ "rcept_dt": "20261215",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801480",
+ "summary": {
+  "headline": "Taeyoung E&C wins KRW 86.5bn LH apartment construction contract in Ansan",
+  "what_happened": "Taeyoung Engineering & Construction disclosed that it signed a construction contract for the Ansan Jangsang A-1BL apartment project (Block 4) with the Korea Land and Housing Corporation (LH), with the contract dated Dec 15, 2026. The project covers apartments and ancillary facilities in Sangnok-gu, Ansan-si, Gyeonggi-do, with a contract period from Dec 28, 2026 to Oct 15, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, company's share)",
+    "value": "KRW 86.5bn"
+   },
+   {
+    "label": "Company's share of total contract",
+    "value": "80%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 2.17tn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.98%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Oct 15, 2029"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts like this are typically disclosed because they can affect a construction company's future order backlog and revenue over the contract period. Shareholders generally look at the contract size relative to annual revenue and the payment terms, which here are progress-based payments with no advance payment, and note that amounts and periods may change as construction progresses.",
+  "company_short": "Taeyoung E&C"
+ }
+}

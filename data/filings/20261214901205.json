@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214901205",
+ "rcept_dt": "20261214",
+ "corp_code": "00363246",
+ "corp_name": "우원개발",
+ "corp_name_eng": "Woowon Development Co., Ltd.",
+ "stock_code": "046940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901205",
+ "summary": {
+  "headline": "Woowon Development amends supply contract with Hanwha for Chuncheon-Sokcho rail subgrade, now KRW 47.6bn",
+  "what_happened": "Woowon Development Co., Ltd. filed a corrected disclosure on Dec 14, 2026 for a single supply contract for Section 7 of the Chuncheon-Sokcho railway subgrade works, with the contract amount revised from KRW 44.5bn to KRW 47.6bn due to a change in contract value. The counterparty is Hanwha Corporation (formerly Hanwha Engineering & Construction, merged on Nov 1, 2022), and the contract period runs from Jul 12, 2022 to Jun 23, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 47.6bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 44.5bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "27.30%"
+   },
+   {
+    "label": "Recent revenue (Dec 31, 2021 consolidated basis)",
+    "value": "KRW 174.3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 12, 2022 to Jun 23, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures usually reflect a change in contract value or terms and indicate how the company's reported order backlog has been updated. For shareholders in Korea, such filings are generally a routine way to track revisions to disclosed contract size relative to company revenue.",
+  "company_short": "Woowon Development"
+ }
+}

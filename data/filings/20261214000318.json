@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214000318",
+ "rcept_dt": "20261214",
+ "corp_code": "00492894",
+ "corp_name": "젬백스",
+ "corp_name_eng": "GemVax & KAEL Co.,Ltd.",
+ "stock_code": "082270",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000318",
+ "summary": {
+  "headline": "GemVax & KAEL plans KRW 6bn private placement of 705,881 shares at KRW 8,500",
+  "what_happened": "On Dec 14, 2026, the board of GemVax & KAEL Co., Ltd. resolved to issue 705,881 new common shares at KRW 8,500 per share through a third-party allotment. The issue is designed to raise funds for operating capital, with proceeds of KRW 5,999,988,500 to be used for personnel costs and general expenses; the new shares will be subject to a one-year lock-up and are scheduled for listing on Jan 19, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "705,881 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 8,500"
+   },
+   {
+    "label": "Funds raised for operating capital",
+    "value": "KRW 5,999,988,500 (about KRW 6bn)"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "6.0462%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Scheduled listing of new shares",
+    "value": "Jan 19, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering issues new shares to selected investors rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and per-share value depending on the issue price relative to market prices. Lock-up conditions and the stated use of proceeds are typically the key points for shareholders to review.",
+  "company_short": "GemVax & KAEL"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214900099",
+ "rcept_dt": "20261214",
+ "corp_code": "00363246",
+ "corp_name": "우원개발",
+ "corp_name_eng": "Woowon Development Co., Ltd.",
+ "stock_code": "046940",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900099",
+ "summary": {
+  "headline": "Woowon Development wins KRW 53.6bn Indeokwon station construction contract from SK Ecoplant",
+  "what_happened": "Woowon Development Co., Ltd. disclosed a single supply contract for construction work on the Indeokwon integrated station project, with SK Ecoplant Co., Ltd. as the counterparty. The contract is unconditional and runs from Dec 14, 2026 to Dec 31, 2033, with the contract date also recorded as Dec 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 53.55bn (excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.22%"
+   },
+   {
+    "label": "Recent revenue (consolidated, Dec 31, 2025)",
+    "value": "KRW 376.35bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Dec 31, 2033"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported when they reach a set share of a company's revenue, and they indicate the size of new order backlog. Investors generally look at the contract's scale relative to revenue and its duration to understand potential future business volume.",
+  "company_short": "Woowon Development"
+ }
+}

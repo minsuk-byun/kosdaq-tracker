@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900901",
+ "rcept_dt": "20261214",
+ "corp_code": "00264671",
+ "corp_name": "세중",
+ "corp_name_eng": "SEJOONG CO., LTD.",
+ "stock_code": "039310",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900901",
+ "summary": {
+  "headline": "SEJOONG CO., LTD. signs KRW 24bn Siemens software licence supply contract with Linker Korea",
+  "what_happened": "SEJOONG CO., LTD. disclosed a single supply contract for Siemens S/W licences with counterparty Linker Korea Co., Ltd., signed on Dec 11, 2026. The confirmed contract amount is KRW 23,977,710,000 (excluding VAT), equal to 67.30% of the company's most recent revenue as stated in the filing, and the contract runs from Jan 1, 2027 to Dec 31, 2029 in Korea.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 24bn (KRW 23,977,710,000)"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "67.30%"
+   },
+   {
+    "label": "Most recent revenue (2025 year-end, separate statements)",
+    "value": "KRW 35.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 11, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean rules are typically reported when they reach a set share of a company's revenue, giving shareholders information on the size and duration of new business. The filing notes that contract period and amount may change with progress between the parties, and that any change would be corrected by a follow-up disclosure.",
+  "company_short": "SEJOONG"
+ }
+}

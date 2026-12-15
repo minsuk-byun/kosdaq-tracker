@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900412",
+ "rcept_dt": "20261214",
+ "corp_code": "00231707",
+ "corp_name": "비트컴퓨터",
+ "corp_name_eng": "BITComputer",
+ "stock_code": "032850",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900412",
+ "summary": {
+  "headline": "BITComputer declares KRW 73 per-share year-end cash dividend, total KRW 1.01bn",
+  "what_happened": "On Dec 14, 2026, BITComputer's board of directors approved a year-end (결산) cash dividend of KRW 73 per common share, with a dividend record date of Dec 31, 2026. The total cash dividend amount is KRW 1,012,199,531, and the dividend is subject to approval at the 42nd regular shareholders' meeting, with payment planned within one month after that approval.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 73"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 1,012,199,531 (approx. KRW 1.01bn)"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "1.8%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type sets out the per-share payout and record date that determine which shareholders receive the dividend, but the amount remains subject to shareholder approval at the annual general meeting. Shareholders registered on the record date are generally the ones entitled to the payment.",
+  "company_short": "BITComputer"
+ }
+}

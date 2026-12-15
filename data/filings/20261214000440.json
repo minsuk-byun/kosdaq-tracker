@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214000440",
+ "rcept_dt": "20261214",
+ "corp_code": "00526872",
+ "corp_name": "이수앱지스",
+ "corp_name_eng": "ISU Abxis Co., Ltd.",
+ "stock_code": "086890",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000440",
+ "summary": {
+  "headline": "ISU Abxis issues KRW 40bn zero-coupon convertible bonds (9th series) at KRW 3,225/share, due Dec 2029",
+  "what_happened": "On Dec 7, 2026, ISU Abxis Co., Ltd.'s board approved the private placement of its 9th series unsecured convertible bonds with a total face value of KRW 40bn, at a 0.0% coupon, maturing on Dec 15, 2029. The bonds convert into common shares at a conversion price of KRW 3,225 per share, with conversion possible from Dec 15, 2027 to Nov 15, 2029; this filing is a corrected version that updates the trustee and fund details for certain subscribers.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 40bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 3,225 per share"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 15, 2029"
+   },
+   {
+    "label": "Planned use of funds: operating funds",
+    "value": "KRW 18,366m"
+   },
+   {
+    "label": "Planned use of funds: debt repayment",
+    "value": "KRW 21,634m"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances in Korea generally allow the issuer to raise funds without an immediate cash interest burden, but they can lead to future dilution of existing shareholders if bondholders convert into new shares. Investors typically review the conversion terms, the timing of conversion, and any put or call options, as these determine how and when share dilution could occur.",
+  "company_short": "ISU Abxis"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900833",
+ "rcept_dt": "20261214",
+ "corp_code": "01584934",
+ "corp_name": "핑거스토리",
+ "corp_name_eng": "Finger Story CO., LTD.",
+ "stock_code": "417180",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900833",
+ "summary": {
+  "headline": "Finger Story to take 5.44% stake in MDS Tech via KRW 5bn rights issue, Dec 22, 2026",
+  "what_happened": "On Dec 14, 2026, Finger Story's board approved acquiring 2,446,183 new shares in MDS Tech Co., Ltd. through a third-party allotment paid-in capital increase, for KRW 4,999,998,052 in cash. The acquisition is scheduled for Dec 22, 2026, and would give Finger Story 5.44% of MDS Tech's total issued shares.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 5bn (KRW 4,999,998,052)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "2,446,183 shares"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "5.44%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "12.78%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type, where a listed company acquires shares in another company, generally indicate an equity investment that may affect the investor's balance sheet and future investment income. Shareholders typically review such filings for the size of the investment relative to the company's equity and for the stated purpose.",
+  "company_short": "Finger Story"
+ }
+}

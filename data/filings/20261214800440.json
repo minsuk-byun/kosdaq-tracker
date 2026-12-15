@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800440",
+ "rcept_dt": "20261214",
+ "corp_code": "00435312",
+ "corp_name": "하이스틸",
+ "corp_name_eng": "HISTEEL CO., LTD",
+ "stock_code": "071090",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800440",
+ "summary": {
+  "headline": "HISTEEL signs KRW 178bn supply contract for steel pipes with US subsidiary through Mar 2028",
+  "what_happened": "HISTEEL CO., LTD disclosed on Dec 14, 2026 that it signed a supply contract for steel pipes for piping use with its subsidiary HISTEEL PIPE&TUBE INC, with delivery to the United States. The contract runs from Dec 14, 2026 to Mar 31, 2028, and includes an advance payment of USD 9.4m, with the remainder paid per the contract terms.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 178bn (USD 133,743,903 at USD1 = KRW 1,331.50)"
+   },
+   {
+    "label": "Recent revenue (FY2025, K-IFRS consolidated)",
+    "value": "KRW 256.6bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "69.39%"
+   },
+   {
+    "label": "Advance payment",
+    "value": "USD 9.4m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Mar 31, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported because they can be material to a company's revenue outlook and order backlog. Investors generally look at contract size relative to recent revenue, payment terms, and the counterparty relationship, and the filing notes that terms may change depending on the counterparty's situation.",
+  "company_short": "HISTEEL"
+ }
+}

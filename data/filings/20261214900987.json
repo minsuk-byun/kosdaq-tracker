@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900987",
+ "rcept_dt": "20261214",
+ "corp_code": "01605529",
+ "corp_name": "버넥트",
+ "corp_name_eng": "VIRNECT Co., Ltd.",
+ "stock_code": "438700",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900987",
+ "summary": {
+  "headline": "VIRNECT signs KRW 370m AI/robot security testbed supply contract with Daegu PPS",
+  "what_happened": "VIRNECT Co., Ltd. signed a single supply contract on Dec 14, 2026 with Daegu Regional Public Procurement Service for an AI and robot security threat demonstration and security testbed construction service, to be delivered in Pohang. The contract has no conditional terms, and the contract period runs from Dec 14, 2026 to Jan 14, 2027, though the end date may change depending on delivery and inspection schedules.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 370m (369,552,273 won)"
+   },
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 370m"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 3.10bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "11.93%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Jan 14, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures report a specific order a company has won, its value relative to recent revenue, and its delivery period. For shareholders in Korea, such filings give a view of the scale and timing of individual orders, though the end date may shift with delivery and inspection schedules.",
+  "company_short": "VIRNECT"
+ }
+}

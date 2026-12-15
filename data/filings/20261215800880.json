@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800880",
+ "rcept_dt": "20261215",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800880",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends Dongui Station-area housing contract to KRW 89.07bn (from KRW 77.30bn)",
+  "what_happened": "Kye-Ryong Construction Industrial amended a previously disclosed single supply contract for the Dongui station-area street-type housing redevelopment project in Busan's Busanjin-gu, correcting the contract amount from KRW 77,301,971,974 to KRW 89,073,373,210 (VAT included, 100% company share). The filing states the amendment reason as a change in contract amount, with the original filing dated Jun 3, 2024, and the contract counterparty as the Dongui station-area street-type housing redevelopment association.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 89.07bn (previously KRW 77.30bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "2.99% (previously 2.60%)"
+   },
+   {
+    "label": "Recent revenue (2023 year-end consolidated)",
+    "value": "KRW 2.98tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "35 months from actual construction start (demolition separate)"
+   },
+   {
+    "label": "Project scale",
+    "value": "2 apartment buildings, 246 households"
+   }
+  ],
+  "why_it_matters": "Amendments to previously disclosed supply contracts generally signal a change in the reported contract value that shareholders may use to update their view of the company's order backlog and revenue visibility. Such filings are typically issued when contract amounts change after the original disclosure.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

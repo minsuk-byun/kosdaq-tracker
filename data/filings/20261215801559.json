@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801559",
+ "rcept_dt": "20261215",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801559",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C wins KRW 86.5bn Ansan apartment construction contract from LH",
+  "what_happened": "On Dec 15, 2026, TY Holdings disclosed that its subsidiary Taeyoung Construction Co., Ltd. signed a construction contract for the Ansan Jangsang A-1BL apartment project (Lot 4) with the Korea Land and Housing Corporation (LH). The project covers apartments and ancillary facilities at 2 basement levels to 20 floors in Jangsang-dong, Sangnok-gu, Ansan-si, Gyeonggi-do, with a contract period from Dec 28, 2026 to Oct 15, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, company's share)",
+    "value": "KRW 86,512,229,431 (KRW 86.5bn)"
+   },
+   {
+    "label": "Company's contract share",
+    "value": "80%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2,174,483,568,714 (KRW 2.17tn)"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "3.98%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Oct 15, 2029"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea inform shareholders of new order backlog that may contribute to a construction company's future revenue. Contract amounts and periods are subject to change as work progresses, so the figures disclosed are not final.",
+  "company_short": "TY Holdings"
+ }
+}

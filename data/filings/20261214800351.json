@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800351",
+ "rcept_dt": "20261214",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800351",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction wins KRW 152.6bn Gyeyang–Ganghwa highway contract from Korea Expressway Corp.",
+  "what_happened": "KUMHO Engineering & Construction Co., Ltd. amended its earlier filing of a single supply contract, a construction order for the Gyeyang–Ganghwa Expressway (Section 4) with Korea Expressway Corporation, signed on Mar 26, 2026. The corrected total contract value is KRW 152.6bn (excluding VAT), of which the company's share at 85% is KRW 129.7bn, up from the originally reported KRW 129.6bn. The project covers a new 4.26km expressway in Gimpo, Gyeonggi Province, including nine bridges and the Yangchon Hi-pass IC.",
+  "key_numbers": [
+   {
+    "label": "Total contract value (excl. VAT)",
+    "value": "KRW 152.6bn"
+   },
+   {
+    "label": "Company's construction share (85%)",
+    "value": "KRW 129.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.78%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 16, 2026 to Jan 14, 2032"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 1,914.2bn (end-2024 consolidated)"
+   }
+  ],
+  "why_it_matters": "Amended disclosures of this kind typically correct contract values or terms after the original filing, so shareholders usually rely on the revised figures for their understanding of the order. Large construction contract awards generally indicate the size of a company's future order backlog, and contract values are often subject to change during execution due to design or condition changes.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

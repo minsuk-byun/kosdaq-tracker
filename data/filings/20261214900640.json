@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214900640",
+ "rcept_dt": "20261214",
+ "corp_code": "00229021",
+ "corp_name": "인성정보",
+ "corp_name_eng": "INSUNG INFORMATION CO., LTD",
+ "stock_code": "033230",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900640",
+ "summary": {
+  "headline": "INSUNG INFORMATION to cancel 408,279 treasury common shares worth KRW 4.13bn",
+  "what_happened": "On Dec 14, 2026, the board of INSUNG INFORMATION CO., LTD resolved to cancel 408,279 common shares it already holds as treasury stock, with an expected cancellation amount of KRW 4.13bn based on book value at the resolution date. The planned cancellation date is Jan 27, 2027, and the filing notes that this date may change depending on coordination with relevant authorities. The filing also states that the company is carrying out a share consolidation approved at an extraordinary shareholders' meeting on Nov 30, 2026, and will cancel the treasury shares after that process is completed.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "408,279 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 4.13bn"
+   },
+   {
+    "label": "Issued common shares before consolidation",
+    "value": "50,515,380 shares"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Jan 27, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares without reducing share capital, so each remaining shareholder's proportional stake in the company is increased, though the shares were already held by the company and not outstanding in the market. Such filings are typically disclosed as part of shareholder-value measures, and their timing can be affected by related corporate procedures.",
+  "company_short": "INSUNG Information"
+ }
+}

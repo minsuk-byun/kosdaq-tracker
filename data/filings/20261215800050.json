@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800050",
+ "rcept_dt": "20261215",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800050",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 105.1bn Incheon apartment construction contract from KLH",
+  "what_happened": "Hanshin Construction Co., Ltd. disclosed that it signed a single supply contract for construction works on the Incheon Gyeyang A22BL and Incheon Namdong Urban High-tech A-1BL apartment projects (Lot 1), with Korea Land & Housing Corporation (LH) as the counterparty. The contract was signed on Dec 14, 2026, with a contract period from Dec 30, 2026 to Dec 6, 2029. The company's share of the total construction cost of KRW 140.2bn is 75%, equal to KRW 105.1bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share)",
+    "value": "KRW 105.1bn"
+   },
+   {
+    "label": "Total construction project cost",
+    "value": "KRW 140.2bn"
+   },
+   {
+    "label": "Share of contract amount vs. recent revenue",
+    "value": "9.1%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.15tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2026 to Dec 6, 2029 (1,073 days from construction start)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts of this kind are construction orders that companies disclose when they are large relative to revenue; they indicate the order backlog a construction company has secured for future work. Under Korean disclosure rules, the contract amount and value are subject to change as the project progresses.",
+  "company_short": "Hanshin Construction"
+ }
+}

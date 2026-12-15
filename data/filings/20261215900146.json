@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900146",
+ "rcept_dt": "20261215",
+ "corp_code": "00220686",
+ "corp_name": "에스피지",
+ "corp_name_eng": "SPG CO., LTD",
+ "stock_code": "058610",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900146",
+ "summary": {
+  "headline": "SPG CO., LTD board approves annual cash dividend of KRW 150 per share, totaling KRW 3.33bn",
+  "what_happened": "On Dec 15, 2026, SPG CO., LTD's board of directors resolved to pay a year-end (결산) cash dividend of KRW 150 per common share, with a total dividend amount of KRW 3,326,604,000. The dividend record date is Dec 31, 2026, and the dividend is subject to approval at the regular shareholders' meeting for fiscal year 36 and may change following the external audit.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 150"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 3.33bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "0.1%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares outstanding used for calculation",
+    "value": "22,177,360 shares"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision of this type means the company has proposed paying cash to shareholders of record on the stated date, subject to shareholder approval at the general meeting and possible changes after the audit. In Korea, such dividends are typically paid within one month after the regular shareholders' meeting under the Commercial Act.",
+  "company_short": "SPG"
+ }
+}

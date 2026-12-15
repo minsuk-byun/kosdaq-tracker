@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900370",
+ "rcept_dt": "20261214",
+ "corp_code": "01014055",
+ "corp_name": "에스트래픽",
+ "corp_name_eng": "STraffic Co.,Ltd.",
+ "stock_code": "234300",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900370",
+ "summary": {
+  "headline": "STraffic wins KRW 10.7bn New York rail automation supply contract through 2031",
+  "what_happened": "STraffic Co., Ltd. disclosed on Dec 14, 2026 a single supply contract for the construction of rail automation equipment in New York, USA. The counterparty is STRAFFIC AMERICA, LLC, a overseas subsidiary of the company, and the contract period runs from Dec 14, 2026 to May 31, 2031. Payment is made on a progress-billing basis, with no advance payment or down payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 10.7bn (USD 8,037,098)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.4%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 168.2bn"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,331.50 per USD"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to May 31, 2031"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies are typically reported to show the size of new orders relative to recent revenue, which helps shareholders gauge future business volume. The filing notes that contract amounts and periods may change as construction progresses.",
+  "company_short": "STraffic"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900414",
+ "rcept_dt": "20261214",
+ "corp_code": "00577335",
+ "corp_name": "대성하이텍",
+ "corp_name_eng": "Daesung Hi-Tech Co., Ltd.",
+ "stock_code": "129920",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900414",
+ "summary": {
+  "headline": "Daesung Hi-Tech signs KRW 7.78bn supply deal for AI data center cooling parts equipment",
+  "what_happened": "Daesung Hi-Tech signed a supply contract on Dec 14, 2026 to supply QCD component processing equipment for liquid-cooling (CDU) systems used in AI data centers. The counterparty is DS NOMURA (Dalian) Precision Machinery Co., Ltd., an overseas subsidiary, and delivery is to China, with the contract period running from Dec 14, 2026 to Oct 31, 2027. The filing states the contract value is subject to change as the project progresses.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 7.78bn"
+   },
+   {
+    "label": "Contract amount in CNY",
+    "value": "CNY 39,000,000"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "8.17%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 95.22bn"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Oct 31, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures like this typically indicate a company's order intake and can signal near-term revenue from its existing product lines for shareholders to consider. Contract values and terms in such filings are often subject to change during execution.",
+  "company_short": "Daesung Hi-Tech"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214900415",
+ "rcept_dt": "20261214",
+ "corp_code": "00359261",
+ "corp_name": "빛샘전자",
+ "corp_name_eng": "VISSEM Electronics Co., Ltd.",
+ "stock_code": "072950",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900415",
+ "summary": {
+  "headline": "VISSEM Electronics sets KRW 100 per-share cash dividend, KRW 801m total, record date Dec 31, 2026",
+  "what_happened": "On Dec 14, 2026, the board of VISSEM Electronics Co., Ltd. (빛샘전자) resolved a year-end cash dividend of KRW 100 per common share, with a total cash dividend of KRW 801,062,400 and a market dividend yield of 0.8%. The record date is Dec 31, 2026, and payment is scheduled for Apr 15, 2027, subject to approval at the shareholders' meeting planned for Mar 24, 2027.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 801m"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "0.8%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Apr 15, 2027"
+   },
+   {
+    "label": "Shares eligible for dividend",
+    "value": "8,010,624 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision like this typically means shareholders recorded on the record date are entitled to the stated per-share payment, subject to shareholder meeting approval and possible changes after external audit. The market dividend yield is calculated from a past one-week average share price and may change with the share price on the record date.",
+  "company_short": "VISSEM Electronics"
+ }
+}

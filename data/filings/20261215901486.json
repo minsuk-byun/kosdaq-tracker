@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901486",
+ "rcept_dt": "20261215",
+ "corp_code": "00264547",
+ "corp_name": "KG이니시스",
+ "corp_name_eng": "KGINICIS CO.,LTD.",
+ "stock_code": "035600",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901486",
+ "summary": {
+  "headline": "KGINICIS to cancel 735,946 treasury shares, est. KRW 7.07bn, on Mar 24, 2027",
+  "what_happened": "KGINICIS CO.,LTD.'s board resolved on Dec 15, 2026 to cancel 735,946 common shares that the company had already acquired as treasury stock. The cancellation is scheduled for Mar 24, 2027, and the estimated cancellation amount is KRW 7,072,441,060. The filing states that total issued shares will decrease, but the company's capital will not be reduced, and that the schedule may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "735,946"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "27,554,434"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 7.07bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Mar 24, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation of this type reduces the total number of issued shares, which changes each remaining share's proportional stake, while capital stock is unchanged. Such filings are often used to finalize the disposal of shares a company already holds, rather than to buy back new shares.",
+  "company_short": "KG Inicis"
+ }
+}

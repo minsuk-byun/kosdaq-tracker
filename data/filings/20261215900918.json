@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900918",
+ "rcept_dt": "20261215",
+ "corp_code": "00362122",
+ "corp_name": "나래나노텍",
+ "corp_name_eng": "NARAE NANOTECH CORPORATION",
+ "stock_code": "137080",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900918",
+ "summary": {
+  "headline": "Narae Nanotech signs KRW 7.19bn display equipment supply contract with AUO Corporation",
+  "what_happened": "On Dec 15, 2026, Narae Nanotech disclosed a single supply contract for display manufacturing equipment with AUO Corporation, a Taiwan-based display maker. The contract is unconditional, with a fixed contract amount of KRW 7.19bn, and runs from Dec 14, 2026 to Sep 30, 2028. The filing states the contract amount equals 13.19% of the company's 2025 consolidated revenue, and that the contract date reflects the date a purchase order was received from the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 7.19bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "13.19%"
+   },
+   {
+    "label": "2025 consolidated revenue (recent sales)",
+    "value": "KRW 54.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Sep 30, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "FOB 60%, 1st balance 20%, 2nd balance 20%"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are reported when they exceed a threshold relative to a company's recent revenue, giving investors visibility into the size of new business. Such filings generally indicate the scale of a company's order intake, though the timing of revenue recognition and the final amounts can depend on the contract schedule.",
+  "company_short": "Narae Nanotech"
+ }
+}

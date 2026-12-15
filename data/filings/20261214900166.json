@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900166",
+ "rcept_dt": "20261214",
+ "corp_code": "00765569",
+ "corp_name": "기가비스",
+ "corp_name_eng": "GigaVis Co., Ltd.",
+ "stock_code": "420770",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900166",
+ "summary": {
+  "headline": "GigaVis signs KRW 54bn supply contract for semiconductor substrate inspection equipment",
+  "what_happened": "GigaVis Co., Ltd. disclosed a single supply contract for semiconductor substrate inspection equipment with a Chinese semiconductor substrate manufacturer, a counterparty the filing states has no relationship with the company. The contract period runs from Dec 14, 2026 to Oct 15, 2029, and the filing notes the counterparty requested confidentiality, with the disclosure deferral lasting until Oct 15, 2029.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 54bn (USD 40.56m at KRW 1,331.50 per USD)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "103.00% of recent revenue of KRW 52.4bn (2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Oct 15, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "10% advance within 90 days after shipment; 80% interim within 90 days after customer receipt; 10% balance within 360 days after acceptance"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed by Korean listed companies are typically material when their value is large relative to the company's revenue, as this filing indicates. Such disclosures generally inform shareholders about potential future sales volume, though contract amounts and periods may change as work progresses, as the filing itself notes.",
+  "company_short": "GigaVis"
+ }
+}

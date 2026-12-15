@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215900649",
+ "rcept_dt": "20261215",
+ "corp_code": "01755259",
+ "corp_name": "피스피스스튜디오",
+ "corp_name_eng": "PIECE PEACE STUDIO Co., Ltd.",
+ "stock_code": "0117P0",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900649",
+ "summary": {
+  "headline": "PIECE PEACE STUDIO to cancel 509,160 treasury common shares on Dec 22, 2026",
+  "what_happened": "PIECE PEACE STUDIO Co., Ltd.'s board resolved on Dec 15, 2026 to cancel 509,160 common shares that the company had already acquired as treasury stock. The shares were received as a gratuitous gift from the largest shareholder on Dec 11, 2026, and the scheduled cancellation date is Dec 22, 2026. After cancellation, the total number of issued shares is stated to change to 11,824,911 common shares, with share capital unchanged.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "509,160 shares"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "12,334,071 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "11,824,911 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Book value of shares to be cancelled",
+    "value": "KRW 0"
+   },
+   {
+    "label": "Closing price on Dec 14, 2026 (reference)",
+    "value": "KRW 4,095 per share; implied amount KRW 2,085,010,200 (about KRW 2.09bn)"
+   }
+  ],
+  "why_it_matters": "A share cancellation reduces the total number of issued shares, so each remaining shareholder holds a larger proportion of the company, while share capital itself is not changed. Cancellations of treasury stock are generally disclosed as part of shareholder-return or value-enhancement measures under Korean commercial law, and the scheduled date may be changed depending on coordination with authorities.",
+  "company_short": "PIECE PEACE STUDIO"
+ }
+}

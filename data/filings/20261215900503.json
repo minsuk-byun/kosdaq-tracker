@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900503",
+ "rcept_dt": "20261215",
+ "corp_code": "01003040",
+ "corp_name": "케이사인",
+ "corp_name_eng": "KSIGN CO., Ltd.",
+ "stock_code": "192250",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900503",
+ "summary": {
+  "headline": "KSIGN CO., Ltd. declares KRW 600 cash dividend per common share, total KRW 4.0bn",
+  "what_happened": "On Dec 15, 2026, the board of KSIGN CO., Ltd. resolved a year-end cash dividend of KRW 600 per common share, with a total dividend amount of KRW 4,013,908,800. The record date is Dec 31, 2026, the shareholders' meeting is scheduled for Mar 25, 2027, and payment is expected on Apr 8, 2027, subject to shareholder approval.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 600"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 4,013,908,800"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.60%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Expected payment date",
+    "value": "Apr 8, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision like this typically means the board has proposed a payout that becomes final only after shareholder approval at the annual general meeting, and that shareholders on the record date are generally entitled to receive it. The amount may still change depending on the external audit and the meeting outcome.",
+  "company_short": "KSIGN"
+ }
+}

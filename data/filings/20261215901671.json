@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901671",
+ "rcept_dt": "20261215",
+ "corp_code": "00226547",
+ "corp_name": "오상자이엘",
+ "corp_name_eng": "OSANGJAIEL Co., Ltd",
+ "stock_code": "053980",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901671",
+ "summary": {
+  "headline": "OSANGJAIEL Co., Ltd sets KRW 100 per-share cash dividend, total KRW 1.9bn, record date Dec 31, 2026",
+  "what_happened": "On Dec 15, 2026, the board of OSANGJAIEL Co., Ltd resolved a year-end cash dividend of KRW 100 per common share, totaling KRW 1,897,269,800, with a record date of Dec 31, 2026. The dividend is subject to approval at the shareholders' meeting, and the payment date and meeting date have not yet been fixed; the filing states payment is expected within one month after the shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 1.9bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.47%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares eligible for dividend",
+    "value": "18,972,698"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision of this kind is a proposal that generally becomes payable to shareholders of record only after shareholders' meeting approval, and it may be revised following the external audit or the approval process. Shareholders on the record date are typically the ones entitled to receive the payment.",
+  "company_short": "OSANGJAIEL"
+ }
+}

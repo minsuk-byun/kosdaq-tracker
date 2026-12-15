@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214000457",
+ "rcept_dt": "20261214",
+ "corp_code": "01114586",
+ "corp_name": "셀레믹스",
+ "corp_name_eng": "Celemics, Inc.",
+ "stock_code": "331920",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000457",
+ "summary": {
+  "headline": "Celemics to issue 915,499 new shares to chairman Park Jong-gap; KRW 10.0bn raise for other-company securities",
+  "what_happened": "Celemics, Inc. announced a third-party allotment rights offering of 915,499 common shares at KRW 10,923 per share, approved by its board on Jun 24, 2026. The company's chairman, Park Jong-gap, is the designated subscriber, and the proceeds are earmarked for acquiring securities of other companies. The filing is a corrected version that moves the payment date to Mar 12, 2027, with the new shares scheduled to list on Apr 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "915,499 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 10,923"
+   },
+   {
+    "label": "Funds for acquisition of other-company securities",
+    "value": "KRW 10.0bn (9,999,995,577 won)"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Mar 12, 2027"
+   },
+   {
+    "label": "Scheduled listing of new shares",
+    "value": "Apr 8, 2027"
+   },
+   {
+    "label": "Lock-up period on new shares",
+    "value": "1 year (held in full at KSD)"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings add new shares to the company outside a general public offering, which can dilute existing shareholders' ownership and per-share value depending on the issue price and share count. Filings like this also show the intended use of funds and the chosen subscriber, which shareholders typically review when assessing dilution and governance.",
+  "company_short": "Celemics"
+ }
+}

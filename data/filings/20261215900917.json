@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900917",
+ "rcept_dt": "20261215",
+ "corp_code": "01571107",
+ "corp_name": "오픈엣지테크놀로지",
+ "corp_name_eng": "Openedges Technology, Inc.",
+ "stock_code": "394280",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900917",
+ "summary": {
+  "headline": "Openedges Technology signs KRW 2.28bn semiconductor IP licence contract with domestic chip firm",
+  "what_happened": "On Dec 15, 2026, Openedges Technology signed a semiconductor design asset (IP) licence contract with a domestic semiconductor company, running from Dec 15, 2026 to Dec 14, 2030. The fixed contract amount is KRW 2,279,587,500, equal to USD 1,725,000 converted at USD/KRW 1,321.50, and the filing states it equals 14.2% of the company's most recent annual revenue (2025 consolidated).",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 2.28bn (USD 1,725,000)"
+   },
+   {
+    "label": "Share of 2025 revenue",
+    "value": "14.2% (2025 consolidated revenue: KRW 16.06bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Dec 14, 2030"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "25% on signing; 25% by end of Jun 2027; 50% by end of Jun 2028"
+   },
+   {
+    "label": "Disclosure deferral",
+    "value": "Until Dec 14, 2030 (business confidentiality)"
+   }
+  ],
+  "why_it_matters": "In Korea, a single supply contract disclosed as a percentage of recent revenue gives shareholders a sense of its scale relative to the company's existing business, and the multi-year payment schedule and revenue recognition timing indicate when cash and sales would be recorded. Filings of this type are routine disclosures of contract terms and do not by themselves indicate future financial performance.",
+  "company_short": "Openedges Technology"
+ }
+}

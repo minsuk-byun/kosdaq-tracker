@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214801235",
+ "rcept_dt": "20261214",
+ "corp_code": "00116268",
+ "corp_name": "동성제약",
+ "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "002210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214801235",
+ "summary": {
+  "headline": "Dongsung Pharmaceutical amends Vietnam distribution deal; contract ends Dec 12, 2026 with 0% fulfilment",
+  "what_happened": "Dongsung Pharmaceutical filed a correction to its supply contract with DONG NAM DUOC NHI THIEN DUONG JOINT STOCK COMPANY in Vietnam, originally signed on Dec 12, 2023. The company stated that the contract period ended on Dec 12, 2026 because no agreement was reached on an extension, and that revenue recognised under the contract was KRW 0 as of the filing date, with the company attributing the non-performance to the product not being licensed locally.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 9,383,791,230 (approx. KRW 9.4bn)"
+   },
+   {
+    "label": "Revenue recognised as of Dec 14, 2026",
+    "value": "KRW 0 (fulfilment rate 0%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 12, 2023 to Dec 12, 2026"
+   },
+   {
+    "label": "Foreign-currency total",
+    "value": "USD 7,118,100"
+   },
+   {
+    "label": "Recent revenue (2022) and ratio",
+    "value": "KRW 93,328,194,834; 10.05% of revenue"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts usually indicate that previously disclosed expected sales have changed, such as when a contract expires, is not extended, or is not performed. For shareholders in Korea, such filings typically help clarify the revenue outlook from a specific overseas distribution arrangement.",
+  "company_short": "Dongsung Pharmaceutical"
+ }
+}

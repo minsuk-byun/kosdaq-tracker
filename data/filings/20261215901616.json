@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901616",
+ "rcept_dt": "20261215",
+ "corp_code": "00264547",
+ "corp_name": "KG이니시스",
+ "corp_name_eng": "KGINICIS CO.,LTD.",
+ "stock_code": "035600",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901616",
+ "summary": {
+  "headline": "KG Inicis declares KRW 770 per share cash dividend, total KRW 20.5bn, record date Dec 31, 2026",
+  "what_happened": "On Dec 15, 2026, the board of KG Inicis approved a year-end cash dividend of KRW 770 per common share, with a total dividend payout of KRW 20.5bn. The record date is Dec 31, 2026, and the dividend is to be paid within one month after the shareholders' meeting, whose date has not yet been set. The filing states that the dividend is a capital-reserve-funded reduction dividend and is designated as non-taxable under the cited Korean tax provisions.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 770"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 20.5bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "8.2%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind generally sets out the per-share payout, total amount, and record date that determine which shareholders are entitled to receive it, with the actual payment usually following shareholder approval. Investors typically review whether the dividend is funded from earnings or from capital reserves, as the tax treatment can differ.",
+  "company_short": "KG Inicis"
+ }
+}

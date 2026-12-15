@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800264",
+ "rcept_dt": "20261215",
+ "corp_code": "00447609",
+ "corp_name": "비에이치",
+ "corp_name_eng": "BHCo.,Ltd.",
+ "stock_code": "090460",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800264",
+ "summary": {
+  "headline": "BH Co., Ltd. approves KRW 250 per-share year-end cash dividend, total KRW 8.28bn",
+  "what_happened": "On Dec 15, 2026, BH Co., Ltd.'s board approved a year-end (결산) cash dividend of KRW 250 per common share, with a dividend record date of Dec 31, 2026. The total cash dividend is KRW 8,277,420,500 (about KRW 8.28bn), calculated on 33,109,682 shares after excluding treasury shares, and the figures may change depending on the outcome of the regular shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 8.28bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "1.5%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision like this typically means the company has proposed paying a cash distribution to shareholders registered on the record date, subject to approval at the regular shareholders' meeting, with payment generally made within one month after that meeting under the Commercial Act. Final amounts can change if shares are issued, treasury shares are acquired or disposed of, or conversion rights are exercised before the record date.",
+  "company_short": "BH Co., Ltd."
+ }
+}

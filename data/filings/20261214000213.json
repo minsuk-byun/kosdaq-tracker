@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214000213",
+ "rcept_dt": "20261214",
+ "corp_code": "00403793",
+ "corp_name": "바이브컴퍼니",
+ "corp_name_eng": "VAIV company Inc.",
+ "stock_code": "301300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000213",
+ "summary": {
+  "headline": "VAIV Company: KRW 3.0bn third-party rights offering of 1,827,628 new shares at KRW 1,636",
+  "what_happened": "VAIV Company's board approved on Nov 12, 2026 a third-party allotment rights offering of 1,827,628 common shares at KRW 1,636 per share, with payment due Nov 20, 2026 and listing expected Dec 21, 2026. The shares are allotted to KWAVE Global Value-Up Fund No. 2, which has voluntarily agreed to hold them for six months from electronic registration; the company amended the filing on Dec 14, 2026 to clarify this as a voluntary lock-up rather than a mandatory custody requirement.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,827,628"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,636"
+   },
+   {
+    "label": "Funds for acquisition of other company securities",
+    "value": "KRW 2.99bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Nov 20, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a selected investor rather than existing shareholders, which can increase the total number of shares outstanding and may dilute existing shareholders' ownership. Investors typically check the stated use of proceeds and any lock-up commitments by the allottee.",
+  "company_short": "VAIV Company"
+ }
+}

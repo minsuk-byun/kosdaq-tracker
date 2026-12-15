@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800559",
+ "rcept_dt": "20261214",
+ "corp_code": "00706715",
+ "corp_name": "미원홀딩스",
+ "corp_name_eng": "Miwon Holdings Co.,Ltd.",
+ "stock_code": "107590",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정(자회사의 주요경영사항)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800559",
+ "summary": {
+  "headline": "Miwon Holdings' unit to cancel 50,000 treasury shares worth KRW 6.98bn",
+  "what_happened": "On Dec 14, 2026, the board of Miwon Specialty Chemical Co., Ltd., a subsidiary of Miwon Holdings Co., Ltd., resolved to cancel 50,000 common shares from treasury stock, with an expected cancellation amount of KRW 6.98bn based on book value as of the board date. The scheduled cancellation date is Dec 16, 2026, and the filing notes the company's total issued shares will fall from 5,000,000 to 4,950,000 after cancellation, with no reduction in capital stock.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled",
+    "value": "50,000 common shares"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 6.98bn"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "5,000,000 common shares"
+   },
+   {
+    "label": "Issued shares after cancellation",
+    "value": "4,950,000 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "Treasury share cancellations in Korea reduce the total number of issued shares, which can change each shareholder's proportional ownership, while leaving capital stock unchanged. Companies typically state such cancellations are aimed at stabilizing share prices or enhancing shareholder value, and the cancellation date may be adjusted depending on coordination with regulators.",
+  "company_short": "Miwon Holdings"
+ }
+}

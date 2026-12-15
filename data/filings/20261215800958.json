@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800958",
+ "rcept_dt": "20261215",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800958",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 30.1bn share of Yeoju–Wonju rail civil works contract",
+  "what_happened": "Hanshin Construction disclosed on Dec 15, 2026 a supply contract for civil works on Section 2 of the Yeoju–Wonju double-track railway, with the Korea Rail Network Authority as counterparty. The filing states the company's share is 10% of a total contract value of KRW 300.7bn, or KRW 30.1bn excluding VAT. The contract was first disclosed now because a change agreement raised the amount above the disclosure threshold; the original contract was signed on Dec 26, 2023.",
+  "key_numbers": [
+   {
+    "label": "Company's share of contract (excl. VAT)",
+    "value": "KRW 30.1bn"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 300.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "2.6%"
+   },
+   {
+    "label": "Recent revenue",
+    "value": "KRW 1.15tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 26, 2023 to Dec 23, 2028"
+   }
+  ],
+  "why_it_matters": "Disclosures of large construction contract awards generally indicate the amount of future work a company has secured, which can affect its expected revenue over the contract period. Such filings also note that amounts and periods may change as construction progresses.",
+  "company_short": "Hanshin Construction"
+ }
+}

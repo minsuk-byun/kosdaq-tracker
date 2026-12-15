@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214000452",
+ "rcept_dt": "20261214",
+ "corp_code": "00206686",
+ "corp_name": "케이피엠테크",
+ "corp_name_eng": "KPM TECH CO., LTD.",
+ "stock_code": "042040",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000452",
+ "summary": {
+  "headline": "KPM TECH issues KRW 10bn private convertible bond (14th series), proceeds to repay 13th series CB",
+  "what_happened": "On Dec 14, 2026, KPM TECH CO., LTD. resolved by board decision to issue its 14th series unsecured private convertible bonds with a total face value of KRW 10bn, bearing 2.0% coupon and a 6.0% maturity yield, maturing Dec 22, 2029. The filing states the proceeds will be used as debt repayment funds (채무상환자금) for early redemption of the 13th series convertible bonds, with the buyer identified as Sangsangin Savings Bank (상상인저축은행).",
+  "key_numbers": [
+   {
+    "label": "Total face value of 14th series CB",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 3,871 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,583,311 shares (29.79% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "2.0% / 6.0%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can be converted into new shares at a set price, which may dilute existing shareholders' ownership if conversion occurs, and the bonds' terms (such as conversion price adjustments and put/call options) determine how that dilution and repayment may proceed. Private placements of this kind are typically placed with selected investors rather than offered to the general public.",
+  "company_short": "KPM TECH"
+ }
+}

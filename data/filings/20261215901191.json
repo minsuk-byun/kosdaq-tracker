@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901191",
+ "rcept_dt": "20261215",
+ "corp_code": "00111838",
+ "corp_name": "대원",
+ "corp_name_eng": "DAEWON CO., LTD.",
+ "stock_code": "007680",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901191",
+ "summary": {
+  "headline": "Daewon Co. wins KRW 14.7bn Busan sewer pipeline supply contract, 13.11% of recent revenue",
+  "what_happened": "Daewon Co., Ltd. disclosed a single supply contract for the new construction (expansion) of the sewer pipeline network in the Gamcheon-dong area of Busan Metropolitan City, with the Busan Metropolitan City Construction Headquarters as the counterparty. The contract was received on Dec 14, 2026, is not conditional, and runs from Dec 29, 2026 to Dec 26, 2030, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 14.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.11%"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 112.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Dec 26, 2030"
+   },
+   {
+    "label": "Contract date (order received)",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report newly awarded orders above a materiality threshold, giving shareholders information on the scale of a company's new business relative to its revenue. The stated contract amount and period may be subject to change under the terms of the underlying construction contract.",
+  "company_short": "Daewon Co."
+ }
+}

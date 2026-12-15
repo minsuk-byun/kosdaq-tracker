@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215801611",
+ "rcept_dt": "20261215",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801611",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends Chuncheon–Sokcho rail contract value to KRW 249.5bn (8.38% of sales)",
+  "what_happened": "Kye-Ryong Construction Industrial filed a correction to its earlier single-sales supply contract disclosure, revising the contract amount for the Chuncheon–Sokcho railway construction Section 6 subgrade works from KRW 238.7bn to KRW 249.5bn. The company's share (77.78%) of the total contract value, which was revised from KRW 306.9bn to KRW 320.8bn, is included in the figure, with VAT included. The contract was awarded by the Korea National Railway on Jun 25, 2024 and runs from Jun 26, 2024 to Mar 26, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 249.5bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 238.7bn"
+   },
+   {
+    "label": "Revised total contract value",
+    "value": "KRW 320.8bn"
+   },
+   {
+    "label": "Share of recent sales (revised)",
+    "value": "8.38%"
+   },
+   {
+    "label": "Company's share of total contract",
+    "value": "77.78%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 26, 2024 to Mar 26, 2029"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction to a supply contract disclosure typically reflects a change in the contract value or terms as stated by the company, and such changes can affect the reported revenue scale of a construction firm. Investors generally look at these filings to understand the size and timing of a company's order backlog.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

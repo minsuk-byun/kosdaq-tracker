@@ -5118,5 +5118,755 @@
   "est_dt": "19570712",
   "hm_url": "www.knco.co.kr",
   "induty_code": "2032"
+ },
+ "01110182": {
+  "corp_name": "(주)에스씨엘사이언스",
+  "corp_name_eng": "SCL Science Inc.",
+  "stock_code": "246960",
+  "corp_cls": "K",
+  "ceo_nm": "이경률, 백세연 (각자대표)",
+  "est_dt": "20100419",
+  "hm_url": "www.innotherapy.com",
+  "induty_code": "213"
+ },
+ "01231786": {
+  "corp_name": "(주)엑스페릭스",
+  "corp_name_eng": "Xperix Inc.",
+  "stock_code": "317770",
+  "corp_cls": "K",
+  "ceo_nm": "윤상철",
+  "est_dt": "20170403",
+  "hm_url": "www.xperix.com",
+  "induty_code": "262"
+ },
+ "00479787": {
+  "corp_name": "(주)인텍플러스",
+  "corp_name_eng": "INTEKPLUS CO., LTD",
+  "stock_code": "064290",
+  "corp_cls": "K",
+  "ceo_nm": "이상윤",
+  "est_dt": "19951013",
+  "hm_url": "www.intekplus.com",
+  "induty_code": "292"
+ },
+ "00186452": {
+  "corp_name": "(주)광무",
+  "corp_name_eng": "Kwangmu Co.,Ltd.",
+  "stock_code": "029480",
+  "corp_cls": "K",
+  "ceo_nm": "우승용",
+  "est_dt": "19910527",
+  "hm_url": "www.kdccorp.co.kr",
+  "induty_code": "26410"
+ },
+ "00226547": {
+  "corp_name": "오상자이엘(주)",
+  "corp_name_eng": "OSANGJAIEL Co., Ltd",
+  "stock_code": "053980",
+  "corp_cls": "K",
+  "ceo_nm": "이국래,김선기(각자 대표이사)",
+  "est_dt": "19930312",
+  "hm_url": "www.osangjaiel.co.kr",
+  "induty_code": "582"
+ },
+ "01113718": {
+  "corp_name": "올릭스 주식회사",
+  "corp_name_eng": "OliX Pharmaceuticals, Inc.",
+  "stock_code": "226950",
+  "corp_cls": "K",
+  "ceo_nm": "이동기",
+  "est_dt": "20100226",
+  "hm_url": "www.olixpharma.com",
+  "induty_code": "70113"
+ },
+ "00485177": {
+  "corp_name": "(주)일진파워",
+  "corp_name_eng": "ILJIN POWER CO., LTD.",
+  "stock_code": "094820",
+  "corp_cls": "K",
+  "ceo_nm": "이광섭",
+  "est_dt": "19900207",
+  "hm_url": "ijeng.com",
+  "induty_code": "423"
+ },
+ "00306454": {
+  "corp_name": "한국정보인증(주)",
+  "corp_name_eng": "KOREA INFORMATION CERTIFICATE AUTHORITY, INCORPORATED",
+  "stock_code": "053300",
+  "corp_cls": "K",
+  "ceo_nm": "조태묵",
+  "est_dt": "19990702",
+  "hm_url": "www.kica.co.kr",
+  "induty_code": "58221"
+ },
+ "01203808": {
+  "corp_name": "에이피시스템(주)",
+  "corp_name_eng": "Advanced Process Systems Corporation",
+  "stock_code": "265520",
+  "corp_cls": "K",
+  "ceo_nm": "Yoo Ho Sun",
+  "est_dt": "20170302",
+  "hm_url": "www.apsystems.co.kr",
+  "induty_code": "29272"
+ },
+ "00327396": {
+  "corp_name": "(주)옵트론텍",
+  "corp_name_eng": "OPTRONTEC Inc.",
+  "stock_code": "082210",
+  "corp_cls": "K",
+  "ceo_nm": "최상호",
+  "est_dt": "19990526",
+  "hm_url": "www.optrontec.com",
+  "induty_code": "273"
+ },
+ "00264547": {
+  "corp_name": "(주)케이지이니시스",
+  "corp_name_eng": "KGINICIS CO.,LTD.",
+  "stock_code": "035600",
+  "corp_cls": "K",
+  "ceo_nm": "이선재",
+  "est_dt": "19981103",
+  "hm_url": "www.inicis.com",
+  "induty_code": "58221"
+ },
+ "00552859": {
+  "corp_name": "에이치엘비테라퓨틱스(주)",
+  "corp_name_eng": "HLB Therapeutics Co.,Ltd.",
+  "stock_code": "115450",
+  "corp_cls": "K",
+  "ceo_nm": "안기홍",
+  "est_dt": "20000607",
+  "hm_url": "-",
+  "induty_code": "467"
+ },
+ "00366137": {
+  "corp_name": "케이지에코솔루션(주)",
+  "corp_name_eng": "KG Eco Solution Co., Ltd.",
+  "stock_code": "151860",
+  "corp_cls": "K",
+  "ceo_nm": "박생근",
+  "est_dt": "19991029",
+  "hm_url": "kgecosolution.co.kr/K/main/",
+  "induty_code": "302"
+ },
+ "01497142": {
+  "corp_name": "엠아이큐브솔루션 주식회사",
+  "corp_name_eng": "MICUBE SOLUTION, INC.",
+  "stock_code": "373170",
+  "corp_cls": "K",
+  "ceo_nm": "심효준",
+  "est_dt": "20050823",
+  "hm_url": "www.micube.co.kr",
+  "induty_code": "58221"
+ },
+ "00250137": {
+  "corp_name": "(주)와이어블",
+  "corp_name_eng": "Wiable Corp.",
+  "stock_code": "065530",
+  "corp_cls": "K",
+  "ceo_nm": "장병권, 김문환(각자대표이사)",
+  "est_dt": "19961230",
+  "hm_url": "www.wiable.co.kr",
+  "induty_code": "61299"
+ },
+ "01336461": {
+  "corp_name": "주식회사 뉴로메카",
+  "corp_name_eng": "Neuromeka Co., Ltd.",
+  "stock_code": "348340",
+  "corp_cls": "K",
+  "ceo_nm": "박종훈",
+  "est_dt": "20130214",
+  "hm_url": "www.neuromeka.com",
+  "induty_code": "29280"
+ },
+ "00242712": {
+  "corp_name": "엘컴텍(주)",
+  "corp_name_eng": "ELCOMTEC CO.,LTD",
+  "stock_code": "037950",
+  "corp_cls": "K",
+  "ceo_nm": "김충섭",
+  "est_dt": "19910913",
+  "hm_url": "www.elcomtec.co.kr",
+  "induty_code": "26291"
+ },
+ "00583026": {
+  "corp_name": "(주)멤레이비티",
+  "corp_name_eng": "MemRAY BT Co., LTD.",
+  "stock_code": "072770",
+  "corp_cls": "K",
+  "ceo_nm": "이연상, 송승호 (각자 대표이사)",
+  "est_dt": "19980303",
+  "hm_url": "www.neodian.co.kr",
+  "induty_code": "620"
+ },
+ "00350048": {
+  "corp_name": "오성첨단소재(주)",
+  "corp_name_eng": "OSUNG ADVANCED MATERIALS CO., LTD.",
+  "stock_code": "052420",
+  "corp_cls": "K",
+  "ceo_nm": "김두인",
+  "est_dt": "19940622",
+  "hm_url": "www.osungam.com",
+  "induty_code": "222"
+ },
+ "00350482": {
+  "corp_name": "성우테크론(주)",
+  "corp_name_eng": "SUNGWOO TECHRON COMPANY",
+  "stock_code": "045300",
+  "corp_cls": "K",
+  "ceo_nm": "박찬홍",
+  "est_dt": "19970401",
+  "hm_url": "www.swmv.co.kr",
+  "induty_code": "2629"
+ },
+ "00490151": {
+  "corp_name": "(주)파트론",
+  "corp_name_eng": "PARTRONCO.,LTD",
+  "stock_code": "091700",
+  "corp_cls": "K",
+  "ceo_nm": "Kim Jong-koo, Kim Won-keun",
+  "est_dt": "20030128",
+  "hm_url": "www.partron.co.kr",
+  "induty_code": "2629"
+ },
+ "00447502": {
+  "corp_name": "(주)바이오톡스텍",
+  "corp_name_eng": "BiotoxtechCo.,Ltd.",
+  "stock_code": "086040",
+  "corp_cls": "K",
+  "ceo_nm": "강종구",
+  "est_dt": "20000823",
+  "hm_url": "www.biotoxtech.com",
+  "induty_code": "70113"
+ },
+ "00402110": {
+  "corp_name": "(주)시큐브",
+  "corp_name_eng": "SECUVE Co., Ltd.",
+  "stock_code": "131090",
+  "corp_cls": "K",
+  "ceo_nm": "이규호",
+  "est_dt": "20000323",
+  "hm_url": "www.secuve.com",
+  "induty_code": "58221"
+ },
+ "00159342": {
+  "corp_name": "한국정보통신(주)",
+  "corp_name_eng": "KoreaInformation&Communication",
+  "stock_code": "025770",
+  "corp_cls": "K",
+  "ceo_nm": "임명수",
+  "est_dt": "19860509",
+  "hm_url": "www.kicc.co.kr",
+  "induty_code": "61299"
+ },
+ "00261373": {
+  "corp_name": "(주)마크로젠",
+  "corp_name_eng": "Macrogen, Inc.",
+  "stock_code": "038290",
+  "corp_cls": "K",
+  "ceo_nm": "서정선, 김창훈, 이응룡 (각자 대표이사)",
+  "est_dt": "19970605",
+  "hm_url": "www.macrogen.com",
+  "induty_code": "73909"
+ },
+ "00405278": {
+  "corp_name": "(주)케이지파이낸셜",
+  "corp_name_eng": "KG Financial Co., Ltd.",
+  "stock_code": "046440",
+  "corp_cls": "K",
+  "ceo_nm": "유승용",
+  "est_dt": "20000317",
+  "hm_url": "www.mobilians.co.kr",
+  "induty_code": "582"
+ },
+ "01571107": {
+  "corp_name": "오픈엣지테크놀로지 주식회사",
+  "corp_name_eng": "Openedges Technology, Inc.",
+  "stock_code": "394280",
+  "corp_cls": "K",
+  "ceo_nm": "이성현",
+  "est_dt": "20171206",
+  "hm_url": "www.openedges.com",
+  "induty_code": "582"
+ },
+ "00362122": {
+  "corp_name": "주식회사 나래나노텍",
+  "corp_name_eng": "NARAE NANOTECH CORPORATION",
+  "stock_code": "137080",
+  "corp_cls": "K",
+  "ceo_nm": "김민호,김추호 각자대표이사",
+  "est_dt": "19951211",
+  "hm_url": "www.naraenano.co.kr",
+  "induty_code": "292"
+ },
+ "00364740": {
+  "corp_name": "(주)머큐리",
+  "corp_name_eng": "MERCURY CORPORATION",
+  "stock_code": "100590",
+  "corp_cls": "K",
+  "ceo_nm": "양승환, 권순태(각자대표)",
+  "est_dt": "20000821",
+  "hm_url": "www.mercury.co.kr",
+  "induty_code": "2642"
+ },
+ "01243161": {
+  "corp_name": "(주)인산가",
+  "corp_name_eng": "INSAN Inc.",
+  "stock_code": "277410",
+  "corp_cls": "K",
+  "ceo_nm": "김윤세",
+  "est_dt": "20170726",
+  "hm_url": "www.insanga.co.kr",
+  "induty_code": "108"
+ },
+ "00264635": {
+  "corp_name": "에스넷시스템(주)",
+  "corp_name_eng": "S NET SYSTEMS.INC",
+  "stock_code": "038680",
+  "corp_cls": "K",
+  "ceo_nm": "김형우, 이남작(각자대표)",
+  "est_dt": "19990208",
+  "hm_url": "www.snetsystems.co.kr",
+  "induty_code": "62021"
+ },
+ "01524507": {
+  "corp_name": "(주)핀텔",
+  "corp_name_eng": "Pintel Co.,Ltd.",
+  "stock_code": "291810",
+  "corp_cls": "K",
+  "ceo_nm": "김동기",
+  "est_dt": "20150904",
+  "hm_url": "www.pintel.co.kr/html/index/",
+  "induty_code": "58222"
+ },
+ "00875237": {
+  "corp_name": "주식회사 씨앤투스",
+  "corp_name_eng": "CNTUS Co., Ltd",
+  "stock_code": "352700",
+  "corp_cls": "K",
+  "ceo_nm": "하춘욱",
+  "est_dt": "20030527",
+  "hm_url": "cntus.com",
+  "induty_code": "205"
+ },
+ "01326224": {
+  "corp_name": "(주)원바이오젠",
+  "corp_name_eng": "Wonbiogen Co.,Ltd.",
+  "stock_code": "307280",
+  "corp_cls": "K",
+  "ceo_nm": "김원일",
+  "est_dt": "20180903",
+  "hm_url": "wonbiogen.co.kr",
+  "induty_code": "213"
+ },
+ "01003040": {
+  "corp_name": "(주)케이사인",
+  "corp_name_eng": "KSIGN CO., Ltd.",
+  "stock_code": "192250",
+  "corp_cls": "K",
+  "ceo_nm": "구자동, 최현철(각자 대표이사)",
+  "est_dt": "20131226",
+  "hm_url": "없음",
+  "induty_code": "58221"
+ },
+ "00297448": {
+  "corp_name": "(주)플래스크",
+  "corp_name_eng": "Flask Co., Ltd.",
+  "stock_code": "041590",
+  "corp_cls": "K",
+  "ceo_nm": "윤수아, 장성환 (각자대표)",
+  "est_dt": "19981228",
+  "hm_url": "www.flask.global",
+  "induty_code": "424"
+ },
+ "01157235": {
+  "corp_name": "(주)아스타",
+  "corp_name_eng": "ASTA Co., Ltd.",
+  "stock_code": "246720",
+  "corp_cls": "K",
+  "ceo_nm": "조응준",
+  "est_dt": "20060127",
+  "hm_url": "www.astams.com",
+  "induty_code": "213"
+ },
+ "00450931": {
+  "corp_name": "우양에이치씨(주)",
+  "corp_name_eng": "WOOYANG HC CO.,LTD.",
+  "stock_code": "101970",
+  "corp_cls": "K",
+  "ceo_nm": "김진태",
+  "est_dt": "19961001",
+  "hm_url": "www.wooyang.co.kr",
+  "induty_code": "2512"
+ },
+ "00136165": {
+  "corp_name": "(주)스페코",
+  "corp_name_eng": "Speco",
+  "stock_code": "013810",
+  "corp_cls": "K",
+  "ceo_nm": "이열",
+  "est_dt": "19790207",
+  "hm_url": "www.speco.co.kr",
+  "induty_code": "29229"
+ },
+ "00220686": {
+  "corp_name": "(주)에스피지",
+  "corp_name_eng": "SPG CO., LTD",
+  "stock_code": "058610",
+  "corp_cls": "K",
+  "ceo_nm": "이준호, 여영길(각자 대표이사)",
+  "est_dt": "19910321",
+  "hm_url": "www.spg.co.kr",
+  "induty_code": "28111"
+ },
+ "00190321": {
+  "corp_name": "(주)케이티",
+  "corp_name_eng": "KT CORPORATION",
+  "stock_code": "030200",
+  "corp_cls": "Y",
+  "ceo_nm": "박윤영",
+  "est_dt": "19811210",
+  "hm_url": "www.kt.com",
+  "induty_code": "612"
+ },
+ "00101220": {
+  "corp_name": "KG케미칼(주)",
+  "corp_name_eng": "KG Chemical Corporation",
+  "stock_code": "001390",
+  "corp_cls": "Y",
+  "ceo_nm": "곽정현, 김재익",
+  "est_dt": "19541231",
+  "hm_url": "www.kgchem.co.kr",
+  "induty_code": "201"
+ },
+ "00115676": {
+  "corp_name": "KG스틸(주)",
+  "corp_name_eng": "KG DONGBUSTEEL CO., LTD.",
+  "stock_code": "016380",
+  "corp_cls": "Y",
+  "ceo_nm": "김성일",
+  "est_dt": "19821027",
+  "hm_url": "kg-steel.co.kr",
+  "induty_code": "24122"
+ },
+ "00139764": {
+  "corp_name": "(주)에넥스",
+  "corp_name_eng": "ENEX CO.,LTD",
+  "stock_code": "011090",
+  "corp_cls": "Y",
+  "ceo_nm": "한정수, 박성은(각자대표)",
+  "est_dt": "19760304",
+  "hm_url": "www.enex.co.kr",
+  "induty_code": "32021"
+ },
+ "01323032": {
+  "corp_name": "케이지모빌리티플랫폼(주)",
+  "corp_name_eng": "KG Mobility Platform Co., Ltd.",
+  "stock_code": "381970",
+  "corp_cls": "Y",
+  "ceo_nm": "정인국(대표이사)",
+  "est_dt": "20171129",
+  "hm_url": "www.kcar.com",
+  "induty_code": "45120"
+ },
+ "00105606": {
+  "corp_name": "(주)금호에이치티",
+  "corp_name_eng": "Kumho HT, Inc.",
+  "stock_code": "214330",
+  "corp_cls": "Y",
+  "ceo_nm": "김진곤, 김두인(각자대표)",
+  "est_dt": "19890701",
+  "hm_url": "www.kumhoht.co.kr",
+  "induty_code": "303"
+ },
+ "00125150": {
+  "corp_name": "SGC에너지(주)",
+  "corp_name_eng": "SGC Energy Co.,Ltd.",
+  "stock_code": "005090",
+  "corp_cls": "Y",
+  "ceo_nm": "이우성, 박준영, 이복영",
+  "est_dt": "19670627",
+  "hm_url": "www.sgcenergy.co.kr",
+  "induty_code": "351"
+ },
+ "00447609": {
+  "corp_name": "(주)비에이치",
+  "corp_name_eng": "BHCo.,Ltd.",
+  "stock_code": "090460",
+  "corp_cls": "Y",
+  "ceo_nm": "최영식",
+  "est_dt": "19990310",
+  "hm_url": "www.bhe.co.kr",
+  "induty_code": "2622"
+ },
+ "00111218": {
+  "corp_name": "KD(주)",
+  "corp_name_eng": "KD Corporation",
+  "stock_code": "044180",
+  "corp_cls": "K",
+  "ceo_nm": "안태일",
+  "est_dt": "19740806",
+  "hm_url": "kdcon.co.kr",
+  "induty_code": "411"
+ },
+ "01315042": {
+  "corp_name": "(주)시선에이아이",
+  "corp_name_eng": "SECERN AI Co., Ltd.",
+  "stock_code": "340810",
+  "corp_cls": "K",
+  "ceo_nm": "남운성",
+  "est_dt": "20100531",
+  "hm_url": "http://www.cubox.ai",
+  "induty_code": "58221"
+ },
+ "00236863": {
+  "corp_name": "(주)희림종합건축사사무소",
+  "corp_name_eng": "Heerim Architects & Planners",
+  "stock_code": "037440",
+  "corp_cls": "K",
+  "ceo_nm": "정영균, 권기재 (각자대표)",
+  "est_dt": "19960730",
+  "hm_url": "www.heerim.com",
+  "induty_code": "72111"
+ },
+ "00206686": {
+  "corp_name": "(주)케이피엠테크",
+  "corp_name_eng": "KPM TECH CO., LTD.",
+  "stock_code": "042040",
+  "corp_cls": "K",
+  "ceo_nm": "김지훈",
+  "est_dt": "19781228",
+  "hm_url": "www.kpmtech.co.kr",
+  "induty_code": "467"
+ },
+ "01605529": {
+  "corp_name": "(주)버넥트",
+  "corp_name_eng": "VIRNECT Co., Ltd.",
+  "stock_code": "438700",
+  "corp_cls": "K",
+  "ceo_nm": "하태진",
+  "est_dt": "20161004",
+  "hm_url": "www.virnect.com",
+  "induty_code": "58222"
+ },
+ "00975290": {
+  "corp_name": "(주)에이스토리",
+  "corp_name_eng": "ASTORY Co., Ltd.",
+  "stock_code": "241840",
+  "corp_cls": "K",
+  "ceo_nm": "이상백",
+  "est_dt": "20040106",
+  "hm_url": "www.astory.co.kr",
+  "induty_code": "591"
+ },
+ "00362201": {
+  "corp_name": "(주)세운메디칼",
+  "corp_name_eng": "SEWOONMEDICAL CO,. LTD.",
+  "stock_code": "100700",
+  "corp_cls": "K",
+  "ceo_nm": "이재희",
+  "est_dt": "19820806",
+  "hm_url": "SEWOONMEDICAL.CO.KR",
+  "induty_code": "213"
+ },
+ "00264671": {
+  "corp_name": "(주)세중",
+  "corp_name_eng": "SEJOONG CO., LTD.",
+  "stock_code": "039310",
+  "corp_cls": "K",
+  "ceo_nm": "천세전",
+  "est_dt": "19951207",
+  "hm_url": "www.sejoong.com",
+  "induty_code": "582"
+ },
+ "00445841": {
+  "corp_name": "(주)MDS테크",
+  "corp_name_eng": "MDS Tech Inc.",
+  "stock_code": "086960",
+  "corp_cls": "K",
+  "ceo_nm": "이창열, 이정승",
+  "est_dt": "19981229",
+  "hm_url": "www.mdstech.co.kr",
+  "induty_code": "58221"
+ },
+ "01584934": {
+  "corp_name": "(주)핑거스토리",
+  "corp_name_eng": "Finger Story CO., LTD.",
+  "stock_code": "417180",
+  "corp_cls": "K",
+  "ceo_nm": "라현성",
+  "est_dt": "20180308",
+  "hm_url": "www.mootoon.co.kr",
+  "induty_code": "63991"
+ },
+ "01693922": {
+  "corp_name": "(주)지슨",
+  "corp_name_eng": "GITSN, Inc.",
+  "stock_code": "446840",
+  "corp_cls": "K",
+  "ceo_nm": "한동진",
+  "est_dt": "20221007",
+  "hm_url": "www.gitsn.com",
+  "induty_code": "272"
+ },
+ "00229021": {
+  "corp_name": "(주)인성정보",
+  "corp_name_eng": "INSUNG INFORMATION CO., LTD",
+  "stock_code": "033230",
+  "corp_cls": "K",
+  "ceo_nm": "조승필",
+  "est_dt": "19920210",
+  "hm_url": "www.insunginfo.co.kr",
+  "induty_code": "62021"
+ },
+ "00877174": {
+  "corp_name": "(주)마크로밀엠브레인",
+  "corp_name_eng": "Macromill Embrain Co., Ltd.",
+  "stock_code": "169330",
+  "corp_cls": "K",
+  "ceo_nm": "최인수",
+  "est_dt": "19981012",
+  "hm_url": "embrain.com/",
+  "induty_code": "71400"
+ },
+ "01745173": {
+  "corp_name": "(주)이노테크",
+  "corp_name_eng": "INNOTECH Co.,Ltd",
+  "stock_code": "469610",
+  "corp_cls": "K",
+  "ceo_nm": "장석준",
+  "est_dt": "20130604",
+  "hm_url": "www.innotech2013.com/",
+  "induty_code": "29299"
+ },
+ "01551042": {
+  "corp_name": "주식회사 애드포러스",
+  "corp_name_eng": "ADforus Co., Ltd.",
+  "stock_code": "397810",
+  "corp_cls": "K",
+  "ceo_nm": "이은현",
+  "est_dt": "20140704",
+  "hm_url": "www.adforus.co.kr",
+  "induty_code": "713"
+ },
+ "00359261": {
+  "corp_name": "빛샘전자(주)",
+  "corp_name_eng": "VISSEM Electronics Co., Ltd.",
+  "stock_code": "072950",
+  "corp_cls": "K",
+  "ceo_nm": "강만준, 강명구 (각자대표)",
+  "est_dt": "19981103",
+  "hm_url": "www.vissem.com",
+  "induty_code": "262"
+ },
+ "01344363": {
+  "corp_name": "(주)다원넥스뷰",
+  "corp_name_eng": "DAWON NEXVIEW CO.,LTD.",
+  "stock_code": "323350",
+  "corp_cls": "K",
+  "ceo_nm": "남기중",
+  "est_dt": "20091120",
+  "hm_url": "www.nexview.co.kr",
+  "induty_code": "292"
+ },
+ "00162832": {
+  "corp_name": "한일단조공업(주)",
+  "corp_name_eng": "HanilForgingIndustrial",
+  "stock_code": "024740",
+  "corp_cls": "K",
+  "ceo_nm": "박정영",
+  "est_dt": "19660516",
+  "hm_url": "www.hifg.co.kr",
+  "induty_code": "303"
+ },
+ "00352499": {
+  "corp_name": "(주)링네트",
+  "corp_name_eng": "RingNet Co., Ltd.",
+  "stock_code": "042500",
+  "corp_cls": "K",
+  "ceo_nm": "이주석, 이정민 (각자대표)",
+  "est_dt": "20000401",
+  "hm_url": "www.ringnet.co.kr",
+  "induty_code": "62021"
+ },
+ "00194947": {
+  "corp_name": "한전산업개발(주)",
+  "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+  "stock_code": "130660",
+  "corp_cls": "Y",
+  "ceo_nm": "함흥규",
+  "est_dt": "19900411",
+  "hm_url": "www.kepid.co.kr",
+  "induty_code": "72129"
+ },
+ "00110893": {
+  "corp_name": "대신증권(주)",
+  "corp_name_eng": "DAISHIN SECURITIES CO.,LTD",
+  "stock_code": "003540",
+  "corp_cls": "Y",
+  "ceo_nm": "진승욱",
+  "est_dt": "19620727",
+  "hm_url": "www.daishin.com",
+  "induty_code": "66121"
+ },
+ "00103510": {
+  "corp_name": "인지컨트롤스(주)",
+  "corp_name_eng": "INZI CONTROLS CO.,LTD",
+  "stock_code": "023800",
+  "corp_cls": "Y",
+  "ceo_nm": "정혜승, 강혁진(각자대표이사)",
+  "est_dt": "19780131",
+  "hm_url": "www.inzi.co.kr",
+  "induty_code": "30310"
+ },
+ "00122348": {
+  "corp_name": "(주)방림",
+  "corp_name_eng": "PANGRIM CO.,LTD",
+  "stock_code": "003610",
+  "corp_cls": "Y",
+  "ceo_nm": "서재희 대표집행임원",
+  "est_dt": "19621205",
+  "hm_url": "www.pangrim.com",
+  "induty_code": "132"
+ },
+ "01234297": {
+  "corp_name": "미원스페셜티케미칼(주)",
+  "corp_name_eng": "Miwon Specialty Chemical Co., Ltd.",
+  "stock_code": "268280",
+  "corp_cls": "Y",
+  "ceo_nm": "배원, 김태준(각자대표)",
+  "est_dt": "20170501",
+  "hm_url": "www.miramer.co.kr",
+  "induty_code": "201"
+ },
+ "00435312": {
+  "corp_name": "(주)하이스틸",
+  "corp_name_eng": "HISTEEL CO., LTD",
+  "stock_code": "071090",
+  "corp_cls": "Y",
+  "ceo_nm": "엄정근",
+  "est_dt": "20030101",
+  "hm_url": "www.histeel.co.kr",
+  "induty_code": "2413"
+ },
+ "00188089": {
+  "corp_name": "(주)한섬",
+  "corp_name_eng": "HANDSOME CORPORATION",
+  "stock_code": "020000",
+  "corp_cls": "Y",
+  "ceo_nm": "김민덕",
+  "est_dt": "19870525",
+  "hm_url": "www.handsome.co.kr",
+  "induty_code": "14112"
+ },
+ "00210856": {
+  "corp_name": "(주)코아스",
+  "corp_name_eng": "KOAS CO., LTD",
+  "stock_code": "071950",
+  "corp_cls": "Y",
+  "ceo_nm": "임재철",
+  "est_dt": "19920724",
+  "hm_url": "www.ikoas.com",
+  "induty_code": "320"
  }
 }

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901182",
+ "rcept_dt": "20261215",
+ "corp_code": "00479787",
+ "corp_name": "인텍플러스",
+ "corp_name_eng": "INTEKPLUS CO., LTD",
+ "stock_code": "064290",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901182",
+ "summary": {
+  "headline": "INTEKPLUS corrects supply contract: semiconductor inspection equipment, KRW 19.4bn after customer-requested change",
+  "what_happened": "INTEKPLUS amended a single supply contract for semiconductor exterior inspection equipment, with the reason stated as a change requested by the customer. The corrected confirmed contract amount is KRW 19.4bn, down from the previously reported KRW 21.9bn, and the contract was signed on Jul 1, 2026 with a counterparty described as an overseas semiconductor-related company.",
+  "key_numbers": [
+   {
+    "label": "Corrected confirmed contract amount",
+    "value": "KRW 19.4bn (previously KRW 21.9bn)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "21.59% (previously 24.43%)"
+   },
+   {
+    "label": "Total contract value in USD",
+    "value": "USD 12,513,884 (previously USD 14,160,984)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2026 to Jul 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "80% within 90 days after delivery; 20% within 90 days after acceptance approval"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea typically reflect changes in contract scope or price agreed with the customer, and they are disclosed so shareholders can see updated contract values and their relation to reported revenue. Such amendments may alter the expected size or timing of revenue from the contract.",
+  "company_short": "INTEKPLUS"
+ }
+}

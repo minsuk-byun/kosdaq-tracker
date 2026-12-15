@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000452",
+ "rcept_dt": "20261215",
+ "corp_code": "01113718",
+ "corp_name": "올릭스",
+ "corp_name_eng": "OliX Pharmaceuticals, Inc.",
+ "stock_code": "226950",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000452",
+ "summary": {
+  "headline": "OliX Pharmaceuticals: KRW 40.5bn third-party rights offering via convertible preferred shares (Dec 15, 2026)",
+  "what_happened": "On Dec 15, 2026, OliX Pharmaceuticals' board resolved to issue 370,000 registered convertible preferred shares to third parties via a private placement, at an issue price of KRW 109,516 per share. The company stated the proceeds will be used for research and development costs, with payment due Dec 29, 2026, and the conversion period running from Dec 30, 2027 to Dec 29, 2031.",
+  "key_numbers": [
+   {
+    "label": "Shares issued",
+    "value": "370,000 convertible preferred shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 109,516"
+   },
+   {
+    "label": "Planned funds for operating capital",
+    "value": "KRW 40.52bn"
+   },
+   {
+    "label": "Minimum annual cash dividend (preferred)",
+    "value": "1.0% of par value"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment issues new shares to selected investors rather than existing shareholders, so existing holders' ownership percentage may be diluted, and convertible instruments can add further future dilution depending on conversion terms. Filings like this typically disclose the purpose of funds, pricing basis, and conversion adjustment terms so shareholders can assess potential effects.",
+  "company_short": "OliX Pharmaceuticals"
+ }
+}

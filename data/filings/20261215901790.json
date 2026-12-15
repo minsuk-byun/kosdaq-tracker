@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901790",
+ "rcept_dt": "20261215",
+ "corp_code": "00479787",
+ "corp_name": "인텍플러스",
+ "corp_name_eng": "INTEKPLUS CO., LTD",
+ "stock_code": "064290",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901790",
+ "summary": {
+  "headline": "INTEKPLUS amends single supply contract for semiconductor inspection equipment to KRW 19.6bn",
+  "what_happened": "INTEKPLUS filed a corrected disclosure for a single supply contract for semiconductor exterior inspection equipment, made at the customer's request. The confirmed contract amount was revised from KRW 19,376,497,986 to KRW 19,600,706,306, and the contract end date was changed from Jul 30, 2027 to Apr 10, 2028. The contract was signed on Jul 1, 2026 with an overseas semiconductor-related company.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 19.6bn (previously KRW 19.38bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "21.84% (previously 21.59%)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 12,658,684 (previously USD 12,513,884)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Apr 10, 2028 (previously Jul 30, 2027)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 89.77bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report the size of a company's new orders relative to its recent revenue, and corrections like this one usually reflect changes in contract value, timing or terms agreed with the customer. Investors commonly use such filings to track changes in a company's order backlog and the expected timing of revenue.",
+  "company_short": "INTEKPLUS"
+ }
+}

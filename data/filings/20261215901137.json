@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901137",
+ "rcept_dt": "20261215",
+ "corp_code": "00490151",
+ "corp_name": "파트론",
+ "corp_name_eng": "PARTRONCO.,LTD",
+ "stock_code": "091700",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901137",
+ "summary": {
+  "headline": "PARTRONCO declares KRW 310 per share cash dividend, total KRW 15.3bn, pending AGM approval",
+  "what_happened": "On Dec 15, 2026, PARTRONCO's board approved a year-end cash dividend of KRW 310 per common share, with a total dividend payout of KRW 15,338,422,730 and a record date of Dec 31, 2026. The dividend is subject to approval at the shareholders' meeting, the date of which has not yet been set, and the filing notes the terms may change during that approval process.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 310"
+   },
+   {
+    "label": "Total dividend payout",
+    "value": "KRW 15.3bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Market dividend yield (as stated)",
+    "value": "8.22%"
+   },
+   {
+    "label": "Portion tax-exempt (KRW 65 per share)",
+    "value": "KRW 3.2bn"
+   }
+  ],
+  "why_it_matters": "Cash dividend decisions like this generally mean the board has proposed a payout to shareholders registered on the record date, but the payment typically requires shareholder approval at a general meeting and is usually paid within a set period afterward. Tax treatment for Korean shareholders can depend on whether the dividend is funded from capital reserves or retained earnings, as described in the filing.",
+  "company_short": "PARTRONCO"
+ }
+}

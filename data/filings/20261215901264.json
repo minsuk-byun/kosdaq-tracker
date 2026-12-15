@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901264",
+ "rcept_dt": "20261215",
+ "corp_code": "00350048",
+ "corp_name": "오성첨단소재",
+ "corp_name_eng": "OSUNG ADVANCED MATERIALS CO., LTD.",
+ "stock_code": "052420",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901264",
+ "summary": {
+  "headline": "OSUNG Advanced Materials declares KRW 340 cash dividend per share, KRW 3.06bn total",
+  "what_happened": "On Dec 15, 2026, OSUNG Advanced Materials' board resolved a year-end cash dividend of KRW 340 per common share, with a total dividend amount of KRW 3,058,926,280. The record date is Dec 31, 2026, and the dividend is subject to approval at the 33rd regular shareholders' meeting, where it may be changed.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 340"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 3.06bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.2%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares receiving dividend",
+    "value": "8,996,842 shares"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision of this kind generally means that shareholders recorded on the stated record date may be entitled to the declared per-share payment, subject to shareholder approval at the general meeting. Such decisions are typically announced ahead of the meeting and can be altered during the approval process.",
+  "company_short": "OSUNG Advanced Materials"
+ }
+}

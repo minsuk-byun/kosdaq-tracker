@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801547",
+ "rcept_dt": "20261215",
+ "corp_code": "00101220",
+ "corp_name": "KG케미칼",
+ "corp_name_eng": "KG Chemical Corporation",
+ "stock_code": "001390",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801547",
+ "summary": {
+  "headline": "KG Chemical sets cash dividend of KRW 200 per share, KRW 13.28bn total, for FY2026",
+  "what_happened": "On Dec 15, 2026, KG Chemical's board resolved a year-end cash dividend of KRW 200 per common share, up from KRW 150 per share for the prior fiscal year (2025). The total dividend amount is KRW 13,280,727,200, calculated on 66,403,636 total issued shares as of the board resolution date, with a record date of Dec 31, 2026. The company stated the payment is expected within one month of the shareholders' meeting, which is to be scheduled later.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 200"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 13.28bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "6.2%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Total issued shares used for calculation",
+    "value": "66,403,636 shares"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision like this typically means the company will pay a set amount per share to shareholders on the record date, subject to approval at the shareholders' meeting. Shareholders registered on the record date are generally the ones entitled to receive the payment.",
+  "company_short": "KG Chemical"
+ }
+}

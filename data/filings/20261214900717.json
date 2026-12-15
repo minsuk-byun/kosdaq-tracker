@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900717",
+ "rcept_dt": "20261214",
+ "corp_code": "01693922",
+ "corp_name": "지슨",
+ "corp_name_eng": "GITSN, Inc.",
+ "stock_code": "446840",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900717",
+ "summary": {
+  "headline": "GITSN cancels 1,379 treasury common shares, worth KRW 9.46m, effective Dec 21, 2026",
+  "what_happened": "On Dec 14, 2026, GITSN's board of directors resolved to cancel 1,379 common shares that the company already holds as treasury stock, under the proviso of Article 343(1) of the Korean Commercial Act, which allows cancellation by board resolution without a capital reduction procedure. The scheduled cancellation date is Dec 21, 2026, and the total issued common shares are expected to fall from 11,016,616 to 11,015,237 after cancellation.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,379 shares"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "11,016,616 shares"
+   },
+   {
+    "label": "Expected issued common shares after cancellation",
+    "value": "11,015,237 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 9.46m"
+   }
+  ],
+  "why_it_matters": "A treasury share cancellation reduces the total number of issued shares, which can change each remaining shareholder's proportional ownership, while the cancelled shares are retired rather than held by the company. Such filings are generally disclosed so that investors can track changes in the share count; the scheduled date may be changed depending on consultations with relevant authorities.",
+  "company_short": "GITSN"
+ }
+}

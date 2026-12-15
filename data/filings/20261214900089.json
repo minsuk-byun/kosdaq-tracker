@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214900089",
+ "rcept_dt": "20261214",
+ "corp_code": "00408266",
+ "corp_name": "유니온바이오메트릭스",
+ "corp_name_eng": "UNION biometrics Co., Ltd.",
+ "stock_code": "203450",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900089",
+ "summary": {
+  "headline": "UNION biometrics cancels 2,008,304 treasury common shares worth KRW 6.58bn",
+  "what_happened": "On Dec 14, 2026, the board of UNION biometrics Co., Ltd. resolved to cancel 2,008,304 common shares held as treasury stock, with an estimated cancellation amount of KRW 6.58bn at book value. The cancellation is scheduled for Dec 23, 2026, and the company states it implements a shareholder return policy disclosed on Mar 3, 2026, under which 95.2% of treasury shares held as of Feb 27, 2026 were to be cancelled within 2026. The filing notes the total issued common shares will fall to 12,070,703 after cancellation, with no reduction in capital stock.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "2,008,304 shares"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 6.58bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "14,079,007 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "12,070,703 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can raise each remaining shareholder's proportional stake, while capital stock is typically unchanged. The filing also notes the schedule may change depending on consultations with relevant authorities.",
+  "company_short": "UNION biometrics"
+ }
+}

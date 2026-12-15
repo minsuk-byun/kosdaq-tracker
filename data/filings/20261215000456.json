@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000456",
+ "rcept_dt": "20261215",
+ "corp_code": "00101220",
+ "corp_name": "KG케미칼",
+ "corp_name_eng": "KG Chemical Corporation",
+ "stock_code": "001390",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000456",
+ "summary": {
+  "headline": "KG Chemical to buy back KRW 3bn of its own shares, to be cancelled, from Dec 16, 2026",
+  "what_happened": "KG Chemical's board on Dec 15, 2026 resolved to acquire up to 927,357 common shares on the Korea Exchange's main market for a planned amount of KRW 3bn, over the period from Dec 16, 2026 to Mar 15, 2027. The company stated that it plans to cancel all shares acquired under this decision, with specific cancellation timing to be disclosed later after a further board resolution.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Planned number of common shares",
+    "value": "927,357"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 16, 2026 to Mar 15, 2027"
+   },
+   {
+    "label": "Reference closing price (Dec 14, 2026)",
+    "value": "KRW 3,235"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "92,735 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback decisions like this are typically made to return value to shareholders, and when acquired shares are cancelled they reduce the total number of shares outstanding. The actual number of shares bought and the amount spent can differ from the planned figures depending on share price movements and execution.",
+  "company_short": "KG Chemical"
+ }
+}

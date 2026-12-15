@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800219",
+ "rcept_dt": "20261214",
+ "corp_code": "00210856",
+ "corp_name": "코아스",
+ "corp_name_eng": "KOAS CO., LTD",
+ "stock_code": "071950",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800219",
+ "summary": {
+  "headline": "KOAS Co. amends filing: KRW 222m investment in new Vietnam subsidiary, completion pushed to Dec 31, 2027",
+  "what_happened": "KOAS Co., LTD filed a corrected disclosure on the acquisition of equity in a newly established Vietnamese company, KOAS GLOBAL (provisional name), in which it will hold a 100% stake through a cash capital contribution. The correction changes the expected acquisition date from Dec 31, 2026 to Dec 31, 2027, with the final date subject to negotiations among investors and approval by local authorities.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 222m"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Expected acquisition date (corrected)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Share of equity (self-capital)",
+    "value": "9.17%"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Apr 10, 2025"
+   }
+  ],
+  "why_it_matters": "Disclosures of this type generally report a company's investment in a new or existing subsidiary, which can affect shareholders through the capital committed, the company's overseas expansion strategy, and any changes to expected timing. Corrections to the expected acquisition date are typically made when closing conditions or local approvals change.",
+  "company_short": "KOAS"
+ }
+}

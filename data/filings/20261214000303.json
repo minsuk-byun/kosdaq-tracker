@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214000303",
+ "rcept_dt": "20261214",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000303",
+ "summary": {
+  "headline": "FreeT, Inc. to issue 1.6m new shares to Prism Growth Investment Fund No.1 at KRW 2,500 (KRW 4bn)",
+  "what_happened": "On Dec 14, 2026, FreeT's board approved a third-party private placement rights offering of 1,600,000 new common shares at KRW 2,500 per share, with payment due Dec 29, 2026. The shares will go to Prism Growth Investment Fund No.1 and are subject to a one-year custody lock-up, with listing expected on Jan 14, 2027. The filing states that upon payment, the largest shareholder will change from KS Industries Co., Ltd. to Prism Growth Investment Fund No.1.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,600,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Stated use of funds (other funds)",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "5,914,853"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party private placements can dilute existing shareholders and may change the controlling shareholder, depending on the investor's stake after issuance. Lock-up periods and the stated purpose of funds are typically disclosed so shareholders can assess the transaction.",
+  "company_short": "FreeT"
+ }
+}

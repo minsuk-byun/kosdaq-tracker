@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214800757",
+ "rcept_dt": "20261214",
+ "corp_code": "00103510",
+ "corp_name": "인지컨트롤스",
+ "corp_name_eng": "INZI CONTROLS CO.,LTD",
+ "stock_code": "023800",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800757",
+ "summary": {
+  "headline": "INZI Controls to acquire 100% of INZI Controls Alabama for KRW 13.3bn in cash",
+  "what_happened": "INZI Controls' board approved on Dec 14, 2026 the acquisition of 1,000,000 shares of INZI Controls Alabama, Inc., a US automotive parts subsidiary, for KRW 13.3bn in cash, bringing its ownership to 5,200,000 shares, or 100.00%. The purchase is to be paid in two installments, USD 5m on Dec 18, 2026 and USD 5m in June 2027, with the expected acquisition date of Jun 30, 2027, and the stated purpose is to secure investment funds for responding to new orders.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 13.3bn (USD 10m)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "1,000,000 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "100.00% (5,200,000 shares)"
+   },
+   {
+    "label": "Share of equity capital (filing)",
+    "value": "5.51%"
+   },
+   {
+    "label": "Target's capital stock",
+    "value": "KRW 55.9bn (USD 42m)"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Acquisitions of subsidiary or other-company shares are typically disclosed so shareholders can see how much capital is being committed, how it is funded, and what strategic purpose is stated. Such filings generally indicate changes in group structure and investment spending rather than a direct change in the parent's business.",
+  "company_short": "INZI Controls"
+ }
+}

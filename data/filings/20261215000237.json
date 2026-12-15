@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000237",
+ "rcept_dt": "20261215",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000237",
+ "summary": {
+  "headline": "Xcell Therapeutics plans rights offering of 3,764,115 new shares, raising about KRW 3.0bn",
+  "what_happened": "On Dec 15, 2026, Xcell Therapeutics' board approved a general public rights offering of 3,764,115 common shares at a planned issue price of KRW 797 per share, set at a 4.3% premium to the reference price. Subscription is scheduled for Dec 21, 2026, payment for Dec 23, 2026, and listing for Jan 13, 2027, and the filing states the funds are for operating capital.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "3,764,115"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 797"
+   },
+   {
+    "label": "Premium applied to reference price",
+    "value": "4.3%"
+   },
+   {
+    "label": "Funds allocated to operating capital",
+    "value": "KRW 3.0bn (KRW 2,999,999,655)"
+   },
+   {
+    "label": "Common shares outstanding before offering",
+    "value": "17,294,394"
+   }
+  ],
+  "why_it_matters": "A rights offering of new shares to the public generally increases the total number of shares outstanding, which can dilute the ownership percentage of existing shareholders who do not participate. Such filings also typically set out the price, subscription and payment schedule, and how oversubscribed or unsubscribed shares are handled.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

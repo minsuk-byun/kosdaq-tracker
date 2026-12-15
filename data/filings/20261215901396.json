@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901396",
+ "rcept_dt": "20261215",
+ "corp_code": "00583026",
+ "corp_name": "멤레이비티",
+ "corp_name_eng": "MemRAY BT Co., LTD.",
+ "stock_code": "072770",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901396",
+ "summary": {
+  "headline": "MemRAY BT: Largest shareholder to change to Suguk No.1 Fund via KRW 9.1bn share deal",
+  "what_happened": "On Dec 15, 2026, (Ju)Again Partners, the current largest shareholder, signed a share sale and purchase agreement to transfer 1,212,938 shares (7.30%) of MemRAY BT Co., LTD. to Suguk No.1 Fund at KRW 7,500 per share, for a total of KRW 9.10bn. The filing states the transfer, and the change of largest shareholder, is scheduled for Dec 28, 2026, and that an extraordinary shareholders' meeting on Jan 14, 2027 is planned to approve management changes.",
+  "key_numbers": [
+   {
+    "label": "Shares transferred",
+    "value": "1,212,938 shares (7.30%)"
+   },
+   {
+    "label": "Price per share",
+    "value": "KRW 7,500"
+   },
+   {
+    "label": "Total transfer price",
+    "value": "KRW 9.10bn"
+   },
+   {
+    "label": "Down payment (paid Dec 15, 2026)",
+    "value": "KRW 3.90bn"
+   },
+   {
+    "label": "Balance payment (scheduled Dec 28, 2026)",
+    "value": "KRW 5.20bn"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a transfer of management control, which can lead to changes in the board, executives and business direction. Shareholders in Korea typically watch for follow-up disclosures on the timing of payment and closing, and on the content of any shareholders' meeting agenda.",
+  "company_short": "MemRAY BT"
+ }
+}

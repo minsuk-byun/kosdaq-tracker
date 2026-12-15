@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215801706",
+ "rcept_dt": "20261215",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801706",
+ "summary": {
+  "headline": "Kye-Ryong Construction to acquire KRW 24.7bn of KRW Development (KRW D&D) shares via debt-to-equity conversion",
+  "what_happened": "Kye-Ryong Construction Industrial Co., Ltd. decided on Dec 15, 2026 to acquire 2,739,408 newly issued common shares of its subsidiary KRD&D Co., Ltd. for a total of KRW 24.7bn, through a conversion of loans and interest owed to the company into equity. The acquisition is scheduled for Dec 18, 2026, after which Kye-Ryong will hold 3,859,408 shares, or 70%, of KRD&D, with the stated purpose of improving the subsidiary's financial structure.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 24.7bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "2,739,408 shares"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "70% (3,859,408 shares)"
+   },
+   {
+    "label": "Acquisition amount as % of equity",
+    "value": "2.5%"
+   },
+   {
+    "label": "Subscription price per share",
+    "value": "KRW 9,031"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type, in which a listed Korean company invests in or acquires shares of a subsidiary, typically signal capital support for that subsidiary, often through debt-to-equity conversion to strengthen its balance sheet. For shareholders, such transactions can change the group's exposure to the subsidiary's finances and are usually disclosed because they may be material relative to the company's equity.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800828",
+ "rcept_dt": "20261215",
+ "corp_code": "00125150",
+ "corp_name": "SGC에너지",
+ "corp_name_eng": "SGC Energy Co.,Ltd.",
+ "stock_code": "005090",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800828",
+ "summary": {
+  "headline": "SGC Energy to invest KRW 40bn as LP in Noh & Eco Power No.1 PEF",
+  "what_happened": "On Dec 15, 2026, SGC Energy's board approved a decision to acquire 40,000,000,000 shares of Noh & Eco Power No.1 Private Equity Fund, a private equity investment partnership, by cash for KRW 40bn, to be made as a limited partner. The filing says the investment aims to strengthen strategic partnership and efficiently manage surplus funds, and the planned acquisition date is Dec 28, 2026, which may change depending on coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 40bn"
+   },
+   {
+    "label": "Shares acquired / ownership after acquisition",
+    "value": "40,000,000,000 shares; 47.1%"
+   },
+   {
+    "label": "Equity as % of total equity (acquisition ratio)",
+    "value": "5.3% of equity (KRW 759,237,085,895 equity)"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type disclose a Korean listed company's investment in another entity, which shareholders typically review to understand how the company is deploying capital and whether the investment is large relative to its equity. Investments in private equity funds are generally long-term commitments whose returns depend on the fund's underlying performance.",
+  "company_short": "SGC Energy"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900679",
+ "rcept_dt": "20261215",
+ "corp_code": "00875237",
+ "corp_name": "씨앤투스",
+ "corp_name_eng": "CNTUS Co., Ltd",
+ "stock_code": "352700",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900679",
+ "summary": {
+  "headline": "CNTUS Co., Ltd declares annual cash dividend of KRW 50 per share, total KRW 1.22bn",
+  "what_happened": "On Dec 15, 2026, the board of CNTUS Co., Ltd approved a year-end cash dividend of KRW 50 per common share, with a total dividend amount of KRW 1,221,821,950. The record date is Dec 31, 2026, and the dividend is subject to change following the external audit and approval at the regular shareholders' meeting for the 24th fiscal year.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 50"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1.22bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "3.8%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind means the company has set an amount to be paid per share to shareholders on the record date, usually subject to approval at the shareholders' meeting. Shareholders registered on the record date are typically the ones entitled to receive the payment, and the final amount can change if approval or audit results differ.",
+  "company_short": "CNTUS"
+ }
+}

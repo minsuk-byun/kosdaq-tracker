@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214800065",
+ "rcept_dt": "20261214",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800065",
+ "summary": {
+  "headline": "LIG Defense&Aerospace wins KRW 252bn TICN Block I-2 (TMMR) follow-on supply contract with DAPA",
+  "what_happened": "LIG Defense&Aerospace Co., Ltd. signed a single supply contract, \"TICN Block I-2(TMMR) 후속양산 2차\", with the Defense Acquisition Program Administration (방위사업청) on Dec 11, 2026. The contract covers mass production of the next-generation military radio (TMMR), runs from Dec 11, 2026 to Dec 29, 2028, and is for supply within South Korea.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 252.44bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 4.31tn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.86%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Dec 29, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed by Korean listed companies typically signal future revenue from the awarded project, and the filing's contract amount and period may be subject to change as the project progresses, as the company notes. Shareholders usually look at the contract size relative to recent revenue and the timing of delivery to gauge its effect on the company's business.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

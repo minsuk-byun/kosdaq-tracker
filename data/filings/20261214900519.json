@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214900519",
+ "rcept_dt": "20261214",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900519",
+ "summary": {
+  "headline": "DAVOLINK signs KRW 12.6bn supply contract with LG U+ for GAPD-7500R WiFi routers",
+  "what_happened": "DAVOLINK Inc. disclosed on Dec 14, 2026 a single supply contract to supply GAPD-7500R (WiFi router) units to LG U+, with a contract period from Dec 11, 2026 to Dec 31, 2027. The contract is unconditional, the amount excludes VAT, and the supply is produced through outsourced manufacturing with cash payments made on a regular schedule.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 12.6bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "19.91% (vs. KRW 63.2bn 2025 consolidated revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Counterparty recent revenue (2025 consolidated)",
+    "value": "KRW 15.45tn"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are reported so shareholders can gauge the size of a company's new business relative to its revenue. Such filings are informational and do not by themselves indicate future financial performance.",
+  "company_short": "DAVOLINK"
+ }
+}

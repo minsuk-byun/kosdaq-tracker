@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000314",
+ "rcept_dt": "20261215",
+ "corp_code": "00130587",
+ "corp_name": "서울전자통신",
+ "corp_name_eng": "SEOUL ELECTRONICS & TELECOM",
+ "stock_code": "027040",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000314",
+ "summary": {
+  "headline": "Seoul Electronics & Telecom plans KRW 15.1bn third-party rights issue at KRW 1,816 per share",
+  "what_happened": "On Dec 4, 2026, Seoul Electronics & Telecom's board resolved to issue 8,314,977 new common shares through a third-party allotment at KRW 1,816 per share, with payment due Jan 14, 2027. The filing states that the proceeds, KRW 15,099,998,232, are designated for operating funds, and that the shares will be locked up with the Korea Securities Depository for one year. This report is a corrected version that changed the dividend start date for new shares from Jan 1, 2026 to Jan 1, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "8,314,977 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,816"
+   },
+   {
+    "label": "Total funds raised for operating funds",
+    "value": "KRW 15.1bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 14, 2027"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "13,917,769 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings let a company sell new shares to selected investors rather than existing shareholders, which can increase the total share count and dilute existing holdings. Filings of this type are typically made to inform shareholders and investors of the planned issue size, price, use of proceeds, and recipients.",
+  "company_short": "Seoul Electronics & Telecom"
+ }
+}

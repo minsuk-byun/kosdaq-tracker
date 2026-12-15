@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901548",
+ "rcept_dt": "20261215",
+ "corp_code": "01497142",
+ "corp_name": "엠아이큐브솔루션",
+ "corp_name_eng": "MICUBE SOLUTION, INC.",
+ "stock_code": "373170",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901548",
+ "summary": {
+  "headline": "MICUBE SOLUTION to invest KRW 753.1m for 25% of China JV, Dec 15, 2026",
+  "what_happened": "MICUBE SOLUTION, INC. filed a corrected disclosure stating it will acquire a 25% stake in Jiangsu Yuedaai Brain Intelligence System Co., Ltd. (China), a newly formed related company, through a cash capital contribution of USD 500,000 for the purpose of establishing an overseas joint venture. The expected acquisition date was revised from Mar 26, 2027 to Dec 15, 2026, reflecting the change in the final paid-in capital date; the board approved the transaction on Mar 27, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 753.1m (USD 500,000)"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "25%"
+   },
+   {
+    "label": "Share of equity capital (self-capital)",
+    "value": "3.17%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "2.47%"
+   },
+   {
+    "label": "Revised expected acquisition date",
+    "value": "Dec 15, 2026 (previously Mar 26, 2027)"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type (voluntary disclosure of other-company share or equity acquisitions) typically inform shareholders about a company's investment in another entity, its size relative to equity and assets, and its strategic purpose. Corrections to dates usually reflect changes in the timing of payment or completion.",
+  "company_short": "MICUBE Solution"
+ }
+}

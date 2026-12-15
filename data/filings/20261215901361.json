@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901361",
+ "rcept_dt": "20261215",
+ "corp_code": "00366137",
+ "corp_name": "KG에코솔루션",
+ "corp_name_eng": "KG Eco Solution Co., Ltd.",
+ "stock_code": "151860",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901361",
+ "summary": {
+  "headline": "KG Eco Solution approves KRW 150 cash dividend per common share, total KRW 6.29bn",
+  "what_happened": "On Dec 15, 2026, KG Eco Solution's board approved a year-end cash dividend of KRW 150 per common share, with a dividend record date of Dec 31, 2026. The total cash dividend amount is KRW 6,293,359,650, calculated on 41,955,731 shares outstanding excluding treasury shares, and the final amount will be confirmed at the regular shareholders' meeting, where the date is yet to be determined.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 150"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 6.29bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "4.0%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares used for total calculation",
+    "value": "41,955,731 (excluding treasury shares)"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision by a Korean listed company typically sets the per-share payout and record date that determine which shareholders receive the dividend, and the final amount is usually confirmed later at the shareholders' meeting. Shareholders should note that the total amount can change with treasury share count changes before the record date and with audit results or shareholder approval.",
+  "company_short": "KG Eco Solution"
+ }
+}

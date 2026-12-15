@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215000321",
+ "rcept_dt": "20261215",
+ "corp_code": "00327396",
+ "corp_name": "옵트론텍",
+ "corp_name_eng": "OPTRONTEC Inc.",
+ "stock_code": "082210",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000321",
+ "summary": {
+  "headline": "OPTRONTEC Inc. issues KRW 9bn private convertible bonds (20th series) due Dec 23, 2031",
+  "what_happened": "OPTRONTEC Inc.'s board resolved on Dec 15, 2026 to issue its 20th series of unsecured, private, interest-free convertible bonds with a total face value of KRW 9bn, due Dec 23, 2031. The bonds are convertible into common shares at a conversion price of KRW 1,819 per share, with the proceeds designated for facility funds, and the filing includes put and call option terms as well as a list of subscribers.",
+  "key_numbers": [
+   {
+    "label": "Total bond issue amount",
+    "value": "KRW 9bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,819 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "4,947,773 shares (12.01% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 23, 2031"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Facility funds: KRW 9bn"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and conversion price adjustment terms can change the number of shares issued over time. Put and call options in such bonds determine when holders may be redeemed early or when the bonds may be sold to designated buyers.",
+  "company_short": "OPTRONTEC"
+ }
+}

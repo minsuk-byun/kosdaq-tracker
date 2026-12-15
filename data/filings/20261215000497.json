@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000497",
+ "rcept_dt": "20261215",
+ "corp_code": "00190321",
+ "corp_name": "케이티",
+ "corp_name_eng": "KT CORPORATION",
+ "stock_code": "030200",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+ "summary": {
+  "headline": "KT Corp decides to acquire 5,598 common shares off-market for KRW 257m, linked to cancelled stock grants",
+  "what_happened": "On Dec 15, 2026, KT Corporation's board resolved to acquire 5,598 common shares through an off-market purchase, with an expected acquisition period from Dec 15, 2026 to Mar 14, 2027. The filing states the purpose is to acquire treasury shares following the cancellation of previously paid long-term performance share grants, and that no actual cash outlay is involved.",
+  "key_numbers": [
+   {
+    "label": "Shares to be acquired",
+    "value": "5,598 common shares"
+   },
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 257m"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 15, 2026 to Mar 14, 2027"
+   },
+   {
+    "label": "Treasury shares held before this decision",
+    "value": "15,299,556 common shares (6.07%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "135,839 common shares"
+   }
+  ],
+  "why_it_matters": "Treasury share acquisitions and cancellations are generally disclosed to show how a company manages its own share count and capital, which can affect the number of shares outstanding. The effect on individual shareholders depends on the size of the transaction relative to total shares and on whether the shares are later cancelled or reissued.",
+  "company_short": "KT Corporation"
+ }
+}

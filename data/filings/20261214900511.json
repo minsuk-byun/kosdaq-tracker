@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900511",
+ "rcept_dt": "20261214",
+ "corp_code": "00877174",
+ "corp_name": "엠브레인",
+ "corp_name_eng": "Macromill Embrain Co., Ltd.",
+ "stock_code": "169330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900511",
+ "summary": {
+  "headline": "Macromill Embrain cancels 445,511 treasury common shares worth KRW 801.8m",
+  "what_happened": "Macromill Embrain's board approved on Dec 14, 2026 the cancellation of 445,511 common shares held as treasury stock, with an expected cancellation amount of KRW 801,759,435. The shares were acquired on the open market through Kiwoom Securities between Sep 30, 2026 and Dec 9, 2026, and the cancellation is scheduled for Dec 16, 2026, with the company noting the date may change pending coordination with authorities. The filing is a correction of an earlier filing made on Sep 29, 2026, which had listed 477,238 shares and KRW 801,761,310.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "445,511"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 801.8m"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "18,316,918"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancellation of treasury shares generally reduces the total number of issued shares, which can raise each remaining shareholder's proportional stake, while the company's capital stock typically stays unchanged when the cancellation is funded from distributable profits. Such filings are commonly described by companies as aimed at enhancing shareholder value.",
+  "company_short": "Macromill Embrain"
+ }
+}

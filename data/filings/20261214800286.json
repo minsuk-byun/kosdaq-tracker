@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800286",
+ "rcept_dt": "20261214",
+ "corp_code": "00210856",
+ "corp_name": "코아스",
+ "corp_name_eng": "KOAS CO., LTD",
+ "stock_code": "071950",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800286",
+ "summary": {
+  "headline": "KOAS to acquire 51% of new Kyrgyzstan animal-medicine unit; KRW 7.1m investment",
+  "what_happened": "KOAS CO., LTD's board approved on Nov 21, 2024 the acquisition of a 51% stake in KOAS KYR LLC (KOAS KYR LLC), a newly established Kyrgyzstan company engaged in animal medicine production, through a cash capital contribution to its formation. The filing, corrected on Dec 14, 2026, changes the scheduled acquisition date from Dec 31, 2026 to Dec 31, 2027, subject to agreement among investors and approval by local authorities.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 7.1m"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "51%"
+   },
+   {
+    "label": "Company's equity (end of 2023, consolidated)",
+    "value": "KRW 10.8bn"
+   },
+   {
+    "label": "Ratio of acquisition amount to equity (as stated)",
+    "value": "0.07%"
+   },
+   {
+    "label": "Scheduled acquisition date (corrected)",
+    "value": "Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Overseas subsidiary establishment filings like this typically indicate a Korean company expanding operations abroad through a new local entity, and the size of the investment relative to equity is usually the key point for shareholders. The acquisition date and completion can depend on partner agreements and foreign regulatory approvals, so timing may change.",
+  "company_short": "KOAS"
+ }
+}

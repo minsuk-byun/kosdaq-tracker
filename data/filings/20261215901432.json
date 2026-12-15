@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901432",
+ "rcept_dt": "20261215",
+ "corp_code": "01336461",
+ "corp_name": "뉴로메카",
+ "corp_name_eng": "Neuromeka Co., Ltd.",
+ "stock_code": "348340",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901432",
+ "summary": {
+  "headline": "Neuromeka signs KRW 1.98bn automation equipment supply contract with DIC; end date extended to Mar 31, 2027",
+  "what_happened": "Neuromeka Co., Ltd. filed a corrected disclosure for a single supply contract for automation equipment orders with Korean counterparty DIC Co., Ltd. (주식회사 디아이씨), with a contract amount of KRW 1.98bn (excluding VAT), signed on Sep 30, 2026. The filing corrects the contract period end date from Dec 15, 2026 to Mar 31, 2027, and states that the contract is unconditional and covers delivery within Korea.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.98bn (excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.45%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 30, 2026 to Mar 31, 2027"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 18.95bn"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 757.31bn"
+   }
+  ],
+  "why_it_matters": "Single-contract supply disclosures in Korea are generally made so that investors can gauge the size of a company's order flow relative to its revenue, and corrections to such filings typically update contract terms such as the completion date. Changes to contract terms can shift expected timing of revenue recognition.",
+  "company_short": "Neuromeka"
+ }
+}

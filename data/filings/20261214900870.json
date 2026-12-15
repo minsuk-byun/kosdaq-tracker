@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900870",
+ "rcept_dt": "20261214",
+ "corp_code": "00347716",
+ "corp_name": "중앙첨단소재",
+ "corp_name_eng": "JOONGANG ADVANCED MATERIALS Co., Ltd",
+ "stock_code": "051980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900870",
+ "summary": {
+  "headline": "JOONGANG ADVANCED MATERIALS amends KRW 4.28bn supply contract for Daejeon Line 2 hydrogen trams",
+  "what_happened": "JOONGANG ADVANCED MATERIALS Co., Ltd filed a corrected report on a single-sales/supply contract, amending the contract amount from KRW 4,325,943,000 to KRW 4,278,934,000. The contract covers the manufacture and delivery of integrated broadcasting systems for 34 hydrogen tram units on Daejeon Line 2, with counterparty MAINTRANS Co., Ltd, a domestic contract running from Jul 17, 2025 to Jul 24, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (excl. VAT)",
+    "value": "KRW 4.28bn (KRW 4,278,934,000)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 4.33bn (KRW 4,325,943,000)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "22.89%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated, IFRS)",
+    "value": "KRW 18.69bn (KRW 18,691,841,435)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 17, 2025 to Jul 24, 2028"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes to the contract amount or terms after the original filing, and they update investors on the value of a company's previously reported orders. Contract amounts and periods may change as the project progresses, as the filing itself notes.",
+  "company_short": "JOONGANG ADVANCED MATERIALS"
+ }
+}

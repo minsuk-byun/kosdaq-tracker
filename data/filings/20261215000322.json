@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000322",
+ "rcept_dt": "20261215",
+ "corp_code": "00139764",
+ "corp_name": "에넥스",
+ "corp_name_eng": "ENEX CO.,LTD",
+ "stock_code": "011090",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000322",
+ "summary": {
+  "headline": "ENEX CO.,LTD to issue 2,000,000 new shares to Sinior Investment Fund, raising KRW 5bn",
+  "what_happened": "ENEX CO.,LTD's board approved on Jul 21, 2026 a third-party allotment rights offering of 2,000,000 common shares at KRW 2,500 per share, with the funds earmarked entirely for operating capital (물품대 등). The offering is allotted to Sinior Investment Fund (시니올투자조합), and the new shares will be deposited with the Korea Securities Depository for one year from the delivery date; this corrective filing moved the payment date to Jan 27, 2027 and the listing date to Feb 19, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "2,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Total funds raised (operating capital)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Jan 27, 2027"
+   },
+   {
+    "label": "Listing date of new shares (as corrected)",
+    "value": "Feb 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings typically add new shares to the market, which can dilute existing shareholders' ownership percentage and per-share earnings, and the issue price relative to market price determines how much value is transferred to the allottee. Lock-up and deposit restrictions on new shares are a common feature that limits near-term selling by the new holders.",
+  "company_short": "ENEX"
+ }
+}

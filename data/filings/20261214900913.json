@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261214900913",
+ "rcept_dt": "20261214",
+ "corp_code": "00362201",
+ "corp_name": "세운메디칼",
+ "corp_name_eng": "SEWOONMEDICAL CO,. LTD.",
+ "stock_code": "100700",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900913",
+ "summary": {
+  "headline": "Sewoon Medical: largest shareholder Lee Gil-hwan (32.92%) changes after his death; successor not yet confirmed",
+  "what_happened": "Sewoon Medical disclosed a change in its largest shareholder, effective with the filing dated Dec 14, 2026. The change follows the death of the previous largest shareholder, Lee Gil-hwan, who held 13,884,400 shares (32.92%) before the change, and the reason given is inheritance proceedings following his death. The company states that the inheritance has not yet been finalized and that it will file a correction as soon as the resulting change in the largest shareholder is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Shares held by former largest shareholder (before change)",
+    "value": "13,884,400 shares"
+   },
+   {
+    "label": "Ownership stake before change",
+    "value": "32.92%"
+   },
+   {
+    "label": "Ownership stake after change",
+    "value": "Not stated (listed as \"-\")"
+   },
+   {
+    "label": "Filing date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a change in the largest shareholder following a death usually means the shares pass to heirs through inheritance, and the new holder(s) may only be identified once the inheritance is formally settled. Companies typically file corrections when the new largest shareholder is confirmed, so shareholders often need to watch for follow-up disclosures.",
+  "company_short": "Sewoon Medical"
+ }
+}

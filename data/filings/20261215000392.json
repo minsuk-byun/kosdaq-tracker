@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000392",
+ "rcept_dt": "20261215",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000392",
+ "summary": {
+  "headline": "FreeT, Inc. amends convertible bond issuance; bonds raised to KRW 7.6bn for third-party allotment",
+  "what_happened": "FreeT, Inc. filed a correction to its earlier convertible bond issuance decision, which was originally filed on Apr 3, 2026. The corrected filing changes the allottee to 프리비에스1호조합 (PRE BS No.1 Fund), replacing 주식회사이메디슨, and raises the total bond amount from KRW 5.1bn to KRW 7.6bn. The conversion price, maturity date, put option schedule and related share figures were also revised.",
+  "key_numbers": [
+   {
+    "label": "Corrected bond issue amount",
+    "value": "KRW 7.6bn (previously KRW 5.1bn)"
+   },
+   {
+    "label": "Corrected conversion price",
+    "value": "KRW 3,087 per share (previously KRW 2,500)"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,461,937 shares (41.62% of total shares)"
+   },
+   {
+    "label": "Bond maturity date",
+    "value": "Jan 29, 2030 (previously Dec 15, 2029)"
+   },
+   {
+    "label": "Redemption amount at maturity",
+    "value": "103.1269% of face value"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances by private placement can give bondholders the right to convert debt into new shares at a set price, which may dilute existing shareholders' ownership if converted. Corrections to such filings typically change the allottee, amount, or terms, and shareholders usually review the revised terms and any change in the largest shareholder.",
+  "company_short": "FreeT"
+ }
+}

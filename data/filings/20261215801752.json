@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801752",
+ "rcept_dt": "20261215",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801752",
+ "summary": {
+  "headline": "KolonGlobal amends road construction contract to KRW 141.1bn (5.30% of revenue)",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its supply contract for the Gogsok Highway No. 30 Seosan–Yeongdeok Daesan–Dangjin construction project (Section 1), which was revised to increase the contract amount due to a change in construction price. The contract covers 7.46 km of road including 10 bridges and 2 tunnels in Seosan, Chungcheongnam-do, with Korea Expressway Corporation as the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT, 70% company share)",
+    "value": "KRW 141.06bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 136.82bn"
+   },
+   {
+    "label": "Total construction amount",
+    "value": "KRW 202.14bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 24, 2024 to Feb 21, 2030"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of large contracts that may affect a company's future revenue and order backlog. Amendments to contract amounts are typically disclosed so investors can track changes in the size and timing of expected work.",
+  "company_short": "KolonGlobal"
+ }
+}

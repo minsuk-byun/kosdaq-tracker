@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901513",
+ "rcept_dt": "20261215",
+ "corp_code": "00552859",
+ "corp_name": "HLB테라퓨틱스",
+ "corp_name_eng": "HLB Therapeutics Co.,Ltd.",
+ "stock_code": "115450",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901513",
+ "summary": {
+  "headline": "HLB Therapeutics to cancel 15,764 treasury shares, book value KRW 46.8m, on Dec 22, 2026",
+  "what_happened": "On Dec 15, 2026, the board of HLB Therapeutics Co., Ltd. approved the cancellation of 15,764 common shares that the company had already acquired as treasury stock. The scheduled cancellation date is Dec 22, 2026, and the filing states the cancellation is part of the company's corporate value enhancement and shareholder return policy. The filing notes the cancellation reduces the number of issued shares but does not reduce capital stock, and the scheduled date may change following consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "15,764 shares"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "94,683,294 shares"
+   },
+   {
+    "label": "Scheduled book value of shares cancelled",
+    "value": "KRW 46,808,225"
+   },
+   {
+    "label": "Issued shares after cancellation (as stated)",
+    "value": "94,667,530 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cancellation of treasury shares generally reduces the total number of issued shares, which can change each shareholder's proportional ownership, while capital stock typically remains unchanged. Such filings are usually disclosed as part of shareholder return or share value measures.",
+  "company_short": "HLB Therapeutics"
+ }
+}

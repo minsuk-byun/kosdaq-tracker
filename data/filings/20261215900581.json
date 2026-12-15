@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900581",
+ "rcept_dt": "20261215",
+ "corp_code": "00963976",
+ "corp_name": "SG",
+ "corp_name_eng": "SG CO., LTD.",
+ "stock_code": "255220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900581",
+ "summary": {
+  "headline": "SG Co., Ltd. extends Ukraine asphalt supply contract to Dec 31, 2029; KRW 17.79bn total value",
+  "what_happened": "SG Co., Ltd. filed a corrected disclosure on Dec 15, 2026 for its single supply contract with DS Prom Group LLC of Ukraine, under which it supplies asphalt. The contract period was extended from Dec 31, 2026 to Dec 31, 2029, due to the continuing Ukraine-Russia war, and the company states that no performance amount has been incurred as of the filing date. The company also says it plans to prioritize outsourced production via Ecosteel Ascon after the war ends, with in-house production to follow.",
+  "key_numbers": [
+   {
+    "label": "Contract value (confirmed)",
+    "value": "KRW 17.79bn"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "19.79%"
+   },
+   {
+    "label": "Contract period (new end date)",
+    "value": "Dec 31, 2029 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 1, 2024"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Dec 21, 2023"
+   }
+  ],
+  "why_it_matters": "Major supply contract filings in Korea typically disclose the contract's value, counterparty, and duration so shareholders can gauge the scale of expected sales relative to the company's revenue. Extensions and amendments like this one show changes to the timing of those expected sales and may be affected by the conditions described in the filing.",
+  "company_short": "SG Co., Ltd."
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215801136",
+ "rcept_dt": "20261215",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801136",
+ "summary": {
+  "headline": "KolonGlobal amends KRW 345.7bn Korean Air engine maintenance plant contract, revising construction period",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its single supply contract with Korean Air Co., Ltd. for the expansion of the Unbuk new engine maintenance plant and construction of ETC#2 in Incheon. The correction concerns the construction period, which the filing states is about 33 months from the actual construction start date of March 27, 2024; the company says it is still negotiating the period with the client and will re-disclose once it is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 345.7bn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Feb 14, 2024"
+   },
+   {
+    "label": "Actual construction start date",
+    "value": "Mar 27, 2024"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 33 months"
+   },
+   {
+    "label": "Recent revenue (end-2022, consolidated)",
+    "value": "KRW 2,602.1bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "13.29%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to single supply contract disclosures usually indicate that previously reported terms, such as schedules or amounts, have changed, so shareholders typically look to later re-disclosures for confirmed figures. Large contracts relative to revenue are generally treated as significant events under Korean disclosure rules.",
+  "company_short": "KolonGlobal"
+ }
+}

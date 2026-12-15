@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901189",
+ "rcept_dt": "20261215",
+ "corp_code": "00642541",
+ "corp_name": "제이에스링크",
+ "corp_name_eng": "JS Link, Inc.",
+ "stock_code": "127120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901189",
+ "summary": {
+  "headline": "JS Link amends KRW 10.7bn bio big-data supply contract; end date extended to Apr 30, 2027",
+  "what_happened": "JS Link, Inc. filed a corrected disclosure for its single-supply contract for genome and transcriptome data production and basic analysis under a national integrated bio big-data project with the Korea Research Institute of Bioscience and Biotechnology. The filing states the contract period end date changed from Dec 15, 2026 to Apr 30, 2027, while the contract amount was not adjusted. The contract is a long-term continuing contract, and the company's stake is 28% of the total contract value.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (ex-VAT)",
+    "value": "KRW 10.7bn"
+   },
+   {
+    "label": "Total long-term contract value (ex-VAT)",
+    "value": "KRW 38.25bn"
+   },
+   {
+    "label": "Company share of total contract",
+    "value": "28%"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Apr 30, 2027 (previously Dec 15, 2026)"
+   },
+   {
+    "label": "Contract amount as % of latest revenue",
+    "value": "48.79%"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts in Korea typically indicate changes in project timing or scope rather than in value, and shareholders often use them to track the schedule of expected revenue recognition. Disclosures of this kind are generally required when contract size relative to revenue is significant.",
+  "company_short": "JS Link"
+ }
+}

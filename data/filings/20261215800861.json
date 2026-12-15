@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800861",
+ "rcept_dt": "20261215",
+ "corp_code": "00197759",
+ "corp_name": "미래산업",
+ "corp_name_eng": "MIRAE CORPORATION",
+ "stock_code": "025560",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800861",
+ "summary": {
+  "headline": "Mirae Corp signs KRW 10.5bn semiconductor test equipment supply deal with China's YILING TRADING",
+  "what_happened": "On Jul 29, 2026, Mirae Corporation signed a supply contract for semiconductor inspection equipment with YILING TRADING, a counterparty in China, worth KRW 10.52bn (about USD 7.18m, excluding VAT). This corrected filing, dated Dec 15, 2026, updates the contract period end date to Feb 5, 2027 following a change in delivery dates.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 10.52bn"
+   },
+   {
+    "label": "Contract amount (USD, excl. VAT)",
+    "value": "USD 7,177,500"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "20.72% (2025 consolidated revenue: KRW 50.78bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 29, 2026 to Feb 5, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "70% before shipment, 30% after final approval"
+   }
+  ],
+  "why_it_matters": "Single-sale and supply contract disclosures in Korea report the size, counterparty, and timing of a company's individual orders relative to its recent revenue, helping shareholders gauge the scale of a specific deal. Corrections to such filings, such as changes to delivery or contract end dates, are typically made to keep disclosed timelines accurate as contract terms are adjusted with counterparties.",
+  "company_short": "Mirae Corp"
+ }
+}

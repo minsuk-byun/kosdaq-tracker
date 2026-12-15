@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901363",
+ "rcept_dt": "20261215",
+ "corp_code": "00242712",
+ "corp_name": "엘컴텍",
+ "corp_name_eng": "ELCOMTEC CO.,LTD",
+ "stock_code": "037950",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901363",
+ "summary": {
+  "headline": "ELCOMTEC declares cash dividend of KRW 170 per share, total KRW 2.78bn",
+  "what_happened": "On Dec 15, 2026, the board of ELCOMTEC CO.,LTD resolved a year-end cash dividend of KRW 170 per common share, with a total dividend payout of KRW 2,777,759,370. The dividend record date is Dec 31, 2026, and the dividend is subject to approval at the shareholders' meeting, whose date has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 170"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 2.78bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "5.55%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares outstanding used for total (excl. treasury shares)",
+    "value": "16,339,761 shares"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision by the board means the company has proposed a payment to shareholders on record as of the record date, though it generally requires shareholders' meeting approval and the amount may change before then. In Korea, such filings are typically relevant for investors tracking payout timing and eligibility.",
+  "company_short": "ELCOMTEC"
+ }
+}

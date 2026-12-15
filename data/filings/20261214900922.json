@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900922",
+ "rcept_dt": "20261214",
+ "corp_code": "00975290",
+ "corp_name": "에이스토리",
+ "corp_name_eng": "ASTORY Co., Ltd.",
+ "stock_code": "241840",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900922",
+ "summary": {
+  "headline": "ASTORY signs KRW 11.8bn-revenue-base domestic broadcast licence deal for drama 'Pagoe Jihwang' with MBC",
+  "what_happened": "On Dec 14, 2026, ASTORY Co., Ltd. entered into a single supply contract granting domestic broadcast licensing rights for the drama 'Pagoe Jihwang' to Munhwa Broadcasting Corporation (MBC). The licence period runs from Dec 14, 2026 to Nov 4, 2037, and the contract covers 12 episodes; the contract amount is to be disclosed after the confidentiality period ends.",
+  "key_numbers": [
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Nov 4, 2037"
+   },
+   {
+    "label": "Number of episodes",
+    "value": "12"
+   },
+   {
+    "label": "ASTORY recent revenue (FY2025)",
+    "value": "KRW 11.79bn"
+   },
+   {
+    "label": "MBC recent revenue (FY2025)",
+    "value": "KRW 718.58bn"
+   },
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed; to be published after confidentiality period"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required when a company's contracts are large relative to its revenue, giving shareholders information on upcoming revenue sources. Where the contract amount is withheld for confidentiality, investors typically have limited ability to assess its financial scale until the disclosure is later made.",
+  "company_short": "ASTORY"
+ }
+}

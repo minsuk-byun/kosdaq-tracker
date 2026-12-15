@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800338",
+ "rcept_dt": "20261214",
+ "corp_code": "00188089",
+ "corp_name": "한섬",
+ "corp_name_eng": "HANDSOME CORPORATION",
+ "stock_code": "020000",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800338",
+ "summary": {
+  "headline": "Handsome Corp: Largest shareholder changes to Hyundai Home Shopping Holdings at 44.29% after spin-off",
+  "what_happened": "Hyundai Home Shopping Holdings, a newly formed company created through the spin-off of Hyundai Home Shopping, became the largest shareholder of Handsome Corp, taking over the entire 9,296,140-share stake (44.29%) previously held by Hyundai Home Shopping. The change was attributed to the spin-off and the transfer of the shares to the new holding company, with the change date and confirmation date both recorded as Dec 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "Shares held (before and after)",
+    "value": "9,296,140 shares"
+   },
+   {
+    "label": "Ownership stake (before and after)",
+    "value": "44.29%"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Previous largest shareholder",
+    "value": "Hyundai Home Shopping (0.00% after change)"
+   },
+   {
+    "label": "New largest shareholder",
+    "value": "Hyundai Home Shopping Holdings (44.29%)"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder resulting from an internal restructuring such as a spin-off generally reflects a transfer of existing holdings between related entities rather than a new purchase of shares. Shareholders in Korea typically review such filings to understand who controls the largest stake and whether the restructuring affects governance.",
+  "company_short": "Handsome Corp"
+ }
+}

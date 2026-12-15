@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801487",
+ "rcept_dt": "20261215",
+ "corp_code": "00115676",
+ "corp_name": "KG스틸",
+ "corp_name_eng": "KG DONGBUSTEEL CO., LTD.",
+ "stock_code": "016380",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801487",
+ "summary": {
+  "headline": "KG DongbuSteel approves year-end cash dividend of KRW 200 per common share, total KRW 20.0bn",
+  "what_happened": "On Dec 15, 2026, KG DongbuSteel's board resolved a year-end cash dividend (결산배당) of KRW 200 per common share and KRW 250 per preferred share, with a record date of Dec 31, 2026. The total dividend amount was KRW 20,014,956,150, calculated on 100,061,604 issued shares, and the decision is subject to change during shareholder meeting approval. The dividend is scheduled to be paid within one month after the shareholder meeting, and the board decision was attended by 4 independent directors.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 200"
+   },
+   {
+    "label": "Dividend per preferred share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 20.0bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "4.5%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision of this type means the board has proposed a cash payment to shareholders registered on the record date, subject to approval at the shareholder meeting. Such decisions are typically disclosed so investors can assess the timing and amount of cash returns before the payment date.",
+  "company_short": "KG DongbuSteel"
+ }
+}

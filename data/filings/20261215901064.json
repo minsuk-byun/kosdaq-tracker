@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901064",
+ "rcept_dt": "20261215",
+ "corp_code": "00405278",
+ "corp_name": "KG파이낸셜",
+ "corp_name_eng": "KG Financial Co., Ltd.",
+ "stock_code": "046440",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901064",
+ "summary": {
+  "headline": "KG Financial declares annual cash dividend of KRW 360 per common share, total KRW 13.0bn",
+  "what_happened": "On Dec 15, 2026, KG Financial's board of directors approved a year-end cash dividend of KRW 360 per common share. The record date is Dec 31, 2026, and the board approved the dividend, with the shareholder meeting listed as having no scheduled date in the filing. The filing states that payment is expected within one month of the shareholder meeting date.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 360"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 12,978,138,960 (KRW 13.0bn)"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "8.9%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares excluded (treasury stock)",
+    "value": "200,000 shares out of 36,250,386 issued"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type means the board has approved a payment to shareholders registered on the record date, with the amount per share set out in the filing. Shareholders typically receive payment only after the formal approval process is completed, which may include a shareholder meeting.",
+  "company_short": "KG Financial"
+ }
+}

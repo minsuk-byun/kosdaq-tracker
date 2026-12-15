@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214000390",
+ "rcept_dt": "20261214",
+ "corp_code": "00111218",
+ "corp_name": "KD",
+ "corp_name_eng": "KD Corporation",
+ "stock_code": "044180",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000390",
+ "summary": {
+  "headline": "KD Corp issues 20,003,921 new shares to creditors via debt-for-equity swap under court rehabilitation plan",
+  "what_happened": "KD Corporation announced on Dec 14, 2026 that it will issue 20,003,921 new common shares at KRW 500 per share, allocated to third parties through a third-party allotment, as part of a debt-for-equity conversion of rehabilitation claims approved by the Suwon Bankruptcy Court on Dec 11, 2026. The company states that no new cash will be paid in, and that the share issuance is intended to settle part of its rehabilitation claims, with a listing of the new shares expected on Jan 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "20,003,921 shares"
+   },
+   {
+    "label": "Shares outstanding before issuance",
+    "value": "26,717,799 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Largest allottee: LINE Plus Development Inc. (related party)",
+    "value": "9,458,460 shares"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 8, 2027"
+   }
+  ],
+  "why_it_matters": "When a Korean company issues new shares to creditors in a debt-for-equity conversion, existing shareholders' ownership stakes are typically diluted, and the capital structure and share count change. Such filings are usually linked to court-supervised restructuring, and the timing and details may be revised as court and procedural steps proceed.",
+  "company_short": "KD Corp"
+ }
+}

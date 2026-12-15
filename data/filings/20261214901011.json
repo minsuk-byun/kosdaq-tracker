@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214901011",
+ "rcept_dt": "20261214",
+ "corp_code": "01409022",
+ "corp_name": "페니트리움바이오",
+ "corp_name_eng": "Penetrium Bioscience Inc.",
+ "stock_code": "187660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901011",
+ "summary": {
+  "headline": "Penetrium Bioscience discloses KRW 1.87bn clinical trial outsourcing contract with Curaclé (amended)",
+  "what_happened": "Penetrium Bioscience Inc. filed a corrected disclosure for a single supply contract, a clinical trial work outsourcing agreement with Curaclé (Seoul, Seocho-gu), with a confirmed contract amount of KRW 1.87bn. The correction was made because the contract has ended, which lifted the earlier non-disclosure hold; the contract end date was amended to Dec 14, 2026 from Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.87bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "13.37%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 30, 2022"
+   },
+   {
+    "label": "Amended contract end date",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 6.25bn"
+   }
+  ],
+  "why_it_matters": "Supply and outsourcing contract disclosures in Korea let shareholders see the size of a company's contracts relative to its revenue and any changes to their terms or timing. Corrections like this one typically reflect updated contract status rather than a new business event.",
+  "company_short": "Penetrium Bioscience"
+ }
+}

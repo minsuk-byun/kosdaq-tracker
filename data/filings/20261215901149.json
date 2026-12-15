@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901149",
+ "rcept_dt": "20261215",
+ "corp_code": "00402110",
+ "corp_name": "시큐브",
+ "corp_name_eng": "SECUVE Co., Ltd.",
+ "stock_code": "131090",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901149",
+ "summary": {
+  "headline": "SECUVE declares annual cash dividend of KRW 180 per share, KRW 1.29bn total",
+  "what_happened": "On Dec 15, 2026, SECUVE Co., Ltd.'s board approved a year-end cash dividend of KRW 180 per common share, with a total dividend amount of KRW 1,291,766,220 and a record date of Dec 31, 2026. The dividend is to be submitted for approval at the company's regular shareholders' meeting for fiscal year 2026, and may change depending on the external audit result and the shareholders' meeting resolution.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 180"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1,291,766,220 (about KRW 1.29bn)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "3.6%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares entitled (excluding treasury shares)",
+    "value": "7,176,479 (of 7,658,221 issued; 481,742 treasury shares excluded)"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind is a proposal by the board that shareholders registered on the record date would generally receive payment only if approved at the shareholders' meeting, and the final amount can change at that stage. Payment timing and amounts are typically confirmed by later disclosures.",
+  "company_short": "SECUVE"
+ }
+}

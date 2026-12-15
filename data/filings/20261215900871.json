@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900871",
+ "rcept_dt": "20261215",
+ "corp_code": "00364740",
+ "corp_name": "머큐리",
+ "corp_name_eng": "MERCURY CORPORATION",
+ "stock_code": "100590",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900871",
+ "summary": {
+  "headline": "Mercury Corp signs KRW 12.6bn WiFi6 router supply contract with LG U+ through Dec 2027",
+  "what_happened": "Mercury Corporation disclosed on Dec 15, 2026 that it signed a single supply contract, dated Dec 14, 2026, to supply its GAPM-7500R home/enterprise WiFi6 routers to LG U+ (Seoul, Yongsan-gu) for 2027. The contract runs from Dec 11, 2026 to Dec 31, 2027, is unconditional, is manufactured through external production, and pays by a Woori Bank 60-day promissory note with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 12.59bn (excluding VAT)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.16% (vs. revenue of KRW 123.87bn, FY2025 consolidated)"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 15,451.74bn (FY2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 11, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules typically indicate a company's upcoming revenue from specific customers and can signal changes in order volume, though the timing and profit impact depend on execution and production costs. Investors usually compare the contract size with the company's recent revenue to gauge its significance.",
+  "company_short": "Mercury Corporation"
+ }
+}

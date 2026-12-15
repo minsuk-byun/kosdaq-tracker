@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901258",
+ "rcept_dt": "20261215",
+ "corp_code": "00350482",
+ "corp_name": "성우테크론",
+ "corp_name_eng": "SUNGWOO TECHRON COMPANY",
+ "stock_code": "045300",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901258",
+ "summary": {
+  "headline": "Sungwoo Techron declares KRW 50 per share cash dividend, total KRW 509m, record date Dec 31, 2026",
+  "what_happened": "Sungwoo Techron's board approved on Dec 15, 2026 a year-end cash dividend of KRW 50 per common share, with a record date of Dec 31, 2026. The total dividend amount is KRW 508,991,850, calculated on 10,179,837 shares after excluding 367,175 treasury shares. The proposal will be submitted to the 30th regular shareholders' meeting and may change during the approval process.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 50"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 509m"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares entitled (excl. treasury)",
+    "value": "10,179,837"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "A cash dividend declared as a year-end distribution generally means shareholders registered on the record date may receive payment once the shareholders' meeting approves it, typically within about one month after approval. Such proposals can still be altered at the shareholders' meeting, so the final amount is not certain until approved.",
+  "company_short": "Sungwoo Techron"
+ }
+}

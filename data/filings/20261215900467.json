@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900467",
+ "rcept_dt": "20261215",
+ "corp_code": "01497142",
+ "corp_name": "엠아이큐브솔루션",
+ "corp_name_eng": "MICUBE SOLUTION, INC.",
+ "stock_code": "373170",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900467",
+ "summary": {
+  "headline": "MICUBE SOLUTION signs KRW 3.46bn MES supply contract for food plant system",
+  "what_happened": "MICUBE SOLUTION, INC. disclosed on Dec 15, 2026 a single supply contract for MES PI and system construction at a food manufacturing plant, with a fixed contract amount of KRW 3.46bn (excluding VAT), signed on Dec 14, 2026 with counterparty Blueard Co., Ltd. The contract runs from Dec 14, 2026 to Jun 30, 2027, and the filing states it is a change contract, with the original contract signed on Jun 1, 2026 for KRW 800m.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 3.46bn"
+   },
+   {
+    "label": "Share of recent revenue (per filing)",
+    "value": "13.50%"
+   },
+   {
+    "label": "Company revenue (2025)",
+    "value": "KRW 25.62bn"
+   },
+   {
+    "label": "Original contract amount (Jun 1, 2026)",
+    "value": "KRW 800m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant new or changed contracts relative to a company's revenue, which can indicate the scale of its business pipeline. Such filings are typically reported as the contract value, timing, and payment terms, and the amounts and conditions may change as projects progress.",
+  "company_short": "MICUBE Solution"
+ }
+}

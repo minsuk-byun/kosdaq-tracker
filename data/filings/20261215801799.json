@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801799",
+ "rcept_dt": "20261215",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801799",
+ "summary": {
+  "headline": "Kolon Corp unit Kolon Global wins KRW 141.1bn highway construction contract, amended from KRW 136.8bn",
+  "what_happened": "Kolon Global Corp., a subsidiary of KOLON Corporation, disclosed an amended single supply contract for a highway construction project (Seosan–Yeongdeok section, Daesan–Dangjin, Lot 1) with the Korea Expressway Corporation. The amendment, filed Dec 15, 2026, raised the contract amount for the company's share from KRW 136.8bn to KRW 141.1bn, and the total construction value is stated as KRW 202.1bn, with the company holding a 70% stake in the amount.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (amended, company share, incl. VAT)",
+    "value": "KRW 141.1bn"
+   },
+   {
+    "label": "Contract amount (before amendment)",
+    "value": "KRW 136.8bn"
+   },
+   {
+    "label": "Total construction value",
+    "value": "KRW 202.1bn"
+   },
+   {
+    "label": "Share of recent revenue (2023 year-end, consolidated)",
+    "value": "5.30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 24, 2024 to Feb 21, 2030"
+   }
+  ],
+  "why_it_matters": "In Korea, disclosures of large construction or supply contracts by a company or its subsidiary typically indicate changes in future order backlog and expected revenue, and amendments usually reflect scope or price adjustments to an existing contract. Such filings are generally used by shareholders to track the size and timing of contracted work relative to the company's revenue.",
+  "company_short": "KOLON Corporation"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800979",
+ "rcept_dt": "20261214",
+ "corp_code": "00110893",
+ "corp_name": "대신증권",
+ "corp_name_eng": "DAISHIN SECURITIES CO.,LTD",
+ "stock_code": "003540",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800979",
+ "summary": {
+  "headline": "Daishin Securities to cancel 2,558,637 treasury shares, KRW 55.2bn expected cost, Dec 30, 2026",
+  "what_happened": "Daishin Securities' board approved on Dec 14, 2026 the cancellation of 2,558,637 treasury shares, comprising 1,553,637 common shares and 1,005,000 preferred shares, with a planned cancellation date of Dec 30, 2026. The filing states the expected cancellation amount is KRW 55.24bn, based on the closing prices of Dec 11, 2026, and that the cancellation is part of the shareholder return plan disclosed on Feb 12, 2026.",
+  "key_numbers": [
+   {
+    "label": "Treasury shares to be cancelled",
+    "value": "2,558,637 shares (1,553,637 common; 1,005,000 preferred)"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 55.24bn"
+   },
+   {
+    "label": "Book-value cancellation amount",
+    "value": "KRW 29.51bn"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations reduce the total number of issued shares, so each remaining share represents a larger proportion of the company, while share capital itself is not reduced. Such cancellations are generally part of a company's shareholder return policy and are disclosed with the expected cost and timing.",
+  "company_short": "Daishin Securities"
+ }
+}

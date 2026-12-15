@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215000383",
+ "rcept_dt": "20261215",
+ "corp_code": "01203808",
+ "corp_name": "AP시스템",
+ "corp_name_eng": "Advanced Process Systems Corporation",
+ "stock_code": "265520",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000383",
+ "summary": {
+  "headline": "APSystems issues KRW 45bn private convertible bonds (3rd series), due Jan 13, 2032",
+  "what_happened": "On Dec 15, 2026, Advanced Process Systems Corporation (AP시스템) resolved by board vote to issue its 3rd series of unsecured, bearer-type private convertible bonds with a total face value of KRW 45bn, maturing on Jan 13, 2032 at a 0.0% coupon. The bonds are convertible into common shares from Jan 14, 2028 to Dec 13, 2031 at KRW 16,666 per share, and the stated use of proceeds is KRW 45bn for acquiring securities of another company (Woo Ik Semiconductor Co., Ltd., per the filing's acquisition disclosure).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 45bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 16,666 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,700,108 shares (15.32% of total shares)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 13, 2032"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "105.1010% of face value"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 45bn for acquisition of securities of another company"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and their terms (conversion price adjustments, put and call options) determine how and when that may happen. Investors typically review the conversion price, conversion period, and any adjustment or redemption rights described in the filing.",
+  "company_short": "APSystems"
+ }
+}

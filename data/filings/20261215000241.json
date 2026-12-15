@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000241",
+ "rcept_dt": "20261215",
+ "corp_code": "00107677",
+ "corp_name": "비비안",
+ "corp_name_eng": "VIVIEN CORPORATION",
+ "stock_code": "002070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000241",
+ "summary": {
+  "headline": "VIVIEN Corp to issue 1,607,715 new shares via third-party allotment, KRW 5bn for operating funds",
+  "what_happened": "VIVIEN Corporation's board approved on Jun 19, 2026 a third-party allotment rights offering of 1,607,715 common shares, with the new shares allocated to Baes100 and subject to a one-year lock-up. The stated purpose is operating funds of KRW 4,999,993,920, to be used for payments such as goods purchases. The filing is a correction (정정) in which the new-share listing date was moved to Feb 19, 2027 and the dividend start date to Jan 1, 2027, and it notes that the subscription price was adjusted after a 1-for-1 bonus issue.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "1,607,715 shares"
+   },
+   {
+    "label": "Funds to be raised for operating purposes",
+    "value": "KRW 5bn (KRW 4,999,993,920)"
+   },
+   {
+    "label": "Issue price (after bonus issue adjustment)",
+    "value": "KRW 3,110 per share"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "New share listing date (as corrected)",
+    "value": "Feb 19, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings generally add new shares to the company's share count, which can dilute existing shareholders' ownership percentage unless they participate. Shares issued this way are commonly subject to lock-up periods, as stated here, which limits their resale for a set time after listing.",
+  "company_short": "VIVIEN Corp"
+ }
+}

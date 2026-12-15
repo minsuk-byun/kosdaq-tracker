@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900391",
+ "rcept_dt": "20261214",
+ "corp_code": "01344363",
+ "corp_name": "다원넥스뷰",
+ "corp_name_eng": "DAWON NEXVIEW CO.,LTD.",
+ "stock_code": "323350",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900391",
+ "summary": {
+  "headline": "Dawon NexView signs KRW 11.7bn supply contract for pLSMB HSB equipment",
+  "what_happened": "On Dec 14, 2026, Dawon NexView disclosed a single supply contract for pLSMB HSB equipment with a domestic Korean probe card manufacturer, with a confirmed contract amount of KRW 11.7bn (excluding VAT). The contract period runs from Dec 14, 2026 to Jul 30, 2027, and payment is structured as 40% advance, 40% interim and 20% balance.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 11.7bn"
+   },
+   {
+    "label": "Recent revenue (2025 financial statements)",
+    "value": "KRW 26.94bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "43.43%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Jul 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "40% advance, 40% interim, 20% balance"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea show a company's order intake relative to its recent revenue, along with the contract period and payment terms. Shareholders often use them to gauge potential future revenue, though the company notes that schedules may change during delivery and inspection and that the counterparty's trade secret request limited some details.",
+  "company_short": "Dawon NexView"
+ }
+}

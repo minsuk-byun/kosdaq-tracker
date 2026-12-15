@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214000315",
+ "rcept_dt": "20261214",
+ "corp_code": "00445841",
+ "corp_name": "MDS테크",
+ "corp_name_eng": "MDS Tech Inc.",
+ "stock_code": "086960",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000315",
+ "summary": {
+  "headline": "MDS Tech Inc. Plans Third-Party Rights Offering of 2,446,183 Shares, KRW 5bn Raised",
+  "what_happened": "On Dec 14, 2026, MDS Tech's board approved a third-party allotment rights offering of 2,446,183 common shares at KRW 2,044 per share, to be allotted to STRICT investor Fingers Story Co., Ltd. (주식회사 핑거스토리). The proceeds are designated as operating funds for AI and embedded solution business-related purchases, with payment due on Dec 22, 2026 and listing expected on Jan 6, 2027.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "2,446,183 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,044"
+   },
+   {
+    "label": "Funds raised for operating purposes",
+    "value": "KRW 5bn (KRW 4,999,998,052)"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "42,528,670 common shares"
+   },
+   {
+    "label": "Discount applied to reference price",
+    "value": "10.0%"
+   },
+   {
+    "label": "Lock-up period for new shares",
+    "value": "1 year"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically add new shares to the company's capital and can dilute existing shareholders' ownership percentage, with the issue price usually set relative to recent market prices. Lock-up requirements mean the allotted shares generally cannot be sold for a set period after issuance.",
+  "company_short": "MDS Tech"
+ }
+}

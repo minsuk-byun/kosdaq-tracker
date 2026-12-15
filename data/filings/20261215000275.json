@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215000275",
+ "rcept_dt": "20261215",
+ "corp_code": "00118521",
+ "corp_name": "진원생명과학",
+ "corp_name_eng": "GeneOne Life Science, Inc.",
+ "stock_code": "011000",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000275",
+ "summary": {
+  "headline": "GeneOne Life Science: KRW 15bn third-party rights offering, payment moved to Jan 28, 2027",
+  "what_happened": "GeneOne Life Science, Inc. filed a corrected disclosure for its third-party rights offering of 6,224,066 common shares at KRW 2,410 per share, with the payment date changed from Dec 15, 2026 to Jan 28, 2027. Share delivery and listing dates were moved correspondingly to Feb 12, 2027, and the company cited a delayed refinancing closing at its US subsidiary and the year-end approval and settlement procedures of the subscriber's investors as reasons for the change.",
+  "key_numbers": [
+   {
+    "label": "Third-party offering proceeds",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "New shares issued",
+    "value": "6,224,066 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,410"
+   },
+   {
+    "label": "Payment date (revised)",
+    "value": "Jan 28, 2027 (previously Dec 15, 2026)"
+   },
+   {
+    "label": "Share listing date (revised)",
+    "value": "Feb 12, 2027"
+   },
+   {
+    "label": "Use of funds",
+    "value": "KRW 11bn operating funds; KRW 4bn other funds (early convertible bond acquisition)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering issues new shares to a designated investor rather than existing shareholders, which can dilute existing holders' stakes and may change the largest shareholder. Payment-date changes in such offerings shift when the capital is received and when the new shares are delivered and listed.",
+  "company_short": "GeneOne Life Science"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214901200",
+ "rcept_dt": "20261214",
+ "corp_code": "00236863",
+ "corp_name": "희림",
+ "corp_name_eng": "Heerim Architects & Planners",
+ "stock_code": "037440",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901200",
+ "summary": {
+  "headline": "Heerim Architects & Planners amends Gadeok Airport terminal design contract to KRW 29.03bn, 12.7% of sales",
+  "what_happened": "Heerim Architects & Planners filed a corrected disclosure for a single supply contract for design services on the Gadeok new airport passenger terminal in Busan, with the Gadeok Airport Construction Authority as counterparty. The contract amount was revised from KRW 28.58bn to KRW 29.03bn, and the contract end date was extended from Apr 30, 2028 to Dec 31, 2029, with the contract period running from Jul 31, 2024 to Dec 31, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 29.03bn (previously KRW 28.58bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "12.7% (previously 12.5%)"
+   },
+   {
+    "label": "Recent sales (2023 basis)",
+    "value": "KRW 228.65bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 31, 2024 to Dec 31, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance payment: yes; payment on progress billing"
+   }
+  ],
+  "why_it_matters": "In Korea, large single supply contract disclosures show a company's revenue visibility and the size of major orders relative to its sales. Corrections like this one typically reflect changes in contract value or duration agreed with the counterparty.",
+  "company_short": "Heerim Architects & Planners"
+ }
+}

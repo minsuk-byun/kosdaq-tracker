@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215800647",
+ "rcept_dt": "20261215",
+ "corp_code": "00193328",
+ "corp_name": "수산인더스트리",
+ "corp_name_eng": "SOOSAN INDUSTRIES CO., LTD.",
+ "stock_code": "126720",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800647",
+ "summary": {
+  "headline": "Soosan Industries amends KRW 48.7bn power plant boiler maintenance contract with KOEN",
+  "what_happened": "Soosan Industries filed a corrected disclosure on Dec 15, 2026 for a supply contract to perform boiler equipment maintenance work at the Yeongheung Power Headquarters 1 and 2 units for Korea South-East Power Co., Ltd. The correction follows a change agreement, and the contract amount was revised from KRW 47.06bn to KRW 48.74bn, which the filing states is 16.06% of recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 48.74bn (previously KRW 47.06bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.06% (previously 15.50%)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 303.54bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 1, 2016 to Mar 31, 2027"
+   },
+   {
+    "label": "Joint venture participation ratio",
+    "value": "39%"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction or change to a major supply contract typically signals an adjustment to the contract value or terms that shareholders may want to review against the company's revenue base and project timeline. Such filings are generally used by investors to track changes in a company's order backlog rather than as a direct indicator of future performance.",
+  "company_short": "Soosan Industries"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000089",
+ "rcept_dt": "20261215",
+ "corp_code": "00450931",
+ "corp_name": "우양에이치씨",
+ "corp_name_eng": "WOOYANG HC CO.,LTD.",
+ "stock_code": "101970",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000089",
+ "summary": {
+  "headline": "Wooyang HC signs KRW 1bn share buyback trust contract with KB Securities, Dec 15, 2026",
+  "what_happened": "On Dec 15, 2026, Wooyang HC's board resolved to enter a treasury share acquisition trust contract with KB Securities, with a contract amount of KRW 1bn and a period from Dec 15, 2026 to Jun 14, 2027, for the stated purpose of stabilizing the share price and enhancing shareholder value. The filing states the company plans to acquire 132,625 common shares at a price of KRW 7,540 based on the prior day's closing price, with actual quantities and amounts subject to change with the share price.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Jun 14, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "132,625 common shares"
+   },
+   {
+    "label": "Reference acquisition price",
+    "value": "KRW 7,540 per share"
+   },
+   {
+    "label": "Treasury share acquisition limit (after deductions)",
+    "value": "KRW 42,475,915,404"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract generally means a company entrusts a securities firm to buy its own shares under a set amount and period, often to support the share price or return value to shareholders. Such trusts are typically subject to disclosed limits and may be terminated early, with any remaining shares returned to the company's account, as set out in the filing's rules.",
+  "company_short": "Wooyang HC"
+ }
+}

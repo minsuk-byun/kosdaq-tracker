@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215901635",
+ "rcept_dt": "20261215",
+ "corp_code": "00485177",
+ "corp_name": "일진파워",
+ "corp_name_eng": "ILJIN POWER CO., LTD.",
+ "stock_code": "094820",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901635",
+ "summary": {
+  "headline": "ILJIN POWER signs KRW 16.33bn boiler maintenance contract with KOSEP (amended Dec 15, 2026)",
+  "what_happened": "ILJIN POWER CO., LTD. disclosed a corrected filing on Dec 15, 2026 reflecting a change in contract value under a supply contract for the boiler equipment of the 2026 Dangjin Power Headquarters Unit 6 A-class planned preventive maintenance work, with the counterparty Korea South-East Power Co., Ltd. The contract value was amended from KRW 15.67bn to KRW 16.33bn, with the contract period running from Aug 31, 2026 to Dec 20, 2026.",
+  "key_numbers": [
+   {
+    "label": "Amended contract value (excl. VAT)",
+    "value": "KRW 16.33bn"
+   },
+   {
+    "label": "Previous contract value (as corrected)",
+    "value": "KRW 15.67bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 31, 2026 to Dec 20, 2026"
+   },
+   {
+    "label": "Recent revenue of company (FY2025, consolidated)",
+    "value": "KRW 251.98bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "6.48%"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies are typically reported when they are large relative to annual revenue, giving shareholders information on the size and timing of expected order flow. Contract value amendments are usually disclosed to correct previously reported figures and reflect changes agreed by the parties.",
+  "company_short": "ILJIN POWER"
+ }
+}

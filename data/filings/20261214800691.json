@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214800691",
+ "rcept_dt": "20261214",
+ "corp_code": "00122348",
+ "corp_name": "방림",
+ "corp_name_eng": "PANGRIM CO.,LTD",
+ "stock_code": "003610",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800691",
+ "summary": {
+  "headline": "PANGRIM CO.,LTD approves cash dividend of KRW 317 per share, total KRW 10.02bn",
+  "what_happened": "On Dec 14, 2026, PANGRIM CO.,LTD's board approved a year-end cash dividend of KRW 317 per common share, totaling KRW 10,020,616,626, with a record date of Sep 30, 2026. The dividend is scheduled for payment on Jan 11, 2027, subject to approval at the shareholders' meeting set for Dec 30, 2026; 500,000 treasury shares were excluded from the dividend.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 317"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 10.02bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "5.57%"
+   },
+   {
+    "label": "Record date",
+    "value": "Sep 30, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Jan 11, 2027"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision of this type means the company has resolved to distribute a portion of its earnings in cash to registered shareholders as of the record date, with payment generally made after shareholder approval at the general meeting. Shareholders should check the record date and the payment schedule stated in the filing.",
+  "company_short": "PANGRIM"
+ }
+}

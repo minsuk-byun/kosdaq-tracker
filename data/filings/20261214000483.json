@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261214000483",
+ "rcept_dt": "20261214",
+ "corp_code": "01315042",
+ "corp_name": "시선AI",
+ "corp_name_eng": "SECERN AI Co., Ltd.",
+ "stock_code": "340810",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000483",
+ "summary": {
+  "headline": "SECERN AI files amended KRW 5bn convertible bond issuance; maturity moved to Jan 14, 2032",
+  "what_happened": "SECERN AI Co., Ltd. filed a corrected material-event report on its convertible bond issuance decision, dated Dec 14, 2026. The correction changes the bond maturity to Jan 14, 2032, moves the subscription and payment dates to Jan 14, 2027, and shifts the conversion request period to Jan 14, 2028 to Dec 14, 2031, reflecting a payment date change, a conversion price adjustment for the 5th round, and typo fixes.",
+  "key_numbers": [
+   {
+    "label": "Convertible bond amount (new issue)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Bond maturity (as corrected)",
+    "value": "Jan 14, 2032"
+   },
+   {
+    "label": "Subscription and payment dates (as corrected)",
+    "value": "Jan 14, 2027"
+   },
+   {
+    "label": "Early redemption yield",
+    "value": "5.0% compounded quarterly per year"
+   },
+   {
+    "label": "Maximum call option amount (third party)",
+    "value": "KRW 1.25bn"
+   },
+   {
+    "label": "Shares issuable on conversion (after 70% refixing)",
+    "value": "up to 425,894 shares"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can lead to new shares being issued when holders convert, which may dilute existing shareholders' ownership, and put and call options can require early repayment or transfers of the bonds on set dates. Corrections to such filings typically update key terms such as dates and conversion mechanics that shareholders rely on when assessing the instrument.",
+  "company_short": "SECERN AI"
+ }
+}

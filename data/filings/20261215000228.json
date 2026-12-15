@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215000228",
+ "rcept_dt": "20261215",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000228",
+ "summary": {
+  "headline": "DAVOLINK Inc. corrects KRW 3bn convertible bond issuance; conversion price set at KRW 331",
+  "what_happened": "DAVOLINK Inc. filed a corrected material-event report (amended from its original filing of Jul 16, 2026) concerning the issuance of its 4th series of non-guaranteed, private placement convertible bonds with a total face value of KRW 3bn. The correction changes the conversion price from KRW 314 to KRW 331, the number of shares issuable on conversion, and the buyer named in the placement (from 비엠투자조합 to 케이투자조합). The bonds carry 0% interest, mature on Dec 28, 2029, and the company states the proceeds are for operating funds (raw material purchases).",
+  "key_numbers": [
+   {
+    "label": "Bond issue size (face value)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Corrected conversion price",
+    "value": "KRW 331 per share (previously KRW 314)"
+   },
+   {
+    "label": "Shares issuable on conversion (corrected)",
+    "value": "9,063,444 shares, 16.90% of total shares"
+   },
+   {
+    "label": "Interest rate / maturity",
+    "value": "0% coupon / Dec 28, 2029"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can allow bondholders to convert their debt into common shares at a set price, which may dilute existing shareholders' ownership if conversion occurs. Corrections to conversion terms and buyer details are typically made to keep the public disclosure consistent with the final agreed terms.",
+  "company_short": "DAVOLINK"
+ }
+}

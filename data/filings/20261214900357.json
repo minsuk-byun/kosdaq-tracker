@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214900357",
+ "rcept_dt": "20261214",
+ "corp_code": "01014055",
+ "corp_name": "에스트래픽",
+ "corp_name_eng": "STraffic Co.,Ltd.",
+ "stock_code": "234300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900357",
+ "summary": {
+  "headline": "STraffic amends US Los Angeles transit automation supply contract to KRW 17.0bn after 4th add-on",
+  "what_happened": "STraffic Co.,Ltd. filed a corrected disclosure on its single supply contract for a transit automation system in Los Angeles, USA, with its overseas subsidiary STRAFFIC AMERICA, LLC. The confirmed contract amount was revised upward from KRW 11.9bn to KRW 17.0bn, reflecting a fourth additional contract dated December 14, 2026, bringing the total confirmed amount to USD 11,853,972. The contract period runs from Nov 7, 2024 to Aug 31, 2028, and the company states the amount and period may change as work progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 17.0bn (previously KRW 11.9bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.0% (previously 6.3%)"
+   },
+   {
+    "label": "Total confirmed amount in USD",
+    "value": "USD 11,853,972"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 7, 2024 to Aug 31, 2028"
+   },
+   {
+    "label": "Basis for KRW conversion",
+    "value": "KRW 1,436.10 per USD (rate on Oct 27, 2025)"
+   }
+  ],
+  "why_it_matters": "In Korea, a corrected supply contract disclosure typically reports a change in contract value or terms that shareholders may use to gauge changes in the company's order backlog and revenue exposure. Amendments such as add-on contracts are commonly disclosed because the stated amounts and periods may still change during project execution.",
+  "company_short": "STraffic"
+ }
+}

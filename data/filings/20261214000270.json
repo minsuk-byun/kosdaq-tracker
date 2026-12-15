@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261214000270",
+ "rcept_dt": "20261214",
+ "corp_code": "01498576",
+ "corp_name": "유디엠텍",
+ "corp_name_eng": "UDMTEK Co.,Ltd.",
+ "stock_code": "389680",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000270",
+ "summary": {
+  "headline": "UDMTEK to issue 1,003,680 new shares via third-party allotment at KRW 2,989 each",
+  "what_happened": "UDMTEK Co., Ltd. filed a corrected disclosure on its rights offering decision. The company will issue 1,003,680 new common shares by third-party allotment to Pinnacle Logis Investment Fund No. 2 at a final issue price of KRW 2,989 per share, set by the weighted average share price over the third to fifth trading days before the subscription date. The subscription date is Dec 16, 2026 and the payment date is Dec 17, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,003,680"
+   },
+   {
+    "label": "Final issue price per share",
+    "value": "KRW 2,989"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 2.1bn"
+   },
+   {
+    "label": "Funds for other purposes",
+    "value": "KRW 900m"
+   },
+   {
+    "label": "Shares outstanding before issuance",
+    "value": "8,320,693"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering adds new shares to the company's share count and can dilute existing shareholders' ownership, while the proceeds are typically earmarked for stated business purposes. Shareholders generally weigh the issue price against the current market price and the stated use of funds.",
+  "company_short": "UDMTEK"
+ }
+}

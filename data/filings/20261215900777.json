@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215900777",
+ "rcept_dt": "20261215",
+ "corp_code": "00264635",
+ "corp_name": "에스넷",
+ "corp_name_eng": "S NET SYSTEMS.INC",
+ "stock_code": "038680",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900777",
+ "summary": {
+  "headline": "S NET SYSTEMS declares KRW 200 per share cash dividend, total KRW 3.77bn, record date Dec 31, 2026",
+  "what_happened": "On Dec 15, 2026, S NET SYSTEMS's board decided a year-end cash dividend of KRW 200 per common share, with a record date of Dec 31, 2026. The dividend is to be submitted for approval at the 28th regular shareholders' meeting and may change depending on the external audit results and that approval process.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 200"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 3.77bn (3,770,153,600 won)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "4.38%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares excluded as treasury stock",
+    "value": "1,061,874 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type sets out the per-share payment, total amount and record date that determine which shareholders are entitled to receive it, but it remains subject to shareholder approval and any later changes. Shareholders are generally paid within one month after the shareholders' meeting resolution.",
+  "company_short": "S NET SYSTEMS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801211",
+ "rcept_dt": "20261215",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801211",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon Global signs KRW 345.7bn Korean Air engine plant contract",
+  "what_happened": "Kolon Global Corporation, a subsidiary of Kolon Corporation, signed a contract with Korean Air Co., Ltd. for the expansion of the Unbuk new engine maintenance plant and construction of ETC#2 in Incheon. The contract was concluded on Feb 14, 2024, with a start date of Mar 27, 2024, and the construction period is about 33 months from the actual construction start date. This filing is a correction to the original disclosure, changing the construction period information, and the parties are still discussing the construction period with the client.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 345.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.29%"
+   },
+   {
+    "label": "Recent revenue (end-2022, consolidated)",
+    "value": "KRW 2.60tn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Feb 14, 2024"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 33 months from actual start date (Mar 27, 2024)"
+   }
+  ],
+  "why_it_matters": "Large single supply or construction contracts disclosed by Korean listed companies and their subsidiaries typically indicate a significant order backlog relative to the company's revenue, and the contract amount, timing, and any changes to terms or schedules are disclosed so shareholders can assess its scale. Corrections to contract terms, such as construction periods, are usually made when the schedule or conditions are still being finalized with the client.",
+  "company_short": "Kolon Corporation"
+ }
+}

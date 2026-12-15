@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261215000395",
+ "rcept_dt": "20261215",
+ "corp_code": "00543204",
+ "corp_name": "아이오케이이엔엠",
+ "corp_name_eng": "IOKENM CO.,LTD.",
+ "stock_code": "078860",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000395",
+ "summary": {
+  "headline": "IOKENM CO.,LTD. issues KRW 20bn 5.0% private convertible bonds due 2030 (Round 23)",
+  "what_happened": "On Dec 15, 2026, IOKENM CO.,LTD. resolved by board decision to issue its 23rd series of unsecured, non-guaranteed, bearer-type private convertible bonds with a total face value of KRW 20bn, maturing on Jan 14, 2030. The bonds carry a 5.0% coupon and are convertible into common shares at an initial conversion price of KRW 3,820, with the subscription date set at Dec 15, 2026 and the payment date at Jan 14, 2027. The filing states the entire proceeds are designated as operating funds for business diversification into new businesses, and the sole allottee is listed as 벨로아 27조합 (Velloa 27 Partnership).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Coupon / maturity interest rate",
+    "value": "5.0%"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 3,820 per share"
+   },
+   {
+    "label": "Number of shares issuable on conversion",
+    "value": "5,235,602 shares (54.13% of total shares)"
+   },
+   {
+    "label": "Conversion period",
+    "value": "Jan 14, 2028 to Dec 14, 2029"
+   },
+   {
+    "label": "Minimum adjusted conversion price (price-decline adjustment)",
+    "value": "KRW 2,674"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders' stakes if bondholders convert into new shares, and conversion price adjustment clauses can increase the number of shares issued if the stock price falls. Investors typically review the conversion terms, early redemption rights, and the stated use of proceeds in such filings to understand potential future share issuance.",
+  "company_short": "IOKENM"
+ }
+}

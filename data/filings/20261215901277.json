@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261215901277",
+ "rcept_dt": "20261215",
+ "corp_code": "01011368",
+ "corp_name": "에이치브이엠",
+ "corp_name_eng": "HVM CO.,LTD.",
+ "stock_code": "295310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901277",
+ "summary": {
+  "headline": "HVM Co., Ltd. amends special alloy supply contract; total value KRW 7.48bn, period extended to Apr 30, 2027",
+  "what_happened": "HVM Co., Ltd. filed a corrected disclosure on Dec 15, 2026 for a supply contract for special alloys, changing the contract amount, the contract period end date and the disclosure-deferral deadline to Apr 30, 2027, due to changes in the order. The company states that as of the correction date about 96.6% of the total contract amount had been supplied or fulfilled.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (total)",
+    "value": "KRW 7.48bn (KRW 7,478,866,216)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "16.57%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2025 to Apr 30, 2027"
+   },
+   {
+    "label": "Share of contract fulfilled as of Dec 15, 2026",
+    "value": "about 96.6%"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea let shareholders see the size of a company's order backlog relative to its revenue, and corrections to amounts or periods are typically made when the contract is revised or its schedule changes.",
+  "company_short": "HVM Co., Ltd."
+ }
+}

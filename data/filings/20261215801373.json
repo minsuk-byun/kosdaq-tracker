@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261215801373",
+ "rcept_dt": "20261215",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801373",
+ "summary": {
+  "headline": "Kolon Global wins KRW 142.6bn Yeoju–Wonju rail tunnel contract, amended up from KRW 140.0bn",
+  "what_happened": "Kolon Global Corporation filed a corrected disclosure for its supply contract for the Yeoju–Wonju double-track railway Section 2 subgrade construction works, with Korea Rail Network Authority as counterparty. The corrected contract amount is KRW 142,620,200,000, up from KRW 140,012,250,000 in the original filing, due to an increase in the construction contract amount. The contract period runs from Dec 26, 2023 to Dec 23, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (Company share)",
+    "value": "KRW 142.62bn"
+   },
+   {
+    "label": "Previous contract amount (Company share)",
+    "value": "KRW 140.01bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated in filing)",
+    "value": "5.48%"
+   },
+   {
+    "label": "Total contract amount (incl. VAT)",
+    "value": "KRW 330.79bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 26, 2023 to Dec 23, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures show shareholders the scale of a company's order backlog and how much of its revenue a project may represent over multi-year periods. Corrections to contract amounts usually reflect changes in scope or price during construction and are typically disclosed so investors can update their understanding of the project's value.",
+  "company_short": "Kolon Global"
+ }
+}
