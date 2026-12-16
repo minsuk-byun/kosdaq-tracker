@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900620",
+ "rcept_dt": "20261216",
+ "corp_code": "01357765",
+ "corp_name": "큐라티스",
+ "corp_name_eng": "Quratis Inc.",
+ "stock_code": "348080",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900620",
+ "summary": {
+  "headline": "Quratis signs clinical drug manufacturing contract with Inventagelab; amount undisclosed at counterparty's request",
+  "what_happened": "Quratis Inc. disclosed on Dec 16, 2026 a single supply contract for clinical drug manufacturing outsourcing (위수탁) with Inventagelab Co., Ltd., which is its largest shareholder. The contract runs from Dec 16, 2026 to Dec 15, 2027, with production-stage payments and a down payment; the total contract amount has been withheld from disclosure at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Dec 15, 2027"
+   },
+   {
+    "label": "Quratis latest revenue (basis for comparison)",
+    "value": "KRW 2.46bn"
+   },
+   {
+    "label": "Counterparty latest revenue (FY2025 consolidated)",
+    "value": "KRW 2.94bn"
+   },
+   {
+    "label": "Down payment",
+    "value": "34% of total contract amount, payable within 10 business days of signing"
+   },
+   {
+    "label": "Disclosure deferral until",
+    "value": "Dec 15, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are material announcements that can indicate changes in a company's business volume and customer relationships. Contracts with a major shareholder may also draw attention to related-party dealings, and disclosure deferrals mean investors may have limited detail on contract size.",
+  "company_short": "Quratis"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216900926",
+ "rcept_dt": "20261216",
+ "corp_code": "01605529",
+ "corp_name": "버넥트",
+ "corp_name_eng": "VIRNECT Co., Ltd.",
+ "stock_code": "438700",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900926",
+ "summary": {
+  "headline": "VIRNECT signs KRW 1.06bn supply contract for fire-patrol robots and control system in Seoul",
+  "what_happened": "On Dec 16, 2026, VIRNECT Co., Ltd. disclosed a single supply contract for the purchase of fire-patrol robots and an integrated control system, with Seoul Metropolitan City as the counterparty. The fixed contract amount is KRW 1.06bn excluding VAT, and the contract period runs from Dec 16, 2026 to Apr 30, 2027, subject to change depending on delivery and inspection schedules.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 1.06bn"
+   },
+   {
+    "label": "Relative to recent revenue",
+    "value": "34.27% of recent revenue (KRW 3.10bn, 2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Apr 30, 2027"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a contract exceeds a set share of a company's recent revenue, and they give shareholders a view of the size and timing of new orders. The end date of such contracts may shift with delivery and inspection schedules, as noted in the filing.",
+  "company_short": "VIRNECT"
+ }
+}

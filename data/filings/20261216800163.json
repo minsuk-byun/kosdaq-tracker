@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216800163",
+ "rcept_dt": "20261216",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800163",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 138bn supply contract for Daejo-dong redevelopment project",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure for a single supply contract for the Daejo-dong A2 zone street-home redevelopment project in Eunpyeong-gu, Seoul, with the contract amount revised from KRW 104bn to KRW 138bn. The project involves building 350 apartment units and supporting facilities, with a contract period of 36 months from the actual construction start date.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT excluded)",
+    "value": "KRW 138bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 104bn"
+   },
+   {
+    "label": "Ratio to recent revenue, as revised",
+    "value": "9.3%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 1.49tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "36 months from actual construction start"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts are typically disclosed when the value of a construction or supply deal changes from the originally reported figure, which can affect expected future revenue for shareholders. Contract amounts and periods may be further adjusted as construction progresses, as the filing itself notes.",
+  "company_short": "Hanshin Construction"
+ }
+}

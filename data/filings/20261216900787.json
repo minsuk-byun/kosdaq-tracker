@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900787",
+ "rcept_dt": "20261216",
+ "corp_code": "00525864",
+ "corp_name": "피앤씨테크",
+ "corp_name_eng": "PNC Technologies Co.,Ltd.",
+ "stock_code": "237750",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900787",
+ "summary": {
+  "headline": "PNC Technologies declares annual cash dividend of KRW 100 per share, KRW 649.66m total",
+  "what_happened": "On Dec 16, 2026, PNC Technologies' board resolved a year-end cash dividend of KRW 100 per common share for fiscal year 28 (Jan 1 to Dec 31, 2026), with a record date of Dec 31, 2026. The dividend is subject to approval at the regular shareholders' meeting and may change depending on the external audit and the shareholder resolution process.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 649.66m"
+   },
+   {
+    "label": "Market dividend yield",
+    "value": "3.2%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares outstanding basis",
+    "value": "6,496,600 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision like this is generally a board proposal that becomes binding only after shareholder approval at the general meeting, so shareholders typically receive payment only if the meeting approves it, and the amount or timing can change. Shareholders on the record date are usually the ones entitled to the dividend.",
+  "company_short": "PNC Technologies"
+ }
+}

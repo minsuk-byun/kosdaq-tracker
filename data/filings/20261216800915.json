@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216800915",
+ "rcept_dt": "20261216",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800915",
+ "summary": {
+  "headline": "Kye-Ryong Construction wins KRW 320.8bn LH public housing contract in Suwon",
+  "what_happened": "On Dec 15, 2026, Kye-Ryong Construction Industrial signed a single supply contract with Korea Land & Housing Corporation (LH) for the integrated public-private housing project in Suwon (Sooewon Dangsu 2 B-5 and B-7BL, and Sooewon Dangsu B-4BL), covering the period from Dec 15, 2026 to Nov 30, 2030. The contract amount reflects the company's 51% stake, out of a total contract value of KRW 629.0bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company's 51% share)",
+    "value": "KRW 320.8bn"
+   },
+   {
+    "label": "Total contract value (all parties)",
+    "value": "KRW 629.0bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated in filing)",
+    "value": "11.11%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 2.89tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Nov 30, 2030"
+   }
+  ],
+  "why_it_matters": "Large construction contracts of this type generally indicate a company's order backlog and expected future revenue from the project, and the filing notes that contract terms and amounts may change under the project agreement. For shareholders in Korea, such disclosures are typically material because they signal changes in a construction firm's future work volume.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

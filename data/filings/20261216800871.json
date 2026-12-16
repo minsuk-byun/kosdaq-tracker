@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216800871",
+ "rcept_dt": "20261216",
+ "corp_code": "00159564",
+ "corp_name": "한국주강",
+ "corp_name_eng": "HANKOOK STEEL CO.,LTD",
+ "stock_code": "025890",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800871",
+ "summary": {
+  "headline": "Hankook Steel signs KRW 100bn supply contract for steel ingots through Dec 2028",
+  "what_happened": "On Dec 16, 2026, Hankook Steel disclosed a non-single-sales supply contract for steel ingots (INGOT) used in forging products, with a contract amount of KRW 100bn (excluding VAT). The contract covers domestic supply of 90,000 tons over Jan 1, 2027 to Dec 31, 2028, with payment in cash at the end of the month following the tax invoice issue date, and the counterparty is not named in the filing.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "Contract volume",
+    "value": "90,000 tons (40,000 tons in 2027; 50,000 tons in 2028)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2028"
+   },
+   {
+    "label": "Recent revenue referenced in filing",
+    "value": "KRW 39.87bn (as of year-end 2025 financial statements)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "250.80%"
+   },
+   {
+    "label": "Collateral provided by counterparty to the company",
+    "value": "KRW 3bn"
+   }
+  ],
+  "why_it_matters": "Large supply contracts in Korea are typically disclosed so shareholders can see the scale of expected future sales and any pricing terms that may cause the contract value to change. Terms such as scrap-price-linked pricing mean the final contract amount may differ from the stated figure.",
+  "company_short": "Hankook Steel"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900519",
+ "rcept_dt": "20261216",
+ "corp_code": "01448544",
+ "corp_name": "셀로맥스사이언스",
+ "corp_name_eng": "Cellromax Science Co., Ltd.",
+ "stock_code": "471820",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900519",
+ "summary": {
+  "headline": "Cellromax Science declares KRW 50 per common share cash dividend, total KRW 549.6m",
+  "what_happened": "On Dec 16, 2026, Cellromax Science's board decided a year-end cash dividend of KRW 50 per common share, with a market dividend yield of 1.5%. The total dividend amount is KRW 549,637,000, calculated on 10,992,740 common shares outstanding after excluding treasury shares, with a record date of Dec 31, 2026. The dividend is subject to approval at the regular shareholders' meeting for fiscal 2026, and the payment date has not been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 50"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "1.5%"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 549.6m"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Common shares used for calculation",
+    "value": "10,992,740"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type is typically subject to shareholder approval at a general meeting, so the final amount and payment can change before payment. Shareholders on the record date are generally the ones entitled to receive the dividend, and the filing notes that the company states the dividend is non-taxable under the cited tax provisions because it is funded by a capital reserve transfer.",
+  "company_short": "Cellromax Science"
+ }
+}

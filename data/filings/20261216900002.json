@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216900002",
+ "rcept_dt": "20261216",
+ "corp_code": "00137915",
+ "corp_name": "엠엑스로보틱스",
+ "corp_name_eng": "MX Robotics Inc.",
+ "stock_code": "007820",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900002",
+ "summary": {
+  "headline": "MX Robotics amends KRW 35.6bn AS/RS supply contract for Indian Oil's Panipat refinery; end date moved to Jun 30, 2027",
+  "what_happened": "MX Robotics Inc. filed a corrected disclosure for its single supply contract with Indian Oil Corporation Limited to supply an Automatic Storage and Retrieval System package for the Panipat Refinery Capacity Expansion Project in India. The correction, filed Dec 15, 2026, changes the contract end date from Dec 31, 2026 to Jun 30, 2027, citing a delivery date change due to local circumstances.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 35.6bn"
+   },
+   {
+    "label": "Recent revenue (2023 financials) as stated",
+    "value": "KRW 173.8bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue (as stated)",
+    "value": "20.51%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms such as delivery or end dates are typically disclosed so shareholders can track changes in timing of expected revenue recognition. Large contracts relative to a company's revenue are generally of interest to investors assessing order backlog and sales visibility.",
+  "company_short": "MX Robotics"
+ }
+}

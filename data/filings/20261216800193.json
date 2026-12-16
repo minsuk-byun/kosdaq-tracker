@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216800193",
+ "rcept_dt": "20261216",
+ "corp_code": "00367844",
+ "corp_name": "자이에스앤디",
+ "corp_name_eng": "Xi S&D Inc.",
+ "stock_code": "317400",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800193",
+ "summary": {
+  "headline": "Xi S&D wins KRW 95.3bn supply contract for Guro-dong redevelopment project in Seoul",
+  "what_happened": "On Dec 16, 2026, Xi S&D Inc. disclosed that it signed a construction contract worth KRW 95.3bn (excluding VAT) for the Guro-dong 451 street-type housing redevelopment project in Guro-gu, Seoul, with the project's redevelopment association. The work covers 265 housing units with ancillary welfare facilities, to be built over a 37-month period from actual construction start, with payment on a sale-based (분양불) basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 95.3bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.87%"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 1.39tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "37 months from actual construction start"
+   },
+   {
+    "label": "Housing units",
+    "value": "265"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant new construction orders relative to a company's revenue, which can bear on future revenue visibility. Terms such as amounts and schedules may change as projects proceed, as the filing itself notes.",
+  "company_short": "Xi S&D"
+ }
+}

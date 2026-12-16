@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216800071",
+ "rcept_dt": "20261216",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800071",
+ "summary": {
+  "headline": "LIG Defense&Aerospace signs KRW 255.9bn long-range radar supply contract with DAPA",
+  "what_happened": "On Dec 16, 2026, LIG Defense&Aerospace disclosed a single supply contract for mass production of long-range radar, with the Defense Acquisition Program Administration (DAPA) as counterparty. The contract was signed on Dec 15, 2026, with a contract period from Dec 15, 2026 to Dec 30, 2030, and the filing states the contract amount is subject to change as the project proceeds.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 255.9bn (KRW 255,859,000,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.94% of recent revenue (KRW 4.31tn, based on 2025 consolidated financial statements)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Dec 30, 2030"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance payment included; payment per the rules on down and interim payments for defense projects"
+   }
+  ],
+  "why_it_matters": "Single-contract disclosures like this one are typically filed when a contract is large relative to a company's revenue, and they give shareholders visibility into the company's order pipeline and expected multi-year business. The contract amount and period may change during execution, so the initial disclosed figures are not necessarily final.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216800526",
+ "rcept_dt": "20261216",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800526",
+ "summary": {
+  "headline": "Hanshin Construction amends Wirye Line urban rail contract to KRW 130.0bn, end date to Jun 30, 2027",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure for its supply contract for the Wirye Line urban railway construction project in Seoul, which was originally signed on Dec 27, 2021. The company's contract amount was revised from KRW 125.2bn to KRW 130.0bn, and the contract period end date was extended from Dec 31, 2026 to Jun 30, 2027, with the filing stating the reason as a change in contract amount and contract period.",
+  "key_numbers": [
+   {
+    "label": "Company contract amount (revised)",
+    "value": "KRW 130.0bn (previously KRW 125.2bn)"
+   },
+   {
+    "label": "Total project contract amount (revised)",
+    "value": "KRW 268.7bn (previously KRW 259.2bn)"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "8.4% (previously 8.0%)"
+   },
+   {
+    "label": "Contract period end date (revised)",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue (2020 consolidated)",
+    "value": "KRW 1.56tn"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract disclosures of this type generally indicate that the value or timing of a previously reported construction order has been updated, often due to project progress or scope changes. For shareholders in Korea, such filings typically help clarify the size and duration of a contract relative to the company's revenue base.",
+  "company_short": "Hanshin Construction"
+ }
+}

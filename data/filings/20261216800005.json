@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216800005",
+ "rcept_dt": "20261216",
+ "corp_code": "00117027",
+ "corp_name": "알루코",
+ "corp_name_eng": "ALUKO CO.,LTD.",
+ "stock_code": "001780",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800005",
+ "summary": {
+  "headline": "ALUKO amends EV battery module case supply deal with SK On Hungary to KRW 44.3bn after customer ends production",
+  "what_happened": "ALUKO filed a corrected disclosure for its supply contract for EV battery module cases with SK On Hungary Kft., reducing the contract amount from KRW 297.6bn to KRW 44.3bn and moving the contract end date from Dec 31, 2029 to Dec 15, 2026. The correction follows the customer's notice that mass production has ended, and the filing states the change is due to the customer's termination notice.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 44.3bn (previously KRW 297.6bn)"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "8.77% (previously 58.86%)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 15, 2026 (previously Dec 31, 2029)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 22, 2022"
+   },
+   {
+    "label": "Recent revenue base (2021 year-end consolidated)",
+    "value": "KRW 505.6bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korean filings generally indicate that the originally disclosed contract value or term has changed, often because a customer has altered its volume or production plans. Shareholders typically use such amendments to reassess the expected scale and duration of the related revenue stream.",
+  "company_short": "ALUKO"
+ }
+}

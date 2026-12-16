@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900309",
+ "rcept_dt": "20261216",
+ "corp_code": "00385363",
+ "corp_name": "빅텍",
+ "corp_name_eng": "VICTEK. Co., Ltd.",
+ "stock_code": "065450",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900309",
+ "summary": {
+  "headline": "VICTEK wins KRW 11.07bn supply contract for small electronic-electric equipment through Nov 2029",
+  "what_happened": "On Dec 15, 2026, VICTEK signed a single supply contract for small electronic-electric equipment (Geomdoksuri-B BATCH-II) with the Defense Acquisition Program Administration (DAPA), covering delivery for shipbuilders including the frigate builder. The contract is unconditional, runs from Dec 15, 2026 to Nov 15, 2029, and includes a down payment or advance payment, with a delay penalty rate of 0.075%.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 11.07bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "13.34%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 82.96bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Nov 15, 2029"
+   },
+   {
+    "label": "Delay penalty rate",
+    "value": "0.075%"
+   }
+  ],
+  "why_it_matters": "Major supply contracts disclosed in Korea are generally a signal of expected future revenue for the company, and their size relative to recent sales indicates how material the order may be. Contract amounts, periods and payment terms can change as the project progresses, so the filing's stated figures should be read as the current expectation rather than a final outcome.",
+  "company_short": "VICTEK"
+ }
+}

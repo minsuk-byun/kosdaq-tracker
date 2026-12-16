@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900522",
+ "rcept_dt": "20261216",
+ "corp_code": "01448544",
+ "corp_name": "셀로맥스사이언스",
+ "corp_name_eng": "Cellromax Science Co., Ltd.",
+ "stock_code": "471820",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900522",
+ "summary": {
+  "headline": "Cellromax Science cancels 206,607 treasury common shares worth KRW 1.13bn",
+  "what_happened": "On Dec 16, 2026, Cellromax Science Co., Ltd.'s board resolved to cancel 206,607 common shares that it had previously acquired as treasury stock, with a scheduled cancellation amount of KRW 1,133,067,265 based on book value as of the board date. The scheduled cancellation date is Jan 5, 2027, which may change through coordination with relevant authorities. The company states the purpose is to enhance shareholder value, and that the total number of issued shares decreases while the share capital remains unchanged.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "206,607"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "11,302,879"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 1.13bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 5, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, cancellation of treasury shares generally reduces the total number of shares outstanding, so each remaining shareholder's proportional stake in the company rises, while share capital is typically unchanged. Such filings are usually a notice that previously repurchased shares are being retired rather than held or resold.",
+  "company_short": "Cellromax Science"
+ }
+}

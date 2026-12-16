@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900493",
+ "rcept_dt": "20261216",
+ "corp_code": "00447760",
+ "corp_name": "미래컴퍼니",
+ "corp_name_eng": "meerecompanyIncorporated",
+ "stock_code": "049950",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900493",
+ "summary": {
+  "headline": "meerecompanyIncorporated cancels 89,125 treasury common shares; KRW 1.22bn planned cancellation value",
+  "what_happened": "On Dec 16, 2026, the board of directors of meerecompanyIncorporated (미래컴퍼니) resolved to cancel 89,125 common shares that it had already acquired as treasury stock. The cancellation is scheduled for Dec 23, 2026, and the estimated cancellation amount is KRW 1.22bn, calculated based on the closing price of KRW 13,710 on the business day before the board resolution.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "89,125 shares"
+   },
+   {
+    "label": "Total common shares issued (before cancellation)",
+    "value": "8,817,884 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 1.22bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of shares issued, which can change each remaining shareholder's proportional ownership, while share capital typically stays unchanged. The scheduled date may be adjusted depending on coordination with relevant authorities.",
+  "company_short": "meerecompanyIncorporated (Mirae Company)"
+ }
+}

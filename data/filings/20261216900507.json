@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900507",
+ "rcept_dt": "20261216",
+ "corp_code": "00242934",
+ "corp_name": "케이엠",
+ "corp_name_eng": "KM CORPORATION",
+ "stock_code": "083550",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900507",
+ "summary": {
+  "headline": "KM Corporation to cancel 424,483 treasury common shares, KRW 1.53bn, on Dec 29, 2026",
+  "what_happened": "KM Corporation's board approved on Dec 16, 2026 the cancellation of 424,483 common shares held as treasury stock, with an estimated cancellation amount of KRW 1.53bn. The cancellation is scheduled for Dec 29, 2026, and the filing notes the date may change depending on consultations with relevant bodies such as the Korea Securities Depository. The cancellation reduces the total number of issued shares but does not reduce share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "424,483 shares"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "13,556,165 shares"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 1.53bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of shares outstanding, which can change each remaining shareholder's proportional ownership, while leaving share capital unchanged under Korean commercial law. Such filings are typically made to retire shares a company has repurchased rather than hold them.",
+  "company_short": "KM Corporation"
+ }
+}

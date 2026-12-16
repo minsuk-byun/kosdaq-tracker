@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900936",
+ "rcept_dt": "20261216",
+ "corp_code": "01408999",
+ "corp_name": "웨이버스",
+ "corp_name_eng": "WAVUS Co.,Ltd",
+ "stock_code": "336060",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900936",
+ "summary": {
+  "headline": "WAVUS Co.,Ltd proposes KRW 100 per share cash dividend, total KRW 931m, subject to AGM approval",
+  "what_happened": "On Dec 16, 2026, WAVUS Co.,Ltd's board of directors resolved a year-end cash dividend of KRW 100 per common share, with a record date of Dec 31, 2026. The total dividend amount is KRW 931,141,800, and the dividend is to be put to the regular shareholders' meeting for the 8th fiscal year, where it may be changed.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 931m"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "3.2%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "A cash dividend decided by the board is typically a proposal that becomes binding only after shareholder approval at the general meeting, and payment is usually made to shareholders listed on the record date. Shareholders in Korea generally check the per-share amount, record date and whether the figure may change before the meeting.",
+  "company_short": "WAVUS"
+ }
+}

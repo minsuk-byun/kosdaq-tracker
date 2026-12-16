@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900479",
+ "rcept_dt": "20261216",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900479",
+ "summary": {
+  "headline": "SEBO Manufacturing Engineering amends Asan mechanical works supply contract, KRW 72.4bn, term now ends Nov 30, 2027",
+  "what_happened": "SEBO Manufacturing Engineering Corporation filed a corrected disclosure for a single supply contract for mechanical facility works in Asan, South Korea, with Samsung C&T Corporation... the counterparty is listed as 삼성물산 주식회사 (Samsung C&T). The correction changes the contract end date from Jan 31, 2028 to Nov 30, 2027, and the contract period now runs from Nov 30, 2026 to Nov 30, 2027. The contract is an unconditional, self-produced supply contract with a total value of KRW 72.4bn excluding VAT, which the company states equals 10.11% of its recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 72.4bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.11%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2026 to Nov 30, 2027"
+   },
+   {
+    "label": "Contract date (order received)",
+    "value": "Nov 27, 2026"
+   },
+   {
+    "label": "Counterparty recent revenue (2025 consolidated)",
+    "value": "KRW 40.7tn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract exceeds a set percentage of a company's recent revenue, and they typically inform shareholders of the size and timing of a company's order backlog. Corrections to such filings, such as changes to contract periods, are usually made to align the disclosed information with the contract as executed.",
+  "company_short": "SEBO Manufacturing Engineering"
+ }
+}

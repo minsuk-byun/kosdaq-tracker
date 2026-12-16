@@ -1,0 +1,49 @@
+{
+ "rcept_no": "20261216900948",
+ "rcept_dt": "20261216",
+ "corp_code": "00995993",
+ "corp_name": "DXVX",
+ "corp_name_eng": "Dx & Vx Co., Ltd.",
+ "stock_code": "180400",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900948",
+ "text": "DXVX/주식소각 결정/(2026.12.16)주식소각 결정\n주식소각 결정\n1. 소각할 주식의 종류와 수\n보통주식(주)\n736\n종류주식(주)\n-\n2. 발행주식총수\n보통주식(주)\n98,429,432\n종류주식(주)\n-\n3. 1주당 가액(원)\n500\n4. 소각예정금액(원)\n10,126,875\n5. 소각을 위한 자기주식 취득 예정기간\n시작일\n-\n종료일\n-\n6. 소각할 주식의 취득방법\n기취득 자기주식\n7. 소각 예정일\n2026-12-21\n8. 자기주식 취득 위탁 투자중개업자\n-\n9. 이사회결의일\n2026-12-16\n-사외이사 참석여부\n참석(명)\n3\n불참(명)\n-\n-감사(감사위원) 참석여부\n참석\n10. 공정거래위원회 신고대상 여부\n미해당\n11. 기타 투자판단에 참고할 사항\n- 상기 주식 소각은 「상법」 제343조 제1항 단서에 의거하여 기취득 자기주식을 이사회 결의로 소각하는 것으로 발행주식총수만 감소하며, 자본금의 변동은 없습니다. - 상기 소각 대상 자기주식 736주는 2017년5월26일 이사회에서 결의한 무상증자에 따라 단수주 처리과정에서 취득한 자기주식으로, 당사가 보유중인 자기주식 전량입니다. - 상기 '2. 발행주식총수'는 소각 전 주식수이며 소각 완료 후의 발행주식총수는 보통주식 98,428,696주로 변경될 예정입니다. - 상기 '3. 1주당 가액'은 액면가입니다. - 상기 '4. 소각예정금액'은 이사회 결의일 현재 소각대상 자기주식의 회계상 장부가액입니다. - 상기 '7. 소각 예정일'은 관계기관과의 협의 등에 따라 변동될 수 있습니다 - 본 건 주식 소각은 기취득한 자기주식을 소각하는 건으로, 본 공시로써 자기주식처분 공시를 갈음합니다.\n※관련공시\n-",
+ "summary": {
+  "headline": "Dx & Vx Co., Ltd. cancels 736 treasury shares, worth KRW 10m, on Dec 21, 2026",
+  "what_happened": "On Dec 16, 2026, the board of Dx & Vx Co., Ltd. resolved to cancel 736 common shares that the company had already acquired as treasury stock, with a scheduled cancellation date of Dec 21, 2026. The shares were obtained from fractional-share handling following a free share issuance approved by the board on May 26, 2017, and the filing states these are all of the company's treasury shares. The cancellation reduces the total number of issued shares but does not change share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "736 shares"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "98,429,432 common shares"
+   },
+   {
+    "label": "Issued shares after cancellation (expected)",
+    "value": "98,428,696 common shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 10,126,875"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of issued shares, which changes each shareholder's proportional ownership without changing share capital. Cancellations of already-acquired treasury stock are typically administrative steps and may be disclosed as a substitute for a separate treasury share disposal notice.",
+  "company_short": "Dx & Vx"
+ },
+ "held_reasons": [
+  "number not in source: 10m"
+ ]
+}
