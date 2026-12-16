@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901864",
+ "rcept_dt": "20261216",
+ "corp_code": "01492688",
+ "corp_name": "드림인사이트",
+ "corp_name_eng": "DREAMINSIGHT Co., Ltd.",
+ "stock_code": "362990",
+ "corp_cls": "K",
+ "report_nm": "기타주요경영사항              (유상증자결정(제3자배정-소액공모) 철회)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901864",
+ "summary": {
+  "headline": "DREAMINSIGHT withdraws KRW 3.0bn third-party rights offering after subscribers fail to pay",
+  "what_happened": "DREAMINSIGHT Co., Ltd. withdrew its third-party allotment rights offering (small public offering) that its board had approved on Nov 26, 2026. The designated subscribers completed their subscriptions on Dec 7, 2026, but notified the company that they would not pay for the shares by the Dec 16, 2026 payment date. The company therefore withdrew the decision.",
+  "key_numbers": [
+   {
+    "label": "Planned new shares",
+    "value": "2,180,230 common shares"
+   },
+   {
+    "label": "Planned issue amount",
+    "value": "KRW 3.0bn (2,999,996,480 won)"
+   },
+   {
+    "label": "New share issue price",
+    "value": "KRW 1,376 per share"
+   },
+   {
+    "label": "Subscription date",
+    "value": "Dec 7, 2026"
+   },
+   {
+    "label": "Payment date (not met)",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a withdrawn rights offering means the planned issuance of new shares and the associated capital raise will not proceed, so existing shareholders' stake is not diluted by that issuance and the funding it was meant to provide (operating funds) is not received. Withdrawals after subscription failures are typically disclosed through amended or withdrawal filings on DART.",
+  "company_short": "DREAMINSIGHT"
+ }
+}

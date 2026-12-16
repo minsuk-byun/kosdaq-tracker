@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216801344",
+ "rcept_dt": "20261216",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801344",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 32.3bn Seoul Metro Line 9 extension contract share",
+  "what_happened": "Hanshin Construction disclosed a supply contract for the Seoul City Rail Line 9 Phase 4 extension project, Section 1 construction, with the Seoul Metropolitan Government's Urban Infrastructure Headquarters. The filing states the company's share of the contract amount is KRW 32,281,061,400 (VAT excluded), and that the contract was first disclosed because a change agreement pushed it above the disclosure threshold; the original contract date was Dec 13, 2021, and the amended contract date is Dec 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "Company's contract amount (VAT excluded)",
+    "value": "KRW 32.3bn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 182.3bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "2.8% of recent revenue (KRW 1,149.1bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 13, 2021 to Jul 25, 2028"
+   }
+  ],
+  "why_it_matters": "Large construction contract filings in Korea typically indicate new or amended order backlog for a construction company, which can bear on its future revenue visibility. Contract amounts and periods may be changed as project work progresses, as the filing itself notes.",
+  "company_short": "Hanshin Construction"
+ }
+}

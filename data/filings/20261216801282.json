@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801282",
+ "rcept_dt": "20261216",
+ "corp_code": "00152385",
+ "corp_name": "에이프로젠",
+ "corp_name_eng": "Aprogen, Inc",
+ "stock_code": "007460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801282",
+ "summary": {
+  "headline": "Aprogen subsidiary APTN plans KRW 16.9bn third-party rights offering at KRW 720 per share",
+  "what_happened": "On Dec 16, 2026, APTN Inc, a subsidiary of Aprogen, Inc, filed a correction to its earlier rights offering decision (originally filed Sep 3, 2025) to issue 16,900,000 new common shares at KRW 1,000 par value through a third-party allotment, with a payment date of Dec 30, 2026. The filing states the issue price and allotted share numbers do not yet reflect a free capital reduction effective Dec 17, 2026, which shareholders approved at the Dec 1, 2026 general meeting, and that the figures will be revised in a further correction after that reduction takes effect.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "16,900,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 720"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 16.9bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Planned listing date of new shares",
+    "value": "Jan 29, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment offerings issue new shares to selected investors rather than to all existing shareholders, which can dilute existing holders' stakes if they do not participate. Corrections to such filings, especially those tied to a capital reduction, typically change the issue price or share allotment, so shareholders usually track the later revised disclosure.",
+  "company_short": "Aprogen"
+ }
+}

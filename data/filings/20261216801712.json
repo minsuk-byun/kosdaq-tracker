@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801712",
+ "rcept_dt": "20261216",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801712",
+ "summary": {
+  "headline": "Kye-Ryong Construction: subsidiary KR D&D to issue 3.91m shares via rights offering, KRW 35.3bn",
+  "what_happened": "On Dec 16, 2026, the board of KR D&D Co., Ltd., a subsidiary of Kye-Ryong Construction Industrial, decided on a pro-rata rights offering of 3,913,440 common shares at KRW 9,031 per share, with a payment date of Dec 17, 2026. The existing shareholders, Kye-Ryong Construction Industrial and KR Industrial, will subscribe in full, and the subscription price will be offset against loan principal and accrued interest owed to them rather than paid in cash.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "3,913,440"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 9,031"
+   },
+   {
+    "label": "Debt-to-equity conversion amount",
+    "value": "KRW 35.3bn"
+   },
+   {
+    "label": "Subsidiary total assets (2025 year-end, separate)",
+    "value": "KRW 50.8bn"
+   },
+   {
+    "label": "Parent consolidated total assets (2025 year-end)",
+    "value": "KRW 3.22tn"
+   }
+  ],
+  "why_it_matters": "Rights offerings in Korea are typically made to existing shareholders in proportion to their holdings, and they can be used to strengthen a subsidiary's capital structure or reduce its debt. When a rights offering is settled by offsetting debt owed to shareholders, existing shareholders' ownership percentages are generally kept unchanged rather than diluted.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

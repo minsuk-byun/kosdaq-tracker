@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901670",
+ "rcept_dt": "20261216",
+ "corp_code": "01566248",
+ "corp_name": "에코프로에이치엔",
+ "corp_name_eng": "ECOPRO HN CO., LTD",
+ "stock_code": "383310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901670",
+ "summary": {
+  "headline": "ECOPRO HN signs KRW 93.6bn greenhouse gas abatement equipment supply deal with Micron unit",
+  "what_happened": "ECOPRO HN CO., LTD filed a corrected report on a supply contract for greenhouse gas reduction equipment (large-capacity catalytic PFC treatment systems) to be delivered in Woodlands, Singapore. The amended filing adds L&K Engineering Co., Ltd (Singapore Branch) as a counterparty alongside Micron Semiconductor Asia Operations Pte. Ltd., through a three-party novation agreement, with contract value, period and other terms unchanged. The contract period runs from Aug 29, 2026 to Apr 1, 2029, and the contract date is recorded as Aug 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 93.6bn (USD 68,000,000)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "66.4%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated, as cited)",
+    "value": "KRW 141.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 29, 2026 to Apr 1, 2029"
+   },
+   {
+    "label": "Exchange rate used",
+    "value": "KRW 1,376.50 per USD (Aug 31, 2026 Seoul rate)"
+   }
+  ],
+  "why_it_matters": "In Korea, large single supply contracts disclosed by listed companies typically indicate the size of expected future revenue relative to recent sales, and corrections to such filings are generally made to update counterparties or details so that investors have accurate information. Payment terms tied to milestones, as disclosed in such filings, usually affect the timing of cash receipts rather than the total contract value.",
+  "company_short": "ECOPRO HN"
+ }
+}

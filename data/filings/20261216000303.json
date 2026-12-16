@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000303",
+ "rcept_dt": "20261216",
+ "corp_code": "00628860",
+ "corp_name": "네오위즈",
+ "corp_name_eng": "NEOWIZ",
+ "stock_code": "095660",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000303",
+ "summary": {
+  "headline": "NEOWIZ to absorb subsidiaries Gameflit and Neopop via small-scale merger, no new shares issued",
+  "what_happened": "On Dec 16, 2026, NEOWIZ's board approved absorption mergers of its wholly owned subsidiaries Gameflit and Neopop, with NEOWIZ as the surviving company and both subsidiaries dissolving. The merger is a small-scale merger under the Commercial Act with a merger ratio of 1.0000000 : 0.0000000, and no new shares will be issued. The scheduled merger date is Feb 25, 2027.",
+  "key_numbers": [
+   {
+    "label": "NEOWIZ ownership of Gameflit and Neopop",
+    "value": "100%"
+   },
+   {
+    "label": "Merger ratio (NEOWIZ : each subsidiary)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Gameflit total assets (latest fiscal year)",
+    "value": "KRW 1.46bn"
+   },
+   {
+    "label": "Neopop total assets (latest fiscal year)",
+    "value": "KRW 386m"
+   },
+   {
+    "label": "Scheduled merger date",
+    "value": "Feb 25, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, absorption mergers of wholly owned subsidiaries without new share issuance generally do not change the parent's shareholder base or ownership structure, and are typically filed as internal reorganizations. Shareholders should review whether any shareholder holding 20% or more objects within the statutory two-week window, since that would prevent the small-scale merger procedure from proceeding.",
+  "company_short": "NEOWIZ"
+ }
+}

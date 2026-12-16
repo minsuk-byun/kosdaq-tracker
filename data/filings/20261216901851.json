@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216901851",
+ "rcept_dt": "20261216",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901851",
+ "summary": {
+  "headline": "MSDI: Largest shareholder pledges 5,583,472 shares as collateral, KRW 9bn loan, Dec 9, 2026",
+  "what_happened": "On Dec 9, 2026, SNDCO No.1 Fund, the largest shareholder of MSDI Co., Ltd, entered into a share pledge agreement with GMI Venture for a loan of KRW 9bn, used to take part in MSDI's third-party rights offering. The fund pledged all 5,583,472 common shares it acquired through that offering, a 19.15% stake, as collateral for the loan, which runs from Dec 10, 2026 to Dec 10, 2027.",
+  "key_numbers": [
+   {
+    "label": "Loan amount",
+    "value": "KRW 9bn"
+   },
+   {
+    "label": "Shares pledged",
+    "value": "5,583,472 shares (19.15%)"
+   },
+   {
+    "label": "Pledged amount set (estimated from Dec 9, 2026 closing price of KRW 3,155)",
+    "value": "KRW 17.62bn"
+   },
+   {
+    "label": "Lock-up period for pledged shares",
+    "value": "Jan 4, 2027 to Jan 3, 2028"
+   }
+  ],
+  "why_it_matters": "Share pledges by major shareholders are generally disclosed so investors can see whether a controlling stake is encumbered by debt, since enforcement of a pledge could in principle lead to a change in ownership. Under Korean rules, the pledged shares are also subject to mandatory holding and transfer restrictions for a set period.",
+  "company_short": "MSDI"
+ }
+}

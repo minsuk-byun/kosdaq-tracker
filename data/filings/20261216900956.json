@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216900956",
+ "rcept_dt": "20261216",
+ "corp_code": "01516766",
+ "corp_name": "아이비젼웍스",
+ "corp_name_eng": "IVISIONWORKS CO.,LTD.",
+ "stock_code": "469750",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900956",
+ "summary": {
+  "headline": "IVISIONWORKS: Largest shareholder Gil Ki-jae agrees to sell 21.77% stake to TL Holdings for KRW 15bn",
+  "what_happened": "On Dec 16, 2026, the largest shareholder and CEO Gil Ki-jae signed an agreement to transfer 1,500,000 common shares (21.77%) to TL Holdings Co., Ltd. at KRW 10,000 per share, totaling KRW 15bn. The transaction is expected to close on Feb 26, 2027, when TL Holdings is expected to become the new largest shareholder, and the CEO is expected to resign from his executive positions at that time.",
+  "key_numbers": [
+   {
+    "label": "Shares transferred",
+    "value": "1,500,000 shares (21.77%)"
+   },
+   {
+    "label": "Total transfer price",
+    "value": "KRW 15bn (KRW 10,000 per share)"
+   },
+   {
+    "label": "Down payment (10%)",
+    "value": "KRW 1.5bn"
+   },
+   {
+    "label": "Balance (90%)",
+    "value": "KRW 13.5bn, due Feb 26, 2027"
+   },
+   {
+    "label": "Concurrent rights issue subscription",
+    "value": "KRW 5bn for 1,548,467 new shares"
+   },
+   {
+    "label": "Expected post-closing ownership of TL Holdings",
+    "value": "3,048,467 shares, 36.12%"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a shift in control, which can bring changes in management, board composition, and business direction for shareholders. Transfers of this kind often include conditions such as due diligence and shareholder approvals, so the final terms and timing may still change before closing.",
+  "company_short": "IVISIONWORKS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801644",
+ "rcept_dt": "20261216",
+ "corp_code": "00435312",
+ "corp_name": "하이스틸",
+ "corp_name_eng": "HISTEEL CO., LTD",
+ "stock_code": "071090",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801644",
+ "summary": {
+  "headline": "HISTEEL signs KRW 175.0bn pipe supply contract with US subsidiary (amended filing)",
+  "what_happened": "HISTEEL CO., LTD filed a corrected disclosure for a supply contract for welded steel pipes with its subsidiary HISTEEL PIPE&TUBE INC in the United States, with the contract signed on Dec 14, 2026 and running until Mar 31, 2028. The amendment revised the contract amount from KRW 178.08bn to KRW 175.02bn, which the company said was due to a clerical error, with the amount based on the exchange rate of USD1 = KRW 1,331.50 as of Dec 14, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 175.02bn (USD 131.44m)"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 178.08bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue (as amended)",
+    "value": "68.20% of KRW 256.62bn recent revenue"
+   },
+   {
+    "label": "Advance payment",
+    "value": "USD 9.4m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 14, 2026 to Mar 31, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed on Korean exchanges generally indicate a company's expected future sales volume and can be relevant to shareholders' assessment of its order backlog. Corrected filings typically reflect updated figures and shareholders usually check the amended terms against the original disclosure.",
+  "company_short": "HISTEEL"
+ }
+}

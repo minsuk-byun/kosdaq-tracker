@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901490",
+ "rcept_dt": "20261216",
+ "corp_code": "00425351",
+ "corp_name": "멀티캠퍼스",
+ "corp_name_eng": "Multicampus Corporation",
+ "stock_code": "067280",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901490",
+ "summary": {
+  "headline": "Multicampus to cancel 149,120 treasury common shares, KRW 4.01bn book value, on Dec 24, 2026",
+  "what_happened": "On Dec 16, 2026, Multicampus Corporation's board resolved to cancel 149,120 common shares it already holds as treasury stock, under Article 343(1) of the Commercial Act. The scheduled cancellation date is Dec 24, 2026, which the filing says may change depending on consultations with relevant authorities. The filing states the purpose is enhancing corporate value and shareholder returns, and that total issued shares decrease while share capital is unchanged.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "149,120"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "5,926,779"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value basis)",
+    "value": "KRW 4.01bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock generally reduce the total number of issued shares, which changes each shareholder's proportional ownership, while share capital typically remains unchanged. Such cancellations are often disclosed as part of shareholder return or value-enhancement measures.",
+  "company_short": "Multicampus"
+ }
+}

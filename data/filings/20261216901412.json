@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216901412",
+ "rcept_dt": "20261216",
+ "corp_code": "00266952",
+ "corp_name": "네오위즈홀딩스",
+ "corp_name_eng": "NEOWIZ HOLDINGS Corporation",
+ "stock_code": "042420",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)(자회사의 주요경영사항)              (소규모합병)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901412",
+ "summary": {
+  "headline": "NEOWIZ HOLDINGS to absorb wholly owned units GamePlit and NeoPop in small merger; no new shares, KRW 0 issuance",
+  "what_happened": "NEOWIZ (Neowiz Corporation) board approved on Dec 16, 2026 a small-scale merger in which it absorbs its wholly owned subsidiaries GamePlit and NeoPop, with NEOWIZ surviving and the two subsidiaries dissolving. The merger ratio is 1.0000000 : 0.0000000, no new shares will be issued, and the planned effective date is Feb 25, 2027.",
+  "key_numbers": [
+   {
+    "label": "Ownership of merged subsidiaries",
+    "value": "100%"
+   },
+   {
+    "label": "Merger ratio (NEOWIZ : each subsidiary)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "New shares to be issued",
+    "value": "None"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 16, 2026"
+   },
+   {
+    "label": "Planned merger effective date",
+    "value": "Feb 25, 2027"
+   },
+   {
+    "label": "GamePlit FY2025 revenue",
+    "value": "KRW 1,597,748,367"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger of a wholly owned subsidiary without new share issuance typically changes the group's internal structure rather than the parent's share capital, and such filings generally do not alter shareholders' stakes. Shareholders in this type of transaction usually have no appraisal or share-purchase rights, and the deal can be halted if shareholders holding 20% or more of the surviving company's shares object within the statutory window.",
+  "company_short": "Neowiz"
+ }
+}

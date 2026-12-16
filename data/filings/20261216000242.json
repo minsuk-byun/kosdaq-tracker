@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216000242",
+ "rcept_dt": "20261216",
+ "corp_code": "01516766",
+ "corp_name": "아이비젼웍스",
+ "corp_name_eng": "IVISIONWORKS CO.,LTD.",
+ "stock_code": "469750",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000242",
+ "summary": {
+  "headline": "IVISIONWORKS plans KRW 5bn rights offering to TL Holdings via third-party allotment",
+  "what_happened": "On Dec 16, 2026, IVISIONWORKS CO.,LTD. resolved to issue 1,548,467 new common shares at KRW 3,229 per share through a third-party allotment to TL Holdings Co., Ltd., with KRW 4,999,999,943 earmarked mainly for operating funds to pursue new business. TL Holdings is set to become the largest shareholder upon closing of a share purchase agreement with the current largest shareholder, Gil Gi-jae, covering 1,500,000 shares (21.77%), with the payment date set for Feb 26, 2027 and the subscription conditional on that closing and approval of a charter amendment adding business purposes at an extraordinary shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,548,467 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,229"
+   },
+   {
+    "label": "Funds to be raised (operating funds)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "10%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 26, 2027"
+   },
+   {
+    "label": "Shares to be acquired under share purchase agreement",
+    "value": "1,500,000 shares (21.77%)"
+   }
+  ],
+  "why_it_matters": "Third-party allotments of new shares can dilute existing shareholders' ownership and may be accompanied by a change in the largest shareholder, which can affect control of the company. Shares issued this way are often subject to a holding period restriction, and the timing of payment and issuance may change if the related conditions are not met.",
+  "company_short": "IVISIONWORKS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000393",
+ "rcept_dt": "20261216",
+ "corp_code": "00808086",
+ "corp_name": "HLB펩",
+ "corp_name_eng": "HLB Pep Co., Ltd.",
+ "stock_code": "196300",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000393",
+ "summary": {
+  "headline": "HLB Pep announces KRW 12bn third-party rights offering of 3,888,528 new common shares",
+  "what_happened": "On Dec 16, 2026, HLB Pep Co., Ltd. decided to issue 3,888,528 new common shares through a third-party allotment, with an issue price of KRW 3,086 per share and a par value of KRW 500. The proceeds are designated for operating funds, with payment scheduled for Dec 24, 2026, and listing expected on Jan 29, 2027. The new shares will be allotted to six affiliated companies and the largest shareholder, and will be held in custody with the Korea Securities Depository for one year.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "3,888,528 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,086"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 12bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "9,493,947 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering typically means new shares are issued to selected investors rather than existing shareholders, which can dilute the ownership percentage of current shareholders who do not participate. Shareholders usually review the issue price, the designated use of funds, and any lock-up terms described in such filings.",
+  "company_short": "HLB Pep"
+ }
+}

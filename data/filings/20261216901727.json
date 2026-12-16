@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901727",
+ "rcept_dt": "20261216",
+ "corp_code": "01068737",
+ "corp_name": "에이치피오",
+ "corp_name_eng": "H.PIO Co., Ltd.",
+ "stock_code": "357230",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901727",
+ "summary": {
+  "headline": "H.PIO declares KRW 80 cash dividend per common share, total KRW 2.70bn, record date Feb 28, 2027",
+  "what_happened": "On Dec 16, 2026, H.PIO's board approved a year-end cash dividend of KRW 80 per common share for general shareholders, with KRW 60 per share for the largest shareholder under a differentiated dividend scheme. The total cash dividend amount is KRW 2,698,564,100, and the record date is Feb 28, 2027; the shareholder meeting date has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share (general shareholders)",
+    "value": "KRW 80"
+   },
+   {
+    "label": "Dividend per common share (largest shareholder)",
+    "value": "KRW 60"
+   },
+   {
+    "label": "Total cash dividend amount",
+    "value": "KRW 2.70bn"
+   },
+   {
+    "label": "Market dividend yield (general shareholders)",
+    "value": "4.32%"
+   },
+   {
+    "label": "Record date",
+    "value": "Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision like this typically sets a per-share payout and a record date that determine which shareholders are entitled to receive it, and the payment is usually made after the shareholder meeting approves the dividend. The final terms can change depending on the external auditor's opinion and the shareholder meeting's approval.",
+  "company_short": "H.PIO"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261216901917",
+ "rcept_dt": "20261216",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917",
+ "summary": {
+  "headline": "Kumyang Green Power to acquire 160,000 shares (5.44%) of Gangdong Green Energy for KRW 10.8bn in cash",
+  "what_happened": "On Dec 16, 2026, Kumyang Green Power's board resolved to acquire 160,000 existing common shares of Gangdong Green Energy Co., Ltd. from ESD Holdings Co., Ltd., paying KRW 10.8bn in cash, with the acquisition scheduled for Dec 16, 2026. After the acquisition, the company will hold 160,000 shares, a 5.44% stake, and the purpose is stated as participation in hydrogen fuel cell power generation projects and expanding its renewable energy portfolio.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 10.8bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "160,000 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "5.44%"
+   },
+   {
+    "label": "Equity as % of acquisition amount",
+    "value": "11.29% of equity (KRW 95.6bn)"
+   }
+  ],
+  "why_it_matters": "Acquisition filings of this type generally disclose a company's investment in another company and can signal changes in business focus or capital allocation for shareholders. Such deals may also carry obligations for the acquirer, such as additional capital contributions under shareholder agreements.",
+  "company_short": "Kumyang Green Power"
+ }
+}

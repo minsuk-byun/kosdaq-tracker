@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801429",
+ "rcept_dt": "20261216",
+ "corp_code": "00138057",
+ "corp_name": "써니전자",
+ "corp_name_eng": "SUNNY ELECTRONICS CO.,LTD",
+ "stock_code": "004770",
+ "corp_cls": "Y",
+ "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801429",
+ "summary": {
+  "headline": "Sunny Electronics: largest shareholder changes to (주)케이엑스에셋 via merger, holding 25.38%",
+  "what_happened": "According to a filing dated Dec 16, 2026, (주)케이엑스에셋 became the largest shareholder of Sunny Electronics, with the group's total holding unchanged at 9,011,275 common shares (25.38%). Its own stake rose from 1,880,017 shares to 5,722,262 shares (16.12%) after an off-market purchase on Nov 13, 2026 and absorption of four affiliates through merger on Dec 15, 2026, while (주)케이엑스이노베이션 holds 3,289,013 shares (9.26%).",
+  "key_numbers": [
+   {
+    "label": "Total shares held by largest shareholder group",
+    "value": "9,011,275 common shares (25.38%)"
+   },
+   {
+    "label": "Shares held by (주)케이엑스에셋 after changes",
+    "value": "5,722,262 shares (16.12%)"
+   },
+   {
+    "label": "Shares held by (주)케이엑스이노베이션",
+    "value": "3,289,013 shares (9.26%)"
+   },
+   {
+    "label": "Total issued shares",
+    "value": "35,507,438 shares"
+   },
+   {
+    "label": "Date of report",
+    "value": "Dec 16, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder filing typically reports a shift in control or in the holder of the largest stake, which can affect governance and the balance of influence over a company. Such filings are often triggered by internal transfers, mergers or off-market sales among related entities.",
+  "company_short": "Sunny Electronics"
+ }
+}

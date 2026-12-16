@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000451",
+ "rcept_dt": "20261216",
+ "corp_code": "00244747",
+ "corp_name": "파크시스템스",
+ "corp_name_eng": "Park Systems Corp.",
+ "stock_code": "140860",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451",
+ "summary": {
+  "headline": "Park Systems signs KRW 5bn share buyback trust contract with KB Securities, runs Dec 17, 2026 to Jun 16, 2027",
+  "what_happened": "Park Systems Corp. decided on Dec 16, 2026 to enter into a treasury share acquisition trust contract with KB Securities, with a contract amount of KRW 5bn, to be signed on Dec 17, 2026. The contract period runs from Dec 17, 2026 to Jun 16, 2027, and the stated purpose is share price stabilization and shareholder value enhancement.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Jun 16, 2027"
+   },
+   {
+    "label": "Planned shares to be acquired",
+    "value": "28,968 common shares"
+   },
+   {
+    "label": "Reference acquisition price",
+    "value": "KRW 172,600 per common share"
+   },
+   {
+    "label": "Treasury shares held before contract",
+    "value": "42,595 common shares (0.6%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share buyback trust contract means a company entrusts a securities firm to buy its own shares within a set period, usually to support the share price or return value to shareholders. Shares bought this way may later be cancelled or retained, and the planned share count can change with the market price.",
+  "company_short": "Park Systems"
+ }
+}

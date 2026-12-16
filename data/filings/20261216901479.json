@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901479",
+ "rcept_dt": "20261216",
+ "corp_code": "00128111",
+ "corp_name": "포스코엠텍",
+ "corp_name_eng": "POSCO M-TECH CO.,LTD.",
+ "stock_code": "009520",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901479",
+ "summary": {
+  "headline": "POSCO M-TECH to cancel 3,144 treasury shares worth KRW 75m, effective Dec 24, 2026",
+  "what_happened": "On Dec 16, 2026, the board of POSCO M-TECH CO.,LTD. resolved to cancel 3,144 common shares that it had already acquired as treasury stock, with an estimated cancellation amount of KRW 75.1m based on book value as of the board date. The cancellation is scheduled for Dec 24, 2026, subject to change depending on consultations with authorities and administrative procedures.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "3,144 shares"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 75.1m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "41,642,703 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation (expected)",
+    "value": "41,639,559 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of previously acquired treasury stock reduce the total number of issued shares, so each remaining share represents a proportionally larger stake, while share capital is unchanged. Such filings are often made to enhance shareholder value, but the actual effect depends on the scale of the cancellation relative to total shares.",
+  "company_short": "POSCO M-TECH"
+ }
+}

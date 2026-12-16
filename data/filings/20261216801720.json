@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801720",
+ "rcept_dt": "20261216",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801720",
+ "summary": {
+  "headline": "Sambu Construction amends KRW 37.1bn road contract in Daejeon; end date extended to Dec 18, 2027",
+  "what_happened": "Sambu Construction filed a corrected disclosure for its supply contract (construction) for the Haengbok City connecting road (Gyeongbu Expressway Hoedeok IC new construction) with the Korea Expressway Corporation. The amendment changes the contract end date from Dec 18, 2026 to Dec 18, 2027, and the construction period from 1,460 days to 1,760 days from actual construction start, with the reason stated as a change in the contract end date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT, Sambu's 60% share)",
+    "value": "KRW 37.14bn"
+   },
+   {
+    "label": "Share of latest revenue (2021 consolidated)",
+    "value": "10.40%"
+   },
+   {
+    "label": "Latest revenue (2021 consolidated)",
+    "value": "KRW 357.05bn"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Dec 18, 2027 (previously Dec 18, 2026)"
+   },
+   {
+    "label": "Construction period (amended)",
+    "value": "1,760 days (previously 1,460 days) from actual construction start"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to major supply contract disclosures usually indicate changes to contract terms such as timing or duration, which can affect the expected timing of revenue recognition for shareholders. Such filings are standard disclosures of updated contract details and do not by themselves indicate the financial outcome of the project.",
+  "company_short": "Sambu Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801831",
+ "rcept_dt": "20261216",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801831",
+ "summary": {
+  "headline": "Taeyoung E&C amends Seoul Metro Line 9 Phase 4 Extension Section 2 contract to KRW 115.5bn",
+  "what_happened": "Taeyoung Engineering & Construction filed a corrected disclosure for its supply contract for the Seoul Metro Line 9 Phase 4 Extension Project, Section 2 construction work, with the Seoul Metropolitan Government's Urban Infrastructure Headquarters. The correction concerns a change to the contract amount, which was revised from KRW 112.88bn to KRW 115.54bn, and the total contract amount for the project, which was revised from KRW 264.95bn to KRW 271.04bn. The contract period runs from Aug 31, 2021 to Mar 26, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 115.54bn (previously KRW 112.88bn)"
+   },
+   {
+    "label": "Revised total project contract amount",
+    "value": "KRW 271.04bn (previously KRW 264.95bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.06% (previously 4.95%)"
+   },
+   {
+    "label": "Company's overall contract share",
+    "value": "approx. 42.60%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 31, 2021 to Mar 26, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply contract filings typically reflect revisions to contract value or terms after the original disclosure, and they give shareholders updated information on the size of a company's order backlog. Such revisions may arise from changes in construction scope or other adjustments during project execution.",
+  "company_short": "Taeyoung E&C"
+ }
+}

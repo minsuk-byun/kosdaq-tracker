@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000361",
+ "rcept_dt": "20261216",
+ "corp_code": "01516766",
+ "corp_name": "아이비젼웍스",
+ "corp_name_eng": "IVISIONWORKS CO.,LTD.",
+ "stock_code": "469750",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000361",
+ "summary": {
+  "headline": "IVISIONWORKS orders KRW 5bn rights offering to TL Holdings, a new controlling-shareholder buyer",
+  "what_happened": "IVISIONWORKS CO.,LTD. decided on Dec 16, 2026 to issue 1,548,467 new common shares at KRW 3,229 per share through a third-party allotment to TL Holdings Co., Ltd. The offering is tied to a share purchase agreement under which TL Holdings will become the company's largest shareholder upon closing, expected Feb 26, 2027, and payment is conditional on that closing and other approvals. The filing also corrects the payment date, share delivery date and listing date from 2026 to 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,548,467 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,229"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 26, 2027"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Mar 17, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a selected investor rather than to existing shareholders, which can dilute existing holdings and may be linked to a change in control. Such filings typically indicate that the company's control or capital structure may change, depending on whether the closing conditions are met.",
+  "company_short": "IVISIONWORKS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801731",
+ "rcept_dt": "20261216",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801731",
+ "summary": {
+  "headline": "Sambu Construction revises Muju–Seolcheon road contract to KRW 78.9bn (20.8% of sales)",
+  "what_happened": "Sambu Construction corrected a previously disclosed major works contract for the Muju–Seolcheon road expansion in Jeollabuk-do, awarded by the Iksan Regional Construction Management Agency under the Ministry of Land, Infrastructure and Transport. The contract amount was changed from KRW 77.37bn to KRW 78.90bn, and the stated ratio to recent sales from 20.40% to 20.80%. The filing gives the reason for the correction as a change in contract amount.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT incl., company's 70% share)",
+    "value": "KRW 78.90bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 77.37bn"
+   },
+   {
+    "label": "Revised ratio to recent sales",
+    "value": "20.80%"
+   },
+   {
+    "label": "Total construction cost",
+    "value": "KRW 112.71bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 24, 2021 to Apr 16, 2028"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or works contract disclosures usually reflect updated contract values as projects progress, and they indicate how the reported order size relative to sales has changed. For shareholders in Korea, such filings are typically read as updates to the company's disclosed order book rather than as new business.",
+  "company_short": "Sambu Construction"
+ }
+}

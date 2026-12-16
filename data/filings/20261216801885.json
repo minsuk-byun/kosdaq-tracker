@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801885",
+ "rcept_dt": "20261216",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801885",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C wins Seoul Metro Line 9 Phase 4 Section 2 contract, KRW 115.54bn",
+  "what_happened": "On Dec 16, 2026, TY Holdings amended a major supply contract disclosure for its subsidiary Taeyoung Engineering & Construction (Taeyoung E&C), a construction award for Section 2 of the Seoul Metro Line 9 Phase 4 extension, with the Seoul Metropolitan Government's Urban Infrastructure Headquarters as counterparty. The amendment changed the contract amount for the company from KRW 112.88bn to KRW 115.54bn, and the total contract amount from KRW 264.95bn to KRW 271.04bn. The contract runs from Aug 31, 2021 to Mar 26, 2028.",
+  "key_numbers": [
+   {
+    "label": "Company contract amount (amended)",
+    "value": "KRW 115.54bn"
+   },
+   {
+    "label": "Company contract amount (original)",
+    "value": "KRW 112.88bn"
+   },
+   {
+    "label": "Share of recent revenue (amended)",
+    "value": "5.06%"
+   },
+   {
+    "label": "Total project contract amount (amended)",
+    "value": "KRW 271.04bn"
+   },
+   {
+    "label": "Company's approximate contract share",
+    "value": "about 42.60%"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically inform shareholders of a company's order backlog and the scale of projects its subsidiaries have won, and amendments usually reflect changes in contract value or scope as works progress. Contract amounts and periods in such filings can change with construction progress.",
+  "company_short": "TY Holdings"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216901437",
+ "rcept_dt": "20261216",
+ "corp_code": "01563922",
+ "corp_name": "엠오티",
+ "corp_name_eng": "MOT Co., Ltd.",
+ "stock_code": "413390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901437",
+ "text": "엠오티/단일판매ㆍ공급계약체결/(2026.12.16)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-16\n1. 정정관련 공시서류\n단일판매·공급계약체결\n2. 정정관련 공시서류제출일\n2026-11-30\n3. 정정사유\n설비사양 추가\n4. 정정사항\n정정항목\n정정전\n정정후\n- 하단 참조\n- 하단 참조\n- 하단 참조\n정정전 -계약 금액 : 7,990,000,000원 -매출액대비 비율 : 10,59% -추가계약분(1,498,000,000원) 대금지급 조건(추가) 정정후 -계약 금액 : 9,488,000,000원 -매출액대비 비율 : 12.57% -추가계약분(1,498,000,000원) 대금지급 조건 -계약금 20%/계약시/299,600,000원 -중도금 40%/중간검사 승인/599,200,000원 -잔 금 40%/최종검사 승인/599,200,000원\n단일판매ㆍ공급계약체결\n1. 판매ㆍ공급계약 내용\n이차전지 부품 제조장비\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n9,488,000,000\n조건부 계약금액\n-\n계약금액 총액(원)\n9,488,000,000\n최근 매출액(원)\n75,453,871,276\n매출액 대비(%)\n12.57\n3. 계약상대방\n-\n- 최근 매출액(원)\n-\n- 주요사업\n이차전지 부품 제조\n- 회사와의 관계\n-\n- 회사와 최근 3년간 동종계약 이행여부\n해당\n4. 판매ㆍ공급지역\n대한민국\n5. 계약기간\n시작일\n2026-04-22\n종료일\n2028-04-02\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n1. 계약금 20%/계약시/1,598,000,000 2. 중도금 50%/중간검사 승인/3,995,000,000 3. 잔 금 30%/최종검사 승인/2,397,000,000 추가계약분(1,498,000,000원) 1. 계약금 20%/계약시/299,600,000 2. 중도금 40%/중간검사 승인/599,200,000 3. 잔 금 40%/최종검사 승인/599,200,000\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n미해당\n기타\n-\n8. 계약(수주)일자\n2026-04-30\n9. 공시유보 관련내용\n유보기한\n2028-04-02\n유보사유\n계약 상대방의 영업비밀 요청\n10. 기타 투자판단에 참고할 사항\n- 최근 매출액은 2025년도 연결기준 매출액입니다. - 상기 계약금액은 부가가치세 제외 금액입니다. - 구매발주와 계약기간은 4월 22일부로 이뤄졌으며, 계약금은 6월 17일 계약 및 이행보증증권 제공 후 7월 15일 어음으로 수취하였고, 8월 31일 추심하였습니다. - 계약변경합의서와 변경발주서에 따라서 계약종료일은 최초 발주서 생성일인 2026-04-22로부터 2년인 2028-04-02로 변경되었으며, 최종검사 완료여부에 따라서 계약종료일이 변경될 경우 정정공시가 이뤄질 수 있습니다. - 추가 계약은 2026년 12월 16일로 이루어졌으며 대금 조건은 위와 같습니다.\n※ 관련공시\n2026-04-22 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "MOT Co., Ltd. amends supply contract for battery parts manufacturing equipment to KRW 9.49bn",
+  "what_happened": "MOT Co., Ltd. filed a corrected disclosure on Dec 16, 2026 for its single-sales/supply contract for secondary battery component manufacturing equipment, citing the addition of equipment specifications. The total contract value was revised from KRW 7.99bn to KRW 9.49bn, with the ratio to recent revenue rising from 10.59% to 12.57%, reflecting an additional KRW 1.498bn portion with its own payment schedule.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 9.49bn (previously KRW 7.99bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "12.57% (previously 10.59%)"
+   },
+   {
+    "label": "Additional contract portion",
+    "value": "KRW 1.498bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 22, 2026 to Apr 2, 2028"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 75.45bn"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically update the value, scope or payment terms of a previously disclosed contract, so shareholders can track changes to expected order size. Such amendments are routine and their significance depends on the size of the contract relative to the company's revenue.",
+  "company_short": "MOT Co., Ltd."
+ },
+ "held_reasons": [
+  "number not in source: 10.59"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000289",
+ "rcept_dt": "20261216",
+ "corp_code": "01228515",
+ "corp_name": "앱튼",
+ "corp_name_eng": "APTN Inc.",
+ "stock_code": "270520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000289",
+ "summary": {
+  "headline": "APTN Inc. approves KRW 16.9bn third-party rights issue at KRW 720 per share",
+  "what_happened": "APTN Inc. filed a corrected disclosure on Dec 16, 2026 for its third-party allotment rights offering, decided by its board on Sep 3, 2025, of 16,900,000 common shares at an issue price of KRW 720. The correction states that the issue price and allotted share count do not yet reflect a free capital reduction (reverse stock split) effective Dec 17, 2026, which the shareholders' meeting approved on Dec 1, 2026, and that the figures will be revised after the capital reduction takes effect.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "16,900,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 720"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 16.9bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Lock-up period for new shares",
+    "value": "1 year (held with Korea Securities Depository)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stakes and may change the share price. Corrections to such filings, such as adjustments for a capital reduction, typically mean the final issue price and share count may differ from the original terms.",
+  "company_short": "APTN"
+ }
+}

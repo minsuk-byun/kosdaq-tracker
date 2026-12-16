@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801493",
+ "rcept_dt": "20261216",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801493",
+ "summary": {
+  "headline": "KolonGlobal amends road expansion contract: contract value raised to KRW 103.6bn (3.09% of sales)",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for a single supply contract for the Suncheon Beolgyo-Juam (section 3-1) road expansion project, a public works contract with the Public Procurement Service. The correction raises the contract amount from KRW 102.6bn to KRW 103.6bn because of an increase in the construction contract price, and the filing notes this figure excludes VAT-inclusive total contract value of KRW 129.5bn, of which the company's 80% share is the amount stated.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, VAT incl.)",
+    "value": "KRW 103.6bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 102.6bn"
+   },
+   {
+    "label": "Total contract value (VAT incl.)",
+    "value": "KRW 129.5bn"
+   },
+   {
+    "label": "Revised amount as % of recent sales",
+    "value": "3.09%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2019 to Jun 16, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, supply or construction contract disclosures show the size of a company's order backlog and how much of its revenue a project represents. Amendments to contract amounts often reflect changes in project scope or price, and such revisions can affect expected future revenue, though actual results depend on project progress.",
+  "company_short": "KolonGlobal"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901626",
+ "rcept_dt": "20261216",
+ "corp_code": "00977377",
+ "corp_name": "에이비온",
+ "corp_name_eng": "ABION Inc.",
+ "stock_code": "203400",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901626",
+ "summary": {
+  "headline": "ABION Inc. cancels 7,858 treasury common shares, worth KRW 43.6m, effective Dec 23, 2026",
+  "what_happened": "On Dec 16, 2026, ABION Inc.'s board resolved to cancel 7,858 common shares that the company already holds as treasury stock, with an expected cancellation date of Dec 23, 2026. The cancellation is carried out by board resolution under Article 343 of the Commercial Act without a capital reduction procedure, so total issued shares decline while share capital stays the same. The estimated cancellation amount is KRW 43.6m, based on the book value of the treasury shares as of the board resolution date.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "7,858 shares"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "18,020,260 shares"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 43.6m"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations reduce the total number of issued shares, which can change each remaining shareholder's proportional stake, while leaving share capital unchanged when done without a capital reduction. The filing also notes the scheduled date may change depending on coordination with relevant authorities.",
+  "company_short": "ABION"
+ }
+}

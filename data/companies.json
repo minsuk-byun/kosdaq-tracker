@@ -5958,5 +5958,105 @@
   "est_dt": "19560604",
   "hm_url": "www.aluko.co.kr",
   "induty_code": "24222"
+ },
+ "00244747": {
+  "corp_name": "(주)파크시스템스",
+  "corp_name_eng": "Park Systems Corp.",
+  "stock_code": "140860",
+  "corp_cls": "K",
+  "ceo_nm": "박상일",
+  "est_dt": "19970407",
+  "hm_url": "www.parkafm.co.kr",
+  "induty_code": "27219"
+ },
+ "00808086": {
+  "corp_name": "에이치엘비펩(주)",
+  "corp_name_eng": "HLB Pep Co., Ltd.",
+  "stock_code": "196300",
+  "corp_cls": "K",
+  "ceo_nm": "심경재 (단독 대표)",
+  "est_dt": "20000502",
+  "hm_url": "www.hlbpep.co.kr",
+  "induty_code": "211"
+ },
+ "01068737": {
+  "corp_name": "주식회사 에이치피오",
+  "corp_name_eng": "H.PIO Co., Ltd.",
+  "stock_code": "357230",
+  "corp_cls": "K",
+  "ceo_nm": "최승호",
+  "est_dt": "20120406",
+  "hm_url": "denps.com/kor/",
+  "induty_code": "108"
+ },
+ "00384717": {
+  "corp_name": "(주)비엘팜텍",
+  "corp_name_eng": "BL Pharmtech Corp.",
+  "stock_code": "065170",
+  "corp_cls": "K",
+  "ceo_nm": "박영철",
+  "est_dt": "19950217",
+  "hm_url": "www.blpharmtech.com",
+  "induty_code": "463"
+ },
+ "00977377": {
+  "corp_name": "에이비온(주)",
+  "corp_name_eng": "ABION Inc.",
+  "stock_code": "203400",
+  "corp_cls": "K",
+  "ceo_nm": "신영기",
+  "est_dt": "20070416",
+  "hm_url": "www.abionbio.com",
+  "induty_code": "70113"
+ },
+ "00128111": {
+  "corp_name": "(주)포스코엠텍",
+  "corp_name_eng": "POSCO M-TECH CO.,LTD.",
+  "stock_code": "009520",
+  "corp_cls": "K",
+  "ceo_nm": "Kim Jin-bo",
+  "est_dt": "19731227",
+  "hm_url": "www.poscomtech.com",
+  "induty_code": "24199"
+ },
+ "00425351": {
+  "corp_name": "(주)멀티캠퍼스",
+  "corp_name_eng": "Multicampus Corporation",
+  "stock_code": "067280",
+  "corp_cls": "K",
+  "ceo_nm": "안재우",
+  "est_dt": "20000504",
+  "hm_url": "www.multicampus.com",
+  "induty_code": "85650"
+ },
+ "00266952": {
+  "corp_name": "(주)네오위즈홀딩스",
+  "corp_name_eng": "NEOWIZ HOLDINGS Corporation",
+  "stock_code": "042420",
+  "corp_cls": "K",
+  "ceo_nm": "김상욱",
+  "est_dt": "19970606",
+  "hm_url": "www.neowiz.com",
+  "induty_code": "582"
+ },
+ "00787057": {
+  "corp_name": "(주)휴맥스",
+  "corp_name_eng": "HUMAX CO., LTD.",
+  "stock_code": "115160",
+  "corp_cls": "K",
+  "ceo_nm": "정창수",
+  "est_dt": "20091005",
+  "hm_url": "kr.humaxdigital.com",
+  "induty_code": "465"
+ },
+ "00628860": {
+  "corp_name": "(주)네오위즈",
+  "corp_name_eng": "NEOWIZ",
+  "stock_code": "095660",
+  "corp_cls": "K",
+  "ceo_nm": "박성준, 배태근",
+  "est_dt": "20070426",
+  "hm_url": "www.neowizgames.com",
+  "induty_code": "5821"
  }
 }

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216900977",
+ "rcept_dt": "20261216",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900977",
+ "summary": {
+  "headline": "SEBO MANUFACTURING ENGINEERING cancels 92,194 treasury common shares worth KRW 2.0bn",
+  "what_happened": "On Dec 16, 2026, the board of SEBO MANUFACTURING ENGINEERING CORPORATION resolved to cancel 92,194 common shares that the company had already acquired as treasury shares. The cancellation is scheduled for Dec 24, 2026, with a planned cancellation amount of KRW 1,999,993,900 based on the book value of the treasury shares as of the board resolution date. The filing states that the company's total issued shares will fall from 10,084,872 to 9,992,678 after cancellation, while the share capital will not decrease.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "92,194 shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 2.0bn (KRW 1,999,993,900)"
+   },
+   {
+    "label": "Total issued shares before cancellation",
+    "value": "10,084,872 shares"
+   },
+   {
+    "label": "Expected total issued shares after cancellation",
+    "value": "9,992,678 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock in Korea generally reduce the total number of issued shares, which changes each shareholder's proportional ownership, while the share capital itself is typically unchanged. The company has stated that such cancellations are generally intended to enhance shareholder value.",
+  "company_short": "SEBO MANUFACTURING ENGINEERING"
+ }
+}

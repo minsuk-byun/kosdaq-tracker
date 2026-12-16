@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801582",
+ "rcept_dt": "20261216",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801582",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C amends school construction contract to KRW 83.4bn",
+  "what_happened": "TY Holdings disclosed a correction to a single supply contract held by its subsidiary Taeyoung E&C for the construction of four new schools (elementary, middle and high) in Hwaseong and Osan, Gyeonggi Province, with the Gyeonggi Provincial Office of Education as counterparty. The correction changed the contract amount from KRW 80.9bn to KRW 83.4bn, equal to 3.10% of recent revenue, and the total contract value of KRW 142.8bn includes the portion attributable to the company (about 58.29%).",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 83.4bn (previously KRW 80.9bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "3.10% (previously 3.01%)"
+   },
+   {
+    "label": "Total contract value (all parties)",
+    "value": "KRW 142.8bn (previously KRW 138.9bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 9, 2025 to Jun 30, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jun 27, 2025"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contract disclosures in Korea typically reflect changes in contract value or terms as projects progress, and they allow shareholders to track updates to a subsidiary's order backlog. Such filings are generally used to assess the size of a contract relative to the company's revenue.",
+  "company_short": "TY Holdings"
+ }
+}

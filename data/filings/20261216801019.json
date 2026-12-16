@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801019",
+ "rcept_dt": "20261216",
+ "corp_code": "00193328",
+ "corp_name": "수산인더스트리",
+ "corp_name_eng": "SOOSAN INDUSTRIES CO., LTD.",
+ "stock_code": "126720",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801019",
+ "summary": {
+  "headline": "Soosan Industries amends KRW 102.8bn power plant coal-handling contract with KEPCO-affiliated buyer",
+  "what_happened": "Soosan Industries filed a corrected disclosure on Dec 16, 2026 to reflect a change agreement, raising the contract amount for the Boryeong Thermal Power Plant Units 1-8 coal handling facility routine maintenance work from KRW 98.2bn to KRW 102.8bn. The counterparty is Korea Midland Power Co., Ltd., the contract period runs from Jun 1, 2015 to Dec 31, 2026, and the work is a joint consortium arrangement with the company's share set at 80%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 102.8bn (previously KRW 98.2bn)"
+   },
+   {
+    "label": "Revenue ratio (per filing)",
+    "value": "33.87% (previously 32.36%)"
+   },
+   {
+    "label": "Total consortium contract amount",
+    "value": "KRW 128.5bn"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 303.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 1, 2015 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrective disclosures on major supply contracts in Korea typically signal a change in contract terms or value that must be reported once the company is listed, and they give shareholders updated figures on the scale of a contract relative to recent revenue. Such changes can also reflect adjustments in ongoing project scope or pricing that the filing itself notes may vary with construction progress.",
+  "company_short": "Soosan Industries"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216801313",
+ "rcept_dt": "20261216",
+ "corp_code": "00138057",
+ "corp_name": "써니전자",
+ "corp_name_eng": "SUNNY ELECTRONICS CO.,LTD",
+ "stock_code": "004770",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801313",
+ "summary": {
+  "headline": "Sunny Electronics: Largest shareholder changes to KX Asset after Dec 2026 mergers, stake 25.38%",
+  "what_happened": "Sunny Electronics reported on Dec 16, 2026 that its largest shareholder changed from KX Innovation and six related parties to KX Asset and one related party, following absorption mergers among related companies. The change date and confirmation date are both Dec 15, 2026, which the filing notes is the merger registration filing date. The combined holding of the largest shareholder group stated in the filing is 9,011,275 shares, or 25.38%, both before and after the change.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder group (before and after)",
+    "value": "9,011,275 shares"
+   },
+   {
+    "label": "Ownership ratio (before and after)",
+    "value": "25.38%"
+   },
+   {
+    "label": "KX Asset stake after change",
+    "value": "5,722,262 shares (16.12%)"
+   },
+   {
+    "label": "KX Innovation stake after change",
+    "value": "3,289,013 shares (9.26%)"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder disclosed in this way typically reflects a restructuring of ownership within a group, such as mergers among affiliated companies, rather than necessarily a change in control in the market sense. Shareholders in Korea generally rely on such filings to track who holds the largest stake and whether related-party holdings have been consolidated.",
+  "company_short": "Sunny Electronics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901338",
+ "rcept_dt": "20261216",
+ "corp_code": "00787057",
+ "corp_name": "휴맥스",
+ "corp_name_eng": "HUMAX CO., LTD.",
+ "stock_code": "115160",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901338",
+ "summary": {
+  "headline": "HUMAX cancels 1,671,373 treasury shares, revised expected cancellation amount to KRW 44.7bn",
+  "what_happened": "HUMAX Co., Ltd. filed a corrected share cancellation resolution, approved by its board on Nov 10, 2026, to cancel 1,671,373 common shares it already holds as treasury stock, with the cancellation scheduled for Nov 18, 2026. The correction revised the expected cancellation amount from KRW 78.0bn to KRW 44.7bn after the treasury shares inherited through the merger were re-valued on a consolidated basis, following the merger effective Oct 1, 2026.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "1,671,373 shares"
+   },
+   {
+    "label": "Expected cancellation amount (corrected)",
+    "value": "KRW 44.7bn (previously KRW 78.0bn)"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Total common shares outstanding",
+    "value": "7,524,831 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Nov 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock reduce the number of outstanding shares, which can change each remaining shareholder's proportional stake, while the share capital itself is typically unchanged. Such filings are generally disclosed as part of shareholder-return measures, and corrections usually reflect accounting revisions to the stated book value rather than changes to the shares involved.",
+  "company_short": "HUMAX"
+ }
+}

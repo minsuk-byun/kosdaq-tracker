@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216801540",
+ "rcept_dt": "20261216",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801540",
+ "summary": {
+  "headline": "Taeyoung Engineering & Construction amends KRW 83.4bn school construction contract in Gyeonggi",
+  "what_happened": "Taeyoung Engineering & Construction filed a corrected disclosure on Dec 16, 2026 for a single supply contract to build four schools (elementary, middle and high) in Hwaseong and Osan, Gyeonggi Province, for the Gyeonggi Provincial Office of Education. The correction changed the company's contract amount from KRW 80.93bn to KRW 83.40bn, which the filing attributes to a change in contract amount. The contract period runs from Jul 9, 2025 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 83.40bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 80.93bn"
+   },
+   {
+    "label": "Revised contract as % of recent revenue",
+    "value": "3.10%"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 142.82bn"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jun 27, 2025"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 9, 2025 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of supply contracts in Korea generally indicate that previously reported contract values or terms have been updated, often because of changes in scope or amounts as work progresses. Such filings are typically made so that investors have accurate information about the size of a company's order backlog relative to its revenue.",
+  "company_short": "Taeyoung Engineering & Construction"
+ }
+}

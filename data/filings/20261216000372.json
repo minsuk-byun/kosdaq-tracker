@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216000372",
+ "rcept_dt": "20261216",
+ "corp_code": "00425351",
+ "corp_name": "멀티캠퍼스",
+ "corp_name_eng": "Multicampus Corporation",
+ "stock_code": "067280",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372",
+ "summary": {
+  "headline": "Multicampus to buy back up to KRW 5bn of its own shares, to be cancelled",
+  "what_happened": "On Dec 16, 2026, Multicampus Corporation's board decided to acquire 173,010 of its common shares on the KOSDAQ market, for a planned amount of KRW 5bn, over the period Dec 17, 2026 to Mar 16, 2027, through Shinhan Securities Co., Ltd. The company stated the purpose as stabilizing the share price and enhancing shareholder value, and plans to cancel all acquired shares.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 5bn (4,999,989,000 won)"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "173,010 common shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 17, 2026 to Mar 16, 2027"
+   },
+   {
+    "label": "Shares held before this decision",
+    "value": "149,120 common shares (2.5%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "17,301 common shares"
+   },
+   {
+    "label": "Reference closing price (Dec 15, 2026)",
+    "value": "KRW 28,900"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback decision like this typically signals the company's intention to use its own funds to purchase shares on the open market, and cancelling the acquired shares reduces the total number of shares outstanding. Actual amounts and share counts may change with the share price, and the filing notes that the company's holding period after the final acquisition is at least six months.",
+  "company_short": "Multicampus"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901353",
+ "rcept_dt": "20261216",
+ "corp_code": "01405451",
+ "corp_name": "알체라",
+ "corp_name_eng": "Alchera Inc.",
+ "stock_code": "347860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901353",
+ "summary": {
+  "headline": "Alchera signs KRW 2.17bn deep-learning data construction contract with Hyundai Mobis",
+  "what_happened": "Alchera Inc. filed a corrected disclosure for its single supply contract with Hyundai Mobis Co., Ltd. for building a database for deep-learning training. The correction concerns the contract end date, which was left blank because it was still under discussion with the counterparty and will be disclosed once confirmed. The contract was signed on Oct 15, 2025, with a start date of Dec 17, 2025.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 2.17bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.56%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 17.25bn"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 57.24tn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 561m (30% of total service fee)"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically required when a contract is large relative to a company's revenue, and they give shareholders information on the scale and terms of new business. Corrections to contract terms, such as end dates that were not yet finalized, are usually made so that the public record stays accurate as details are confirmed.",
+  "company_short": "Alchera"
+ }
+}

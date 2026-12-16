@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261216000401",
+ "rcept_dt": "20261216",
+ "corp_code": "00367695",
+ "corp_name": "에이전트AI",
+ "corp_name_eng": "Agent AI Co.,Ltd.",
+ "stock_code": "060900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000401",
+ "summary": {
+  "headline": "Agent AI Co.,Ltd. approves KRW 7bn third-party rights offering of 3,426,334 common shares",
+  "what_happened": "On Oct 26, 2026, Agent AI Co.,Ltd.'s board approved a third-party allotment capital increase of 3,426,334 common shares at KRW 2,043 per share, with the funds designated for operating funds, including renewable energy development projects and general operations. The corrected filing moves the payment date to Jan 15, 2027, the dividend start date to Jan 1, 2027, and the listing date for the new shares to Feb 4, 2027, and changes the planned use of funds to fall entirely in 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "3,426,334 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,043"
+   },
+   {
+    "label": "Funds designated for operating funds",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Jan 15, 2027 (previously Dec 16, 2026)"
+   },
+   {
+    "label": "Expected listing date of new shares (corrected)",
+    "value": "Feb 4, 2027 (previously Jan 8, 2027)"
+   },
+   {
+    "label": "Shares issued to the largest shareholder's investment partnership",
+    "value": "3,426,334 shares to Prime Value Investment Partnership (largest shareholder)"
+   }
+  ],
+  "why_it_matters": "A third-party allotment capital increase issues new shares to selected investors rather than existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership percentage. Shareholders generally review the issue price relative to the reference share price and the stated use of proceeds, and corrections to schedules such as payment and listing dates usually shift when new shares become tradable.",
+  "company_short": "Agent AI"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216000383",
+ "rcept_dt": "20261216",
+ "corp_code": "00384717",
+ "corp_name": "비엘팜텍",
+ "corp_name_eng": "BL Pharmtech Corp.",
+ "stock_code": "065170",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000383",
+ "summary": {
+  "headline": "BL Pharmtech: third-party rights offering of 485,000 shares at KRW 2,000 each, KRW 970m for operations",
+  "what_happened": "On Dec 16, 2026, BL Pharmtech's board approved a third-party allotment rights offering of 485,000 common shares at KRW 2,000 per share, with payment due Dec 24, 2026. The offering is allocated to Jino Investment Co., Ltd. (385,000 shares) and director Jung Kwang-ho (100,000 shares), and the proceeds are earmarked entirely for operating funds. The filing states that all new shares will be held for one year by the Korea Securities Depository, and that the schedule may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "485,000 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,000"
+   },
+   {
+    "label": "Proceeds allocated to operating funds",
+    "value": "KRW 970m"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Lock-up period",
+    "value": "1 year (mandatory holding via Korea Securities Depository)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than to all existing shareholders, which can dilute existing holdings and typically raises capital for the company. Filings of this kind also often include lock-up terms that limit when the newly issued shares can be sold.",
+  "company_short": "BL Pharmtech"
+ }
+}

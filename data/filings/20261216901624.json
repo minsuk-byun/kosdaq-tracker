@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261216901624",
+ "rcept_dt": "20261216",
+ "corp_code": "01409022",
+ "corp_name": "페니트리움바이오",
+ "corp_name_eng": "Penetrium Bioscience Inc.",
+ "stock_code": "187660",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901624",
+ "summary": {
+  "headline": "Penetrium Bioscience to acquire 100% of US unit Penetrium Bioscience USA for KRW 9.99bn",
+  "what_happened": "Penetrium Bioscience Inc. resolved on Dec 16, 2026 to acquire 1,000,000 newly issued shares, representing 100% of PENETRIUM BIOSCIENCE USA INC., a newly established U.S. company based in California, by cash subscription. The acquisition is scheduled for Dec 17, 2026, and is intended to fund research, development and clinical trials in the United States.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 9.99bn"
+   },
+   {
+    "label": "Shares acquired / post-deal stake",
+    "value": "1,000,000 shares / 100%"
+   },
+   {
+    "label": "Acquisition amount vs. equity",
+    "value": "20.89% of equity (KRW 47.84bn)"
+   },
+   {
+    "label": "Acquisition amount vs. total assets",
+    "value": "30.47% of latest year-end total assets (KRW 32.79bn)"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's investment in a subsidiary or other company, which in Korea typically signals how capital is being deployed and can affect shareholders through changes in the group's spending, investment exposure, and future financial results. The filing notes that the amount may vary with the exchange rate at remittance and that the timing may change depending on the progress of the procedures.",
+  "company_short": "Penetrium Bioscience"
+ }
+}
