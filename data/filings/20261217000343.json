@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217000343",
+ "rcept_dt": "20261217",
+ "corp_code": "00296290",
+ "corp_name": "키움증권",
+ "corp_name_eng": "KIWOOM Securities Co.,Ltd.",
+ "stock_code": "039490",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343",
+ "summary": {
+  "headline": "KIWOOM Securities plans KRW 22.4bn share buyback of 100,000 common shares through Mar 17, 2027",
+  "what_happened": "KIWOOM Securities' board decided on Dec 17, 2026 to acquire up to 100,000 common shares on the open market, with an expected acquisition amount of KRW 22.4bn, during the period from Dec 18, 2026 to Mar 17, 2027. The company stated the shares will be used to fund deferred executive performance pay and employee stock compensation, with the acquisition amount subject to change based on share price movements.",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "100,000 shares"
+   },
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 22.4bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 18, 2026 to Mar 17, 2027"
+   },
+   {
+    "label": "Daily buy order limit (common)",
+    "value": "39,696 shares"
+   },
+   {
+    "label": "Reference closing price (Dec 16, 2026)",
+    "value": "KRW 224,000 per share"
+   },
+   {
+    "label": "Maximum acquisition amount limit",
+    "value": "KRW 1.662tn"
+   }
+  ],
+  "why_it_matters": "Share buybacks in Korea generally reduce the number of shares outstanding that can be held by the public and are often used to fund employee compensation or other corporate purposes. Shareholders may see effects on per-share metrics depending on how acquired shares are ultimately used, such as cancellation or distribution to employees.",
+  "company_short": "Kiwoom Securities"
+ }
+}

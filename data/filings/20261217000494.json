@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000494",
+ "rcept_dt": "20261217",
+ "corp_code": "01235296",
+ "corp_name": "셀리드",
+ "corp_name_eng": "Cellid Co., Ltd.",
+ "stock_code": "299660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000494",
+ "summary": {
+  "headline": "Cellid Co., Ltd. approves KRW 2.41bn third-party rights offering of 1,102,973 shares at KRW 2,185",
+  "what_happened": "On Sep 22, 2026, Cellid's board approved a third-party allotment capital increase of 1,102,973 common shares at KRW 2,185 per share, with payment due Oct 14, 2026. The funds are earmarked for operating expenses, and the shares are allotted to Centrust Investment Partnership and SPI Partners Investment Partnership. The filing was amended on Dec 17, 2026 because a lawsuit seeking to invalidate the new share issuance led the Korea Exchange to suspend the listing of the new shares, so no listing date has been set.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,102,973 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,185 (10% discount to reference price of KRW 2,424)"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 2.41bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Oct 14, 2026"
+   },
+   {
+    "label": "Shares outstanding before issuance",
+    "value": "29,502,977 shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotment capital increases issue new shares to selected investors rather than existing shareholders pro rata, which can dilute existing shareholders' ownership and per-share value. Pending legal challenges or exchange listing suspensions can delay when new shares become tradable.",
+  "company_short": "Cellid"
+ }
+}

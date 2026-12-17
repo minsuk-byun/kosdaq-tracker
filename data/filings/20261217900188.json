@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217900188",
+ "rcept_dt": "20261217",
+ "corp_code": "00610083",
+ "corp_name": "비아트론",
+ "corp_name_eng": "Viatron Technologies, Inc.",
+ "stock_code": "141000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900188",
+ "summary": {
+  "headline": "Viatron Technologies signs KRW 8.85bn display equipment supply deal with China Star unit",
+  "what_happened": "Viatron Technologies, Inc. disclosed a single supply contract for display manufacturing equipment with Guangzhou China Star Optoelectronics printing Display Technology Co., Ltd., with the contract signed on May 18, 2026 and a contract period from May 18, 2026 to Dec 31, 2026. This amended filing, made on Dec 17, 2026, changes the contract period end date from Dec 17, 2026 to Dec 31, 2026 due to a revised delivery schedule.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 8.85bn (USD 5.9m at 1,499.80 KRW/USD)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 65.12bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.58%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 18, 2026 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are reported when their size relative to recent revenue exceeds a set threshold, so they give shareholders a view of a company's major sales commitments. Amendments such as changes to delivery or contract end dates are typically made to reflect revised schedules agreed between the parties.",
+  "company_short": "Viatron Technologies"
+ }
+}

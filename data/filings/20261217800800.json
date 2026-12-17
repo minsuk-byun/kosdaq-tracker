@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800800",
+ "rcept_dt": "20261217",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800800",
+ "summary": {
+  "headline": "Taeyoung E&C wins KRW 156bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "Taeyoung Engineering & Construction signed a construction contract on Dec 17, 2026 with Korea Expressway Corporation for part 3 of the Seosan-Yeongdeok (Sejong-Cheongju) expressway construction project. The project covers a total road length of 5.86km, with the contract period running from Dec 21, 2026 to Sep 19, 2032.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, company's share)",
+    "value": "KRW 156.0bn"
+   },
+   {
+    "label": "Company's share of contract",
+    "value": "80%"
+   },
+   {
+    "label": "Contract share of recent revenue",
+    "value": "7.17%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.17tn"
+   },
+   {
+    "label": "Total construction period",
+    "value": "2,100 days"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea show the size of a company's newly secured orders relative to its recent revenue, which can indicate future work backlog. Amounts and periods may change as construction progresses.",
+  "company_short": "Taeyoung E&C"
+ }
+}

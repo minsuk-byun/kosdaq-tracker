@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800834",
+ "rcept_dt": "20261217",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800834",
+ "summary": {
+  "headline": "Sambu Construction revises contract: Seoul Gyeonggi-type urban highway ramp works, now KRW 18.83bn (10.62% of sales)",
+  "what_happened": "Sambu Construction filed a corrected disclosure for a public works contract to build an urban expressway connection ramp (Hwarang-ro entrance/exit) in Mok-dong, Jungnang-gu, Seoul, with the Seoul Metropolitan Government as the counterparty. The corrected contract amount is KRW 18.83bn, and the contract period end date was changed to Apr 30, 2027, from the previously stated date.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 18.83bn (18,834,295,963 won, incl. VAT)"
+   },
+   {
+    "label": "Share of revenue",
+    "value": "10.62%"
+   },
+   {
+    "label": "Recent revenue (2018 consolidated basis)",
+    "value": "KRW 177.43bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 8, 2019 to Apr 30, 2027"
+   },
+   {
+    "label": "Company stake in total construction cost",
+    "value": "49%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or construction contract disclosures in Korea typically reflect changes to the contract amount or period, which can affect the expected timing and size of a company's future revenue. Shareholders generally use such filings to update their view of the project's scale and duration.",
+  "company_short": "Sambu Construction"
+ }
+}

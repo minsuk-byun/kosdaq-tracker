@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217900379",
+ "rcept_dt": "20261217",
+ "corp_code": "01605529",
+ "corp_name": "버넥트",
+ "corp_name_eng": "VIRNECT Co., Ltd.",
+ "stock_code": "438700",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900379",
+ "summary": {
+  "headline": "VIRNECT wins KRW 1.29bn supply contract for education training equipment in Gyeongbuk",
+  "what_happened": "VIRNECT Co., Ltd. disclosed a single supply contract to manufacture and install education and training equipment for advanced technology and industry fields at the Gyeongbuk Provincial Office of Education's convergence career education center. The counterparty is the Daegu Regional Public Procurement Service, and the contract period runs from Dec 16, 2026 to Jul 4, 2027, with the end date subject to change depending on delivery and inspection schedules. The contract was dated Dec 16, 2026, and the contract documents were sealed on Dec 17, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 1.29bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 3.10bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "41.64%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Jul 4, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of new orders, their size relative to recent sales, and their timing, which can indicate near-term revenue pipeline for the company. Contract end dates and amounts can change with delivery and inspection schedules, so the disclosed figures are not necessarily final.",
+  "company_short": "VIRNECT"
+ }
+}

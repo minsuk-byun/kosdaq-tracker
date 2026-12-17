@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900296",
+ "rcept_dt": "20261217",
+ "corp_code": "00923826",
+ "corp_name": "일월지엠엘",
+ "corp_name_eng": "ILWOUL GML Co.,Ltd",
+ "stock_code": "178780",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900296",
+ "summary": {
+  "headline": "ILWOUL GML to cancel 2,215 treasury common shares, carrying value KRW 19.2m, effective Dec 30, 2026",
+  "what_happened": "On Dec 17, 2026, ILWOUL GML's board approved the cancellation of 2,215 common shares that the company already holds as treasury stock, with an estimated cancellation amount of KRW 19,166,670. The scheduled cancellation date is Dec 30, 2026, which the filing says may change through coordination with authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "2,215 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "20,153,580 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 19.2m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, while share capital typically remains unchanged. Companies in Korea usually file these notices when retiring shares previously bought back.",
+  "company_short": "ILWOUL GML"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900152",
+ "rcept_dt": "20261217",
+ "corp_code": "00874803",
+ "corp_name": "AP위성",
+ "corp_name_eng": "Asia Pacific Satellite lnc.",
+ "stock_code": "211270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900152",
+ "summary": {
+  "headline": "Asia Pacific Satellite extends KRW 10.0bn satellite computer contract with KARI to Sep 30, 2028",
+  "what_happened": "Asia Pacific Satellite Inc. amended a supply contract for the design and manufacture of an onboard computer for a geostationary public-purpose multi-mission communications satellite, with the Korea Aerospace Research Institute as counterparty. The amendment extends the contract period end date from Apr 30, 2027 to Sep 30, 2028 and raises the total contract amount from KRW 9.43bn to KRW 10.002bn, to cover a warranty extension tied to delayed satellite launch and additional technical support work.",
+  "key_numbers": [
+   {
+    "label": "Revised total contract amount",
+    "value": "KRW 10.002bn (previously KRW 9.43bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "22% (previously 20.8%)"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Sep 30, 2028 (previously Apr 30, 2027)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 21, 2021"
+   },
+   {
+    "label": "Recent revenue of company (reference)",
+    "value": "KRW 45.38bn"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts in Korea typically reflect changes in scope, schedule or price agreed with the counterparty, and investors often review them to understand changes in contracted backlog and revenue timing. The filing notes that the counterparty's recent revenue and the company's recent revenue are based on year-end 2020 financial statements.",
+  "company_short": "Asia Pacific Satellite"
+ }
+}

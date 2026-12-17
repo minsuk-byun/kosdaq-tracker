@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000192",
+ "rcept_dt": "20261217",
+ "corp_code": "00535676",
+ "corp_name": "테크윙",
+ "corp_name_eng": "Techwing, Inc.",
+ "stock_code": "089030",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000192",
+ "summary": {
+  "headline": "Techwing, Inc. signs KRW 5bn share buyback trust contract with Samsung Securities",
+  "what_happened": "On Dec 17, 2026, Techwing's board resolved to enter into a share buyback trust contract with Samsung Securities worth KRW 5bn, running from Dec 17, 2026 to Jun 16, 2027. The stated purposes are stabilizing the share price, enhancing shareholder value, and funding employee share bonuses. The company plans to acquire 157,480 common shares at a price of KRW 31,750 per share, based on the Dec 16, 2026 closing price, and the actual quantity and price may vary with share price movements.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Jun 16, 2027"
+   },
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "157,480"
+   },
+   {
+    "label": "Planned acquisition price per share (common)",
+    "value": "KRW 31,750"
+   },
+   {
+    "label": "Treasury shares held before contract (common)",
+    "value": "1,463,077 (3.95%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share buyback trust contract generally means the company has entrusted a securities firm to purchase its own shares on its behalf within a set period and budget. Such buybacks can be used for share price stabilization, shareholder value measures, or employee compensation, and purchased shares may later be cancelled or distributed to employees.",
+  "company_short": "Techwing"
+ }
+}

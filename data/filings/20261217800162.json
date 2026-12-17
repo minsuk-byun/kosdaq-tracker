@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800162",
+ "rcept_dt": "20261217",
+ "corp_code": "00161976",
+ "corp_name": "한세예스24홀딩스",
+ "corp_name_eng": "HANSAE YES24 HOLDINGS CO., LTD",
+ "stock_code": "016450",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800162",
+ "summary": {
+  "headline": "Hansae YES24 Holdings' US unit Hansae Mobility America to hold rights offering; KRW 30.4bn facility funds",
+  "what_happened": "On Dec 16, 2026, the board of Hansae YES24 Holdings approved a rights offering at its subsidiary Hansae Mobility America Corporation, which is 100% owned by Hansae Mobility Co., Ltd. The offering covers 250 new common shares, allotted to shareholders at 0.480769231 new shares per share held, with payment due Dec 30, 2026. The filing states that the funds will be used for facilities (KRW 30.39bn), working capital (KRW 2.64bn), and that the KRW amounts are converted at the KRW/USD rate of 1,321.5 and may change depending on settlement and exchange rates at the time of the actual capital conversion.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "250 shares"
+   },
+   {
+    "label": "Facility funding",
+    "value": "KRW 30.39bn"
+   },
+   {
+    "label": "Working capital funding",
+    "value": "KRW 2.64bn"
+   },
+   {
+    "label": "Subsidiary total assets (FY2025, consolidated basis)",
+    "value": "KRW 124.99bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "A rights offering at a subsidiary generally means existing shareholders of the parent or the subsidiary are offered the right to subscribe for new shares in proportion to their holdings, and capital raised is typically used to fund operations or investment, which can affect the subsidiary's financing structure. Investors usually review whether they are entitled to participate and the stated use of funds.",
+  "company_short": "Hansae YES24 Holdings"
+ }
+}

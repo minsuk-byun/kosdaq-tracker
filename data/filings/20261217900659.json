@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900659",
+ "rcept_dt": "20261217",
+ "corp_code": "00914341",
+ "corp_name": "아이티켐",
+ "corp_name_eng": "IT-CHEM Co., Ltd.",
+ "stock_code": "309710",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900659",
+ "summary": {
+  "headline": "IT-CHEM signs KRW 7.96bn pharmaceutical intermediate contract with SK Biotek",
+  "what_happened": "IT-CHEM Co., Ltd. disclosed a single supply contract for contract manufacturing of pharmaceutical intermediates with SK Biotek Co., Ltd. The fixed contract amount is KRW 7,963,980,000 (VAT excluded), with a contract period from Dec 17, 2026 to Dec 31, 2027, and the contract was signed on Dec 17, 2026. Payment is made in cash within 45 days after delivery, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 7.96bn (KRW 7,963,980,000, VAT excluded)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.81%"
+   },
+   {
+    "label": "Company's recent revenue (2024 consolidated)",
+    "value": "KRW 62.17bn"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 215.99bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when their value is significant relative to a company's revenue, and they give shareholders an indication of the company's order flow and business activity. Disclosures of this kind often include confidentiality limits on certain details, such as product names.",
+  "company_short": "IT-CHEM"
+ }
+}

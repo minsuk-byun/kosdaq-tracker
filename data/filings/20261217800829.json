@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800829",
+ "rcept_dt": "20261217",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800829",
+ "summary": {
+  "headline": "Kolon Corp unit Kolon Global wins KRW 345.7bn Korean Air engine maintenance plant contract",
+  "what_happened": "Kolon Global Corporation, a subsidiary of Kolon Corporation, disclosed a single supply contract for construction work on the expansion of Korean Air's Unbuk engine maintenance plant and construction of ETC#2 in Incheon, with Korean Air Co., Ltd. as the counterparty. The contract amount is KRW 345.7bn (including VAT), the contract date is Feb 14, 2024, and the contract period runs from Mar 27, 2024 to Jan 31, 2027. This filing corrects the earlier disclosure on Dec 17, 2026 by revising the construction period; the company states that the counterparty and the company are still discussing the construction period and that it will re-disclose once it is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 345.7bn"
+   },
+   {
+    "label": "Recent revenue (end-2022, consolidated)",
+    "value": "KRW 2,602.1bn"
+   },
+   {
+    "label": "Ratio to recent revenue, as stated",
+    "value": "13.29%"
+   },
+   {
+    "label": "Contract date",
+    "value": "Feb 14, 2024"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 27, 2024 to Jan 31, 2027"
+   },
+   {
+    "label": "Construction period (approx.)",
+    "value": "About 34 months from actual start on Mar 27, 2024"
+   }
+  ],
+  "why_it_matters": "Large single supply or construction contracts disclosed in Korea are typically reported when they exceed a set share of a company's revenue, giving shareholders visibility into major order wins and the scale of a subsidiary's backlog. Corrections to contract terms such as construction periods are usually disclosed so investors can track possible changes in timing and revenue recognition.",
+  "company_short": "Kolon Corporation"
+ }
+}

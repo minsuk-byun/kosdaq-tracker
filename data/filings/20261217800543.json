@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800543",
+ "rcept_dt": "20261217",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800543",
+ "summary": {
+  "headline": "HANSHIN CONSTRUCTION amends supply contract for Songsan Green City civil works, KRW 42.27bn stake",
+  "what_happened": "HANSHIN CONSTRUCTION filed a corrected disclosure for a single supply contract for civil works on the first phase of the western district of Songsan Green City in Hwaseong, Gyeonggi-do, awarded by Korea Water Resources Corporation. The correction changed the company's contract amount from KRW 41.28bn to KRW 42.27bn, with the total construction amount revised from KRW 206.40bn to KRW 211.36bn, and the company's 20% stake now stated as KRW 42.27bn. The contract period runs from Mar 4, 2024 to May 4, 2030, and the filing states that the amounts and period may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company stake)",
+    "value": "KRW 42.27bn"
+   },
+   {
+    "label": "Previous contract amount (company stake)",
+    "value": "KRW 41.28bn"
+   },
+   {
+    "label": "Revised total construction amount",
+    "value": "KRW 211.36bn"
+   },
+   {
+    "label": "Share of revenue (based on 2022 consolidated financials)",
+    "value": "3.5%"
+   },
+   {
+    "label": "Company's stake in the project",
+    "value": "20%"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract disclosures in Korea usually indicate a revision to the value or terms of a previously reported contract, which can affect the expected scale of a company's order backlog. Such filings are generally made so that investors have accurate information about contract sizes relative to company revenue.",
+  "company_short": "HANSHIN CONSTRUCTION"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800246",
+ "rcept_dt": "20261217",
+ "corp_code": "00148984",
+ "corp_name": "시알홀딩스",
+ "corp_name_eng": "CR Holdings Co., LTD.",
+ "stock_code": "000480",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800246",
+ "summary": {
+  "headline": "CR Holdings' subsidiary Chosun Refractories to acquire 70% of PT. Indonesia Pos Chosun Ref for KRW 19.86bn",
+  "what_happened": "Chosun Refractories Co., Ltd., a subsidiary of CR Holdings Co., LTD., decided on Dec 17, 2026 to acquire 9,520,000 shares, equal to a 70% stake, in PT. Indonesia Pos Chosun Ref (IPCR) from CR Holdings for KRW 19.86bn in cash. The acquisition is scheduled for Jan 12, 2027, subject to change depending on closing conditions and Indonesian regulatory approvals and filings. The filing also states that Chosun Refractories will acquire 10 shares (0.4% of total issued shares) of PT. Sukses Pamor Chosun Refractory (SPCR), a subsidiary of IPCR, from CR Holdings.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 19.86bn"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "70% (9,520,000 shares)"
+   },
+   {
+    "label": "Acquisition as % of total equity",
+    "value": "8.59%"
+   },
+   {
+    "label": "Acquisition price as % of total assets",
+    "value": "3.97%"
+   },
+   {
+    "label": "IPCR 2025 revenue (separate financial statements)",
+    "value": "KRW 41.19bn"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Jan 12, 2027"
+   }
+  ],
+  "why_it_matters": "Under Korean disclosure rules, filings like this report a company's acquisition of shares in another company, typically describing the target's business, price, funding method, and purpose. For shareholders, such acquisitions can affect the group's asset base, business scope, and financial position, and the outcome depends on the terms and how the acquisition is executed.",
+  "company_short": "CR Holdings"
+ }
+}

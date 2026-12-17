@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800517",
+ "rcept_dt": "20261217",
+ "corp_code": "00980122",
+ "corp_name": "JB금융지주",
+ "corp_name_eng": "JB FINANCIAL GROUP CO.,LTD",
+ "stock_code": "175330",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800517",
+ "summary": {
+  "headline": "JB Financial Group subsidiary Jeonbuk Bank declares KRW 130bn interim cash dividend",
+  "what_happened": "Jeonbuk Bank, a subsidiary of JB Financial Group, decided on Dec 16, 2026 by board resolution to pay an interim cash dividend of KRW 1,299 per common share, with a total dividend amount of KRW 130,016,316,357. The dividend record date is Dec 16, 2026, and the payment is scheduled to be made within one month of the board resolution, with the parent company JB Financial Group as the recipient.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 1,299"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 130bn (KRW 130,016,316,357)"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 16, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 16, 2026"
+   },
+   {
+    "label": "Subsidiary's share of total assets",
+    "value": "31.2% (as of end-2025)"
+   }
+  ],
+  "why_it_matters": "Interim cash dividends declared by a subsidiary are typically paid up to a holding company, which can then use these funds for its own operations, shareholder returns or other purposes. For shareholders in Korea, such filings generally indicate the timing and size of cash flows moving within a financial group rather than a direct payment to public shareholders.",
+  "company_short": "JB Financial Group"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217000593",
+ "rcept_dt": "20261217",
+ "corp_code": "00766106",
+ "corp_name": "엣지파운드리",
+ "corp_name_eng": "Edge Foundry Co.,Ltd",
+ "stock_code": "105550",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000593",
+ "summary": {
+  "headline": "Edge Foundry announces KRW 20bn rights offering: 11,000,000 new common shares at KRW 4,615 (pricing est.)",
+  "what_happened": "Edge Foundry Co., Ltd (엣지파운드리 주식회사) decided on May 6, 2026 to conduct a general public offering (일반공모 증자) of 11,000,000 new common shares with a par value of KRW 2,500 per share, at an issue price of KRW 4,615 per share, a 30% discount applied to a reference price. The filing is a corrected version (정정) of the original report, and the subscription, payment and listing dates were left as 'to be determined' in the corrected version, except for dates stated in the amended pre-listing schedule. The proceeds are earmarked for facility funds, operating funds, debt repayment and other purposes as listed below.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "11,000,000 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 4,615"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "30%"
+   },
+   {
+    "label": "Facility funds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Operating funds",
+    "value": "KRW 19.965bn"
+   },
+   {
+    "label": "Debt repayment funds",
+    "value": "KRW 10.8bn"
+   }
+  ],
+  "why_it_matters": "A general public rights offering of new shares at a discount to market price generally increases the number of shares outstanding, which can dilute the ownership stake and per-share value of existing shareholders who do not subscribe. Such filings are typically made to raise capital for investment, operations or debt repayment.",
+  "company_short": "Edge Foundry"
+ }
+}

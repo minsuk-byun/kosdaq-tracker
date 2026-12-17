@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900732",
+ "rcept_dt": "20261217",
+ "corp_code": "00666204",
+ "corp_name": "제너셈",
+ "corp_name_eng": "Genesem Inc.",
+ "stock_code": "217190",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900732",
+ "summary": {
+  "headline": "Genesem signs KRW 7.97bn supply deal for semiconductor back-end equipment with SK hynix",
+  "what_happened": "On Dec 16, 2026, Genesem Inc. entered into a single supply contract for semiconductor back-end (post-process) equipment with SK hynix Inc., a counterparty based in South Korea. The contract is unconditional, with a confirmed contract amount of KRW 7.97bn, and runs from Dec 16, 2026 to Apr 30, 2027, with the end date subject to change depending on the final setup completion of the last equipment unit.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 7.97bn"
+   },
+   {
+    "label": "Ratio to recent revenue (per filing)",
+    "value": "14.05%"
+   },
+   {
+    "label": "Recent revenue of Genesem (2025, consolidated)",
+    "value": "KRW 56.76bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Apr 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after inspection completion; no advance payment"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are filed when a contract exceeds a set share of a company's recent revenue, and they give investors the contract size, counterparty, and timing. Such filings are generally informational about the scale of a company's order flow and do not by themselves indicate future financial results.",
+  "company_short": "Genesem"
+ }
+}

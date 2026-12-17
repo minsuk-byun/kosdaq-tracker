@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800302",
+ "rcept_dt": "20261217",
+ "corp_code": "00106395",
+ "corp_name": "금호전기",
+ "corp_name_eng": "KUMHO ELECTRIC CO.,LTD",
+ "stock_code": "001210",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800302",
+ "summary": {
+  "headline": "Kumho Electric to take 7.41% of 21st Century via KRW 4.0bn rights issue",
+  "what_happened": "Kumho Electric's board approved on Dec 17, 2026 a cash acquisition of 10,368 new common shares of 주식회사 21세기 (21st Century) through a third-party allotment rights issue, for a total of KRW 4.0bn. After the acquisition, Kumho Electric will hold 10,368 shares, equal to a 7.41% stake, with the acquisition effective on Dec 17, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 4.0bn (3,999,995,136 won)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "10,368 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "7.41%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "39.55%"
+   },
+   {
+    "label": "Acquisition as % of total assets (FY-end)",
+    "value": "13.00%"
+   }
+  ],
+  "why_it_matters": "Equity investments of this type, where a listed company acquires shares in another company, typically signal a strategic or financial investment, and shareholders in Korea usually look at the size of the amount relative to the company's equity and assets. The filing also lists put options, tag-along and drag-along rights and other shareholder agreement terms, which are common in such deals and govern how the stake can be sold or transferred.",
+  "company_short": "Kumho Electric"
+ }
+}

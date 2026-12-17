@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800454",
+ "rcept_dt": "20261217",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
+ "text": "HJ중공업/단일판매ㆍ공급계약체결/(2026.12.17)단일판매ㆍ공급계약체결\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n고속국도 제30호 서산~영덕선(세종~청주) 건설공사(제4공구)\n2. 계약내역\n계약금액(원)\n159,047,064,005\n최근매출액(원)\n1,999,705,307,561\n매출액대비(%)\n8.00\n대규모법인여부\n해당\n3. 계약상대\n한국도로공사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n충청북도 청주시 서원구 남이면 갈원리 ~ 척산리\n5. 계약기간\n시작일\n2026-12-17\n종료일\n2032-09-19\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2026-12-17\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n1. 공사개요 - 위치 : 충청북도 청주시 서원구 남이면 갈원리 ~ 척산리 - 주요공사 : 고속도로 3.34km (폭원 23.4m, 왕복4차로)\n교량 16개소, 터널 2개소 등 2. 상기 2항의 \"계약금액(원)\"은 총 계약금액 249,931백만원 중 당사분(70%)에 해당하는 부가세 제외 금액입니다. 3. 상기 \"최근매출액\"은 2025년말 연결 재무제표 기준입니다. 4. 상기 계약기간은 실제 공사 기간입니다. 5. 공사도급계약서에서 규정하는 조건 등에 따라 공사시간 및 공사금액 등은 추후 변동될 수 있습니다.\n※ 관련공시\n2026-11-24 투자판단 관련 주요경영사항",
+ "summary": {
+  "headline": "HJ Shipbuilding wins KRW 159.0bn road construction contract from Korea Expressway Corp.",
+  "what_happened": "HJ Shipbuilding & Construction signed a construction contract on Dec 17, 2026 with Korea Expressway Corporation (한국도로공사) for the Seosan–Yeongdeok (Sejong–Cheongju) expressway construction project, Section 4, in Cheongju, North Chungcheong Province. The work covers a 3.34km highway, 16 bridges and 2 tunnels, with the contract period running from Dec 17, 2026 to Sep 19, 2032.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 159.0bn"
+   },
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 249.9bn"
+   },
+   {
+    "label": "Company share of total contract",
+    "value": "70%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "8.00%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Sep 19, 2032"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts are generally disclosed in Korea because they can represent a significant share of a company's revenue and order backlog over the contract period. Such disclosures help shareholders gauge the scale and duration of incoming work, though actual revenue timing and amounts may change under the contract terms.",
+  "company_short": "HJ Shipbuilding & Construction"
+ },
+ "held_reasons": [
+  "number not in source: 249.9bn"
+ ]
+}

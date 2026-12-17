@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900278",
+ "rcept_dt": "20261217",
+ "corp_code": "00453442",
+ "corp_name": "해성에어로보틱스",
+ "corp_name_eng": "Haisung Aero-Robotics Co., Ltd.",
+ "stock_code": "059270",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900278",
+ "summary": {
+  "headline": "Haisung Aero-Robotics signs KRW 4.5bn supply deal for educational humanoid robots",
+  "what_happened": "On Dec 17, 2026, Haisung Aero-Robotics Co., Ltd. disclosed a single supply contract to act as distributor and supplier of educational humanoid robots, with counterparty Robot&More Co., Ltd. in South Korea. The contract was signed on Dec 16, 2026, runs from Dec 16, 2026 to Jan 31, 2028, and is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed, excl. VAT)",
+    "value": "KRW 4.5bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "29.84%"
+   },
+   {
+    "label": "Recent revenue (2025 year-end basis)",
+    "value": "KRW 15.08bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 300m, payable upon contract establishment"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Jan 31, 2028"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are reported when they exceed a set share of a company's revenue, so shareholders can see the size of new business relative to existing sales. The contract's timing, payment terms and whether it is conditional or subject to revision are typically what investors read to judge its scope.",
+  "company_short": "Haisung Aero-Robotics"
+ }
+}

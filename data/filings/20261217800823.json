@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800823",
+ "rcept_dt": "20261217",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800823",
+ "summary": {
+  "headline": "TY Holdings subsidiary wins KRW 156bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "TY Holdings disclosed that its subsidiary Taeyoung Engineering & Construction signed a construction contract on Dec 17, 2026 for part 3 of the Seosan-Yeongdeok (Sejong-Cheongju) expressway project, with the Korea Expressway Corporation as counterparty. The project covers a total road length of 5.86km, and the contract period runs from Dec 21, 2026 to Sep 19, 2032.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, company's share)",
+    "value": "KRW 156bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.17tn"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "7.17%"
+   },
+   {
+    "label": "Company's contract stake",
+    "value": "80%"
+   },
+   {
+    "label": "Total construction period",
+    "value": "2,100 days"
+   },
+   {
+    "label": "Road length",
+    "value": "5.86km"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures like this typically indicate new order backlog for a construction subsidiary, which can affect future revenue visibility for shareholders. Contract amounts and periods may change as construction progresses, and payment is on a progress-payment basis with no advance payment.",
+  "company_short": "TY Holdings"
+ }
+}

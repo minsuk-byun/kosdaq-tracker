@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217900645",
+ "rcept_dt": "20261217",
+ "corp_code": "00567897",
+ "corp_name": "에스비비테크",
+ "corp_name_eng": "SBB TECH Co., Ltd.",
+ "stock_code": "389500",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900645",
+ "summary": {
+  "headline": "SBB TECH signs KRW 1.47bn bearing supply contract with STS International for TSMC wafer equipment",
+  "what_happened": "SBB TECH Co., Ltd. signed a single supply contract, dated Dec 5, 2025, to supply bearings for wafer processing equipment for TSMC to STS International Co., Ltd. in Taiwan, with a contract amount of KRW 1.47bn, equal to USD 1,000,000 at the applied exchange rate. The filing was amended on Dec 17, 2026 to change the contract end date from Dec 25, 2026 to Dec 25, 2027, due to a change in the customer's production schedule.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.47bn (KRW 1,471,500,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "26.9%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 5, 2025 to Dec 25, 2027 (end date amended from Dec 25, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "T/T 100%, net 60 days; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed so shareholders can see the scale of a company's sales commitments relative to its revenue, and amendments to contract terms such as end dates are typically disclosed to keep the market informed of changes in expected delivery timing.",
+  "company_short": "SBB TECH"
+ }
+}

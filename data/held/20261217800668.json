@@ -1,0 +1,51 @@
+{
+ "rcept_no": "20261217800668",
+ "rcept_dt": "20261217",
+ "corp_code": "00651901",
+ "corp_name": "에어부산",
+ "corp_name_eng": "Air Busan Co., Ltd",
+ "stock_code": "298690",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800668",
+ "text": "에어부산/최대주주변경/(2026.12.17)최대주주변경\n최대주주 변경\n1. 변경내용\n변경전\n최대주주등\n아시아나항공(주)\n소유주식수(주)\n95,138,015\n소유비율(%)\n58.40\n변경후\n최대주주등\n(주)대한항공\n소유주식수(주)\n95,138,015\n소유비율(%)\n58.40\n2. 변경사유\n(주)대한항공의 아시아나항공(주) 흡수합병에 따른 최대주주 변경\n3. 지분인수목적\n-\n-인수자금 조달방법\n-\n-인수후 임원 선ㆍ해임 계획\n-\n4. 변경일자\n2026-12-17\n5. 변경확인일자\n2026-12-17\n6. 기타 투자판단과 관련한 중요사항\n- 기존 최대주주인 아시아나항공(주)가 2026년 12월 17일 (주)대한항공에 흡수합병됨에 따라, 아시아나항공(주)가 보유하던 당사 주식 전량이 (주)대한항공에 포괄승계되었습니다. - 상기 '4. 변경일자' 및 '5. 변경확인일자'는 합병등기일 기준입니다. - 상기 '1. 변경내용'의 변경 후 소유주식수 및 소유비율은 최대주주인 (주)대한항공이 소유한 주식수와 이를 당사 발행주식총수로 나눈 비율입니다. - 변경 후 최대주주인 (주)대한항공의 최근 사업연도말 재무상태는 아래와 같습니다. (2025년도 연결재무제표 기준) ○ 자산총액: 50,406,072백만원 ○ 부채총액: 38,946,974백만원 ○ 자본총액: 11,459,098백만원 ○ 자 본 금: 1,846,657백만원\n※관련공시\n-\n세부변경내역\n성명(법인)명\n관계\n변경전\n변경후\n비고\n주식수(주)\n지분율(%)\n주식수(주)\n지분율(%)\n아시아나항공(주)\n변경전 최대주주\n95,138,015\n58.40\n0\n0.00\n-\n(주)대한항공\n변경후 최대주주\n0\n0.00\n95,138,015\n58.40\n-",
+ "summary": {
+  "headline": "Air Busan: Largest shareholder changes to Korean Air at 58.40% after merger, Dec 17, 2026",
+  "what_happened": "On Dec 17, 2026, Asiana Airlines Co., Ltd., the former largest shareholder of Air Busan Co., Ltd, was absorbed by Korean Air Co., Ltd. through a merger, and its entire stake was transferred to Korean Air by universal succession. As a result, Korean Air became the largest shareholder, holding 95,138,015 shares, or 58.40% of Air Busan's issued shares.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder (before and after)",
+    "value": "95,138,015 shares"
+   },
+   {
+    "label": "Ownership stake (before and after)",
+    "value": "58.40%"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 17, 2026"
+   },
+   {
+    "label": "Korean Air total assets (FY2025 consolidated)",
+    "value": "KRW 50,406,072m"
+   },
+   {
+    "label": "Korean Air total liabilities (FY2025 consolidated)",
+    "value": "KRW 38,946,974m"
+   },
+   {
+    "label": "Korean Air total equity (FY2025 consolidated)",
+    "value": "KRW 11,459,098m"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a shift in who holds controlling influence over a listed company, which can affect its governance and management direction. In this case, the filing states the change results from a merger, with the stake transferred by universal succession, and it does not disclose any funding plans or board appointment plans.",
+  "company_short": "Air Busan"
+ },
+ "held_reasons": [
+  "number not in source: 50,406,072m",
+  "number not in source: 38,946,974m",
+  "number not in source: 11,459,098m"
+ ]
+}

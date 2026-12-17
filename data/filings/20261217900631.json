@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900631",
+ "rcept_dt": "20261217",
+ "corp_code": "00409788",
+ "corp_name": "비에이치아이",
+ "corp_name_eng": "BHI Co., LTD.",
+ "stock_code": "083650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900631",
+ "summary": {
+  "headline": "BHI Co., LTD. amends power plant EPC contract with Korea District Heating Corp. to KRW 252.9bn",
+  "what_happened": "BHI Co., LTD. filed a corrected disclosure for its single supply contract for a power generation EPC project with Korea District Heating Corporation. The correction changes the confirmed contract amount from KRW 249.0bn to KRW 252.9bn and extends the contract end date from Dec 1, 2028 to Feb 27, 2029. The filing states the correction reason as a change in contract amount.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 252.9bn"
+   },
+   {
+    "label": "Confirmed contract amount (previously filed)",
+    "value": "KRW 249.0bn"
+   },
+   {
+    "label": "Ratio to recent revenue (corrected)",
+    "value": "68.8%"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Feb 27, 2029"
+   },
+   {
+    "label": "Total contract value excl. VAT",
+    "value": "USD 55.0m + KRW 242.9bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report the size, counterparty and duration of new or revised orders, which helps shareholders gauge the scale of future revenue. Corrections to contract amounts or periods are typically filed when the terms change as the project progresses.",
+  "company_short": "BHI"
+ }
+}

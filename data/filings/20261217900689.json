@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900689",
+ "rcept_dt": "20261217",
+ "corp_code": "00874803",
+ "corp_name": "AP위성",
+ "corp_name_eng": "Asia Pacific Satellite lnc.",
+ "stock_code": "211270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900689",
+ "summary": {
+  "headline": "Asia Pacific Satellite amends US satellite terminal contract end date to Aug 31, 2027; value KRW 6.93bn",
+  "what_happened": "Asia Pacific Satellite Inc. filed a corrected disclosure on Dec 17, 2026 for its supply contract for multipurpose satellite communications terminal development and delivery with Comtech Mobile Datacom LLC (US). The correction changes the contract end date from Dec 31, 2026 to Aug 31, 2027, which the company says is the end of the development period.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 6.93bn (6,927,867,600 KRW; USD 5,332,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.9% of recent revenue of KRW 53.60bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 1, 2023"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Aug 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Apr 17, 2023"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms in Korean filings typically reflect changes in delivery or development schedules, which can affect the timing of expected revenue for shareholders. The contract value and revenue share stated here are as reported by the company.",
+  "company_short": "Asia Pacific Satellite"
+ }
+}

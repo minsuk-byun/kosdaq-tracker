@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000405",
+ "rcept_dt": "20261217",
+ "corp_code": "00188973",
+ "corp_name": "화일약품",
+ "corp_name_eng": "HWAIL PHARM. CO., LTD",
+ "stock_code": "061250",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000405",
+ "summary": {
+  "headline": "HWAIL PHARM. CO., LTD amends rights offering: KRW 10bn third-party placement, payment date moved to Apr 8, 2027",
+  "what_happened": "HWAIL PHARM. CO., LTD filed a corrected major-matter report on a third-party allotment rights offering of 1,379,690 new common shares at KRW 7,248 per share, decided by the board on Sep 15, 2026. The correction moved the payment date from Dec 30, 2026 to Apr 8, 2027, the dividend start date from Jan 1, 2026 to Jan 1, 2027, and the listing date of the new shares from Jan 25, 2027 to Apr 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,379,690"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 7,248"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 9,999,993,120 (about KRW 10bn)"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Apr 8, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Expected listing date (corrected)",
+    "value": "Apr 30, 2027 (previously Jan 25, 2027)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders pro rata, which can dilute existing shareholders' ownership and may be linked to the company's stated business objectives. Schedule corrections like these typically mean the dates for payment, dividend eligibility and listing have changed and may still be adjusted subject to agreement with authorities.",
+  "company_short": "Hwail Pharm"
+ }
+}

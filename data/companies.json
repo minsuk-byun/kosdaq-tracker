@@ -6058,5 +6058,245 @@
   "est_dt": "20070426",
   "hm_url": "www.neowizgames.com",
   "induty_code": "5821"
+ },
+ "00463342": {
+  "corp_name": "(주)폴라리스에이아이파마",
+  "corp_name_eng": "Polaris AI Pharma Corp.",
+  "stock_code": "041910",
+  "corp_cls": "K",
+  "ceo_nm": "조원경, 이성엽",
+  "est_dt": "19981217",
+  "hm_url": "www.polarisaipharma.com",
+  "induty_code": "212"
+ },
+ "00914341": {
+  "corp_name": "(주)아이티켐",
+  "corp_name_eng": "IT-CHEM Co., Ltd.",
+  "stock_code": "309710",
+  "corp_cls": "K",
+  "ceo_nm": "김인규",
+  "est_dt": "20050526",
+  "hm_url": "itchem.co.kr/home/main.php",
+  "induty_code": "21100"
+ },
+ "00666204": {
+  "corp_name": "제너셈(주)",
+  "corp_name_eng": "Genesem Inc.",
+  "stock_code": "217190",
+  "corp_cls": "K",
+  "ceo_nm": "한복우, 한기현",
+  "est_dt": "20001121",
+  "hm_url": "www.genesem.com",
+  "induty_code": "29271"
+ },
+ "00567897": {
+  "corp_name": "(주)에스비비테크",
+  "corp_name_eng": "SBB TECH Co., Ltd.",
+  "stock_code": "389500",
+  "corp_cls": "K",
+  "ceo_nm": "류재완, 송진웅(각자 대표이사)",
+  "est_dt": "20001118",
+  "hm_url": "www.sbb.co.kr/",
+  "induty_code": "291"
+ },
+ "01587056": {
+  "corp_name": "엔젯 주식회사",
+  "corp_name_eng": "ENJET Co.,LTD",
+  "stock_code": "419080",
+  "corp_cls": "K",
+  "ceo_nm": "변도영",
+  "est_dt": "20090909",
+  "hm_url": "enjet.co.kr",
+  "induty_code": "29272"
+ },
+ "01394669": {
+  "corp_name": "(주)누보",
+  "corp_name_eng": "NOUSBO CO., LTD",
+  "stock_code": "332290",
+  "corp_cls": "K",
+  "ceo_nm": "김창균, 이경원",
+  "est_dt": "20190724",
+  "hm_url": "www.nousbo.com",
+  "induty_code": "203"
+ },
+ "01375822": {
+  "corp_name": "주식회사 에이프릴바이오",
+  "corp_name_eng": "AprilBio Co.,Ltd.",
+  "stock_code": "397030",
+  "corp_cls": "K",
+  "ceo_nm": "차상훈",
+  "est_dt": "20130130",
+  "hm_url": "www.aprilbio.com/",
+  "induty_code": "70113"
+ },
+ "00188973": {
+  "corp_name": "화일약품(주)",
+  "corp_name_eng": "HWAIL PHARM. CO., LTD",
+  "stock_code": "061250",
+  "corp_cls": "K",
+  "ceo_nm": "김유정, 서생규 (각자 대표이사)",
+  "est_dt": "19801118",
+  "hm_url": "www.hwail.com",
+  "induty_code": "212"
+ },
+ "00484682": {
+  "corp_name": "(주)엘오티베큠",
+  "corp_name_eng": "LOTVacuum.Co.,Ltd.",
+  "stock_code": "083310",
+  "corp_cls": "K",
+  "ceo_nm": "오흥식",
+  "est_dt": "20020323",
+  "hm_url": "www.lotvacuum.com",
+  "induty_code": "29271"
+ },
+ "01795859": {
+  "corp_name": "주식회사 엔키화이트햇",
+  "corp_name_eng": "ENKI WhiteHat Co., Ltd.",
+  "stock_code": "0091L0",
+  "corp_cls": "K",
+  "ceo_nm": "이성권",
+  "est_dt": "20160909",
+  "hm_url": "www.enki.co.kr",
+  "induty_code": "58222"
+ },
+ "01182408": {
+  "corp_name": "소프트캠프(주)",
+  "corp_name_eng": "SOFTCAMP Co., Ltd.",
+  "stock_code": "258790",
+  "corp_cls": "K",
+  "ceo_nm": "배환국",
+  "est_dt": "20161101",
+  "hm_url": "www.softcamp.co.kr",
+  "induty_code": "582"
+ },
+ "00453442": {
+  "corp_name": "해성에어로보틱스(주)",
+  "corp_name_eng": "Haisung Aero-Robotics Co., Ltd.",
+  "stock_code": "059270",
+  "corp_cls": "K",
+  "ceo_nm": "구형모",
+  "est_dt": "19970303",
+  "hm_url": "www.haisung.co.kr",
+  "induty_code": "259"
+ },
+ "00610083": {
+  "corp_name": "(주)비아트론",
+  "corp_name_eng": "Viatron Technologies, Inc.",
+  "stock_code": "141000",
+  "corp_cls": "K",
+  "ceo_nm": "김 형 준",
+  "est_dt": "20011226",
+  "hm_url": "www.viatrontech.com",
+  "induty_code": "29272"
+ },
+ "00550994": {
+  "corp_name": "(주)아이센스",
+  "corp_name_eng": "i-SENS, Inc.",
+  "stock_code": "099190",
+  "corp_cls": "K",
+  "ceo_nm": "차근식, 남학현(각자 대표이사)",
+  "est_dt": "20000504",
+  "hm_url": "www.i-sens.com",
+  "induty_code": "27112"
+ },
+ "00651901": {
+  "corp_name": "에어부산 주식회사",
+  "corp_name_eng": "Air Busan Co., Ltd",
+  "stock_code": "298690",
+  "corp_cls": "Y",
+  "ceo_nm": "정병섭",
+  "est_dt": "20070831",
+  "hm_url": "www.airbusan.com",
+  "induty_code": "511"
+ },
+ "00458234": {
+  "corp_name": "아시아나아이디티(주)",
+  "corp_name_eng": "Asiana IDT, Inc.",
+  "stock_code": "267850",
+  "corp_cls": "Y",
+  "ceo_nm": "윤찬의",
+  "est_dt": "19910902",
+  "hm_url": "www.asianaidt.com",
+  "induty_code": "62021"
+ },
+ "00161693": {
+  "corp_name": "(주)한샘",
+  "corp_name_eng": "HANSSEM CO.,LTD.",
+  "stock_code": "009240",
+  "corp_cls": "Y",
+  "ceo_nm": "김유진(대표집행임원)",
+  "est_dt": "19730912",
+  "hm_url": "company.hanssem.com",
+  "induty_code": "46431"
+ },
+ "00296290": {
+  "corp_name": "키움증권(주)",
+  "corp_name_eng": "KIWOOM Securities Co.,Ltd.",
+  "stock_code": "039490",
+  "corp_cls": "Y",
+  "ceo_nm": "엄주성",
+  "est_dt": "20000401",
+  "hm_url": "www.kiwoom.com",
+  "induty_code": "66121"
+ },
+ "00160232": {
+  "corp_name": "(주)케이에스에스 해운",
+  "corp_name_eng": "KSS LINE LTD.",
+  "stock_code": "044450",
+  "corp_cls": "Y",
+  "ceo_nm": "박찬도",
+  "est_dt": "19840627",
+  "hm_url": "www.kssline.com",
+  "induty_code": "50112"
+ },
+ "00106395": {
+  "corp_name": "금호전기(주)",
+  "corp_name_eng": "KUMHO ELECTRIC CO.,LTD",
+  "stock_code": "001210",
+  "corp_cls": "Y",
+  "ceo_nm": "이홍민",
+  "est_dt": "19350525",
+  "hm_url": "www.khe.co.kr",
+  "induty_code": "28410"
+ },
+ "00108241": {
+  "corp_name": "(주)농심",
+  "corp_name_eng": "NONGSHIM CO.,LTD",
+  "stock_code": "004370",
+  "corp_cls": "Y",
+  "ceo_nm": "조용철",
+  "est_dt": "19650918",
+  "hm_url": "www.nongshim.com",
+  "induty_code": "108"
+ },
+ "00148984": {
+  "corp_name": "주식회사 시알홀딩스",
+  "corp_name_eng": "CR Holdings Co., LTD.",
+  "stock_code": "000480",
+  "corp_cls": "Y",
+  "ceo_nm": "강문수",
+  "est_dt": "19470515",
+  "hm_url": "www.crholdings.co.kr",
+  "induty_code": "2321"
+ },
+ "01770203": {
+  "corp_name": "조선내화 주식회사",
+  "corp_name_eng": "Chosun Refractories Co., Ltd.",
+  "stock_code": "462520",
+  "corp_cls": "Y",
+  "ceo_nm": "최광철",
+  "est_dt": "20230704",
+  "hm_url": "www.chosunref.co.kr",
+  "induty_code": "2321"
+ },
+ "00161976": {
+  "corp_name": "한세예스24홀딩스(주)",
+  "corp_name_eng": "HANSAE YES24 HOLDINGS CO., LTD",
+  "stock_code": "016450",
+  "corp_cls": "Y",
+  "ceo_nm": "김동녕, 김석환(각자 대표이사)",
+  "est_dt": "19821118",
+  "hm_url": "www.hansaeyes24.com",
+  "induty_code": "1419"
  }
 }

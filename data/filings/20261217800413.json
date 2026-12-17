@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800413",
+ "rcept_dt": "20261217",
+ "corp_code": "00858364",
+ "corp_name": "BNK금융지주",
+ "corp_name_eng": "BNK Financial Group Inc.",
+ "stock_code": "138930",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800413",
+ "summary": {
+  "headline": "BNK Financial Group: subsidiary Kyongnam Bank declares KRW 145bn interim cash dividend",
+  "what_happened": "On Dec 17, 2026, the board of Kyongnam Bank, a subsidiary of BNK Financial Group, resolved an interim cash dividend of KRW 1,677 per common share, totaling KRW 145bn. The dividend is paid to the holding company BNK Financial Group, with a record date of Dec 17, 2026 and scheduled payment on Dec 18, 2026, and no shareholder meeting was held.",
+  "key_numbers": [
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 145bn"
+   },
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 1,677"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 17, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Subsidiary's share of total assets",
+    "value": "26.82% (as of Dec 31, 2025)"
+   }
+  ],
+  "why_it_matters": "Dividend decisions of this type are disclosed when a listed company or its subsidiary declares a cash payout, and they show the amount and timing of distributions to the entity's shareholders. For a holding company, a subsidiary's dividend is typically a transfer of cash up to the parent, which the parent may use for its own shareholder returns or operations.",
+  "company_short": "BNK Financial Group"
+ }
+}

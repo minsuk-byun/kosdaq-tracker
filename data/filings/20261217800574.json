@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800574",
+ "rcept_dt": "20261217",
+ "corp_code": "00261443",
+ "corp_name": "NC",
+ "corp_name_eng": "NC Corporation",
+ "stock_code": "036570",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800574",
+ "summary": {
+  "headline": "NC Corporation's subsidiary Veroplay to acquire 70% of SCRAMBLY S.R.L. for KRW 168.3bn",
+  "what_happened": "NC Corporation's overseas subsidiary Veroplay Limited resolved on Dec 17, 2026 to acquire 37,135,279 shares of SCRAMBLY S.R.L., an Italian mobile casual reward platform operator, for a total of KRW 168.3bn in cash, giving it a 70% stake. The acquisition is expected to be completed on Jan 29, 2027, and the filing states it aims to strengthen business competitiveness by expanding the reward platform ecosystem.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 168.3bn"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "70%"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "37,135,279 shares"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Share of NC Corporation's total assets",
+    "value": "3.88%"
+   }
+  ],
+  "why_it_matters": "Acquisitions of equity in other companies made by a listed firm's subsidiary are typically disclosed so shareholders can assess changes in the group's investment scale, funding and business direction. The effect on a company's finances depends on the size of the deal relative to its total assets and on how the acquired business performs after closing.",
+  "company_short": "NC Corporation"
+ }
+}

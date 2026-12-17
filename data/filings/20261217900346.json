@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900346",
+ "rcept_dt": "20261217",
+ "corp_code": "00108001",
+ "corp_name": "남화토건",
+ "corp_name_eng": "Nam Hwa Construction Company, Limited",
+ "stock_code": "091590",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900346",
+ "summary": {
+  "headline": "Nam Hwa Construction wins KRW 11.59bn Incheon Y-Square construction contract (amended)",
+  "what_happened": "Nam Hwa Construction Company, Limited filed a corrected disclosure for a single supply contract for the Y-Square construction project in Incheon, with a counterparty of Incheon Urban Corporation. The contract amount was revised from KRW 6.08bn to KRW 11.59bn because the company became the joint-contracting lead firm, replacing Hongjin Construction, which changed the company's contract share. The contract period runs from Dec 29, 2025 to Apr 29, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT excluded)",
+    "value": "KRW 11.59bn"
+   },
+   {
+    "label": "Previous contract amount as filed",
+    "value": "KRW 6.08bn"
+   },
+   {
+    "label": "Share of 2024 consolidated revenue (revised)",
+    "value": "20.44%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2025 to Apr 29, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 2 weeks after progress billing; no down payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of a company's new orders and their size relative to recent revenue, which helps them gauge future business volume. Corrections like this one often reflect changes in a joint-venture structure or the company's share of a contract, and contract amounts and periods can still change as construction progresses.",
+  "company_short": "Nam Hwa Construction"
+ }
+}

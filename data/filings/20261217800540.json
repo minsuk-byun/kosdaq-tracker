@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800540",
+ "rcept_dt": "20261217",
+ "corp_code": "00261443",
+ "corp_name": "NC",
+ "corp_name_eng": "NC Corporation",
+ "stock_code": "036570",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800540",
+ "summary": {
+  "headline": "NC Corporation to acquire 100% of Cyprus unit Veroplay Limited for KRW 168.3bn",
+  "what_happened": "NC Corporation's board on Dec 17, 2026 approved the acquisition of 632 newly issued shares of Veroplay Limited, a Cyprus-based subsidiary, paid in cash, bringing its stake to 1,633 shares, or 100%. The acquisition amount is KRW 168.3bn, converted from USD 126,000,000 at the Dec 16, 2026 KEB Hana Bank base rate, and the planned acquisition date is Jan 15, 2027. The stated purpose is to secure investment funds for the subsidiary, with payment to be made from the company's foreign-currency (USD) assets.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 168.3bn (USD 126,000,000)"
+   },
+   {
+    "label": "Shares acquired / stake after acquisition",
+    "value": "632 shares / 100% (1,633 shares held)"
+   },
+   {
+    "label": "Equity as % of NC's equity",
+    "value": "4.99% (NC equity: KRW 3.37tn)"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "3.88% (total assets at end of last fiscal year: KRW 4.33tn)"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's acquisition of shares in another company, which can signal changes in group structure, capital allocation, or funding of subsidiaries. For shareholders in Korea, such filings are generally used to assess the size of the investment relative to the company's equity and assets and how it will be funded.",
+  "company_short": "NC Corporation"
+ }
+}

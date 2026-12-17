@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800566",
+ "rcept_dt": "20261217",
+ "corp_code": "00261443",
+ "corp_name": "NC",
+ "corp_name_eng": "NC Corporation",
+ "stock_code": "036570",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800566",
+ "summary": {
+  "headline": "NC Corporation: subsidiary Veroplay Limited approves rights offering of KRW 168.3bn for SCRAMBLY acquisition",
+  "what_happened": "On Dec 17, 2026, the board of Veroplay Limited, a 100%-owned overseas subsidiary of NC Corporation, resolved a shareholder-allocated rights offering (주주배정증자) of 632 new common shares. The proceeds are earmarked for the acquisition of SCRAMBLY S.R.L., a mobile game reward platform operator, and are recorded as funds for acquiring securities of other companies.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "632 common shares"
+   },
+   {
+    "label": "Funds raised for other-company securities acquisition",
+    "value": "KRW 168.3bn"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 266.3m"
+   },
+   {
+    "label": "Record date for allotment",
+    "value": "Jan 15, 2027"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 14, 2027"
+   },
+   {
+    "label": "Subsidiary total assets (Sep 30, 2026, consolidated basis)",
+    "value": "KRW 361.1bn"
+   }
+  ],
+  "why_it_matters": "A rights offering allocates new shares to existing shareholders in proportion to their holdings, typically to raise capital for a specific purpose such as an acquisition. Shareholders usually decide whether to subscribe, sell their rights, or accept dilution, and the filing's allotment and payment dates set the timeline for those choices.",
+  "company_short": "NC Corporation"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800613",
+ "rcept_dt": "20261217",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800613",
+ "summary": {
+  "headline": "Kolon Global wins KRW 179.3bn rail construction contract for Chuncheon–Sokcho line through Mar 2029",
+  "what_happened": "Kolon Global Corporation filed an amended disclosure of a single supply contract, under which it won a rail civil works contract for the Chuncheon–Sokcho Rail Construction Section 8 and Gangneung–Jeongdong... Section 6 subgrade works, awarded by the Korea Rail Network Authority (국가철도공단). The amendment was made because the construction amount was increased, raising the contract amount from KRW 175.0bn to KRW 179.3bn; the contract period runs from Jun 19, 2024 to Mar 19, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (amended, incl. VAT)",
+    "value": "KRW 179.3bn"
+   },
+   {
+    "label": "Contract amount (before amendment)",
+    "value": "KRW 175.0bn"
+   },
+   {
+    "label": "Share of 2023 revenue (amended)",
+    "value": "6.73%"
+   },
+   {
+    "label": "Total construction amount (company's 70% stake basis, as amended)",
+    "value": "KRW 256.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2024 to Mar 19, 2029"
+   }
+  ],
+  "why_it_matters": "Disclosures of major construction contracts in Korea typically show the size of a company's order backlog relative to its recent revenue and can indicate future work volume. Amendments such as increases in contract value are usually reported because they change the previously disclosed figures.",
+  "company_short": "Kolon Global"
+ }
+}

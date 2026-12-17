@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800383",
+ "rcept_dt": "20261217",
+ "corp_code": "00160232",
+ "corp_name": "KSS해운",
+ "corp_name_eng": "KSS LINE LTD.",
+ "stock_code": "044450",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800383",
+ "summary": {
+  "headline": "KSS LINE LTD. signs long-term KRW 102.5bn service contract with PT. Kaltim Parna Industri",
+  "what_happened": "On Dec 17, 2026, KSS LINE LTD. (KSS해운) disclosed a single supply contract for long-term service provision (장기 대선 계약) with PT. KALTIM PARNA INDUSTRI, covering worldwide supply. The contract runs from Apr 10, 2027 to Apr 10, 2032, and payments are settled monthly in advance, with no down payment or advance payment; the filing notes the start and end dates may shift with vessel delivery schedules.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 102.5bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 561.4bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "18.26%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 10, 2027 to Apr 10, 2032"
+   },
+   {
+    "label": "Estimated annualized amount",
+    "value": "approx. KRW 20.5bn (3.65% of recent revenue)"
+   }
+  ],
+  "why_it_matters": "Large long-term service contracts of this kind typically provide multi-year revenue visibility for a shipping company, though the amounts are estimates that can change with operating conditions and delivery timing. Shareholders generally watch such filings for their size relative to revenue and the contract's duration.",
+  "company_short": "KSS LINE"
+ }
+}

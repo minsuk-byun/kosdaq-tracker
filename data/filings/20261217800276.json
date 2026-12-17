@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800276",
+ "rcept_dt": "20261217",
+ "corp_code": "00108241",
+ "corp_name": "농심",
+ "corp_name_eng": "NONGSHIM CO.,LTD",
+ "stock_code": "004370",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800276",
+ "summary": {
+  "headline": "Nongshim to cancel 56,250 treasury common shares, worth KRW 15.1bn at book value, on Jan 15, 2027",
+  "what_happened": "On Dec 17, 2026, Nongshim's board approved the cancellation of 56,250 common shares already held as treasury stock, with an expected cancellation amount of KRW 15,144,011,918 based on book value. The scheduled cancellation date is Jan 15, 2027, which may change depending on coordination with relevant authorities. The shares to be cancelled came from early redemption of exchangeable bonds issued in September 2024, plus fractional shares held.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "56,250"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "6,082,642"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 15.14bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock reduce the total number of shares outstanding, which can change each remaining shareholder's proportional ownership. In Korea, cancelling treasury shares through a board resolution without a formal capital reduction procedure is generally a way companies signal shareholder-value measures, as described in their stated purpose.",
+  "company_short": "Nongshim"
+ }
+}

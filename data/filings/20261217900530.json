@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900530",
+ "rcept_dt": "20261217",
+ "corp_code": "01394669",
+ "corp_name": "누보",
+ "corp_name_eng": "NOUSBO CO., LTD",
+ "stock_code": "332290",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900530",
+ "summary": {
+  "headline": "NOUSBO CO., LTD declares KRW 75 per share cash dividend for FY2026 (total KRW 595m)",
+  "what_happened": "On Dec 17, 2026, the board of NOUSBO CO., LTD approved a year-end cash dividend of KRW 75 per common share, with a record date of Dec 31, 2026. The dividend is to be submitted for approval at the 8th regular shareholders' meeting, and the payment date is set for May 31, 2027, and may change depending on the external audit results and shareholder approval.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 75"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 595,296,900 (about KRW 595m)"
+   },
+   {
+    "label": "Market dividend yield (common stock)",
+    "value": "1.77%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "May 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind is typically subject to shareholder approval at a general meeting, so the final amount and timing can still change. Shareholders on the record date are generally entitled to receive the declared dividend once it is approved.",
+  "company_short": "NOUSBO"
+ }
+}

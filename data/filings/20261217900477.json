@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900477",
+ "rcept_dt": "20261217",
+ "corp_code": "01795859",
+ "corp_name": "엔키화이트햇",
+ "corp_name_eng": "ENKI WhiteHat Co., Ltd.",
+ "stock_code": "0091L0",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900477",
+ "summary": {
+  "headline": "ENKI WhiteHat signs KRW 1.89bn vulnerability research supply contract with overseas security firm",
+  "what_happened": "On Dec 17, 2026, ENKI WhiteHat Co., Ltd. disclosed a single supply contract for vulnerability discovery security research with an overseas security company, with a fixed contract amount of KRW 1,891,120,000. The contract runs from Dec 17, 2026 to Nov 30, 2027, and the counterparty's identity has been withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 1,891,120,000 (KRW 1.89bn)"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "13.34% (vs. recent revenue of KRW 14,176,355,784, i.e. KRW 14.18bn, 2025 financials)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 1,400,000 (at KRW 1,350.80/USD)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Nov 30, 2027"
+   },
+   {
+    "label": "Possible upper total",
+    "value": "USD 1,600,000, if additional scope is agreed separately; a corrective disclosure would follow"
+   }
+  ],
+  "why_it_matters": "Supply and service contracts disclosed under Korean rules show the size of a company's new orders relative to its revenue, and signal future revenue that will be recognized over the contract period. Filings that note possible amendments or price changes indicate that final amounts may differ from the initial figure.",
+  "company_short": "ENKI WhiteHat"
+ }
+}

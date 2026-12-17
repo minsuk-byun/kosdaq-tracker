@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900577",
+ "rcept_dt": "20261217",
+ "corp_code": "01258710",
+ "corp_name": "이노메트리",
+ "corp_name_eng": "INNOMETRY Co., Ltd.",
+ "stock_code": "302430",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900577",
+ "summary": {
+  "headline": "INNOMETRY amends battery inspection equipment supply deal; end date extended to Dec 31, 2027, worth KRW 5.73bn",
+  "what_happened": "INNOMETRY Co., Ltd. filed a corrected disclosure extending the contract period end date for its supply of battery inspection equipment for electric vehicles from Dec 31, 2026 to Dec 31, 2027, citing a customer request. The contract, with an undisclosed counterparty and delivery to Europe, has a confirmed value of KRW 5,731,405,420, which the company states is equivalent to EUR 3,266,000 converted at the exchange rate on the PO issuance date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 5.73bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "14.86%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 11, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Contract amount in EUR",
+    "value": "EUR 3,266,000"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 38.57bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea generally inform shareholders of a company's new orders and their scale relative to recent revenue, and corrections such as term extensions indicate changes to previously disclosed terms. Investors typically read these filings to understand the timing and size of contracted business.",
+  "company_short": "INNOMETRY"
+ }
+}

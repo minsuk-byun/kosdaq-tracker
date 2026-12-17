@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900655",
+ "rcept_dt": "20261217",
+ "corp_code": "00914341",
+ "corp_name": "아이티켐",
+ "corp_name_eng": "IT-CHEM Co., Ltd.",
+ "stock_code": "309710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900655",
+ "summary": {
+  "headline": "IT-CHEM signs KRW 10.07bn pharmaceutical intermediate contract with SK Biotek",
+  "what_happened": "IT-CHEM Co., Ltd. announced a corrected filing for a single supply contract for contract manufacturing of pharmaceutical intermediates with SK Biotek Co., Ltd., signed on Dec 29, 2025, with the period running from Feb 1, 2026 to May 31, 2027. The correction adds a disclosure deferral, with the specific product name withheld until Oct 14, 2034 under a confidentiality agreement.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 10.07bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.20%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 62.17bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 1, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Cash within 45 days after delivery; no advance payment"
+   }
+  ],
+  "why_it_matters": "Single supply contracts of this kind are typically disclosed to show a company's order volume and its share of recent revenue, which helps shareholders gauge the scale of new business. Disclosure deferrals of product details are commonly used to protect trade secrets under confidentiality agreements.",
+  "company_short": "IT-CHEM"
+ }
+}

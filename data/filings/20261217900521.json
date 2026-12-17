@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900521",
+ "rcept_dt": "20261217",
+ "corp_code": "01375822",
+ "corp_name": "에이프릴바이오",
+ "corp_name_eng": "AprilBio Co.,Ltd.",
+ "stock_code": "397030",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900521",
+ "summary": {
+  "headline": "AprilBio: largest shareholder pledges 4,186,027 shares for KRW 18bn loan refinancing",
+  "what_happened": "On Dec 17, 2026, AprilBio's largest shareholder, IMM Healthcare Eighth Co., Ltd., entered into a share pledge agreement with Kiwoom Securities to refinance an existing loan, with the pledged amount and creditor changed in a corrected filing. The new loan of KRW 18bn consists of a KRW 17bn term loan (Tranche A) and a KRW 1bn credit line (Tranche B), with the maturity extended from Oct 23, 2026 to Dec 23, 2026.",
+  "key_numbers": [
+   {
+    "label": "Loan amount (refinanced)",
+    "value": "KRW 18bn"
+   },
+   {
+    "label": "Shares pledged (cumulative)",
+    "value": "4,186,027 shares"
+   },
+   {
+    "label": "Largest shareholder stake (as of filing date)",
+    "value": "9.90%"
+   },
+   {
+    "label": "Previous loan amount refinanced",
+    "value": "KRW 15.8bn"
+   },
+   {
+    "label": "Pledge agreement date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share pledges by a largest shareholder are typically disclosed because, if the loan is not repaid, the pledged shares could be sold to the creditor, potentially changing control of the company. Filings of this type also let shareholders track how much of a controlling stake is encumbered by debt.",
+  "company_short": "AprilBio"
+ }
+}

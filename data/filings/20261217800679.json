@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800679",
+ "rcept_dt": "20261217",
+ "corp_code": "00193328",
+ "corp_name": "수산인더스트리",
+ "corp_name_eng": "SOOSAN INDUSTRIES CO., LTD.",
+ "stock_code": "126720",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800679",
+ "summary": {
+  "headline": "Soosan Industries amends KRW 164bn Yeongheung coal handling contract, extends end date to Jun 30, 2027",
+  "what_happened": "Soosan Industries filed a corrected disclosure for a single supply contract for operation and routine maintenance of coal handling facilities at Units 1-4 of the Yeongheung plant, with counterparty Korea South-East Power Co. (Korea Southeast Power). The filing states the correction was made after receipt of an official letter on a contract extension, and the contract period end date was changed from Dec 31, 2026 to Jun 30, 2027. The contract amount is stated as KRW 164,412,362,400, equal to 54.17% of recent revenue of KRW 303,539,437,938 (2022 consolidated basis).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 164bn"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 303.5bn"
+   },
+   {
+    "label": "Revenue ratio stated in filing",
+    "value": "54.17%"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 1, 2016"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed when they are large relative to a company's revenue, and extensions or amendments are typically reported so shareholders can track changes in the contract's scope and duration. Amounts and periods in such contracts can change as work progresses, as the filing itself notes.",
+  "company_short": "Soosan Industries"
+ }
+}

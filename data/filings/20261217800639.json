@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800639",
+ "rcept_dt": "20261217",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800639",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon Global amends rail contract to KRW 179.26bn (6.73% of sales)",
+  "what_happened": "Kolon Global, a subsidiary of Kolon Corporation, filed a corrected disclosure for a major construction contract with the National Railway Authority of Korea for the Chuncheon–Sokcho and Gangneung–Jeinjin railway sections (Lot 8 and Lot 6). The contract amount was revised upward from KRW 175.01bn to KRW 179.26bn, citing an increase in the construction contract amount, with a total project value of KRW 256.09bn at Kolon's 70% stake.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 179.26bn (previously KRW 175.01bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "6.73% (previously 6.57%)"
+   },
+   {
+    "label": "Total construction project value",
+    "value": "KRW 256.09bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2024 to Mar 19, 2029"
+   },
+   {
+    "label": "Kolon's stake",
+    "value": "70%"
+   }
+  ],
+  "why_it_matters": "Major supply or construction contract disclosures in Korea are required when a contract is large relative to a company's recent sales, and they give investors a view of the order backlog and expected project revenue. Amendments to contract amounts are typically disclosed so shareholders can track changes in expected revenue over the contract's life.",
+  "company_short": "Kolon Corporation"
+ }
+}

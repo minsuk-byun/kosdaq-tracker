@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217900846",
+ "rcept_dt": "20261217",
+ "corp_code": "01810477",
+ "corp_name": "노타",
+ "corp_name_eng": "Nota Inc.",
+ "stock_code": "486990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900846",
+ "summary": {
+  "headline": "Nota Inc. amends supply contract end date to Mar 31, 2027; contract value KRW 1.47bn unchanged",
+  "what_happened": "Nota Inc. corrected the end date of its KRW 1,467,545,455 infrastructure supply contract with a domestic AI solutions company, moving it from Nov 30, 2026 to Mar 31, 2027, because the counterparty requested a change to the payment schedule for the 40% balance. The company states the contract amount is unchanged, that it completed its supply obligations and that the counterparty completed inspection on Nov 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.47bn"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Contract period end (previous)",
+    "value": "Nov 30, 2026"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 1.06bn"
+   },
+   {
+    "label": "Balance payment (40%)",
+    "value": "KRW 406m"
+   },
+   {
+    "label": "Nota recent revenue (FY2025 consolidated)",
+    "value": "KRW 13.1bn (11.20% of revenue)"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts in Korea are generally disclosed so shareholders can track changes to expected revenue timing and counterparty payment risk. Such filings typically indicate schedule changes rather than changes to the agreed contract value.",
+  "company_short": "Nota Inc."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800431",
+ "rcept_dt": "20261217",
+ "corp_code": "00296290",
+ "corp_name": "키움증권",
+ "corp_name_eng": "KIWOOM Securities Co.,Ltd.",
+ "stock_code": "039490",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800431",
+ "summary": {
+  "headline": "KIWOOM Securities declares KRW 18,000 per share cash dividend, KRW 472bn total",
+  "what_happened": "On Dec 17, 2026, KIWOOM Securities' board approved a year-end cash dividend of KRW 18,000 per common share, with a total dividend amount of KRW 472.1bn. The record date is Dec 31, 2026, and the shareholders' meeting is scheduled, with the date yet to be determined. The filing notes the total may change based on the external audit and shareholder approval, and that payment is expected within one month after the shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 18,000"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 472.1bn"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "7.9%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares eligible for dividend (as of Dec 17, 2026)",
+    "value": "26,228,316 shares"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision like this typically means shareholders registered on the record date are entitled to receive the stated per-share amount, subject to the shareholders' meeting approval and any later changes to the total. Dividend totals are often adjusted if the number of outstanding shares changes before the record date.",
+  "company_short": "KIWOOM Securities"
+ }
+}

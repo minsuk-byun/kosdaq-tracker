@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800810",
+ "rcept_dt": "20261217",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800810",
+ "summary": {
+  "headline": "Dongbu Corporation amends KRW 334bn Daejang-Hongdae rail contract, 17.56% of revenue",
+  "what_happened": "Dongbu Corporation filed a corrected disclosure for a major supply contract, reporting a change in the contract amount for its share of the Daejang-Hongdae wide-area rail private investment construction project, for which the company's contract value was revised from KRW 323.9bn to KRW 333.7bn. The filing states the total project contract value is about KRW 2.2247tn, of which Dongbu's share is 15%, and describes the work as building a 20.03km rail line with 12 stations and one depot from Daejang New Town in Bucheon to Hongdae entrance in Mapo-gu, Seoul, with a construction period of 72 months from commencement.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (Dongbu share)",
+    "value": "KRW 333.7bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 323.9bn"
+   },
+   {
+    "label": "Share of recent revenue (2023 consolidated)",
+    "value": "17.56%"
+   },
+   {
+    "label": "Total project contract value (revised)",
+    "value": "KRW 2.2247tn"
+   },
+   {
+    "label": "Dongbu's share of total project",
+    "value": "15%"
+   },
+   {
+    "label": "Construction period",
+    "value": "72 months from construction start"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically inform shareholders of changes to a company's order backlog and expected future revenue, and amendments may reflect revised scope or cost terms. Contract amounts and schedules are noted in filings as subject to change with construction progress.",
+  "company_short": "Dongbu Corporation"
+ }
+}

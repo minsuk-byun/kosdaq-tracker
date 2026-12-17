@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000589",
+ "rcept_dt": "20261217",
+ "corp_code": "00463342",
+ "corp_name": "폴라리스AI파마",
+ "corp_name_eng": "Polaris AI Pharma Corp.",
+ "stock_code": "041910",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000589",
+ "summary": {
+  "headline": "Polaris AI Pharma announces KRW 7.5bn third-party rights offering to repay debt",
+  "what_happened": "Polaris AI Pharma Corp.'s board approved on Dec 17, 2026 a third-party allotment share issuance of 1,716,640 common shares at a price of KRW 4,369 per share, with payment due Dec 28, 2026. The proceeds of KRW 7,500,000,160 are designated for debt repayment, specifically the early repayment of a loan from KB Kookmin Bank. The new shares are scheduled to be listed on Jan 19, 2027, and are subject to a one-year custody arrangement with the Korea Securities Depository.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,716,640 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 4,369 (10% discount to reference price of KRW 4,854)"
+   },
+   {
+    "label": "Proceeds allocated to debt repayment",
+    "value": "KRW 7.5bn"
+   },
+   {
+    "label": "Shares outstanding before issuance",
+    "value": "13,283,350 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute the ownership percentage of current shareholders and often signals a company's need for funding, here stated as debt repayment. Lock-up and custody requirements on the new shares are typically intended to limit near-term selling pressure after listing.",
+  "company_short": "Polaris AI Pharma"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900166",
+ "rcept_dt": "20261217",
+ "corp_code": "00550994",
+ "corp_name": "아이센스",
+ "corp_name_eng": "i-SENS, Inc.",
+ "stock_code": "099190",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900166",
+ "summary": {
+  "headline": "i-SENS cancels 235,035 treasury shares worth KRW 3.02bn, effective Dec 18, 2026",
+  "what_happened": "On Dec 17, 2026, i-SENS's board of directors resolved to cancel 235,035 treasury common shares, with an expected cancellation amount of KRW 3,015,007,263, scheduled for Dec 18, 2026. The cancelled shares consist of 234,095 shares acquired under the Nov 9, 2026 board resolution plus 940 shares previously held as treasury stock, and the total issued share count is reduced while share capital is unchanged.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "235,035"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "29,573,613"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 3.02bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, while share capital typically stays the same. The cancellation date may be adjusted depending on coordination with relevant authorities.",
+  "company_short": "i-SENS"
+ }
+}

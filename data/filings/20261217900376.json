@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900376",
+ "rcept_dt": "20261217",
+ "corp_code": "00136925",
+ "corp_name": "신원종합개발",
+ "corp_name_eng": "ShinwonConstruction",
+ "stock_code": "017000",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900376",
+ "summary": {
+  "headline": "ShinwonConstruction wins KRW 21.2bn construction contract for Namyangju Wangsuk S-4BL apartment project",
+  "what_happened": "ShinwonConstruction (신원종합개발) disclosed on Dec 17, 2026 a single supply contract for construction of the Namyangju Wangsuk S-4BL apartment project, Block 12, in Gyeonggi-do, Namyangju-si. The counterparty is Korea Land and Housing Corporation (한국토지주택공사), the contract is a construction (도급) contract, and it was signed on Dec 16, 2026, running from Dec 16, 2026 to Feb 15, 2030.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT excluded)",
+    "value": "KRW 21.16bn"
+   },
+   {
+    "label": "Recent revenue (2025, standalone)",
+    "value": "KRW 211.31bn"
+   },
+   {
+    "label": "Contract as share of recent revenue",
+    "value": "10.01%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Feb 15, 2030"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 13.56tn"
+   }
+  ],
+  "why_it_matters": "In Korea, a single supply contract disclosure reports a new project award that can add to a company's order backlog and future revenue, and the size relative to recent sales is usually the main point of reference for shareholders. The filing also notes that the amount and construction period may be changed later under the terms of the construction contract.",
+  "company_short": "ShinwonConstruction"
+ }
+}

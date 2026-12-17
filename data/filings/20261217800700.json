@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800700",
+ "rcept_dt": "20261217",
+ "corp_code": "00142661",
+ "corp_name": "우성",
+ "corp_name_eng": "WOOSUNG CO., LTD.",
+ "stock_code": "006980",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800700",
+ "summary": {
+  "headline": "WOOSUNG CO., LTD. resolves to cancel 90,000 treasury common shares, worth KRW 1.72bn at book value",
+  "what_happened": "On Dec 17, 2026, WOOSUNG CO., LTD.'s board of directors resolved to cancel 90,000 common shares that the company had previously acquired as treasury stock, under Article 343(1) of the Commercial Act. The scheduled cancellation date is Dec 23, 2026, and the filing notes this date may change depending on coordination with relevant authorities. The filing states that total issued shares will fall from 3,090,000 to 3,000,000 common shares, while share capital will not decrease.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "90,000 shares"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "3,090,000 shares"
+   },
+   {
+    "label": "Total issued common shares after cancellation (expected)",
+    "value": "3,000,000 shares"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 1.72bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares, which can change each remaining shareholder's proportional ownership, while a cancellation that does not reduce share capital leaves the company's paid-in capital unchanged. Such filings are generally disclosed to inform investors of changes in the issued share count and the accounting value of the cancelled shares.",
+  "company_short": "WOOSUNG"
+ }
+}

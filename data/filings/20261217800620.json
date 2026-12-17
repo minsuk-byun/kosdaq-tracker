@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800620",
+ "rcept_dt": "20261217",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800620",
+ "summary": {
+  "headline": "Taeyoung E&C amends KRW 86.5bn Yangpyeong–Icheon expressway contract, up from KRW 84.7bn",
+  "what_happened": "Taeyoung Engineering & Construction filed a corrected disclosure on Dec 17, 2026 for a supply contract with Korea Expressway Corporation for the Yangpyeong–Icheon expressway construction project (Section 4) in Yeoju, Gyeonggi-do. The correction changed the contract amount to KRW 86.5bn (excluding VAT), from KRW 84.7bn in the original filing, and the company's stake in the contract was revised to 40.35%.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 86.5bn (excl. VAT)"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 84.7bn"
+   },
+   {
+    "label": "Share of revenue (corrected)",
+    "value": "4.0%"
+   },
+   {
+    "label": "Company's stake in contract",
+    "value": "40.35%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 16, 2020 – Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes to contract value or terms after the original filing, and they help shareholders track the size and timing of a company's order backlog. Figures may change as construction progresses.",
+  "company_short": "Taeyoung E&C"
+ }
+}

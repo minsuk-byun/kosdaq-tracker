@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217900258",
+ "rcept_dt": "20261217",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900258",
+ "text": "세보엠이씨/단일판매ㆍ공급계약체결(자율공시)/(2026.12.17)단일판매ㆍ공급계약체결(자율공시)\n정정신고(보고)\n정정일자\n2026-12-17\n1. 정정관련 공시서류\n아산 배관공사\n2. 정정관련 공시서류제출일\n2026-10-27\n3. 정정사유\n계약금액 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약 내역-확정계약금액 -계약금액 총액\n41,645,000,000\n41,648,000,000\n- 변경계약으로 인한 계약금액 변경\n단일판매ㆍ공급계약 체결(자율공시)\n1. 판매ㆍ공급계약 내용\n아산 배관공사\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n41,648,000,000\n조건부 계약금액\n-\n계약금액 총액(원)\n41,648,000,000\n최근 매출액(원)\n715,793,070,282\n매출액 대비(%)\n5.82\n3. 계약상대방\n삼성물산 주식회사\n- 최근 매출액(원)\n40,742,240,967,149\n- 주요사업\n건설, 상사 등\n- 회사와의 관계\n-\n- 회사와 최근 3년간 동종계약 이행여부\n해당\n4. 판매ㆍ공급지역\n대한민국\n5. 계약기간\n시작일\n2026-04-10\n종료일\n2027-03-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n-\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n해당\n기타\n-\n8. 계약(수주)일자\n2026-04-09\n9. 기타 투자판단에 참고할 사항\n- 상기 계약금액은 부가세 제외금액임. - 당사 최근 매출액은 2025년 연결 재무제표 기준임. - 계약상대방 최근 매출액은 2025년 연결 재무제표 기준임. - 상기 계약(수주)일자는 계약서를 수령한 일자임. - 선급금 1달 이내 수령 예정임.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "SEBO M.E.C. amends Asan piping contract to KRW 41.65bn, up KRW 3m from original",
+  "what_happened": "SEBO Manufacturing Engineering Corporation filed a corrected disclosure on Dec 17, 2026 for its Asan piping construction supply contract, which was originally reported on Oct 27, 2026. The correction reflects a change in the total contract amount, which rose from KRW 41,645m to KRW 41,648m due to a modification agreement with counterparty Samsung C&T Corporation, with a contract period from Apr 10, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Corrected total contract amount (ex-VAT)",
+    "value": "KRW 41.65bn (KRW 41,648m)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 41.65bn (KRW 41,645m)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.82%"
+   },
+   {
+    "label": "Company recent revenue (2025 consolidated)",
+    "value": "KRW 715.79bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 10, 2026 to Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's new orders relative to its revenue, and corrections like this one update the value or terms previously disclosed. Such filings give shareholders information on the scale and timing of contracted work, though the revenue impact depends on how the work is recognized over the contract period.",
+  "company_short": "SEBO M.E.C."
+ },
+ "held_reasons": [
+  "number not in source: 3m"
+ ]
+}

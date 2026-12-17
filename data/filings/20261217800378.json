@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217800378",
+ "rcept_dt": "20261217",
+ "corp_code": "00160232",
+ "corp_name": "KSS해운",
+ "corp_name_eng": "KSS LINE LTD.",
+ "stock_code": "044450",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800378",
+ "summary": {
+  "headline": "KSS LINE cuts charter contract value to KRW 142bn after early purchase option exercised",
+  "what_happened": "KSS LINE LTD. amended its long-term charter contract with BW LPG Product Services Pte Ltd. The counterparty exercised its early purchase option on Dec 17, 2026, so the charter will end early at the close of the final voyage of the first extension period, and the vessel will be sold to the counterparty. The contract period was revised to end on Jan 31, 2027 (previously Feb 25, 2028), and the contract amount was revised to KRW 142bn (previously KRW 175bn).",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 142bn (previously KRW 175bn)"
+   },
+   {
+    "label": "Revised share of revenue",
+    "value": "70.12% (previously 86.63%)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Feb 25, 2028)"
+   },
+   {
+    "label": "Latest revenue used as reference",
+    "value": "KRW 203bn"
+   }
+  ],
+  "why_it_matters": "Amendments like this typically indicate that a previously disclosed charter contract is being shortened or reduced in value, which changes the revenue a company can expect from that contract. Shareholders in Korea usually look at such filings to understand updates to expected contract revenue and any related asset sales.",
+  "company_short": "KSS LINE"
+ }
+}

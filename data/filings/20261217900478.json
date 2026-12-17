@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900478",
+ "rcept_dt": "20261217",
+ "corp_code": "00484682",
+ "corp_name": "엘오티베큠",
+ "corp_name_eng": "LOTVacuum.Co.,Ltd.",
+ "stock_code": "083310",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900478",
+ "summary": {
+  "headline": "LOTVacuum to acquire 76.63% of LOTCES for KRW 21bn in cash, closing Dec 21, 2026",
+  "what_happened": "On Dec 17, 2026, LOTVacuum's board approved the acquisition of 100,000 convertible preferred shares of LOTCES Co., Ltd. for KRW 21bn in cash, with the expected closing date set for Dec 21, 2026. After the acquisition, LOTVacuum will hold 260,000 shares, a 76.63% stake, and the filing states the purpose is to simplify LOTCES's capital structure and expand business synergies with LOTVacuum.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 21bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "100,000 shares (convertible preferred)"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "76.63% (260,000 shares)"
+   },
+   {
+    "label": "Equity as share of acquirer's equity",
+    "value": "8.61%"
+   },
+   {
+    "label": "Expected closing date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "Acquisitions of a subsidiary or affiliate stake by cash payment generally signal a shift in a company's group structure and capital allocation. For shareholders in Korea, such filings are typically reviewed for how the cash outlay and any integration plans may affect the company's finances and operations over time.",
+  "company_short": "LOTVacuum"
+ }
+}

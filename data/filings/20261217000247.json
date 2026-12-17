@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000247",
+ "rcept_dt": "20261217",
+ "corp_code": "01182578",
+ "corp_name": "DH오토리드",
+ "corp_name_eng": "DH AUTOLEAD Co.,Ltd.",
+ "stock_code": "290120",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000247",
+ "summary": {
+  "headline": "DH AUTOLEAD to buy back KRW 300m of common shares for cancellation",
+  "what_happened": "DH AUTOLEAD Co.,Ltd. decided on Dec 17, 2026 to acquire 176,678 common shares on the KOSDAQ market through Samsung Securities, with an expected acquisition amount of KRW 300m. The acquisition period runs from Dec 18, 2026 to Mar 17, 2027, and the company stated the shares will be fully cancelled within one year of acquisition for shareholder value enhancement.",
+  "key_numbers": [
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 300m"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "176,678 common shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 18, 2026 to Mar 17, 2027"
+   },
+   {
+    "label": "Reference closing price (Dec 16, 2026)",
+    "value": "KRW 1,698"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "17,667 shares"
+   }
+  ],
+  "why_it_matters": "A share buyback followed by cancellation generally reduces the number of shares outstanding, which can change each remaining shareholder's proportional ownership. Filings like this typically indicate the company is using its own capital to return value to shareholders, and the actual number of shares acquired and cancelled may differ from the planned figures.",
+  "company_short": "DH AUTOLEAD"
+ }
+}

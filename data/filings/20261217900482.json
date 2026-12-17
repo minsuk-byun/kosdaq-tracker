@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217900482",
+ "rcept_dt": "20261217",
+ "corp_code": "01516890",
+ "corp_name": "E8",
+ "corp_name_eng": "E8 Co.,Ltd.",
+ "stock_code": "418620",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900482",
+ "summary": {
+  "headline": "E8 Co., Ltd. wins KRW 1.90bn GPU farm platform contract from Gangwon National University unit",
+  "what_happened": "E8 Co., Ltd. disclosed a single supply contract for building a GPU farm operation platform under the Gangwon region-led AI transformation project, with the counterparty being Gangwon National University Gangneung Industry-Academic Cooperation Foundation. The contract, with an unconditional amount of KRW 1,898,013,723 (excluding VAT), runs from Dec 15, 2026 to Sep 10, 2027, and was signed on Dec 16, 2026. The company is a joint-venture member (joint performance method) with Miso Information Technology Co., Ltd., and its share is 73.33% of the total contract value of KRW 2,588,318,182 excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (E8 share, excl. VAT)",
+    "value": "KRW 1.90bn"
+   },
+   {
+    "label": "Total contract amount (joint venture, excl. VAT)",
+    "value": "KRW 2,588,318,182"
+   },
+   {
+    "label": "E8 share of joint venture",
+    "value": "73.33%"
+   },
+   {
+    "label": "Recent revenue (2025, K-IFRS consolidated)",
+    "value": "KRW 1,655,496,540"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "114.65%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 15, 2026 to Sep 10, 2027"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically material to a company's order backlog and near-term revenue outlook, and filings of this type usually describe contract scope, counterparty, payment terms and period. Contract amounts and terms may change as the project progresses, as the filing itself notes.",
+  "company_short": "E8 Co., Ltd."
+ }
+}

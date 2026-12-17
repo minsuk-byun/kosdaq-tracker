@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800669",
+ "rcept_dt": "20261217",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800669",
+ "summary": {
+  "headline": "TY Holdings' subsidiary Taeyoung E&C wins KRW 86.5bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "TY Holdings' subsidiary Taeyoung Construction Co., Ltd. (태영건설) signed a supply contract as a construction contractor for the Yangpyeong–Icheon section (Lot 4) of Expressway No. 400 in Gyeonggi-do, with Korea Expressway Corporation, on Oct 12, 2026. The contract period runs from Jun 16, 2020 to Dec 31, 2027, and payment is made on a progress-payment basis with no advance payment. This December 17, 2026 filing is a corrected version that revised the contract amount from KRW 84.7bn to KRW 86.5bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 86.5bn (previously KRW 84.7bn)"
+   },
+   {
+    "label": "Share of total contract attributable to TY Holdings",
+    "value": "40.35% (previously 40.37%)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "4.0% (previously 3.9%)"
+   },
+   {
+    "label": "Subsidiary's most recent revenue (2025 year-end consolidated)",
+    "value": "KRW 2,174.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 16, 2020 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report large contracts relative to a company's revenue so that shareholders can gauge the scale of new business, and corrected filings typically reflect updated contract values or ownership shares. Contract amounts and periods in construction contracts may change as work progresses.",
+  "company_short": "TY Holdings"
+ }
+}

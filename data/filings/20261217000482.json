@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000482",
+ "rcept_dt": "20261217",
+ "corp_code": "00161693",
+ "corp_name": "한샘",
+ "corp_name_eng": "HANSSEM CO.,LTD.",
+ "stock_code": "009240",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000482",
+ "summary": {
+  "headline": "Hanssem signs KRW 30bn share buyback trust contract, runs Dec 17, 2026 to Jun 16, 2027",
+  "what_happened": "Hanssem Co., Ltd. decided on Dec 17, 2026 to enter into a share buyback trust contract with Samsung Securities Co., Ltd., with a contract amount of KRW 30bn and a contract period from Dec 17, 2026 to Jun 16, 2027. The stated purpose is stabilizing the share price and enhancing shareholder value, and the board approved the decision on the same day with 3 independent directors attending.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 30bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2026 to Jun 16, 2027"
+   },
+   {
+    "label": "Planned shares to be acquired (common)",
+    "value": "1,061,947 shares"
+   },
+   {
+    "label": "Acquisition price per share (common)",
+    "value": "KRW 28,250 (based on Dec 16, 2026 closing price)"
+   },
+   {
+    "label": "Treasury shares held before contract (common)",
+    "value": "8,268,925 shares (35.14%)"
+   }
+  ],
+  "why_it_matters": "A share buyback trust contract generally means a company has entrusted a securities firm to repurchase its own shares over a set period, which can reduce the number of shares in circulation and is often aimed at supporting the share price or returning value to shareholders. Actual amounts and share counts may vary with the share price and trust fees, as the filing notes.",
+  "company_short": "Hanssem"
+ }
+}

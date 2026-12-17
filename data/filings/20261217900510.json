@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900510",
+ "rcept_dt": "20261217",
+ "corp_code": "01587056",
+ "corp_name": "엔젯",
+ "corp_name_eng": "ENJET Co.,LTD",
+ "stock_code": "419080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900510",
+ "summary": {
+  "headline": "ENJET signs KRW 3.12bn display repair equipment supply deal with AUO; end date moved to Jan 31, 2027",
+  "what_happened": "ENJET Co.,LTD amended a previously filed single supply contract for display repair equipment with AUO Corporation Taoyuan Branch, a Taiwan-based display panel maker. The contract was ordered on Mar 3, 2026, with the contract period running from Feb 25, 2026 to Jan 31, 2027; the filing states the end date was revised from Dec 31, 2026 due to an adjustment to the delivery date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.12bn"
+   },
+   {
+    "label": "Contract amount in USD (per filing)",
+    "value": "USD 2,130,000"
+   },
+   {
+    "label": "Recent revenue (ENJET, FY2024 standalone) and ratio of contract to revenue",
+    "value": "KRW 6.26bn; 49.83%"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% advance payment, secured by Standby LC"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed when they are large relative to a company's revenue, and amendments such as changes to delivery or end dates are typically disclosed so investors can track the timing of expected revenue recognition. Shareholders generally look at the contract size relative to sales, counterparty details, and payment terms to understand the filing.",
+  "company_short": "ENJET"
+ }
+}

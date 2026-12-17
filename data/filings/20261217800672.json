@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800672",
+ "rcept_dt": "20261217",
+ "corp_code": "00651901",
+ "corp_name": "에어부산",
+ "corp_name_eng": "Air Busan Co., Ltd",
+ "stock_code": "298690",
+ "corp_cls": "Y",
+ "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800672",
+ "summary": {
+  "headline": "Air Busan: Largest shareholder changes to Korean Air via merger; 58.40% stake (95,138,015 shares)",
+  "what_happened": "On Dec 17, 2026, a change in the largest shareholder was reported for Air Busan. Through a merger recorded on that date, Korean Air Co., Ltd. (described as an affiliate) became the largest shareholder, holding 95,138,015 common shares, while Asiana Airlines, Inc., previously the largest shareholder as the filer itself, now holds no shares. The total stake held by the largest shareholder group remains 58.40%.",
+  "key_numbers": [
+   {
+    "label": "Shares held by Korean Air after merger",
+    "value": "95,138,015 common shares"
+   },
+   {
+    "label": "Ownership ratio of largest shareholder",
+    "value": "58.40%"
+   },
+   {
+    "label": "Total issued shares",
+    "value": "162,914,872 shares"
+   },
+   {
+    "label": "Shares transferred out by Asiana Airlines",
+    "value": "95,138,015 common shares (to 0)"
+   },
+   {
+    "label": "Date of change",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "A change in the largest shareholder, typically through a merger or share transfer, can shift control of a listed company and may affect its governance, management direction and future corporate actions. Under Korean disclosure rules, such filings let shareholders and investors track who controls the company.",
+  "company_short": "Air Busan"
+ }
+}

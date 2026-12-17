@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800814",
+ "rcept_dt": "20261217",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800814",
+ "summary": {
+  "headline": "Dongbu Corporation wins KRW 289.5bn LH public housing contract in Goyang and Yangju",
+  "what_happened": "Dongbu Corporation disclosed a single supply contract for construction work on the Goyang Changneung B-1BL and Yangju Goeup A-12BL integrated private-participation public housing project, with the Korea Land and Housing Corporation (LH) as the counterparty. The contract amount is KRW 289.5bn, which the filing states is Dongbu's 51% share of a total contract value of about KRW 567.7bn including VAT. The contract was signed on Dec 17, 2026, and the project period runs until Sep 30, 2030.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share)",
+    "value": "KRW 289.5bn"
+   },
+   {
+    "label": "Total contract value (incl. VAT)",
+    "value": "About KRW 567.7bn"
+   },
+   {
+    "label": "Share of contract held by Dongbu",
+    "value": "51%"
+   },
+   {
+    "label": "Contract as % of 2025 consolidated revenue",
+    "value": "16.46% (revenue KRW 1,758.6bn)"
+   },
+   {
+    "label": "Project period",
+    "value": "Dec 17, 2026 to Sep 30, 2030"
+   },
+   {
+    "label": "Goyang B-1BL scale",
+    "value": "1,594 households, up to 29 floors"
+   }
+  ],
+  "why_it_matters": "Large construction contracts of this type are typically disclosed because they represent a significant share of a construction company's order backlog and revenue outlook. Such filings generally indicate the scale of future work awarded, while payment terms and project timing can change as the project progresses.",
+  "company_short": "Dongbu Corporation"
+ }
+}

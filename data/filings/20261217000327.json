@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217000327",
+ "rcept_dt": "20261217",
+ "corp_code": "00530413",
+ "corp_name": "더코디",
+ "corp_name_eng": "THE CODI Co., LTD.",
+ "stock_code": "224060",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000327",
+ "summary": {
+  "headline": "THE CODI rights-free private placement of 445,632 shares at KRW 2,244 raises KRW 1.0bn (amended)",
+  "what_happened": "THE CODI Co., LTD. resolved on Jan 5, 2026 to issue 445,632 new common shares to a third party, Isuk Industrial Development Co., Ltd. (the largest shareholder), at KRW 2,244 per share, with the funds earmarked for operating expenses such as salaries. This amendment, filed Dec 17, 2026, changes the payment date to Jan 21, 2027, the dividend start date to Jan 1, 2027, and the expected listing date to Feb 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "445,632 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,244"
+   },
+   {
+    "label": "Funds allocated to operating expenses",
+    "value": "KRW 999,998,208 (approx. KRW 1.0bn)"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Jan 21, 2027"
+   },
+   {
+    "label": "Expected listing date (amended)",
+    "value": "Feb 15, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party private placements in Korea dilute existing shareholders' stakes and can be used to raise funds quickly without a public offering; the issue price is typically set at a discount to market prices, and shares issued this way are often subject to lock-up periods, as stated here.",
+  "company_short": "THE CODI"
+ }
+}

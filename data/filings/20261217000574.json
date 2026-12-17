@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217000574",
+ "rcept_dt": "20261217",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000574",
+ "summary": {
+  "headline": "Xcell Therapeutics amends rights offering: subscription moved to Dec 29, 2026; KRW 3.0bn raise at KRW 797/share",
+  "what_happened": "Xcell Therapeutics Inc. filed a corrected disclosure for its rights offering, moving the subscription date from Dec 21 to Dec 29, 2026 and the payment date from Dec 23 to Dec 31, 2026, with the new shares' listing expected on Jan 20, 2027. The company changed the method for determining the final issue price, which is now fixed at the expected price of KRW 797 per share, subject to a floor tied to a 30% discount to the reference price, and states the issue price, share count (3,764,115 shares) and total proceeds (KRW 3.0bn) are unchanged.",
+  "key_numbers": [
+   {
+    "label": "Issue price per new share",
+    "value": "KRW 797"
+   },
+   {
+    "label": "New shares to be issued",
+    "value": "3,764,115 common shares"
+   },
+   {
+    "label": "Total offering proceeds",
+    "value": "KRW 3.0bn (2,999,999,655 won)"
+   },
+   {
+    "label": "Subscription date (revised)",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Payment date (revised)",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Expected listing date (revised)",
+    "value": "Jan 20, 2027"
+   }
+  ],
+  "why_it_matters": "A rights or public offering of new shares can increase the number of shares outstanding, which may dilute the ownership percentage of existing shareholders, and the issue price and timing set in such filings determine the terms new investors pay. Corrections to schedules and pricing methods are typically disclosed so that subscribers can review changed terms before committing funds.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

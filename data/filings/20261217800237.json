@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800237",
+ "rcept_dt": "20261217",
+ "corp_code": "01770203",
+ "corp_name": "조선내화",
+ "corp_name_eng": "Chosun Refractories Co., Ltd.",
+ "stock_code": "462520",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800237",
+ "summary": {
+  "headline": "Chosun Refractories to acquire 70% of Indonesia's IPCR for KRW 19.9bn in cash",
+  "what_happened": "On Dec 17, 2026, the board of Chosun Refractories Co., Ltd. approved the acquisition of 9,520,000 shares, equal to 70% of PT. Indonesia Pos Chosun Ref (IPCR), an Indonesian refractory products manufacturer and affiliate, from Chosi Holdings Co., Ltd. for KRW 19.863bn in cash. The acquisition is scheduled for Jan 12, 2027, subject to closing conditions and Indonesian regulatory approvals and filings. The company also plans to acquire 10 shares (0.4%) of PT. SUKSES PAMOR CHOSUN REFRACTORY (SPCR), a subsidiary of IPCR, in the same transaction.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 19.863bn"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "9,520,000 shares (70%)"
+   },
+   {
+    "label": "Ratio to equity (equity KRW 231.340bn)",
+    "value": "8.59%"
+   },
+   {
+    "label": "Ratio to total assets (KRW 500.353bn)",
+    "value": "3.97%"
+   },
+   {
+    "label": "Expected completion date",
+    "value": "Jan 12, 2027"
+   }
+  ],
+  "why_it_matters": "Acquisitions of a controlling stake in a subsidiary or related company are typically made to strengthen business synergies or expand operations, and shareholders usually weigh the purchase price against the target's financial position and the funding method. Completion can depend on closing conditions and foreign regulatory approvals, so the timing may change.",
+  "company_short": "Chosun Refractories"
+ }
+}

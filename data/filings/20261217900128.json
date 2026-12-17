@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900128",
+ "rcept_dt": "20261217",
+ "corp_code": "00447760",
+ "corp_name": "미래컴퍼니",
+ "corp_name_eng": "meerecompanyIncorporated",
+ "stock_code": "049950",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900128",
+ "summary": {
+  "headline": "meerecompanyIncorporated signs KRW 2.42bn semiconductor equipment supply contract with Samsung Electronics",
+  "what_happened": "On Dec 16, 2026, meerecompanyIncorporated (미래컴퍼니) entered into a supply contract to supply semiconductor manufacturing equipment in Korea with Samsung Electronics Co., Ltd. The contract is unconditional, with a total contract amount of KRW 2.42bn, and runs from Dec 16, 2026 to Dec 31, 2026. The filing states that payment is due 100% after equipment delivery, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 2.42bn"
+   },
+   {
+    "label": "Recent revenue (2025 year-end consolidated)",
+    "value": "KRW 40.9bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.92%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Counterparty recent revenue (2025 year-end consolidated)",
+    "value": "KRW 333.6tn"
+   }
+  ],
+  "why_it_matters": "Single-supply contract disclosures in Korea report the size and terms of an individual supply deal, which shareholders can use to gauge its scale relative to the company's recent revenue. The filing notes that the end date may be changed by agreement between the two parties.",
+  "company_short": "meerecompanyIncorporated (Mirae Company)"
+ }
+}

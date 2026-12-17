@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217800805",
+ "rcept_dt": "20261217",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800805",
+ "summary": {
+  "headline": "KolonGlobal amends Korean Air engine plant contract, end date set to Jan 31, 2027; value KRW 345.7bn",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for its supply contract with Korean Air (대한항공) for the expansion of the Unbuk new engine maintenance plant and the construction of ETC#2 in Incheon. The filing sets the contract period end date at Jan 31, 2027, and states that the construction period is about 34 months from the actual construction start date of Mar 27, 2024, with the company still negotiating the construction period with the client.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 345.7bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 27, 2024 to Jan 31, 2027"
+   },
+   {
+    "label": "Share of recent revenue (end-2022, consolidated)",
+    "value": "13.29%"
+   },
+   {
+    "label": "Construction period",
+    "value": "about 34 months from actual start date"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea generally inform shareholders of large orders relative to a company's recent revenue, and corrections like this one typically update contract terms such as duration or construction timing, which can change when the revenue is expected to be recognized. Contract amounts and periods may change as construction progresses, so the filing notes that the company will re-disclose once the construction period is finalized.",
+  "company_short": "KolonGlobal"
+ }
+}

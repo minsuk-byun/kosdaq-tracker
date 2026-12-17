@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217800709",
+ "rcept_dt": "20261217",
+ "corp_code": "00458234",
+ "corp_name": "아시아나IDT",
+ "corp_name_eng": "Asiana IDT, Inc.",
+ "stock_code": "267850",
+ "corp_cls": "Y",
+ "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800709",
+ "summary": {
+  "headline": "Asiana IDT: largest shareholder changes to (주)대한항공 (Korean Air) via merger, holding 76.22%",
+  "what_happened": "According to the filing dated Dec 17, 2026, the largest shareholder of Asiana IDT, Inc. changed from Asiana Airlines, Inc. to Korean Air Co., Ltd., following a merger that moved 8,460,000 common shares to Korean Air. Korean Air's total holding is reported at 8,460,000 shares, or 76.22% of the company's 11,100,000 issued shares.",
+  "key_numbers": [
+   {
+    "label": "Korean Air holding after change",
+    "value": "8,460,000 shares (76.22%)"
+   },
+   {
+    "label": "Total issued shares",
+    "value": "11,100,000 shares"
+   },
+   {
+    "label": "Shares transferred via merger",
+    "value": "8,460,000 shares"
+   },
+   {
+    "label": "Previous largest shareholder holding",
+    "value": "8,461,500 shares (76.23%) reported on Mar 27, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder, especially through a merger, typically means control of the company passes to a new party, which may affect governance and strategic direction. Such filings are required disclosures that let shareholders track who controls the company.",
+  "company_short": "Asiana IDT"
+ }
+}

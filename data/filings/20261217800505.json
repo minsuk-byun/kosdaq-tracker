@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217800505",
+ "rcept_dt": "20261217",
+ "corp_code": "00146232",
+ "corp_name": "일성건설",
+ "corp_name_eng": "ILSUNG CONSTRUCTION CO.,LTD",
+ "stock_code": "013360",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800505",
+ "summary": {
+  "headline": "Ilsung Construction amends KRW 86.8bn road construction contract in Iksan, Jeonbuk",
+  "what_happened": "Ilsung Construction Co., Ltd. filed a corrected disclosure amending its supply contract for the Iksan City bypass road construction project (Seosu-Pyeongjang 1) in Jeonbuk Province. The contract amount for the company's 80% share was revised from KRW 86,376,104,800 to KRW 86,831,511,200, with the contract period running from May 24, 2021 to May 3, 2028. The contracting party is the Public Procurement Service, on behalf of the Iksan Regional Land Management Office of the Ministry of Land, Infrastructure and Transport.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 80% share)",
+    "value": "KRW 86.83bn"
+   },
+   {
+    "label": "Previous contract amount (company's 80% share)",
+    "value": "KRW 86.38bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue (as stated)",
+    "value": "25.46%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 24, 2021 to May 3, 2028"
+   },
+   {
+    "label": "Total project amount incl. VAT (100%)",
+    "value": "KRW 108.54bn"
+   }
+  ],
+  "why_it_matters": "Amendments to major construction supply contracts in Korea typically reflect changes in contract value or terms as projects progress, and they are disclosed so shareholders can track updates to a company's order backlog. Changes of this kind can also indicate adjustments to scope, pricing, or schedule set out in the original contract.",
+  "company_short": "Ilsung Construction"
+ }
+}

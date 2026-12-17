@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261217800164",
+ "rcept_dt": "20261217",
+ "corp_code": "00161976",
+ "corp_name": "한세예스24홀딩스",
+ "corp_name_eng": "HANSAE YES24 HOLDINGS CO., LTD",
+ "stock_code": "016450",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800164",
+ "summary": {
+  "headline": "Hansae YES24 Holdings' subsidiary to acquire KRW 33.0bn stake in Hansae Mobility America via equity conversion",
+  "what_happened": "Hansae YES24 Holdings' subsidiary Hansae Mobility Co., Ltd. decided to acquire 250 shares of its U.S. subsidiary Hansae Mobility America Corporation through conversion of investment, for a total of KRW 33.0bn. After the acquisition, Hansae Mobility will hold 770 shares, equal to 100% of the company, and the acquisition is scheduled for Dec 30, 2026. The board resolution was adopted on Dec 16, 2026, and the filing was submitted on Dec 17, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 33.0bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "250"
+   },
+   {
+    "label": "Shares held after acquisition",
+    "value": "770 (100% stake)"
+   },
+   {
+    "label": "Acquisition as % of subsidiary total assets",
+    "value": "6.28%"
+   },
+   {
+    "label": "Subsidiary's equity as % (acquisition amount vs. equity)",
+    "value": "21.14%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type typically concern a holding company's subsidiary acquiring additional shares in another company, often to fund investments or operations. For shareholders, such transactions can affect how capital is deployed within the group, though the impact depends on the specific terms disclosed.",
+  "company_short": "Hansae YES24 Holdings"
+ }
+}

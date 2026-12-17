@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261217800076",
+ "rcept_dt": "20261217",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076",
+ "summary": {
+  "headline": "LIG Defense&Aerospace wins KRW 233.71bn contract for Multipurpose Satellite No. 8 payload development",
+  "what_happened": "LIG Defense&Aerospace disclosed on Dec 17, 2026 that it signed a supply contract for development of the payload for the Multipurpose Satellite No. 8, with the Korea Aerospace Research Institute as the counterparty. The contract is dated Dec 16, 2026 and runs from Dec 16, 2026 to Dec 31, 2032, with an advance payment included. The company noted the contract amount excludes VAT and that the amount and period may change as the project progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 233.71bn"
+   },
+   {
+    "label": "Percentage of recent revenue",
+    "value": "5.43%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 4.31tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2026 to Dec 31, 2032"
+   }
+  ],
+  "why_it_matters": "In Korea, large single supply contract disclosures like this one let shareholders see the size of a new order relative to recent revenue and its expected duration. Such filings typically note that amounts and periods can change during performance, so the stated figures are not necessarily final.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

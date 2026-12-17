@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261217900347",
+ "rcept_dt": "20261217",
+ "corp_code": "01182408",
+ "corp_name": "소프트캠프",
+ "corp_name_eng": "SOFTCAMP Co., Ltd.",
+ "stock_code": "258790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900347",
+ "summary": {
+  "headline": "SOFTCAMP completes KRW 2bn acquisition of 100% of NEXTPHASE (Nov 30, 2026)",
+  "what_happened": "On Dec 17, 2026, SOFTCAMP filed a corrected disclosure for its acquisition of 4,100 shares, equal to 100% of NEXTPHASE Co., Ltd. The first payment of KRW 1bn was settled by offsetting against SOFTCAMP's 3rd private convertible bond subscription, and the first closing took place on Nov 30, 2026, transferring ownership and management control. The second payment of KRW 1bn, fixed after a post-closing revenue true-up, was paid in cash on Dec 17, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "First payment (offset against 3rd private convertible bond subscription)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Second payment (cash, fixed after true-up)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Shares acquired / ownership stake",
+    "value": "4,100 shares / 100%"
+   },
+   {
+    "label": "Target's total assets at latest fiscal year-end",
+    "value": "KRW 42,147m"
+   }
+  ],
+  "why_it_matters": "Acquisitions of a whole subsidiary are typically disclosed so shareholders can see how a company is deploying capital, often to diversify its business or add new growth areas. Deals that include earn-out or post-closing adjustment payments usually tie part of the price to the target's later performance, so the final cost can differ from the initial amount.",
+  "company_short": "SOFTCAMP"
+ }
+}
