@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900387",
+ "rcept_dt": "20261218",
+ "corp_code": "00610083",
+ "corp_name": "비아트론",
+ "corp_name_eng": "Viatron Technologies, Inc.",
+ "stock_code": "141000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900387",
+ "summary": {
+  "headline": "Viatron Technologies signs KRW 26.2bn display equipment supply contract with MINYANG HKC",
+  "what_happened": "Viatron Technologies, Inc. disclosed a corrected filing for a single supply contract to supply display manufacturing equipment to MINYANG HKC Optoelectronics Technology Co., Ltd. in China. The contract was signed on Oct 14, 2026, with a contract period from Oct 14, 2026 to Dec 31, 2026; the correction changed the contract end date from Dec 20, 2026 to Dec 31, 2026 due to a change in the delivery schedule.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 26.17bn (USD 19.52m)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 65.12bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "40.18%"
+   },
+   {
+    "label": "Advance payment received",
+    "value": "USD 3.90m (20%), received Oct 19, 2026"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Dec 31, 2026 (previously Dec 20, 2026)"
+   }
+  ],
+  "why_it_matters": "Single large supply contracts disclosed under Korean exchange rules are typically reported because their size relative to a company's recent revenue is significant, and they provide shareholders with information on the company's order backlog and customer base. Corrections to such filings, such as changes to delivery schedules, are generally made to keep the disclosed timeline accurate.",
+  "company_short": "Viatron Technologies"
+ }
+}

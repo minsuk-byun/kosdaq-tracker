@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900178",
+ "rcept_dt": "20261218",
+ "corp_code": "00871833",
+ "corp_name": "에스티팜",
+ "corp_name_eng": "ST PHARM CO., LTD.",
+ "stock_code": "237690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900178",
+ "summary": {
+  "headline": "ST PHARM signs KRW 82.5bn oligonucleotide API supply contract with US biotech",
+  "what_happened": "ST PHARM CO., LTD. disclosed a single supply contract for oligonucleotide therapeutic active pharmaceutical ingredients (APIs) with a US-based global biotech company, with the contract signed on Jan 22, 2026. The contract period runs from Jan 22, 2026 to Dec 18, 2026, and the supply covers the United States and other regions, with production done in-house.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 82.54bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "30.15%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated)",
+    "value": "KRW 273.75bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 56,340,000"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,465.00 per USD"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a contract's size relative to the company's recent revenue, which helps shareholders gauge how significant a new order is to the company's business. Contract amounts and periods may be subject to change at the counterparty's request, as the filing itself notes.",
+  "company_short": "ST PHARM"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900843",
+ "rcept_dt": "20261218",
+ "corp_code": "00537832",
+ "corp_name": "푸른로보틱스",
+ "corp_name_eng": "PULOON Robotics Inc.",
+ "stock_code": "094940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900843",
+ "summary": {
+  "headline": "PULOON Robotics amends India RVNL gate hardware supply contract; end date moved to Dec 30, 2027 (KRW 4.73bn)",
+  "what_happened": "PULOON Robotics Inc. filed a correction to its earlier single supply contract disclosure, changing the contract period end date from Dec 30, 2026 to Dec 30, 2027, citing a reason attributed to the customer. The underlying contract covers supply of gate automation hardware for RVNL in Kolkata, India, with the counterparty Datamatics.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.73bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "20.00%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Dec 30, 2027"
+   },
+   {
+    "label": "Contract period end (previous)",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 25, 2022"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically indicate changes to contract terms, such as extended timelines, that the company is required to report to the market. Such amendments can affect the expected timing of revenue recognition for shareholders to consider.",
+  "company_short": "PULOON Robotics"
+ }
+}

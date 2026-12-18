@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000480",
+ "rcept_dt": "20261218",
+ "corp_code": "00369569",
+ "corp_name": "비케이홀딩스",
+ "corp_name_eng": "BK Holdings CO.,LTD.",
+ "stock_code": "050090",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000480",
+ "summary": {
+  "headline": "BK Holdings issues KRW 3.5bn convertible bond to fund Daegu property purchase",
+  "what_happened": "On Dec 18, 2026, BK Holdings CO.,LTD. resolved to issue its 9th series of unsecured, non-guaranteed private convertible bonds with a total face value of KRW 3.5bn, to be paid in cash on Dec 28, 2026, with maturity on Dec 28, 2029. The company states the proceeds are for facility funding to purchase land and buildings in Daegu, and the sole subscriber named is 바로에프앤대부 주식회사 (Baro F&N Loan Co., Ltd.).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 3.5bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "2.0% coupon; 6.5% maturity yield"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,687 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,302,567 shares (14.72% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Facility funding (KRW 3.5bn) for Daegu land and buildings"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can be converted into new shares at a set price, which may dilute existing shareholders' ownership if conversion occurs. Early redemption (put) and call options, along with collateral arrangements, are common features that affect when and how bondholders may be repaid or shares may be issued.",
+  "company_short": "BK Holdings"
+ }
+}

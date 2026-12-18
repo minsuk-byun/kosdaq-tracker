@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800487",
+ "rcept_dt": "20261218",
+ "corp_code": "00114552",
+ "corp_name": "도화엔지니어링",
+ "corp_name_eng": "DOHWA ENGINEERING Co., Ltd.",
+ "stock_code": "002150",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800487",
+ "summary": {
+  "headline": "DOHWA ENGINEERING amends Peru Chachec airport PMO contract to KRW 38.17bn (9.48% of sales)",
+  "what_happened": "DOHWA ENGINEERING filed a corrected disclosure raising the contract amount for its Peru Chachec New Airport Construction PMO project from KRW 25.13bn to KRW 38.17bn. The counterparty is the Peru Ministry of Transport and Communications, and the contract period end date was extended from Dec 31, 2026 to Jun 30, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 38.17bn (previously KRW 25.13bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "9.48% (previously 6.24%)"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Jun 30, 2028 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "USD 76,148,003 (VAT incl.)"
+   },
+   {
+    "label": "Company's JV stake",
+    "value": "42.71%, subject to change during negotiations"
+   }
+  ],
+  "why_it_matters": "Supply and service contract disclosures in Korea show the size of a company's order backlog and how much of its revenue a given contract represents. Amendments to contract value or period are typically disclosed so shareholders can track changes in expected project revenue and timing.",
+  "company_short": "DOHWA ENGINEERING"
+ }
+}

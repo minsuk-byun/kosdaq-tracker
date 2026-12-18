@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800528",
+ "rcept_dt": "20261218",
+ "corp_code": "01428203",
+ "corp_name": "케이씨씨글라스",
+ "corp_name_eng": "KCC GLASS Corporation",
+ "stock_code": "344820",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800528",
+ "summary": {
+  "headline": "KCC GLASS cancels 27,179 treasury common shares, KRW 1.11bn, scheduled Dec 24, 2026",
+  "what_happened": "On Dec 18, 2026, KCC GLASS Corporation's board resolved to cancel 27,179 common shares it already holds as treasury stock, with a book value of KRW 1,113,988,899 as of the resolution date. The cancellation is scheduled for Dec 24, 2026, subject to coordination with relevant authorities, and reduces the total number of issued shares from 15,970,512 without changing share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "27,179"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "15,970,512"
+   },
+   {
+    "label": "Scheduled cancellation expenditure (book value)",
+    "value": "KRW 1.11bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation under the Commercial Act's board-resolution procedure reduces the total number of issued shares, which can change each remaining shareholder's proportional stake, while share capital is unchanged. Such filings are typically disclosed so investors can track changes in the issued share count.",
+  "company_short": "KCC GLASS"
+ }
+}

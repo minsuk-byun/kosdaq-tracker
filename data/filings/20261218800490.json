@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800490",
+ "rcept_dt": "20261218",
+ "corp_code": "00134723",
+ "corp_name": "페이퍼코리아",
+ "corp_name_eng": "PaperCorea Inc.",
+ "stock_code": "001020",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800490",
+ "summary": {
+  "headline": "PaperCorea to cancel 14,679 treasury common shares, worth KRW 151m, on Dec 28, 2026",
+  "what_happened": "On Dec 18, 2026, PaperCorea's board resolved to cancel 14,679 common shares that the company had already acquired as treasury stock, at a book value of KRW 151m. The cancellation is scheduled for Dec 28, 2026, and the filing notes the date may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "14,679"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "35,596,662"
+   },
+   {
+    "label": "Expected book value of cancellation",
+    "value": "KRW 151m (KRW 151,249,412)"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Issued common shares after cancellation (per filing)",
+    "value": "35,581,983"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation generally reduces the total number of issued shares, which can change each remaining shareholder's proportional ownership, while share capital itself is typically unchanged. Such filings are usually a record of shares the company already held being retired rather than new buybacks.",
+  "company_short": "PaperCorea"
+ }
+}

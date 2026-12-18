@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218900548",
+ "rcept_dt": "20261218",
+ "corp_code": "00105466",
+ "corp_name": "KCC건설",
+ "corp_name_eng": "KCC ENGINEERING & CONSTRUCTION CO., LTD.",
+ "stock_code": "021320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900548",
+ "summary": {
+  "headline": "KCC E&C wins KRW 144.1bn road construction contract with Korea Expressway Corp (amended)",
+  "what_happened": "KCC ENGINEERING & CONSTRUCTION CO., LTD. filed an amendment to its single supply contract disclosure, revising the contract amount from KRW 142.24bn to KRW 144.13bn following a change agreement. The contract is for construction of the Yangpyeong-Icheon section (Section 3) of National Expressway No. 400, with counterparty Korea Expressway Corporation, running from Sep 30, 2019 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 144.13bn (previously KRW 142.24bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.55% (previously 13.37%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 30, 2019 to Dec 31, 2027"
+   },
+   {
+    "label": "Recent revenue (per filing)",
+    "value": "KRW 1,063.63bn"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed by Korean listed companies show the size of a project relative to annual revenue and can indicate changes to a company's order backlog. Amendments like this one typically reflect contract modifications agreed between the parties and may alter the amount or timing of expected revenue.",
+  "company_short": "KCC E&C"
+ }
+}

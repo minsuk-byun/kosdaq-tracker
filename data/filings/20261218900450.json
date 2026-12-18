@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900450",
+ "rcept_dt": "20261218",
+ "corp_code": "01344336",
+ "corp_name": "신테카바이오",
+ "corp_name_eng": "SyntekaBio,Inc.",
+ "stock_code": "226330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900450",
+ "summary": {
+  "headline": "SyntekaBio amends KRW 6.48bn colocation supply contract with Atori Research, extending term to Nov 30, 2029",
+  "what_happened": "SyntekaBio, Inc. filed a corrected disclosure for a single supply contract for colocation services with Atori Research Co., Ltd., a domestic counterparty. The filing states the contract period was revised, with the start date moved from Nov 1, 2026 to Dec 1, 2026 and the end date from Oct 31, 2029 to Nov 30, 2029, following mutual agreement due to delays in initial facility reinforcement and safety inspection schedules.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 6.48bn"
+   },
+   {
+    "label": "Contract period (revised)",
+    "value": "Dec 1, 2026 to Nov 30, 2029"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated, as stated)",
+    "value": "KRW 3.43bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue (as stated)",
+    "value": "188.96%"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jul 9, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed by Korean listed companies are required to be reported because they can materially affect a company's revenue outlook. Corrections to contract terms, such as changes to start or end dates, are typically disclosed so shareholders can see updated timing of expected revenue.",
+  "company_short": "SyntekaBio"
+ }
+}

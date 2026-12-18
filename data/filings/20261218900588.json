@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900588",
+ "rcept_dt": "20261218",
+ "corp_code": "00360577",
+ "corp_name": "엑사이엔씨",
+ "corp_name_eng": "EXA E&C, Inc",
+ "stock_code": "054940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900588",
+ "summary": {
+  "headline": "EXA E&C signs KRW 21.56bn Pyeongtaek P5 finishing works contract with Samsung E&A",
+  "what_happened": "EXA E&C, Inc filed a corrected disclosure for its single sales/supply contract for the Pyeongtaek Electronics P5 complex building finishing works (Part B), with counterparty Samsung E&A Co., Ltd. The contract amount was revised from KRW 20.53bn to KRW 21.56bn following a change agreement that reflected design and quantity adjustments confirmed during project execution. The contract period runs from Aug 14, 2026 to May 30, 2028, in Pyeongtaek, Gyeonggi-do.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 21.56bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 20.53bn"
+   },
+   {
+    "label": "Share of recent revenue (2025 consolidated)",
+    "value": "12.18%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 14, 2026 to May 30, 2028"
+   },
+   {
+    "label": "Performance guarantee / defect warranty",
+    "value": "10% / 3%"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract is large relative to a company's recent revenue, and amendments are filed to update the amount and terms. Such filings give shareholders information on the scale and timing of a company's order backlog, while construction contract amounts and schedules can change over time.",
+  "company_short": "EXA E&C"
+ }
+}

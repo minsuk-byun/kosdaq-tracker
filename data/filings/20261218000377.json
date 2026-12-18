@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000377",
+ "rcept_dt": "20261218",
+ "corp_code": "00104786",
+ "corp_name": "미래아이앤지",
+ "corp_name_eng": "MiraeING.Co.,Ltd.",
+ "stock_code": "007120",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000377",
+ "summary": {
+  "headline": "MiraeING: KRW 10bn third-party rights offering to Stella Innovation investment vehicle at KRW 1,100/share",
+  "what_happened": "On Oct 22, 2026, MiraeING's board resolved a third-party allotment rights offering of 9,090,910 new common shares at KRW 1,100 per share, to be allotted to 유한회사 스텔라이노베이션투자목적회사, which is the company's largest shareholder. The filing states the purpose of funds as KRW 10,000,001,000 for acquiring securities of other companies, with the counterparty and target still undetermined, and the amended filing (Dec 18, 2026) moved the payment date to Jan 8, 2027 and the listing date to Jan 26, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "9,090,910 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,100"
+   },
+   {
+    "label": "Funds for other-company securities acquisition",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Payment date (as amended)",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "Scheduled listing date (as amended)",
+    "value": "Jan 26, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea allot new shares to selected investors rather than existing shareholders pro rata, which can change ownership percentages and typically raise capital for a stated purpose. Shares issued this way are often subject to a holding lock-up, as stated here, and filings like this are commonly amended when schedules shift.",
+  "company_short": "MiraeING"
+ }
+}

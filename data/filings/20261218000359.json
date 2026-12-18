@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000359",
+ "rcept_dt": "20261218",
+ "corp_code": "01222867",
+ "corp_name": "제테마",
+ "corp_name_eng": "JETEMA Co.,Ltd.",
+ "stock_code": "216080",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000359",
+ "summary": {
+  "headline": "JETEMA issues KRW 10bn private convertible bond (Series 12), due Dec 28, 2031",
+  "what_happened": "On Dec 18, 2026, JETEMA Co.,Ltd. board approved the issuance of its 12th series of unguaranteed, privately placed convertible bonds with a total face value of KRW 10bn, at a 0.0% coupon and maturing on Dec 28, 2031. The bonds are convertible into common shares at an initial conversion price of KRW 4,762 per share, with the proceeds designated for repayment of debt.",
+  "key_numbers": [
+   {
+    "label": "Total bond face value",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 4,762 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,099,958 shares (5.15% of total shares)"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2031"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Debt repayment, KRW 10bn"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and the conversion price and any adjustments set out in the terms determine how many shares may be issued. Put and call option terms in such bonds can also affect the timing and extent of future capital changes.",
+  "company_short": "JETEMA"
+ }
+}

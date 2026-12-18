@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900560",
+ "rcept_dt": "20261218",
+ "corp_code": "01187148",
+ "corp_name": "원익에이치앤엑스",
+ "corp_name_eng": "WONIK H&X Co.,Ltd",
+ "stock_code": "263700",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900560",
+ "summary": {
+  "headline": "WONIK H&X to cancel 14,221 treasury common shares, KRW 113.6m book value, on Dec 28, 2026",
+  "what_happened": "On Dec 18, 2026, the board of WONIK H&X Co., Ltd resolved to cancel 14,221 common shares it already holds as treasury stock, with an expected cancellation amount of KRW 113,627,180 based on book value at the resolution date. The cancellation is scheduled for Dec 28, 2026, and the filing notes this date may change during consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "14,221 shares"
+   },
+   {
+    "label": "Shares outstanding before cancellation",
+    "value": "19,414,200 shares"
+   },
+   {
+    "label": "Expected shares outstanding after cancellation",
+    "value": "19,399,979 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 113.6m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock reduce the total number of shares outstanding, which changes each remaining shareholder's proportional ownership, but they do not reduce the company's capital stock when carried out under Article 343(1) of the Commercial Act from distributable profits. Shareholders typically watch these filings to track changes in shares outstanding.",
+  "company_short": "WONIK H&X"
+ }
+}

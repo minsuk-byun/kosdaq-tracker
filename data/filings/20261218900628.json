@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218900628",
+ "rcept_dt": "20261218",
+ "corp_code": "01014055",
+ "corp_name": "에스트래픽",
+ "corp_name_eng": "STraffic Co.,Ltd.",
+ "stock_code": "234300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900628",
+ "summary": {
+  "headline": "STraffic amends KRW 15.26bn rail train control system supply contract with Busan Transportation Corp.",
+  "what_happened": "STraffic Co., Ltd. filed a corrected disclosure for its single supply contract for the train control system installation on the Busan Metro Yangsan Line (Nopo to Bokjeong), with Busan Transportation Corporation as the counterparty. The filing states the reason for correction as a change in contract amount, which was revised from KRW 15.269bn to KRW 15.257bn. The contract period runs from Nov 8, 2023 to Dec 31, 2026, and the filing notes the amount and period may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 15.26bn (previously KRW 15.27bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "11.55% (previously 11.56%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 8, 2023 to Dec 31, 2026"
+   },
+   {
+    "label": "Recent revenue (basis: FY2022 consolidated statements)",
+    "value": "KRW 132.07bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size and terms of a company's large orders, which investors use to gauge upcoming revenue and project scale. Corrections to contract amounts are typically filed when final figures differ from the initially reported values, and the filing states that amounts and periods may still change during project execution.",
+  "company_short": "STraffic"
+ }
+}

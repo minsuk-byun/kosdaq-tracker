@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800815",
+ "rcept_dt": "20261218",
+ "corp_code": "00152385",
+ "corp_name": "에이프로젠",
+ "corp_name_eng": "Aprogen, Inc",
+ "stock_code": "007460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800815",
+ "summary": {
+  "headline": "Aprogen: subsidiary AppTon to acquire 12.15% of GPCR via rights issue, KRW 10bn",
+  "what_happened": "Aprogen's subsidiary AppTon, Inc. is acquiring 1,428,571 shares of GPCR Inc., a South Korean biotech company, through a third-party allotment rights issue for a total of KRW 9,999,997,000. After the full subscription, AppTon will hold 12.15% of GPCR and become its largest shareholder; the scheduled acquisition date was revised from Aug 10, 2026 to Aug 10, 2027, reflecting changed payment dates for the installments.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 9,999,997,000 (approx. KRW 10bn)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "1,428,571"
+   },
+   {
+    "label": "Ownership stake after acquisition",
+    "value": "12.15%"
+   },
+   {
+    "label": "Equity of acquirer as % of acquisition amount",
+    "value": "10.51% of equity (KRW 95,184,341,639)"
+   },
+   {
+    "label": "Scheduled acquisition date (revised)",
+    "value": "Aug 10, 2027 (previously Aug 10, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, filings like this usually indicate that a listed company's subsidiary is investing cash in another company, which can affect the parent's cash position and the expected returns from a new business. Changes to payment or acquisition dates are typically disclosed so that investors can track the timing of such investments.",
+  "company_short": "Aprogen"
+ }
+}

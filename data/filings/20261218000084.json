@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000084",
+ "rcept_dt": "20261218",
+ "corp_code": "00403793",
+ "corp_name": "바이브컴퍼니",
+ "corp_name_eng": "VAIV company Inc.",
+ "stock_code": "301300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000084",
+ "summary": {
+  "headline": "VAIV Company: KRW 5bn third-party rights offering to AI Blaser at KRW 1,302 per share",
+  "what_happened": "VAIV Company Inc. filed a corrected disclosure on a third-party allotment rights offering decided by its board on Nov 12, 2026, issuing 3,840,245 new common shares at KRW 1,302 per share. The correction changed the expected listing date of the new shares from Dec 28, 2026 to Jan 11, 2027, due to coordination with relevant authorities; the new shares will be fully held in custody for one year, and the allottee, AI Blaser Inc., agreed to buy 1,000,000 shares from the largest shareholder, Kim Kyung-seo, with closing expected on the payment date of Dec 11, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "3,840,245 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,302"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 5bn (4,999,998,990 won)"
+   },
+   {
+    "label": "Expected new share listing date (corrected)",
+    "value": "Jan 11, 2027 (previously Dec 28, 2026)"
+   },
+   {
+    "label": "Shares purchased from largest shareholder",
+    "value": "1,000,000 shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically add new shares to the company's capital and can change who controls the company, especially when the allottee also acquires shares from the largest shareholder. Shareholders in Korea generally receive notice through such filings, and existing holders may see their ownership percentage diluted.",
+  "company_short": "VAIV Company"
+ }
+}

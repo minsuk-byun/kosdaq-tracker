@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218000412",
+ "rcept_dt": "20261218",
+ "corp_code": "01147487",
+ "corp_name": "뷰티스킨",
+ "corp_name_eng": "BEAUTYSKIN Co., Ltd.",
+ "stock_code": "406820",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000412",
+ "summary": {
+  "headline": "BEAUTYSKIN announces KRW 2.0bn rights offering at KRW 1,526 per share",
+  "what_happened": "BEAUTYSKIN Co., Ltd.'s board resolved on Dec 18, 2026 to issue 1,310,615 new common shares through a small public offering, without a securities registration statement. Subscription runs from Dec 22 to Dec 23, 2026, with payment due Dec 28, 2026 and listing expected on Jan 7, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,310,615 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,526"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 2.0bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "14,136,157 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights or public offering of new shares typically increases the number of shares outstanding, which can dilute the ownership percentage of existing shareholders unless they subscribe. Small public offerings like this one are generally filed with a short disclosure document instead of a full securities registration statement.",
+  "company_short": "BEAUTYSKIN"
+ }
+}

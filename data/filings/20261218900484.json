@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218900484",
+ "rcept_dt": "20261218",
+ "corp_code": "00169215",
+ "corp_name": "에너토크",
+ "corp_name_eng": "ENERTORK LTD.",
+ "stock_code": "019990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900484",
+ "summary": {
+  "headline": "ENERTORK LTD. amends KRW 1.88bn supply contract for Shinhanul unit 3/4 actuators; end date moved to Dec 31, 2028",
+  "what_happened": "ENERTORK LTD. filed a corrected disclosure for its supply contract to deliver electric actuators for Shinhanul Nuclear Power Plant Units 3 and 4, with a contract value of KRW 1.88bn. The filing states the correction was made because the client, Korea Hydro & Nuclear Power, delayed construction, and the contract end date was changed from Dec 31, 2026 to Dec 31, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract value",
+    "value": "KRW 1.88bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 4, 2025 to Dec 31, 2028 (end date revised from Dec 31, 2026)"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "7.47%"
+   },
+   {
+    "label": "Recent revenue (FY2024, consolidated)",
+    "value": "KRW 25.16bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract periods typically reflect changes in a client's project schedule and can affect the timing of revenue recognition for shareholders rather than the headline contract value. Investors usually review such filings to understand delivery timelines and the contract's size relative to company revenue.",
+  "company_short": "ENERTORK"
+ }
+}

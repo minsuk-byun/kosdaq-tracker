@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800281",
+ "rcept_dt": "20261218",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800281",
+ "summary": {
+  "headline": "Samho Development wins KRW 8.8bn small sewage treatment facility contract in Gyeryong, South Chungcheong",
+  "what_happened": "Samho Development signed a single supply contract, classified as a construction contract (공사수주), for a small-scale sewage treatment facility installation project in Gwangseok-ri, Eomsa-myeon, Gyeryong-si, Chungcheongnam-do. The counterparty is Gyeryong City in South Chungcheong Province, with payment tied to construction progress and no advance payment or down payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 8.8bn"
+   },
+   {
+    "label": "Contract amount as % of 2025 revenue",
+    "value": "2.15%"
+   },
+   {
+    "label": "2025 consolidated revenue (K-IFRS)",
+    "value": "KRW 409.7bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jan 9, 2030"
+   },
+   {
+    "label": "Contract (order) date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures of this kind are voluntary disclosures by Korean listed companies and typically report the size of a new order relative to recent revenue, giving shareholders a sense of its scale within the company's business. Amounts and periods may change during construction, as noted in the filing.",
+  "company_short": "Samho Development"
+ }
+}

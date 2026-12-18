@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218800755",
+ "rcept_dt": "20261218",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800755",
+ "summary": {
+  "headline": "FreeT, Inc.: Largest shareholder changes to PreBS No.1 Fund after 16.40% stake via rights offering",
+  "what_happened": "On Dec 18, 2026, FreeT, Inc. reported that its largest shareholder changed from KS Industry Co., Ltd. to PreBS No.1 Fund, following payment for new shares issued in a third-party allotment paid rights offering. The change was attributed to funds for company management normalization and business operations, with the acquirer stating it would use its own funds and plans to elect new officers at an extraordinary shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "New largest shareholder stake",
+    "value": "16.40% (1,160,000 shares)"
+   },
+   {
+    "label": "Former largest shareholder stake",
+    "value": "14.35% (848,587 shares)"
+   },
+   {
+    "label": "Former largest shareholder stake after change",
+    "value": "12.00%"
+   },
+   {
+    "label": "Voting shares outstanding before change",
+    "value": "5,914,853 shares"
+   },
+   {
+    "label": "Voting shares outstanding after change",
+    "value": "7,074,853 shares"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder can signal a shift in control and may lead to changes in board members and management direction, typically through a shareholders' meeting. In Korea, such changes are often disclosed alongside capital-raising transactions, so shareholders may dilute or gain influence depending on their own participation.",
+  "company_short": "FreeT"
+ }
+}

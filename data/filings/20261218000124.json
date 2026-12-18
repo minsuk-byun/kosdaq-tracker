@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218000124",
+ "rcept_dt": "20261218",
+ "corp_code": "00109286",
+ "corp_name": "대동",
+ "corp_name_eng": "DAEDONG CORPORATION",
+ "stock_code": "000490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000124",
+ "summary": {
+  "headline": "DAEDONG withdraws KRW rights offering, plans court-supervised restructuring instead",
+  "what_happened": "On Dec 18, 2026, DAEDONG CORPORATION filed a corrected disclosure stating that it has withdrawn the rights offering (shareholder allotment followed by public offering of unsubscribed shares) that its board had approved on Nov 27, 2026. The company said that after reviewing its securities registration statement following a correction request from the Financial Supervisory Service, it judged that pursuing an application for commencement of rehabilitation proceedings at the Seoul Rehabilitation Court, along with M&A, asset sales, business rationalization and workforce efficiency measures, better fits its management normalization and going-concern value.",
+  "key_numbers": [
+   {
+    "label": "Board approval date of the rights offering",
+    "value": "Nov 27, 2026"
+   },
+   {
+    "label": "Date of corrected filing",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Stated purpose of the withdrawn offering",
+    "value": "Debt repayment and operating funds"
+   },
+   {
+    "label": "Offering method (withdrawn)",
+    "value": "Shareholder allotment followed by public offering of unsubscribed shares"
+   }
+  ],
+  "why_it_matters": "A withdrawn rights offering means the planned issuance of new shares will not proceed as originally announced, so existing shareholders will not receive the offered subscription rights. When a Korean company turns to court-supervised rehabilitation proceedings, shareholders typically face significant uncertainty about the company's future structure, and such proceedings can substantially affect the value and treatment of existing equity.",
+  "company_short": "DAEDONG"
+ }
+}

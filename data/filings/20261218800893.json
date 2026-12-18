@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800893",
+ "rcept_dt": "20261218",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800893",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 56.5bn Gangwon hydro-energy cluster construction contract with KWater",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure on Dec 18, 2026 for a construction contract with Korea Water Resources Corporation (K-water) for the Gangwon Hydro-Energy Convergence Cluster project in Chuncheon. The correction reflects a construction change agreement, which lowered the company's stated contract amount from KRW 57.44bn to KRW 56.49bn. The contract period runs from Dec 6, 2023 to Aug 11, 2029, and payment is on a progress-payment basis with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's share, VAT incl.)",
+    "value": "KRW 56.49bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 57.44bn"
+   },
+   {
+    "label": "Share of revenue (as stated in filing)",
+    "value": "12.54%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 6, 2023 to Aug 11, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Nov 15, 2023"
+   }
+  ],
+  "why_it_matters": "Major supply contract filings in Korea report newly won or amended orders that can affect a company's future revenue visibility. Corrections driven by construction change agreements typically reflect scope or cost adjustments during project execution, so the stated amounts may change again as work progresses.",
+  "company_short": "Namkwang E&C"
+ }
+}

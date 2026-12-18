@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900902",
+ "rcept_dt": "20261218",
+ "corp_code": "00234227",
+ "corp_name": "유진로봇",
+ "corp_name_eng": "Yujin Robot Co., Ltd.",
+ "stock_code": "056080",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900902",
+ "summary": {
+  "headline": "Yujin Robot signs KRW 4.8bn supply contract for automotive parts production line",
+  "what_happened": "On Dec 18, 2026, Yujin Robot Co., Ltd. signed a single supply contract worth KRW 4.8bn to supply a vehicle parts production line, described in the filing as automation equipment for assembly and inspection. The contract runs from Dec 18, 2026 to Jun 30, 2027, with payment structured as 30% deposit, 40% interim payment and 30% balance. The counterparty, a domestic automotive parts manufacturer, and the supply region have been withheld at the counterparty's request until the disclosure deadline of Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.8bn"
+   },
+   {
+    "label": "Recent revenue (2025 standalone, per filing)",
+    "value": "KRW 28.19bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "17.03%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% deposit, 40% interim, 30% balance"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of new business awards and their scale relative to recent sales, and the contract terms and any withheld counterparty details indicate what the company has committed to deliver. Such filings are typically updated as the underlying project progresses.",
+  "company_short": "Yujin Robot"
+ }
+}

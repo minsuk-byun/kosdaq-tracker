@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800369",
+ "rcept_dt": "20261218",
+ "corp_code": "00366438",
+ "corp_name": "산일전기",
+ "corp_name_eng": "SANIL ELECTRIC CO., LTD",
+ "stock_code": "062040",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800369",
+ "summary": {
+  "headline": "Sanil Electric signs KRW 39.5bn supply contract for BESS and renewable transformers in Europe",
+  "what_happened": "Sanil Electric disclosed a supply contract for BESS and renewable-energy transformers to a counterparty in Europe, with a contract amount of KRW 39,506,314,500 (EUR 27,450,000 at the rate of KRW 1,439.21/EUR on the Dec 17, 2026 award date). The contract period runs from Nov 24, 2026 to Mar 31, 2032, with delivery terms of DAP and no advance payment; the counterparty's identity is withheld under a confidentiality agreement until after the disclosure deferral period ends.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 39,506,314,500 (about KRW 39.5bn)"
+   },
+   {
+    "label": "Contract amount in EUR",
+    "value": "EUR 27,450,000"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "7.87% of recent sales (latest sales KRW 501,946,220,880, about KRW 502bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 24, 2026 to Mar 31, 2032"
+   },
+   {
+    "label": "Contract award date",
+    "value": "Dec 17, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed under Korean exchange rules are typically reported so investors can gauge the size of new orders relative to a company's recent revenue and the length of its backlog. Multi-year contracts like this one can provide visibility into future revenue, though terms may change through later negotiation as the filing notes.",
+  "company_short": "Sanil Electric"
+ }
+}

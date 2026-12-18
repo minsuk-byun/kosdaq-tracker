@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900459",
+ "rcept_dt": "20261218",
+ "corp_code": "00537832",
+ "corp_name": "푸른로보틱스",
+ "corp_name_eng": "PULOON Robotics Inc.",
+ "stock_code": "094940",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900459",
+ "summary": {
+  "headline": "PULOON Robotics signs KRW 5bn supply contract for Busan-Gimhae light rail automation equipment",
+  "what_happened": "PULOON Robotics Inc. disclosed on Dec 18, 2026 a single supply contract to deliver station automation ticket vending and gate equipment for the Busan-Gimhae light rail, with the counterparty INTEERI Co., Ltd. The contract is unconditional, runs from Dec 18, 2026 to Dec 31, 2028, and is produced in-house with payment due after customer inspection and approval.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 5bn (excluding VAT)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "21.30%"
+   },
+   {
+    "label": "Recent revenue (2025, consolidated)",
+    "value": "KRW 23,475,613,984"
+   },
+   {
+    "label": "Counterparty recent revenue (2025, standalone)",
+    "value": "KRW 4,326,521,951"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 to Dec 31, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a contract exceeds a set share of a company's revenue, so they let shareholders see the scale of a specific order relative to the business. Payment terms tied to customer inspection and the contract period indicate when revenue from the order may be recognized.",
+  "company_short": "PULOON Robotics"
+ }
+}

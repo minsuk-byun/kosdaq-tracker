@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900321",
+ "rcept_dt": "20261218",
+ "corp_code": "00186939",
+ "corp_name": "특수건설",
+ "corp_name_eng": "TuksuConstruction",
+ "stock_code": "026150",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900321",
+ "summary": {
+  "headline": "TuksuConstruction wins KRW 55.9bn Gwangam water plant intake project contract with Seoul Arisu Headquarters",
+  "what_happened": "On Dec 18, 2026, TuksuConstruction disclosed a single supply contract for the stabilization of the intake source at the Gwangam water treatment center (Section 2), with Seoul Arisu Headquarters as the counterparty. The contract runs from Jan 18, 2027 to Jul 11, 2031 and is in Gangdong-gu, Seoul and Hanam, Gyeonggi-do. Payment is by progress payments made quarterly, within 60 days of acceptance, in cash.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 55.92bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 149.02bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "37.52%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 18, 2027 to Jul 11, 2031"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts relative to a company's revenue are typically disclosed under Korean exchange rules so shareholders can gauge the scale of new order backlog. The stated amounts and periods may change as construction progresses.",
+  "company_short": "TuksuConstruction"
+ }
+}

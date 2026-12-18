@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218801006",
+ "rcept_dt": "20261218",
+ "corp_code": "00118345",
+ "corp_name": "디아이동일",
+ "corp_name_eng": "DI DONG IL CORPORATION",
+ "stock_code": "001530",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801006",
+ "summary": {
+  "headline": "DI DONG IL to take 9.73% stake in US robotics firm Aniai for KRW 16.2bn",
+  "what_happened": "On Dec 18, 2026, DI DONG IL's board approved a cash acquisition of 826,531 Series A-1 preferred shares in Aniai, Inc., a US company developing physical AI cooking robots, for KRW 16,209,586,928, with the stake reaching 9.73% after the first payment scheduled for Dec 22, 2026. The filing also notes a further USD 3,000,000 conditional SAFE investment with an undetermined date, and that the investment is linked to a joint venture with Aniai's parent company.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 16,209,586,928"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "826,531"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "9.73%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "3.04%"
+   },
+   {
+    "label": "Planned payment date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type disclose an equity investment in another company, which can affect a Korean company's cash position, strategic direction and future financial results, and shareholders typically review the stated purpose and terms. Investments that include conditional or future commitments may change in amount or timing, and the filing notes that details may be revised and corrected later.",
+  "company_short": "DI DONG IL"
+ }
+}

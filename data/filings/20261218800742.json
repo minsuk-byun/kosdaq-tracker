@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800742",
+ "rcept_dt": "20261218",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800742",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C amends KRW 113.8bn Honam high-speed rail contract (4.99% of sales)",
+  "what_happened": "TY Holdings disclosed a corrected filing for a supply contract in which its subsidiary Taeyoung Engineering & Construction (태영건설) is a party, covering construction works on Section 5 of the Honam High-Speed Railway Phase 2 (Gogmagwon–Mokpo) with the Korea Rail Network Authority as counterparty. The correction changed the contract amount from KRW 112,757,480,000 (4.94% of revenue) to KRW 113,803,800,000 (4.99% of revenue); the total contract value was revised from KRW 281,187,500,000 to KRW 283,803,300,000. The contract period runs from Jun 29, 2021 to Nov 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (subsidiary)",
+    "value": "KRW 113.8bn (4.99% of recent revenue)"
+   },
+   {
+    "label": "Prior contract amount (before correction)",
+    "value": "KRW 112.8bn (4.94% of revenue)"
+   },
+   {
+    "label": "Total project contract value (revised)",
+    "value": "KRW 283.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 29, 2021 to Nov 30, 2027"
+   },
+   {
+    "label": "Subsidiary's recent revenue",
+    "value": "KRW 2.28tn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes in contract value or terms, which can affect how a company reports the scale of its order backlog and revenue relative to sales. Contract amounts in construction filings may also change as work progresses, so the figures reported are not necessarily fixed.",
+  "company_short": "TY Holdings"
+ }
+}

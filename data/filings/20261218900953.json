@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218900953",
+ "rcept_dt": "20261218",
+ "corp_code": "01440153",
+ "corp_name": "넥사다이내믹스",
+ "corp_name_eng": "Nexa Dynamics Co., Ltd.",
+ "stock_code": "351320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900953",
+ "summary": {
+  "headline": "Nexa Dynamics signs KRW 31.1bn supply contract for high-performance AI servers",
+  "what_happened": "Nexa Dynamics Co., Ltd. disclosed a single supply contract for high-performance AI server products with a counterparty in South Korea, running from Oct 14, 2026 to Apr 14, 2027. The filing is a correction that changed the payment terms from a 30% advance and 70% balance to split deliveries with payment upon each delivery, with no change to the total contract amount or contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 31.1bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 13.0bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "239.06%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 14, 2026 to Apr 14, 2027"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules typically signal a significant order relative to a company's revenue, and changes to payment or delivery terms are generally relevant to how and when the revenue is recognized. Investors usually look at such filings for information on the scale and timing of expected sales, as well as any disclosed conditions or confidentiality limits.",
+  "company_short": "Nexa Dynamics"
+ }
+}

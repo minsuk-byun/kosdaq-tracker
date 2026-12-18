@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900723",
+ "rcept_dt": "20261218",
+ "corp_code": "00130587",
+ "corp_name": "서울전자통신",
+ "corp_name_eng": "SEOUL ELECTRONICS & TELECOM",
+ "stock_code": "027040",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900723",
+ "summary": {
+  "headline": "Seoul Electronics & Telecom: largest shareholder changes to GLAMOROUS INTERNATIONAL INVESTMENT, stake 35.44%",
+  "what_happened": "On Dec 18, 2026, the largest shareholder of Seoul Electronics & Telecom changed from (주)다온인터내셔널 to GLAMOROUS INTERNATIONAL INVESTMENT LIMITED, a Hong Kong company, after the payment for a third-party allotment rights issue was completed. The new largest shareholder's stake is 35.44%, up from 14.9% held by the previous largest shareholder, and the filing states the purpose as management participation with a plan to appoint new officers.",
+  "key_numbers": [
+   {
+    "label": "New largest shareholder stake",
+    "value": "35.44% (7,638,448 shares)"
+   },
+   {
+    "label": "Previous largest shareholder stake",
+    "value": "14.9% (2,073,196 shares)"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Borrowed funds for acquisition",
+    "value": "KRW 12bn (lender: CHEUNG TING, term Aug 14, 2026 to Aug 13, 2027)"
+   },
+   {
+    "label": "Shares issued to new holder before rights issue",
+    "value": "Total shares after issue: 21,556,217"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder usually signals a possible shift in control or management direction, which can lead to changes in board and executive appointments. Shareholders typically watch for further disclosures on new officers, any share pledge agreements, and how newly issued shares are handled.",
+  "company_short": "Seoul Electronics & Telecom"
+ }
+}

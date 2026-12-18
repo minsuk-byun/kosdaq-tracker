@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000282",
+ "rcept_dt": "20261218",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000282",
+ "summary": {
+  "headline": "FreeT, Inc. announces KRW 2.9bn third-party rights offering of 1,160,000 shares",
+  "what_happened": "FreeT, Inc. (프리티) board approved a third-party allotment rights offering of 1,160,000 common shares at KRW 2,500 per share, with payment scheduled for Dec 18, 2026. The proceeds are designated for operating funds, and the allottee, 프리비에스1호조합, is a related company of the CEO and is set to become the largest shareholder once payment is made. The filing was amended on Dec 18, 2026, reducing the share count and proceeds from the original 1,400,000 shares and KRW 3.5bn.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "1,160,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Proceeds for operating funds (amended)",
+    "value": "KRW 2.9bn"
+   },
+   {
+    "label": "Original proceeds (before amendment)",
+    "value": "KRW 3.5bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "5,914,853 shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically issue new shares to a select investor rather than existing shareholders, which can dilute existing holders' stakes and may change who controls the company. Shareholders generally look at the issue price, the allottee's identity, and any resulting change in the largest shareholder.",
+  "company_short": "FreeT"
+ }
+}

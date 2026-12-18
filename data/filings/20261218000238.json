@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000238",
+ "rcept_dt": "20261218",
+ "corp_code": "01110182",
+ "corp_name": "SCL사이언스",
+ "corp_name_eng": "SCL Science Inc.",
+ "stock_code": "246960",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000238",
+ "summary": {
+  "headline": "SCL Science to absorb wholly owned unit SCL Healthcare in no-share-issue merger; KRW 14.7bn total assets",
+  "what_happened": "SCL Science Inc. decided on Oct 29, 2026 to absorb its wholly owned subsidiary SCL Healthcare Inc. through a small-scale merger in which no new shares are issued, with SCL Science surviving and SCL Healthcare dissolving without liquidation. The merger agreement is scheduled for Nov 2, 2026, and the merger effective date is Jan 1, 2027. The filing states the company plans to hold a shareholder meeting on Dec 30, 2026 (corrected from Jan 25, 2027 in the amended filing's section 17) to propose articles amendments for adding business purposes and changing the head office location.",
+  "key_numbers": [
+   {
+    "label": "SCL Healthcare total assets (FY2025)",
+    "value": "KRW 14.7bn"
+   },
+   {
+    "label": "SCL Healthcare net loss (FY2025)",
+    "value": "KRW -890m"
+   },
+   {
+    "label": "SCL Healthcare revenue (FY2025)",
+    "value": "KRW 9.6bn"
+   },
+   {
+    "label": "SCL Science ownership of SCL Healthcare",
+    "value": "100%"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Jan 1, 2027"
+   },
+   {
+    "label": "Merger ratio (SCL Science : SCL Healthcare)",
+    "value": "1.0000000 : 0.0000000"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger of a wholly owned subsidiary typically involves no new share issuance, so existing shareholders' holdings and ownership percentages are generally unchanged, while the subsidiary's assets and liabilities are absorbed into the parent's books. Shareholders should review the filing's stated conditions, such as minority shareholder objection thresholds and creditor protection procedures, since these can change the timing or terms of such mergers.",
+  "company_short": "SCL Science"
+ }
+}

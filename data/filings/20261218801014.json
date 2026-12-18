@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218801014",
+ "rcept_dt": "20261218",
+ "corp_code": "00118345",
+ "corp_name": "디아이동일",
+ "corp_name_eng": "DI DONG IL CORPORATION",
+ "stock_code": "001530",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801014",
+ "summary": {
+  "headline": "DI DONG IL to take 90% of new robotics JV DI Robotics for KRW 2.69bn cash",
+  "what_happened": "DI DONG IL's board approved on Dec 18, 2026 a cash investment of KRW 2.69bn to subscribe to a rights issue by its subsidiary DI Robotics Co., Ltd., a company engaged in physical AI and humanoid robot contract manufacturing (EMS/ODM). After the capital increase, DI DONG IL will hold 90% of DI Robotics, with partner Aniai, Inc. holding 10% after investing KRW 300m, and the transaction is scheduled for completion on Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "Investment amount (DI DONG IL)",
+    "value": "KRW 2.69bn"
+   },
+   {
+    "label": "Shares acquired / held after acquisition",
+    "value": "5,380,000 shares acquired; 5,400,000 shares held (90.00%)"
+   },
+   {
+    "label": "Partner investment (Aniai, Inc.)",
+    "value": "KRW 300m"
+   },
+   {
+    "label": "DI Robotics capital after increase",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Expected completion date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "For a Korean listed company, a subsidiary capital injection or joint venture investment of this kind is typically disclosed to show how funds are being committed to new business lines and who shares control and economics with the parent. Shareholders often look at the size of the investment relative to the company's equity and any put, call or pre-emptive rights that could change future ownership levels.",
+  "company_short": "DI DONG IL"
+ }
+}

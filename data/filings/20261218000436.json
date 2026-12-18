@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000436",
+ "rcept_dt": "20261218",
+ "corp_code": "00417167",
+ "corp_name": "풍원정밀",
+ "corp_name_eng": "POONGWON PRECISION Co.,Ltd.",
+ "stock_code": "371950",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000436",
+ "summary": {
+  "headline": "Poongwon Precision issues KRW 20bn convertible bonds (5th series), private placement",
+  "what_happened": "On Dec 18, 2026, Poongwon Precision's board resolved to issue its 5th series of unsecured private convertible bonds with a total face value of KRW 20bn, to be subscribed by B&W Santos Second Private Investment Limited Partnership on Dec 29, 2026. The bonds carry a 4.0% coupon and a 9.0% maturity yield, mature on Dec 29, 2056, and are convertible into 6,246,096 common shares at KRW 3,202 per share, from Dec 29, 2027 to Nov 29, 2056. Proceeds are designated for facility investment (KRW 8bn), operating funds (KRW 8bn), and repayment of debt (KRW 4bn).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 3,202"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "6,246,096 shares (22.14% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.0% / 9.0%"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Facility KRW 8bn; operating KRW 8bn; debt repayment KRW 4bn"
+   },
+   {
+    "label": "Issuer call option start",
+    "value": "Dec 29, 2029 (3 years after issue date)"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances of this type give bondholders the right to convert debt into new shares at a set price, which can dilute existing shareholders' ownership if conversion occurs. Such filings also disclose interest-payment deferral, early-redemption and put/call terms that determine how the bonds may be repaid or converted over time.",
+  "company_short": "Poongwon Precision"
+ }
+}

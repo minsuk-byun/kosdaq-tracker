@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000237",
+ "rcept_dt": "20261218",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000237",
+ "summary": {
+  "headline": "MSDI Co.,Ltd announces KRW 2bn third-party rights offering of 647,878 common shares at KRW 3,087",
+  "what_happened": "MSDI Co.,Ltd's board approved a third-party allotment rights offering of 647,878 common shares at an expected issue price of KRW 3,087 per share, with proceeds of KRW 2bn earmarked for operating funds. The corrected filing moves the subscription date to Jan 7, 2027 and the payment date to Jan 8, 2027, and the new shares are expected to be listed on Jan 28, 2027. The filing also states the offering falls under the small public offering exemption (total offering below KRW 3bn) and therefore no securities registration statement was submitted.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "647,878 shares"
+   },
+   {
+    "label": "Expected issue price",
+    "value": "KRW 3,087 per share (10% discount to reference price of KRW 3,429)"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Subscription date / payment date",
+    "value": "Jan 7, 2027 / Jan 8, 2027"
+   },
+   {
+    "label": "Expected listing of new shares",
+    "value": "Jan 28, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to pre-selected investors rather than existing shareholders, which can dilute the ownership of existing shareholders in proportion to the new shares issued. Filings like this typically describe the issue price, purpose of funds, and recipients so that shareholders can assess the potential effect on their holdings.",
+  "company_short": "MSDI"
+ }
+}

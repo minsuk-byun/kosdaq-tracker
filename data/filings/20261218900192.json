@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900192",
+ "rcept_dt": "20261218",
+ "corp_code": "01137860",
+ "corp_name": "위너스일렉",
+ "corp_name_eng": "Winners Elec Co., Ltd.",
+ "stock_code": "479960",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900192",
+ "summary": {
+  "headline": "Winners Elec signs KRW 4.2bn water meter supply contract, term extended to Jun 30, 2027",
+  "what_happened": "Winners Elec Co., Ltd. filed a corrected disclosure for its single supply contract for a second batch of water meters, with Smart Meter Co., Ltd. as the counterparty. The filing states the reason for the correction is an extension of the contract period, which now runs from Dec 11, 2025 to Jun 30, 2027 (previously Dec 31, 2026). The fixed contract amount is KRW 4.2bn excluding VAT, and the contract is to be supplied nationwide through outsourced production.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 4.2bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "15.93%"
+   },
+   {
+    "label": "Contract period (corrected)",
+    "value": "Dec 11, 2025 to Jun 30, 2027"
+   },
+   {
+    "label": "Previous contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 11, 2025"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea typically inform shareholders of a company's new or extended orders and their size relative to recent sales. Corrections that extend a contract period usually reflect changes in the timing of performance rather than a change in the contract's agreed value.",
+  "company_short": "Winners Elec"
+ }
+}

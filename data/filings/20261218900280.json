@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900280",
+ "rcept_dt": "20261218",
+ "corp_code": "01409022",
+ "corp_name": "페니트리움바이오",
+ "corp_name_eng": "Penetrium Bioscience Inc.",
+ "stock_code": "187660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900280",
+ "summary": {
+  "headline": "Penetrium Bioscience signs KRW 1.79bn clinical trial outsourcing contract, 12.79% of sales",
+  "what_happened": "Penetrium Bioscience Inc. filed a corrected disclosure for a single supply contract, a clinical trial outsourcing (업무 위수탁) agreement with a pharmaceutical company (name withheld at the counterparty's request). The fixed contract amount is KRW 1.79bn, equal to 12.79% of the company's most recent sales, and the contract period runs from Apr 7, 2021 to Dec 31, 2027; the correction extended the disclosure deferral deadline to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 1.79bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "12.79%"
+   },
+   {
+    "label": "Recent sales (per contract filing)",
+    "value": "KRW 13.98bn"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Dec 31, 2027"
+   },
+   {
+    "label": "Disclosure deferral deadline (corrected)",
+    "value": "Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, supply or service contracts above certain sales-ratio thresholds are typically disclosed to exchange-listed companies' shareholders as material events, and corrections often reflect changes in contract terms, timing, or confidentiality deferrals. Such filings are generally informational about a company's contract pipeline and revenue visibility.",
+  "company_short": "Penetrium Bioscience"
+ }
+}

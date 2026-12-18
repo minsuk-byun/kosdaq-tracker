@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000293",
+ "rcept_dt": "20261218",
+ "corp_code": "00543204",
+ "corp_name": "아이오케이이엔엠",
+ "corp_name_eng": "IOKENM CO.,LTD.",
+ "stock_code": "078860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000293",
+ "summary": {
+  "headline": "IOKENM CO.,LTD. issues KRW 20bn private convertible bond (23rd series), board decision Dec 15, 2026",
+  "what_happened": "IOKENM CO.,LTD. resolved on Dec 15, 2026 to issue its 23rd series of unregistered, unsecured private convertible bonds with a total face value of KRW 20bn, with a 5.0% coupon and maturity on Jan 14, 2030. The bonds are convertible into 5,235,602 common shares at an initial conversion price of KRW 3,820, with the conversion period running from Jan 14, 2028 to Dec 14, 2029; the sole listed subscriber is Velloa 27 partnership (벨로아 27조합), and the stated use of proceeds is operating funds for diversification into new businesses. The filing also corrects an earlier version: the corrected figures reduce the stated number of convertible shares from previously outstanding bonds (21st series) from 33,614,064 to 3,361,064, and the ratio of potentially issuable shares to total issued shares from 658.6% to 168.8%.",
+  "key_numbers": [
+   {
+    "label": "Total face value of new bonds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "5.0% / 5.0%"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 3,820 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "5,235,602 shares"
+   },
+   {
+    "label": "Corrected ratio of potential shares to total issued shares",
+    "value": "168.8% (previously 658.6%)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 14, 2030"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders' stakes if bondholders convert into new shares, and filings of this kind typically disclose conversion prices, adjustment mechanisms and the total potential share count so investors can assess that dilution. Private placements in Korea generally carry a restriction on transferring or splitting the bonds for one year after issuance.",
+  "company_short": "IOKENM"
+ }
+}

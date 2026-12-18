@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800709",
+ "rcept_dt": "20261218",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800709",
+ "summary": {
+  "headline": "Taeyoung E&C amends Honam HSR Phase 2 Section 5 contract to KRW 113.80bn (4.99% of sales)",
+  "what_happened": "Taeyoung Engineering & Construction filed a correction to its earlier disclosure of a supply contract for the Honam High-Speed Railway Phase 2 (Gomagwon-Mokpo) Section 5 construction works, with the contract amount changed. The corrected company contract amount is KRW 113.80bn, up from KRW 112.76bn, and the total contract amount for the project is KRW 283.80bn, up from KRW 281.19bn; the filing states the change reason as a change in contract amount.",
+  "key_numbers": [
+   {
+    "label": "Corrected company contract amount",
+    "value": "KRW 113.80bn (previously KRW 112.76bn)"
+   },
+   {
+    "label": "Corrected ratio to recent sales",
+    "value": "4.99% (previously 4.94%)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 283.80bn (previously KRW 281.19bn)"
+   },
+   {
+    "label": "Company's contract share",
+    "value": "approx. 40.09%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 29, 2021 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea generally update the contract value or terms previously reported to the exchange, so shareholders can see revised figures for the company's order backlog and sales exposure. The changes are typically reflected to keep the filed information accurate as project amounts are adjusted during construction.",
+  "company_short": "Taeyoung E&C"
+ }
+}

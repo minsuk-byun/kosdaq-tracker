@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218801015",
+ "rcept_dt": "20261218",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801015",
+ "summary": {
+  "headline": "Taeyoung E&C amends KRW 101.5bn Songsan Green City civil works contract, extends term to Jun 23, 2030",
+  "what_happened": "Taeyoung Engineering & Construction filed a corrected disclosure for its single supply contract for the Songsan Green City West Zone Phase 1, Block 3 civil works in Hwaseong, Gyeonggi Province, with Korea Water Resources Corporation. The amendment raised the company's contract amount from KRW 86.68bn to KRW 101.48bn and extended the contract end date from Apr 7, 2030 to Jun 23, 2030. The filing states the reason for correction as a change in contract amount and period.",
+  "key_numbers": [
+   {
+    "label": "Revised company contract amount",
+    "value": "KRW 101.48bn (previously KRW 86.68bn)"
+   },
+   {
+    "label": "Revised share of revenue",
+    "value": "3.90% (previously 3.33%)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 225.51bn (previously KRW 192.63bn)"
+   },
+   {
+    "label": "Company's stake in contract",
+    "value": "45%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 23, 2030 (previously Apr 7, 2030)"
+   }
+  ],
+  "why_it_matters": "Contract amendments of this kind typically reflect changes in project scope, price, or schedule agreed with the client, and they can affect expected future revenue and project timing for shareholders. Corrected filings also update the figures investors rely on for assessing a contract's size relative to company revenue.",
+  "company_short": "Taeyoung E&C"
+ }
+}

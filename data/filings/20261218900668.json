@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900668",
+ "rcept_dt": "20261218",
+ "corp_code": "00118804",
+ "corp_name": "동진쎄미켐",
+ "corp_name_eng": "DONGJIN SEMICHEM CO., LTD.",
+ "stock_code": "005290",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900668",
+ "summary": {
+  "headline": "Dongjin Semichem to acquire 100% of China unit Huizhou Dongjin for KRW 76.6bn cash",
+  "what_happened": "On Dec 18, 2026, Dongjin Semichem's board resolved to acquire a 100% stake in Huizhou Dongjin Semichem Electronic Materials Co., Ltd., a wholly owned overseas subsidiary, for cash with a total acquisition price of KRW 76,572,533,625. The stated purpose is to strengthen China display business cooperation by bringing the company in as a subsidiary, with the acquisition scheduled for Dec 18, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition price",
+    "value": "KRW 76.6bn"
+   },
+   {
+    "label": "Equity stake after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Share of equity (self-capital)",
+    "value": "6.95%"
+   },
+   {
+    "label": "Share of total assets (as of end-2025)",
+    "value": "3.82%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Share acquisitions of this kind are typically disclosed so that shareholders can assess how a company is deploying its capital and whether a new subsidiary changes its business scope or financial structure. The size of the payment relative to equity and total assets, as reported in the filing, is the main reference point for this assessment.",
+  "company_short": "Dongjin Semichem"
+ }
+}

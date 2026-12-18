@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900399",
+ "rcept_dt": "20261218",
+ "corp_code": "00494476",
+ "corp_name": "이녹스",
+ "corp_name_eng": "INNOXCorporation",
+ "stock_code": "088390",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정(자회사의 주요경영사항)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900399",
+ "summary": {
+  "headline": "INNOX Corporation to cancel 320,000 treasury shares; expected cost KRW 4.44bn",
+  "what_happened": "The board of INNOX Corporation's subsidiary, INNOX Advanced Materials, resolved on Dec 18, 2026 to cancel 320,000 common shares, which it had already acquired as treasury stock. The cancellation is scheduled for Dec 29, 2026, and is subject to change depending on consultations with relevant authorities. The filing states that the cancellation reduces the number of shares only, with no reduction in capital stock.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "320,000"
+   },
+   {
+    "label": "Common shares issued before cancellation",
+    "value": "19,937,509"
+   },
+   {
+    "label": "Common shares after cancellation (per filing)",
+    "value": "19,617,509"
+   },
+   {
+    "label": "Scheduled amount for cancellation",
+    "value": "KRW 4.44bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock in Korea reduce the total number of outstanding shares, which can change each shareholder's proportional stake, while typically leaving share capital unchanged. Such filings are generally disclosed so investors can track changes in the share count.",
+  "company_short": "INNOX"
+ }
+}

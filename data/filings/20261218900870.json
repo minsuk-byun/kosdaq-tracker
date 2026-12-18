@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900870",
+ "rcept_dt": "20261218",
+ "corp_code": "01099861",
+ "corp_name": "에이텍모빌리티",
+ "corp_name_eng": "ATEC MOBILITY Co., Ltd",
+ "stock_code": "224110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900870",
+ "summary": {
+  "headline": "ATEC MOBILITY signs KRW 9.19bn supply contract with Korea Rail Network Authority for Suin-Bundang Line equipment",
+  "what_happened": "ATEC MOBILITY Co., Ltd signed a single supply contract for upgrade and manufacturing/installation of automated station equipment on the Suin-Bundang Line, covering 87 stations including Suwon Station, with the National Railway Authority of Korea as counterparty. The contract period runs from Mar 5, 2026 to Mar 31, 2027, after an amendment extended the end date from Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 9.19bn (KRW 9,185,450,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.82%"
+   },
+   {
+    "label": "Recent revenue (FY2024 consolidated)",
+    "value": "KRW 104.18bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 5, 2026 to Mar 31, 2027"
+   },
+   {
+    "label": "Number of stations covered",
+    "value": "87"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules show a company's order intake and can indicate the scale of a contract relative to its revenue; amendments to contract terms, such as period extensions, are also disclosed so shareholders can track changes to expected delivery timing. The stated amounts exclude VAT, and contract values and delivery schedules may change during performance.",
+  "company_short": "ATEC Mobility"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800519",
+ "rcept_dt": "20261218",
+ "corp_code": "00188089",
+ "corp_name": "한섬",
+ "corp_name_eng": "HANDSOME CORPORATION",
+ "stock_code": "020000",
+ "corp_cls": "Y",
+ "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800519",
+ "summary": {
+  "headline": "Handsome Corp: largest shareholder changes to Hyundai Home Shopping Holdings via split, 44.29% stake",
+  "what_happened": "According to a largest-shareholder change report filed on Dec 18, 2026, Hyundai Home Shopping Co., Ltd. (현대홈쇼핑) held 9,296,140 common shares (43.28%) of Handsome Corporation before the change, and after a corporate split effective Dec 14, 2026, that same block of 9,296,140 shares (44.29%) is recorded under Hyundai Home Shopping Holdings Co., Ltd. (현대홈쇼핑지주). The filing attributes the change of the largest shareholder to the company split and records no share acquisition or disposal by the holder.",
+  "key_numbers": [
+   {
+    "label": "Shares held (before and after)",
+    "value": "9,296,140 common shares"
+   },
+   {
+    "label": "Stake before change (as reported Oct 23, 2026)",
+    "value": "43.28%"
+   },
+   {
+    "label": "Stake after change (Dec 18, 2026 report)",
+    "value": "44.29%"
+   },
+   {
+    "label": "Date of split (change date)",
+    "value": "Dec 14, 2026"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "20,989,006"
+   }
+  ],
+  "why_it_matters": "When a largest-shareholder change results from a corporate split, the shares generally move to a new holding entity rather than being sold, so the change in control is typically structural and does not by itself indicate a new buyer or a market transaction. Shareholders usually check the disclosure to understand who now controls the stake and whether the split affects the company's governance.",
+  "company_short": "Handsome"
+ }
+}

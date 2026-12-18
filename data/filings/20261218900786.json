@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900786",
+ "rcept_dt": "20261218",
+ "corp_code": "00148364",
+ "corp_name": "하림지주",
+ "corp_name_eng": "Harim Holdings Co., Ltd.",
+ "stock_code": "003380",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(자회사의 주요경영사항)              (주주배정증자)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900786",
+ "summary": {
+  "headline": "Harim Holdings' subsidiary Harim Foods announces KRW 20bn rights offering of 20,000 shares at KRW 1,000,000",
+  "what_happened": "The board of Harim Foods, a wholly owned subsidiary of Harim Holdings Co., Ltd., resolved on Dec 17, 2026 to issue 20,000 new common shares through a rights offering to existing shareholders. The new shares are priced at KRW 1,000,000 per share (a premium to the KRW 10,000 par value), and the proceeds will be used as operating funds. The record date and payment date are both Dec 29, 2026, and the filing states the company is not required to file a securities registration statement because it is an unlisted company.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "20,000 shares"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 1,000,000"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "New shares per existing share",
+    "value": "0.04"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "500,000 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings allocate new shares to existing shareholders in proportion to their holdings, giving them the option to subscribe and maintain their stake; shareholders who do not subscribe may see their ownership percentage diluted. Filings like this one are typically disclosed so shareholders can decide whether to exercise their subscription rights by the stated deadlines.",
+  "company_short": "Harim Holdings"
+ }
+}

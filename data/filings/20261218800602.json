@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800602",
+ "rcept_dt": "20261218",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800602",
+ "summary": {
+  "headline": "Kolon Global amends road construction contract value to KRW 98.2bn (Suncheon-Beolgyo-Juam road expansion)",
+  "what_happened": "Kolon Global Corporation filed a corrected disclosure for a public works contract awarded by the Public Procurement Service for the Suncheon Beolgyo-Juam (3-2 section) road expansion project in Jeollanam-do. The correction raised the contract amount from KRW 96.2bn to KRW 98.2bn, as the filing attributes the change to an increase in the construction contract amount, and it now equals 2.92% of recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share, incl. VAT)",
+    "value": "KRW 98.2bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 96.2bn"
+   },
+   {
+    "label": "Total contract amount (100%, incl. VAT)",
+    "value": "KRW 122.7bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "2.92%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 18, 2019 to Jun 15, 2027"
+   }
+  ],
+  "why_it_matters": "Contract amendments and corrections in Korean filings typically signal changes in the value or scope of an existing project, which can affect the revenue expected from that contract over its remaining period. Shareholders usually read such corrections as updates to previously disclosed backlog rather than new business.",
+  "company_short": "Kolon Global"
+ }
+}

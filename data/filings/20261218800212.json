@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800212",
+ "rcept_dt": "20261218",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+ "summary": {
+  "headline": "HJ Shipbuilding wins Daegu apartment redevelopment contract worth KRW 83.0bn (amended)",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure (dated Dec 18, 2026) amending its supply contract for the Daegu Ajin Apartment street-home redevelopment construction project, originally disclosed on Oct 13, 2023. The amendment changed the contract amount from KRW 72.27bn to KRW 82.99bn, with the project changing to 193 households across 3 buildings (up to 29 floors) from the earlier 205 households, and the construction period changing to 38 months from actual construction start.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 82.99bn (previously KRW 72.27bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "4.64% (previously 4.04%)"
+   },
+   {
+    "label": "Recent revenue (end-2022 consolidated)",
+    "value": "KRW 1,788.16bn"
+   },
+   {
+    "label": "Households",
+    "value": "193 (previously 205)"
+   },
+   {
+    "label": "Construction period",
+    "value": "38 months from actual construction start (previously 31 months)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report major contracts that a listed company signs, and amendments like this one typically reflect changes in contract scope, price, or schedule that shareholders may want to review against the original filing. Such filings are usually provided so investors can track the size of a company's order book relative to its revenue.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

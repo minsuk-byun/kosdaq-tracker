@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000246",
+ "rcept_dt": "20261218",
+ "corp_code": "00687711",
+ "corp_name": "한국철강",
+ "corp_name_eng": "KISCO Corp.",
+ "stock_code": "104700",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000246",
+ "summary": {
+  "headline": "KISCO Corp. files amended report on share exchange; buyback price raised to KRW 13,000 per share",
+  "what_happened": "KISCO Corp. (한국철강) filed a corrected major-matters report on a comprehensive share exchange decision, first submitted on Oct 30, 2026 and amended on Nov 27 and Dec 18, 2026 following a request from the Financial Supervisory Service. On Nov 27, 2026 the board raised the share purchase claim price from KRW 9,700 to KRW 13,000 per share, matching the tender offer price made by KISCO Holdings.",
+  "key_numbers": [
+   {
+    "label": "Share purchase claim price (new)",
+    "value": "KRW 13,000 per share"
+   },
+   {
+    "label": "Share purchase claim price (previous)",
+    "value": "KRW 9,700 per share"
+   },
+   {
+    "label": "Tender offer price",
+    "value": "KRW 13,000 per share"
+   },
+   {
+    "label": "Valuation range by Samduk Accounting (income approach)",
+    "value": "KRW 11,746 to KRW 12,276 per share"
+   },
+   {
+    "label": "Board approval of the exchange",
+    "value": "Oct 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, comprehensive share exchanges and tender offers involving a controlling shareholder typically aim to make a listed subsidiary wholly owned, and they can give minority shareholders the option to sell shares for cash or exchange them for shares of the parent. Shareholder protections such as independent committee reviews and share purchase claim rights are generally intended to address conflicts of interest between controlling and minority shareholders.",
+  "company_short": "KISCO"
+ }
+}

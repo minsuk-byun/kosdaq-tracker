@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000399",
+ "rcept_dt": "20261218",
+ "corp_code": "01409095",
+ "corp_name": "비트맥스",
+ "corp_name_eng": "BITMAX CO., LTD",
+ "stock_code": "377030",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000399",
+ "summary": {
+  "headline": "BITMAX CO., LTD announces KRW 21.6bn third-party rights offering via in-kind contribution of Lucent fund units",
+  "what_happened": "BITMAX CO., LTD's board decided on Nov 3, 2026 to issue 13,961,520 new common shares by third-party allotment to (주)한국첨단소재 in exchange for an in-kind contribution of 21,700,000 units of Lucent Investment Partnership. The Seoul court approved the in-kind contribution on Dec 18, 2026, and the filing notes the court's review could still change the contributed value and therefore the number of shares allotted.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "13,961,520 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,544"
+   },
+   {
+    "label": "Total subscription amount",
+    "value": "KRW 21.56bn"
+   },
+   {
+    "label": "Appraised value of contributed Lucent units",
+    "value": "KRW 21.56bn"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically add new shares to the existing share count, which can dilute existing shareholders' ownership percentage unless they participate. Where the payment is made in kind rather than in cash, shareholders generally look to the valuation of the contributed assets and any resulting change in the largest shareholder.",
+  "company_short": "BITMAX"
+ }
+}

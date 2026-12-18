@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900211",
+ "rcept_dt": "20261218",
+ "corp_code": "01573284",
+ "corp_name": "코닉오토메이션",
+ "corp_name_eng": "Kornic Automation Co.Ltd.",
+ "stock_code": "391710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900211",
+ "summary": {
+  "headline": "Kornic Automation signs KRW 3.15bn IT infrastructure supply contract with AJ Networks",
+  "what_happened": "Kornic Automation Co.Ltd. filed a corrected disclosure of a single supply contract for IT infrastructure goods with AJ Networks, a domestic counterparty. The filing states the contract amount is KRW 3.15bn (excluding VAT), and that the contract period was changed to run from Sep 11, 2026 to Feb 28, 2027, with the end date previously stated as Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.15bn"
+   },
+   {
+    "label": "Share of recent revenue (2025 basis)",
+    "value": "10.47%"
+   },
+   {
+    "label": "Recent revenue of company (2025)",
+    "value": "KRW 30.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 11, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% balance after delivery; no down payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are typically required when a contract is large relative to a company's revenue, and they inform shareholders of new order flow and its expected timing. Corrections to contract periods are generally filed to reflect updated schedules agreed between the parties.",
+  "company_short": "Kornic Automation"
+ }
+}

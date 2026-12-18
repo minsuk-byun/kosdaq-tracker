@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218801017",
+ "rcept_dt": "20261218",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801017",
+ "summary": {
+  "headline": "TY Holdings: subsidiary Taeyoung E&C amends Songsan Green City contract to KRW 101.48bn",
+  "what_happened": "TY Holdings filed a corrected disclosure for a major construction contract held by its subsidiary Taeyoung E&C Co., Ltd. for the 1st-phase Section 3 earthworks in the western zone of Songsan Green City, Hwaseong, Gyeonggi-do, awarded by Korea Water Resources Corporation. The correction raised the contract amount for Taeyoung E&C from KRW 86.68bn to KRW 101.48bn and extended the contract end date from Apr 7, 2030 to Jun 23, 2030.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (Taeyoung E&C share)",
+    "value": "KRW 101.48bn (previously KRW 86.68bn)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 225.51bn (previously KRW 192.63bn)"
+   },
+   {
+    "label": "Share of contract held by company",
+    "value": "45%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 23, 2030 (previously Apr 7, 2030)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.90% (previously 3.33%)"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes to contract value or schedule after the original disclosure, which can affect the expected revenue and timing of a subsidiary's order backlog. Shareholders usually review these to understand updated contract size relative to the company's revenue.",
+  "company_short": "TY Holdings"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218900711",
+ "rcept_dt": "20261218",
+ "corp_code": "00130587",
+ "corp_name": "서울전자통신",
+ "corp_name_eng": "SEOUL ELECTRONICS & TELECOM",
+ "stock_code": "027040",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900711",
+ "summary": {
+  "headline": "Seoul Electronics & Telecom: largest shareholder changes to Glamorous International after KRW 4.85bn pledge contract released",
+  "what_happened": "On Dec 18, 2026, a share pledge contract tied to a change of largest shareholder was released, covering 2,073,196 shares pledged by (주)다온인터내셔널 to creditor Glamorous International Investment Limited, with a secured amount of KRW 4.85bn. The filing states that the largest shareholder changed from (주)다온인터내셔널 to Glamorous International Investment Limited after the latter paid for a third-party allotment rights offering, and that the related pledge contract remains in place.",
+  "key_numbers": [
+   {
+    "label": "Shares pledged (released disclosure obligation)",
+    "value": "2,073,196 shares"
+   },
+   {
+    "label": "Secured amount",
+    "value": "KRW 4.85bn"
+   },
+   {
+    "label": "Release date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Pledgor's stake (as of filing)",
+    "value": "9.62%"
+   },
+   {
+    "label": "Rights offering shares included in base",
+    "value": "7,638,448 shares"
+   },
+   {
+    "label": "Total issued shares used as base",
+    "value": "21,556,217 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a change of largest shareholder usually signals a shift in control, and disclosures about pledged shares show how the incoming and outgoing holders' stakes are secured. Filings like this generally inform shareholders about who controls the company and whether existing share pledges remain in effect.",
+  "company_short": "Seoul Electronics & Telecom"
+ }
+}

@@ -6298,5 +6298,265 @@
   "est_dt": "19821118",
   "hm_url": "www.hansaeyes24.com",
   "induty_code": "1419"
+ },
+ "00626011": {
+  "corp_name": "아이텍주식회사",
+  "corp_name_eng": "ITEK, Inc.",
+  "stock_code": "119830",
+  "corp_cls": "K",
+  "ceo_nm": "이장혁",
+  "est_dt": "20050201",
+  "hm_url": "www.iteksemi.com",
+  "induty_code": "739"
+ },
+ "01516933": {
+  "corp_name": "(주)덕양에너젠",
+  "corp_name_eng": "DEOKYANG ENERGEN CORPORATION",
+  "stock_code": "0001A0",
+  "corp_cls": "K",
+  "ceo_nm": "김기철, 박주동",
+  "est_dt": "20201109",
+  "hm_url": "www.dyenergen.com/",
+  "induty_code": "352"
+ },
+ "00877819": {
+  "corp_name": "(주)데이타솔루션",
+  "corp_name_eng": "Datasolution, Inc.",
+  "stock_code": "263800",
+  "corp_cls": "K",
+  "ceo_nm": "배복태, 정교중",
+  "est_dt": "20110103",
+  "hm_url": "www.datasolution.kr",
+  "induty_code": "465"
+ },
+ "01147487": {
+  "corp_name": "(주)뷰티스킨",
+  "corp_name_eng": "BEAUTYSKIN Co., Ltd.",
+  "stock_code": "406820",
+  "corp_cls": "K",
+  "ceo_nm": "김종수, 최범석",
+  "est_dt": "20111207",
+  "hm_url": "beautyskincorp.co.kr/",
+  "induty_code": "20423"
+ },
+ "00234227": {
+  "corp_name": "(주) 유진로봇",
+  "corp_name_eng": "Yujin Robot Co., Ltd.",
+  "stock_code": "056080",
+  "corp_cls": "K",
+  "ceo_nm": "박성주",
+  "est_dt": "19931207",
+  "hm_url": "www.yujinrobot.com",
+  "induty_code": "292"
+ },
+ "00537832": {
+  "corp_name": "(주)푸른로보틱스",
+  "corp_name_eng": "PULOON Robotics Inc.",
+  "stock_code": "094940",
+  "corp_cls": "K",
+  "ceo_nm": "함현철",
+  "est_dt": "19970724",
+  "hm_url": "www.puloon.co.kr",
+  "induty_code": "263"
+ },
+ "00417167": {
+  "corp_name": "풍원정밀(주)",
+  "corp_name_eng": "POONGWON PRECISION Co.,Ltd.",
+  "stock_code": "371950",
+  "corp_cls": "K",
+  "ceo_nm": "유명훈",
+  "est_dt": "19960116",
+  "hm_url": "poongwon.com",
+  "induty_code": "262"
+ },
+ "00148364": {
+  "corp_name": "(주)하림지주",
+  "corp_name_eng": "Harim Holdings Co., Ltd.",
+  "stock_code": "003380",
+  "corp_cls": "K",
+  "ceo_nm": "김홍국",
+  "est_dt": "19500401",
+  "hm_url": "www.harimholdings.co.kr",
+  "induty_code": "64992"
+ },
+ "00925374": {
+  "corp_name": "주식회사 윤성에프앤씨",
+  "corp_name_eng": "YUNSUNG F&C Co.,Ltd",
+  "stock_code": "372170",
+  "corp_cls": "K",
+  "ceo_nm": "박치영",
+  "est_dt": "19991213",
+  "hm_url": "www.ysfc.co.kr",
+  "induty_code": "292"
+ },
+ "01187148": {
+  "corp_name": "(주)원익에이치앤엑스",
+  "corp_name_eng": "WONIK H&X Co.,Ltd",
+  "stock_code": "263700",
+  "corp_cls": "K",
+  "ceo_nm": "이민경",
+  "est_dt": "20120410",
+  "hm_url": "carelabs.co.kr",
+  "induty_code": "713"
+ },
+ "00118804": {
+  "corp_name": "(주)동진쎄미켐",
+  "corp_name_eng": "DONGJIN SEMICHEM CO., LTD.",
+  "stock_code": "005290",
+  "corp_cls": "K",
+  "ceo_nm": "이준혁",
+  "est_dt": "19730710",
+  "hm_url": "www.dongjin.com",
+  "induty_code": "20129"
+ },
+ "01222867": {
+  "corp_name": "(주)제테마",
+  "corp_name_eng": "JETEMA Co.,Ltd.",
+  "stock_code": "216080",
+  "corp_cls": "K",
+  "ceo_nm": "남정선",
+  "est_dt": "20090717",
+  "hm_url": "www.jetema.com",
+  "induty_code": "213"
+ },
+ "00169215": {
+  "corp_name": "(주)에너토크",
+  "corp_name_eng": "ENERTORK LTD.",
+  "stock_code": "019990",
+  "corp_cls": "K",
+  "ceo_nm": "이충열",
+  "est_dt": "19870516",
+  "hm_url": "www.enertork.com",
+  "induty_code": "29133"
+ },
+ "00186939": {
+  "corp_name": "(주)특수건설",
+  "corp_name_eng": "TuksuConstruction",
+  "stock_code": "026150",
+  "corp_cls": "K",
+  "ceo_nm": "김중헌, 김도헌 (각자 대표이사)",
+  "est_dt": "19710531",
+  "hm_url": "www.tuksu.co.kr",
+  "induty_code": "412"
+ },
+ "00397058": {
+  "corp_name": "주식회사 엠게임",
+  "corp_name_eng": "MGAME CORP.",
+  "stock_code": "058630",
+  "corp_cls": "K",
+  "ceo_nm": "권이형",
+  "est_dt": "19991228",
+  "hm_url": "www.mgamecorp.com",
+  "induty_code": "5821"
+ },
+ "01157846": {
+  "corp_name": "(주)바이오포트코리아",
+  "corp_name_eng": "BIO PORT KOREA, INC.",
+  "stock_code": "188040",
+  "corp_cls": "K",
+  "ceo_nm": "김성구",
+  "est_dt": "20041111",
+  "hm_url": "www.biopk.co.kr",
+  "induty_code": "108"
+ },
+ "00966168": {
+  "corp_name": "(주)디알젬",
+  "corp_name_eng": "DRGEM CORPORATION",
+  "stock_code": "263690",
+  "corp_cls": "K",
+  "ceo_nm": "박정병",
+  "est_dt": "20030925",
+  "hm_url": "www.drgemhealthcare.com",
+  "induty_code": "27111"
+ },
+ "00871833": {
+  "corp_name": "에스티팜(주)",
+  "corp_name_eng": "ST PHARM CO., LTD.",
+  "stock_code": "237690",
+  "corp_cls": "K",
+  "ceo_nm": "Sung Moo-je",
+  "est_dt": "20080818",
+  "hm_url": "www.stpharm.co.kr",
+  "induty_code": "212"
+ },
+ "01137860": {
+  "corp_name": "(주)위너스일렉",
+  "corp_name_eng": "Winners Elec Co., Ltd.",
+  "stock_code": "479960",
+  "corp_cls": "K",
+  "ceo_nm": "김창성",
+  "est_dt": "20040130",
+  "hm_url": "www.wns21.co.kr/",
+  "induty_code": "289"
+ },
+ "00118345": {
+  "corp_name": "디아이동일(주)",
+  "corp_name_eng": "DI DONG IL CORPORATION",
+  "stock_code": "001530",
+  "corp_cls": "Y",
+  "ceo_nm": "서태원, 손재선, 박찬규",
+  "est_dt": "19550805",
+  "hm_url": "www.dong-il.com",
+  "induty_code": "46103"
+ },
+ "00104786": {
+  "corp_name": "(주)미래아이앤지",
+  "corp_name_eng": "MiraeING.Co.,Ltd.",
+  "stock_code": "007120",
+  "corp_cls": "Y",
+  "ceo_nm": "박우람",
+  "est_dt": "19710301",
+  "hm_url": "www.miraeing.co.kr",
+  "induty_code": "620"
+ },
+ "00146454": {
+  "corp_name": "일양약품(주)",
+  "corp_name_eng": "ILYANG PHARMACEUTICAL CO.,LTD",
+  "stock_code": "007570",
+  "corp_cls": "Y",
+  "ceo_nm": "정유석",
+  "est_dt": "19460701",
+  "hm_url": "www.ilyang.co.kr",
+  "induty_code": "212"
+ },
+ "00114552": {
+  "corp_name": "(주)도화엔지니어링",
+  "corp_name_eng": "DOHWA ENGINEERING Co., Ltd.",
+  "stock_code": "002150",
+  "corp_cls": "Y",
+  "ceo_nm": "박승우,곽준상,손영일,김덕구",
+  "est_dt": "19620505",
+  "hm_url": "www.dohwa.co.kr",
+  "induty_code": "72121"
+ },
+ "01428203": {
+  "corp_name": "(주)케이씨씨글라스",
+  "corp_name_eng": "KCC GLASS Corporation",
+  "stock_code": "344820",
+  "corp_cls": "Y",
+  "ceo_nm": "정몽익, 변종오(각자대표이사)",
+  "est_dt": "20200102",
+  "hm_url": "www.kccglass.co.kr",
+  "induty_code": "2311"
+ },
+ "00134723": {
+  "corp_name": "페이퍼코리아(주)",
+  "corp_name_eng": "PaperCorea Inc.",
+  "stock_code": "001020",
+  "corp_cls": "Y",
+  "ceo_nm": "문성운",
+  "est_dt": "19530606",
+  "hm_url": "www.papercorea.co.kr",
+  "induty_code": "171"
+ },
+ "00174527": {
+  "corp_name": "에이치에스화성(주)",
+  "corp_name_eng": "HS HWASUNG CO., LTD.",
+  "stock_code": "002460",
+  "corp_cls": "Y",
+  "ceo_nm": "이종원,임기영",
+  "est_dt": "19580901",
+  "hm_url": "www.hwasung.com",
+  "induty_code": "41112"
  }
 }

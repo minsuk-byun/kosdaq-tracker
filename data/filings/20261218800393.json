@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800393",
+ "rcept_dt": "20261218",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393",
+ "summary": {
+  "headline": "Kye-Ryong Construction wins KRW 96bn apartment project contract from LH in Namyangju",
+  "what_happened": "Kye-Ryong Construction Industrial signed a single supply contract, classified as a construction works order, for the Namyangju Wangsuk S-8BL apartment construction project (Lot 13), with the Korea Land and Housing Corporation (LH) as the counterparty. The contract was concluded on Dec 17, 2026, covers the construction of 776 households across 12 buildings in Jinjeon-eup, Namyangju-si, Gyeonggi-do, and runs from Dec 30, 2026 to Feb 18, 2030.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share)",
+    "value": "KRW 96bn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 174.5bn"
+   },
+   {
+    "label": "Company's stake in the project",
+    "value": "55%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.32%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.89tn"
+   }
+  ],
+  "why_it_matters": "Single supply contracts in Korea are disclosed when they are large relative to a company's revenue, and they indicate new construction backlog that may contribute to future sales. Contract amounts and periods can change under the final construction agreement, so the figures disclosed are not guaranteed final revenue.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

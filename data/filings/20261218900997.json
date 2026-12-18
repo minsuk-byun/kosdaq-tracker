@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900997",
+ "rcept_dt": "20261218",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900997",
+ "summary": {
+  "headline": "RYUK-IL C&S: Largest shareholder to change to Coffee Smith FC via KRW 13.35bn share transfer",
+  "what_happened": "RYUK-IL C&S., Ltd. disclosed a corrected filing on a share purchase and sale agreement that changes its largest shareholder. Former largest shareholder Heo Jeong-hye and two related parties are selling 5,406,401 shares at KRW 2,470 per share, for a total of KRW 13.35bn, to Coffee Smith FC Co., Ltd. and two other buyers. The corrected filing reflects changes to the buyers' share allocations, sale amounts and the payment schedule, and states that management control was transferred on Dec 16, 2026 via an extraordinary shareholders' meeting.",
+  "key_numbers": [
+   {
+    "label": "Shares transferred",
+    "value": "5,406,401 shares"
+   },
+   {
+    "label": "Price per share",
+    "value": "KRW 2,470"
+   },
+   {
+    "label": "Total sale amount",
+    "value": "KRW 13.35bn"
+   },
+   {
+    "label": "Post-change stake of Coffee Smith FC (expected)",
+    "value": "14.76% (2,607,362 shares)"
+   },
+   {
+    "label": "Final payment deadline",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder through a share purchase and sale agreement typically signals a transfer of management control to the new owner, which can affect a company's strategy, board composition and governance. Shareholders generally watch for completion of payments and share transfers, as the disclosed schedule may change.",
+  "company_short": "RYUK-IL C&S"
+ }
+}

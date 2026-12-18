@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800705",
+ "rcept_dt": "20261218",
+ "corp_code": "00146454",
+ "corp_name": "일양약품",
+ "corp_name_eng": "ILYANG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "007570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800705",
+ "summary": {
+  "headline": "ILYANG Pharma raises capital in China unit Ilyang Pharmaceutical (Jilin) to KRW 2.46bn; 2026 correction filing",
+  "what_happened": "ILYANG Pharmaceutical filed a corrected report on Dec 18, 2026 for its acquisition of equity in Ilyang Pharmaceutical (Jilin) Co., Ltd., a wholly-owned subsidiary in China, to reflect an additional capital contribution. The company's paid-in capital in the subsidiary rose from KRW 194.08m to KRW 2.46bn, and cumulative capital contributed by the company now totals RMB 22,000,000.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount (per filing)",
+    "value": "KRW 17.62bn"
+   },
+   {
+    "label": "Subsidiary paid-in capital (before correction → after)",
+    "value": "KRW 194.08m → KRW 2.46bn"
+   },
+   {
+    "label": "Total planned investment",
+    "value": "RMB 80,000,000 (approx. KRW 17.6bn)"
+   },
+   {
+    "label": "Cumulative capital contributed by the company",
+    "value": "RMB 22,000,000"
+   },
+   {
+    "label": "Ownership stake after acquisition",
+    "value": "100%"
+   }
+  ],
+  "why_it_matters": "Correction filings of this type generally update shareholders on changes to the details of a previously disclosed equity investment, such as capital paid in, exchange-rate effects, or investment progress. For foreign shareholders, they are a source of information on how a subsidiary's capital and funding are developing.",
+  "company_short": "ILYANG Pharma"
+ }
+}

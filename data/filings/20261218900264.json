@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900264",
+ "rcept_dt": "20261218",
+ "corp_code": "00966168",
+ "corp_name": "디알젬",
+ "corp_name_eng": "DRGEM CORPORATION",
+ "stock_code": "263690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900264",
+ "summary": {
+  "headline": "DRGEM Corporation signs KRW 19.26bn X-ray medical device supply contract with Turkish distributor",
+  "what_happened": "DRGEM Corporation disclosed a single supply contract for X-ray medical devices to a Turkish medical device distributor, with a confirmed contract amount of KRW 19.26bn, equal to 18.74% of its latest revenue of KRW 102.75bn (based on year-end 2025 consolidated financials). The contract period runs from Jul 21, 2026 to Dec 20, 2026, and the filing states that all products related to the contract had been delivered as of the amended disclosure date. This is a correction filing that updates the disclosure-deferral deadline and the counterparty information, which the company withheld at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 19.26bn (USD 12,995,466)"
+   },
+   {
+    "label": "Ratio to latest revenue",
+    "value": "18.74%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 102.75bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 21, 2026 to Dec 20, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 160 days after product shipment; no advance payment"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported so shareholders can gauge their scale relative to a company's revenue and the timing of expected revenue recognition. Filings of this type often include deferral or confidentiality provisions when counterparties request secrecy, so the available counterparty detail may be limited.",
+  "company_short": "DRGEM"
+ }
+}

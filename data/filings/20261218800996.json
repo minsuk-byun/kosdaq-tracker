@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800996",
+ "rcept_dt": "20261218",
+ "corp_code": "00116268",
+ "corp_name": "동성제약",
+ "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "002210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800996",
+ "summary": {
+  "headline": "DONGSUNG Pharmaceutical discloses end of KRW 7.8bn supply contract with 0% fulfilment",
+  "what_happened": "Dongsung Pharmaceutical filed a corrected disclosure on Dec 18, 2026 for a single supply contract with Yes Eco Co., Ltd. to supply its \"Dangbaksa rice\" product to a life insurer, covering Dec 20, 2024 to Dec 19, 2026. As of the filing date, revenue recognised under the contract was KRW 0 against a contract amount of KRW 7.8bn (0% fulfilment), which the company attributed to the counterparty not launching its insurance product during the contract period; the contract expired without an extension or supply agreement, and the company disclosed its termination.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 7.8bn"
+   },
+   {
+    "label": "Revenue recognised as of Dec 18, 2026",
+    "value": "KRW 0"
+   },
+   {
+    "label": "Fulfilment rate",
+    "value": "0%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 20, 2024 to Dec 19, 2026"
+   },
+   {
+    "label": "Recent revenue referenced in filing (2023)",
+    "value": "KRW 88.6bn (contract equal to 8.8% of revenue)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures and corrections like this one generally inform shareholders about the expected scale of a company's future sales and whether previously announced contracts are being fulfilled or have ended. Terminations or zero-fulfilment outcomes are typically relevant when assessing the revenue visibility that earlier contract announcements had suggested.",
+  "company_short": "Dongsung Pharmaceutical"
+ }
+}

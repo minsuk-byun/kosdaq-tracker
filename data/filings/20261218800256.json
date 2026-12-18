@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800256",
+ "rcept_dt": "20261218",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800256",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical's subsidiary ESTpharma signs KRW 86.35bn supply contract for oligonucleotide drug API with a European pharma firm",
+  "what_happened": "Dong-A Pharmaceutical's subsidiary ESTpharma Co., Ltd. disclosed a single supply contract to supply commercial-stage oligonucleotide therapeutic API to a European global pharmaceutical company, with the contract period running from Aug 14, 2024 to Dec 18, 2026. The contract is not conditional and its total value is KRW 86,354,268,000, which the filing states is 30.3% of the subsidiary's recent revenue. The filing amends a prior disclosure, noting that the counterparty requested confidentiality, which is the stated reason for the disclosure deferral.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (total)",
+    "value": "KRW 86.35bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "30.3%"
+   },
+   {
+    "label": "Recent revenue (2023 consolidated)",
+    "value": "KRW 284.99bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 63,263,300"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 14, 2024 to Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contracts disclosed by listed companies and their subsidiaries typically indicate a significant customer order relative to recent sales, and shareholders may use the disclosed contract size and revenue ratio to gauge its scale. Amended filings like this one often reflect updates to confidentiality or disclosure-deferral status.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

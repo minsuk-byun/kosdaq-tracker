@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900287",
+ "rcept_dt": "20261218",
+ "corp_code": "01194607",
+ "corp_name": "비츠로넥스텍",
+ "corp_name_eng": "Vitzro Nextech Co., LTD",
+ "stock_code": "488900",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900287",
+ "summary": {
+  "headline": "Vitzro Nextech signs KRW 6.34bn supply contract with ITER Organization for DC busbars",
+  "what_happened": "On Dec 18, 2026, Vitzro Nextech signed a single supply contract to design and manufacture ELM-PS DC distribution busbars for the ITER Organization, to be delivered in France. The contract period runs from Dec 18, 2026 to Aug 20, 2030, and the confirmed contract amount is KRW 6,342,882,335, equal to 17.2% of the company's recent revenue as stated in the filing. Payments are staged across 14 installments tied to design approvals, copper procurement, manufacturing and delivery milestones, and final engineering support, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 6.34bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "17.2%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 – Aug 20, 2030"
+   },
+   {
+    "label": "Contract amount in EUR (excl. VAT)",
+    "value": "EUR 4,379,506"
+   },
+   {
+    "label": "Number of payment installments",
+    "value": "14"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report significant orders that can affect a company's future revenue and order backlog, and they often include contract terms that may change during performance. Investors usually read the stated amount, its share of recent sales, the period, and the payment conditions together to understand the scope of the order.",
+  "company_short": "Vitzro Nextech"
+ }
+}

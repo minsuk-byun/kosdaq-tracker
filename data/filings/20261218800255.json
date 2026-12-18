@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218800255",
+ "rcept_dt": "20261218",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800255",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical unit STpharm signs KRW 82.5bn oligonucleotide API supply deal with US biotech",
+  "what_happened": "Dong-A Pharmaceutical's subsidiary STpharm Co., Ltd. (에스티팜) disclosed a single supply contract to provide oligonucleotide therapeutic active pharmaceutical ingredients to a US-based global biotech company, for a contract period from Jan 22, 2026 to Dec 18, 2026. The fixed contract amount is KRW 82.5bn (USD 56.34m, converted at KRW 1,465.00/USD), which the filing states equals 30.15% of the subsidiary's recent revenue. The filing notes the contract amount and period may change at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 82.5bn (USD 56.34m)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "30.15%"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated, subsidiary)",
+    "value": "KRW 273.75bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 22, 2026 to Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Single-supply contracts disclosed by a listed company or its subsidiary typically indicate the size of a specific customer order relative to revenue, which shareholders may use to gauge the scale of business activity. Disclosures that include revisions or confidentiality-related delays also indicate that some terms were withheld at the counterparty's request.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

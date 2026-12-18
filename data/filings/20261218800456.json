@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800456",
+ "rcept_dt": "20261218",
+ "corp_code": "00174527",
+ "corp_name": "HS화성",
+ "corp_name_eng": "HS HWASUNG CO., LTD.",
+ "stock_code": "002460",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800456",
+ "summary": {
+  "headline": "HS Hwasung wins KRW 76.1bn apartment construction contract in Ansan, Gyeonggi",
+  "what_happened": "On Dec 18, 2026, HS Hwasung signed a construction contract for the Ansan Jangsang A-12BL apartment project (Lot 1) with the Public Procurement Service, on behalf of the end user Korea Land & Housing Corporation. The project is located in Jangsang-dong, Sangnok-gu, Ansan-si, Gyeonggi-do, with a contract period from Dec 18, 2026 to Dec 3, 2029. Payment is made on a progress-payment basis, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 76.1bn"
+   },
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 117.0bn"
+   },
+   {
+    "label": "Company's stake in the contract",
+    "value": "65%"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "11.5%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 659.5bn"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea report new orders that a company has won, which can indicate future revenue for the contract period. Investors typically look at the contract size relative to recent revenue, and the filing notes that amounts and periods may change as construction progresses.",
+  "company_short": "HS Hwasung"
+ }
+}

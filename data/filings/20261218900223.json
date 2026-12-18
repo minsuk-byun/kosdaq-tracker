@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900223",
+ "rcept_dt": "20261218",
+ "corp_code": "01157846",
+ "corp_name": "바이오포트",
+ "corp_name_eng": "BIO PORT KOREA, INC.",
+ "stock_code": "188040",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900223",
+ "summary": {
+  "headline": "BIO PORT KOREA cancels 204,371 treasury common shares worth KRW 1.0bn",
+  "what_happened": "On Dec 18, 2026, the board of BIO PORT KOREA, INC. resolved to cancel 204,371 common shares that the company had previously acquired as treasury stock, with a scheduled cancellation amount of KRW 1,001,995,500. The cancellation is scheduled for Dec 24, 2026 and is described as part of the company's shareholder value enhancement and shareholder return policy.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "204,371"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 1.0bn"
+   },
+   {
+    "label": "Total issued common shares (as of Dec 18, 2026)",
+    "value": "4,679,308"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "4,474,937"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share cancellations reduce the total number of issued shares, which can change each remaining shareholder's proportional stake, while the company's capital stock is unchanged. Such filings are typically disclosed as part of shareholder return policies.",
+  "company_short": "BIO PORT KOREA"
+ }
+}

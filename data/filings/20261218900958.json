@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900958",
+ "rcept_dt": "20261218",
+ "corp_code": "00131504",
+ "corp_name": "서한",
+ "corp_name_eng": "Seohan",
+ "stock_code": "011370",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900958",
+ "summary": {
+  "headline": "Seohan wins KRW 120.3bn apartment construction contract in Namyangju from Korea Land & Housing Corp.",
+  "what_happened": "Seohan signed a single supply contract on Dec 18, 2026, to build apartment blocks A-5BL and A-8BL in the Jinjeop 2A area of Namyangju, Gyeonggi-do, with the Korea Land & Housing Corporation as counterparty. The contract is unconditional, with a total value of KRW 120.29bn excluding VAT, and runs from Dec 30, 2026 to Nov 21, 2029 (about 34 months from construction start, which may shift). The filing notes that Seohan holds a 70% stake in this joint project with two other construction firms, Ilshin Construction and Dongwha Construction.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (unconditional, excl. VAT)",
+    "value": "KRW 120.29bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 645.11bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "18.65%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2026 to Nov 21, 2029"
+   },
+   {
+    "label": "Seohan's stake in the project",
+    "value": "70%"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean rules show a company's new order intake and can indicate future revenue visibility for shareholders. Investors typically weigh the contract size against the company's recent revenue and the project's payment and timing terms.",
+  "company_short": "Seohan"
+ }
+}

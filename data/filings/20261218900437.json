@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900437",
+ "rcept_dt": "20261218",
+ "corp_code": "00108001",
+ "corp_name": "남화토건",
+ "corp_name_eng": "Nam Hwa Construction Company, Limited",
+ "stock_code": "091590",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900437",
+ "summary": {
+  "headline": "Nam Hwa Construction amends KRW 31.0bn railway contract value, now 41.08% of sales",
+  "what_happened": "Nam Hwa Construction Company, Limited filed a corrected report on Dec 17, 2026 amending the contract value of its single supply contract for the Honam High-Speed Railway Phase 2 (Gomakwon-Mokpo) Section 5 construction works. The contract value total was revised from KRW 30.675bn to KRW 30.960bn, and the counterparty is the Korea Rail Network Authority. The contract period runs from Jun 29, 2021 to Nov 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract value total",
+    "value": "KRW 30.96bn"
+   },
+   {
+    "label": "Previous contract value total",
+    "value": "KRW 30.675bn"
+   },
+   {
+    "label": "Share of recent sales (revised)",
+    "value": "41.08%"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Nov 30, 2027"
+   },
+   {
+    "label": "Company's stake in total works",
+    "value": "12%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts in Korean filings typically reflect changes in contract value during the project, such as adjustments in construction scope or cost, and they show how a contract's size relative to the company's revenue is reported. Such filings are generally used by shareholders to track changes in disclosed contract values and their share of sales.",
+  "company_short": "Nam Hwa Construction"
+ }
+}

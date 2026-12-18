@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800900",
+ "rcept_dt": "20261218",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends KRW 160.3bn Songsan Green City South supply contract",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure on Dec 18, 2026 for a construction contract (Songsan Green City South Development Works, Section 1), changing the contract amount from KRW 151.8bn to KRW 160.3bn. The company states the amount is its share (85.44%) of a total contract value of KRW 187.6bn, including VAT, with the counterparty being Korea Water Resources Corporation (K-water).",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 160.3bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 151.8bn"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 187.6bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as revised)",
+    "value": "7.04%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 13, 2017 to Oct 29, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply contract disclosures typically reflect changes in contract value or terms that companies must report to shareholders, and contracts above a certain share of revenue are closely watched as indicators of order backlog. Investors generally review the revised amount, the contract period, and any change in the company's share to understand how the filing affects the company's disclosed order book.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900263",
+ "rcept_dt": "20261218",
+ "corp_code": "00397058",
+ "corp_name": "엠게임",
+ "corp_name_eng": "MGAME CORP.",
+ "stock_code": "058630",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900263",
+ "summary": {
+  "headline": "MGAME CORP. to cancel 416,834 treasury common shares, worth KRW 1.86bn at book price",
+  "what_happened": "On Dec 18, 2026, MGAME CORP.'s board resolved to cancel 416,834 common shares that the company had already acquired as treasury stock between Jun 30, 2026 and Jul 24, 2026. The cancellation is scheduled for Dec 28, 2026, and is described as a measure to enhance shareholder value and stabilize the share price; after cancellation, common shares outstanding are expected to be 18,355,740.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "416,834"
+   },
+   {
+    "label": "Common shares outstanding before cancellation",
+    "value": "18,772,574"
+   },
+   {
+    "label": "Expected common shares outstanding after cancellation",
+    "value": "18,355,740"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 1.86bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation of treasury stock reduces the total number of issued shares, which can change each remaining shareholder's proportional ownership, while the share capital itself is unchanged in this case. Such filings are generally made to return repurchased shares to a retired state and are often cited as a shareholder-value measure.",
+  "company_short": "MGAME"
+ }
+}

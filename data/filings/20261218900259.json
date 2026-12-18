@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900259",
+ "rcept_dt": "20261218",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900259",
+ "summary": {
+  "headline": "SEBO Manufacturing Engineering wins KRW 37.7bn Giheung piping contract from Samsung C&T",
+  "what_happened": "SEBO Manufacturing Engineering Corporation disclosed a single supply contract for piping construction work in Giheung, South Korea, with Samsung C&T as the counterparty. The contract was signed on Dec 18, 2026, and runs from Dec 21, 2026 to Dec 31, 2028. The company states the contract is not conditional, and that it includes a down payment or advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 37.74bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.27%"
+   },
+   {
+    "label": "Company's recent revenue (2025 consolidated)",
+    "value": "KRW 715.79bn"
+   },
+   {
+    "label": "Counterparty's recent revenue (2025 consolidated)",
+    "value": "KRW 40,742.24bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 31, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically made voluntarily or under exchange rules to inform investors of significant new orders relative to a company's revenue. Such filings generally indicate the size and duration of contracted work, which investors may consider when assessing a company's future revenue visibility.",
+  "company_short": "SEBO Manufacturing Engineering"
+ }
+}

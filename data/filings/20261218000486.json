@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218000486",
+ "rcept_dt": "20261218",
+ "corp_code": "00766106",
+ "corp_name": "엣지파운드리",
+ "corp_name_eng": "Edge Foundry Co.,Ltd",
+ "stock_code": "105550",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000486",
+ "summary": {
+  "headline": "Edge Foundry extends maturity of KRW 8bn convertible bond to Dec 31, 2026",
+  "what_happened": "Edge Foundry Co., Ltd (formerly TruWin) filed a correction to its convertible bond disclosure, stating that the maturity of the remaining KRW 8bn balance of its 15th unsecured private placement convertible bond was extended from Dec 18, 2026 to Dec 31, 2026 with the bondholder's consent. Interest of 5% per annum applies to the extended period and is payable at maturity; the conversion right was not extended and has expired.",
+  "key_numbers": [
+   {
+    "label": "Original issue amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Remaining balance before maturity",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Extended maturity date",
+    "value": "Dec 31, 2026 (previously Dec 18, 2026)"
+   },
+   {
+    "label": "Interest rate during extension",
+    "value": "5% per annum"
+   }
+  ],
+  "why_it_matters": "In Korea, a maturity extension of a convertible bond typically means the issuer must still repay principal and accrued interest on the new date, and any conversion rights that lapse without extension are no longer available to bondholders. Such filings are generally disclosed so shareholders can track the timing of a company's debt obligations and potential dilution.",
+  "company_short": "Edge Foundry"
+ }
+}

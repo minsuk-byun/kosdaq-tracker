@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261218000469",
+ "rcept_dt": "20261218",
+ "corp_code": "00626011",
+ "corp_name": "아이텍",
+ "corp_name_eng": "ITEK, Inc.",
+ "stock_code": "119830",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000469",
+ "summary": {
+  "headline": "ITEK to issue 28,436,000 new shares in rights offering, raising KRW 90bn",
+  "what_happened": "ITEK, Inc.'s board approved on Dec 18, 2026 a rights offering of 28,436,000 new common shares at a par value of KRW 500 per share. Existing shareholders of record on the scheduled Jan 29, 2027 allotment date are allocated 1.0688743203 new shares per share held, with unsubscribed shares offered to the general public. The company plans to use the proceeds mainly for working capital (KRW 89,999,940,000).",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "28,436,000 shares"
+   },
+   {
+    "label": "Planned use of proceeds (operating funds)",
+    "value": "KRW 89,999,940,000 (KRW 90bn)"
+   },
+   {
+    "label": "Scheduled offering price (provisional)",
+    "value": "KRW 3,165 per share"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "26,746,684 common shares"
+   },
+   {
+    "label": "Allotment ratio for existing shareholders",
+    "value": "1.0688743203 new shares per share held"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Mar 18, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings give existing shareholders the first right to buy newly issued shares, typically at a discount to market price, and the issuance of new shares increases the total number of shares outstanding, which can dilute the ownership percentage of shareholders who do not participate. The final issue price is set later and depends on market prices in the period before subscription.",
+  "company_short": "ITEK"
+ }
+}

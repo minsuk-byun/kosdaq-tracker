@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900684",
+ "rcept_dt": "20261218",
+ "corp_code": "01228515",
+ "corp_name": "앱튼",
+ "corp_name_eng": "APTN Inc.",
+ "stock_code": "270520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900684",
+ "summary": {
+  "headline": "APTN Inc. amends filing: 3rd-party rights issue payment dates in GPCR stake acquisition moved to 2027",
+  "what_happened": "APTN Inc. amended its filing on the acquisition of shares in (주)지피씨알 (GPCR), a Korean biotech company focused on new drug research, through third-party paid-in capital increases. The amendment changes the payment dates for the tranches and moves the scheduled acquisition date from Apr 10, 2027 to Aug 10, 2027, with the stated reason being a change in payment dates. The filing states the acquisition would give APTN 12.15% ownership and make it the largest shareholder of GPCR.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 9,999,997,000 (about KRW 10bn)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "1,428,571 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "12.15%"
+   },
+   {
+    "label": "Scheduled acquisition date (amended)",
+    "value": "Aug 10, 2027 (previously Apr 10, 2027)"
+   },
+   {
+    "label": "Equity as % of APTN's equity",
+    "value": "10.51% (based on 2025 consolidated financial statements)"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to share acquisition filings typically clarify timing changes, such as payment schedules, and do not themselves change the size of the deal. Shareholders usually look at such filings to understand the timing and scope of investments into other companies and how they may affect the investing company's finances and strategy.",
+  "company_short": "APTN Inc."
+ }
+}

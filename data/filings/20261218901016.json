@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218901016",
+ "rcept_dt": "20261218",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218901016",
+ "summary": {
+  "headline": "RYUK-IL C&S. largest shareholder changes to Coffee Smith FC Co. via share transfer; stake 14.76%",
+  "what_happened": "On Dec 18, 2026, the largest shareholder of RYUK-IL C&S., Ltd. changed from Heo Jung-hye and related parties to Coffee Smith FC Co., following the execution of a share sale and purchase agreement that changes the largest shareholder, along with its amendments. Coffee Smith FC Co.'s stake after the change is 2,607,362 shares, or 14.76%, based on 17,663,618 issued shares. The filing states the new shareholder's purpose is to participate in management, with a new director appointed at an extraordinary shareholders' meeting held on Dec 16, 2026.",
+  "key_numbers": [
+   {
+    "label": "Former largest shareholder stake (Heo Jung-hye et al.)",
+    "value": "31.25% (5,521,401 shares)"
+   },
+   {
+    "label": "New largest shareholder stake (Coffee Smith FC Co.)",
+    "value": "14.76% (2,607,362 shares)"
+   },
+   {
+    "label": "Funds used for acquisition (self-funded)",
+    "value": "KRW 6.44bn"
+   },
+   {
+    "label": "Issued shares used as the basis for percentages",
+    "value": "17,663,618 shares"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a change in the largest shareholder usually signals a possible shift in control or management direction, and the new holder may appoint directors or change the company's management structure. Shareholders typically look to later disclosures such as major-holding reports and director appointment filings for further details.",
+  "company_short": "RYUK-IL C&S."
+ }
+}

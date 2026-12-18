@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261218900924",
+ "rcept_dt": "20261218",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900924",
+ "summary": {
+  "headline": "DongwonDevelopment amends Tongyeong Beopsong industrial complex contract; end date extended to Dec 31, 2027; KRW 41bn",
+  "what_happened": "DongwonDevelopment filed a corrected notice of a single supply contract for the Tongyeong Beopsong general industrial complex development project, with the reason for correction being a change in the construction period. The contract end date was changed from Dec 31, 2026 to Dec 31, 2027, and the contract, signed on Nov 29, 2011, is with the related party Dongsam Co., Ltd.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (incl. VAT)",
+    "value": "KRW 41bn"
+   },
+   {
+    "label": "Recent revenue of company",
+    "value": "KRW 106.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "38.41%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report the scale of a company's large contracts and any changes to their terms, such as schedule extensions, which can affect the timing of revenue recognition. Shareholders typically use such filings to understand a company's order backlog and project timelines.",
+  "company_short": "DongwonDevelopment"
+ }
+}

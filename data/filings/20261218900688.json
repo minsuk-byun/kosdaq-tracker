@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900688",
+ "rcept_dt": "20261218",
+ "corp_code": "00925374",
+ "corp_name": "윤성에프앤씨",
+ "corp_name_eng": "YUNSUNG F&C Co.,Ltd",
+ "stock_code": "372170",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900688",
+ "summary": {
+  "headline": "YUNSUNG F&C signs KRW 37.5bn battery mixing system supply deal with Geumyang, extends end date to Jul 31, 2027",
+  "what_happened": "YUNSUNG F&C Co.,Ltd filed a correction to its single supply contract disclosure, changing the contract period end date from Dec 31, 2026 to Jul 31, 2027. The contract, with counterparty Geumyang Co., Ltd, covers a secondary battery mixing system for domestic supply, with a confirmed contract amount of KRW 37.5bn (excluding VAT), and is structured as a 15% down payment, 75% interim payment and 10% balance.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 37.5bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "11.99%"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jul 31, 2027"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Apr 30, 2024"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of a company's significant sales commitments and their size relative to revenue. Amendments to contract periods are common when customer production schedules change, and they can affect the timing of when the contract revenue is recognized.",
+  "company_short": "YUNSUNG F&C"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218900926",
+ "rcept_dt": "20261218",
+ "corp_code": "01011368",
+ "corp_name": "에이치브이엠",
+ "corp_name_eng": "HVM CO.,LTD.",
+ "stock_code": "295310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900926",
+ "summary": {
+  "headline": "HVM CO.,LTD. Signs Super Alloy Supply Contract Worth KRW 18.9bn, Amended Term to Nov 30, 2027",
+  "what_happened": "HVM CO.,LTD. filed a corrected disclosure for a single supply contract for Super Alloy and specialty alloys with an overseas aerospace metals distributor, dated Oct 29, 2026. The amendment changed the confirmed contract amount and the contract period end date, which is now Nov 30, 2027 (previously May 31, 2027, under the corrected figures shown in the filing). The company states the USD 14,172,411 contract value was converted at KRW 1,336.30/USD, and that the counterparty's identity was withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 18,938,592,748 (approx. KRW 18.9bn)"
+   },
+   {
+    "label": "Contract value in USD",
+    "value": "USD 14,172,411"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "28.47% (recent revenue KRW 66,531,544,743, approx. KRW 66.5bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 29, 2026 to Nov 30, 2027"
+   },
+   {
+    "label": "Reason for amendment",
+    "value": "Changes to order and contract amount and contract period end date"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a new order relative to recent revenue, which helps shareholders gauge the scale of a company's pipeline. Amendments to such filings typically reflect updated order terms or timing, so investors usually compare the corrected figures against the original disclosure.",
+  "company_short": "HVM"
+ }
+}

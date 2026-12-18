@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218800650",
+ "rcept_dt": "20261218",
+ "corp_code": "00114552",
+ "corp_name": "도화엔지니어링",
+ "corp_name_eng": "DOHWA ENGINEERING Co., Ltd.",
+ "stock_code": "002150",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800650",
+ "summary": {
+  "headline": "DOHWA ENGINEERING signs KRW 38.17bn Peru airport PMO services contract (Chinchero)",
+  "what_happened": "DOHWA ENGINEERING filed a correction to its earlier self-disclosure of a single supply contract for services in the Chinchero New Airport construction PMO project in Cusco, Peru, with the Peru Ministry of Transport and Communications as counterparty. The contract was signed on Oct 24, 2019, and runs from Nov 1, 2019 to Jun 30, 2028; the filing states the correction was made to fill in the original disclosure date, with the original filing dated Oct 25, 2019.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 38.17bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.48%"
+   },
+   {
+    "label": "Total contract amount (incl. VAT)",
+    "value": "USD 76,148,003"
+   },
+   {
+    "label": "Company stake (per JV agreement)",
+    "value": "42.71%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 1, 2019 to Jun 30, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed in Korea show a company's order backlog and its share of revenue from a given project, which can be relevant to shareholders when assessing future revenue visibility. Such filings are also often corrected to update details, and the stated amounts and stake can change as projects progress.",
+  "company_short": "DOHWA ENGINEERING"
+ }
+}
