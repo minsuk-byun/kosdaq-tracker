@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800416",
+ "rcept_dt": "20261221",
+ "corp_code": "00156150",
+ "corp_name": "엑시큐어하이트론",
+ "corp_name_eng": "EXICURE HITRON INC.",
+ "stock_code": "019490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800416",
+ "summary": {
+  "headline": "EXICURE HITRON extends AI fire & safety system supply contract to Dec 31, 2027; KRW 4bn value",
+  "what_happened": "EXICURE HITRON INC. amended its single supply contract with Mirae E&C Co., Ltd. for an AI fire and safety management system, extending the contract period from December 31, 2026 to December 31, 2027. The original contract was signed on May 13, 2024, and the amendment was filed on December 21, 2026 due to the contract period extension.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "May 13, 2024"
+   },
+   {
+    "label": "Recent revenue (2023 financial statements)",
+    "value": "KRW 5.5bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "72.67%"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules show a company's specific contracted orders and their scale relative to recent revenue; contract period extensions and amendments indicate the timeline or scope has changed and that contract amounts or terms may still shift as projects progress.",
+  "company_short": "EXICURE HITRON"
+ }
+}

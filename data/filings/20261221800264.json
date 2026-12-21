@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800264",
+ "rcept_dt": "20261221",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800264",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 68.2bn railway construction contract (Gyeongbu line Daejeon North link)",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for its single supply contract for the Gyeongbu High-Speed Line safety-vulnerable section (Daejeon North connection line) Section 1 construction project, with the National Railway Authority as the counterparty. The correction, filed on Dec 21, 2026, updates the contract amount to KRW 68.2bn (28.68% of recent revenue) from the previously reported KRW 59.5bn (24.99%), citing a contract change; the total contract value is stated as KRW 151.7bn, of which the company's 45% share is applied. The contract period runs from Oct 6, 2021 to Oct 5, 2029, and the contract was signed on Oct 5, 2021.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company's 45% share, VAT incl.)",
+    "value": "KRW 68.2bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 59.5bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "28.68%"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 151.7bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 6, 2021 to Oct 5, 2029"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction to a major supply contract disclosure typically reflects a change in the contract amount or terms after the original filing, and shareholders usually use such filings to update their understanding of the scale of a company's order backlog. Changes in contract value can also indicate revisions to project scope or costs that may affect future revenue recognition.",
+  "company_short": "Namkwang E&C"
+ }
+}

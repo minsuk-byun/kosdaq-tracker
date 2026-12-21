@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900653",
+ "rcept_dt": "20261221",
+ "corp_code": "00492894",
+ "corp_name": "젬백스",
+ "corp_name_eng": "GemVax & KAEL Co.,Ltd.",
+ "stock_code": "082270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900653",
+ "summary": {
+  "headline": "GemVax & KAEL: largest shareholder pledges shares as collateral; loan total cut to KRW 44.61bn",
+  "what_happened": "On Dec 21, 2026, GemVax & KAEL amended a filing dated Dec 15, 2026 concerning a share pledge agreement that involves a change of largest shareholder. The amendment reflects a partial repayment and extension of a previously disclosed secured loan (entry no. 4, Hana Bank), reducing the total loan amount from KRW 44.64bn to KRW 44.61bn. The pledgor is (주)젬앤컴퍼니, which holds 5,433,132 shares (11.95%) as of the filing date.",
+  "key_numbers": [
+   {
+    "label": "Total loan amount (corrected)",
+    "value": "KRW 44.61bn (previously KRW 44.64bn)"
+   },
+   {
+    "label": "Total secured collateral amount",
+    "value": "KRW 66.77bn"
+   },
+   {
+    "label": "Shares held by largest shareholder",
+    "value": "5,433,132 shares (11.95%)"
+   },
+   {
+    "label": "Cumulative pledge agreements",
+    "value": "11 agreements covering 5,429,489 shares"
+   },
+   {
+    "label": "Latest pledge agreement date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "When a largest shareholder pledges its shares as loan collateral, shareholders in Korea generally watch for the risk that a default could lead to enforcement and transfer of those shares, which may change control of the company. Such filings are also typically disclosed to inform investors of the extent of pledged holdings.",
+  "company_short": "GemVax & KAEL"
+ }
+}

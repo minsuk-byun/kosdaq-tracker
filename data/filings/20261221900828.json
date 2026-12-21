@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900828",
+ "rcept_dt": "20261221",
+ "corp_code": "01203808",
+ "corp_name": "AP시스템",
+ "corp_name_eng": "Advanced Process Systems Corporation",
+ "stock_code": "265520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900828",
+ "summary": {
+  "headline": "AP Systems to acquire 728,458 NexTin shares for KRW 17.0bn in cash, lifting stake to 16.29%",
+  "what_happened": "AP Systems (AP시스템) filed a corrected disclosure on a cash acquisition of 728,458 common shares of NexTin Co., Ltd., a related company, for a total of KRW 17,009,494,300, with the acquisition scheduled for Dec 21, 2026. The corrected filing changed the acquisition amount from KRW 17,337,300,400 to KRW 17,009,494,300 because the final amount is calculated using the closing price on the acquisition date rather than the board-resolution date. After the acquisition, AP Systems would hold 1,706,458 shares, or 16.29%, of NexTin, with the stated purpose of strengthening semiconductor business cooperation.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount (corrected)",
+    "value": "KRW 17.0bn (previously KRW 17.3bn)"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "728,458 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "1,706,458 shares, 16.29%"
+   },
+   {
+    "label": "Acquisition amount as % of equity",
+    "value": "4.63%"
+   },
+   {
+    "label": "Acquisition date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to acquisition disclosures in Korea typically reflect changes in the final transaction value, often because the price is set at a different reference date than originally estimated. For shareholders, such filings generally indicate how much capital is being committed to an investment in another company and how that affects the investing company's ownership stake.",
+  "company_short": "AP Systems"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000224",
+ "rcept_dt": "20261221",
+ "corp_code": "00626011",
+ "corp_name": "아이텍",
+ "corp_name_eng": "ITEK, Inc.",
+ "stock_code": "119830",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000224",
+ "summary": {
+  "headline": "ITEK, Inc. approves rights offering of 28,436,000 shares, KRW 90bn for debt repayment",
+  "what_happened": "On Dec 18, 2026, ITEK's board approved a rights offering of 28,436,000 new common shares at a par value of KRW 500 per share. Existing shareholders are allocated 1.0688743203 new shares per existing share, with any unsubscribed shares offered to the general public, and the funds are designated for debt repayment. A correction filed on Dec 21, 2026 changed the stated use of the KRW 89,999,940,000 proceeds from operating funds to debt repayment funds.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "28,436,000 shares"
+   },
+   {
+    "label": "Use of proceeds (debt repayment)",
+    "value": "KRW 89,999,940,000 (approx. KRW 90bn)"
+   },
+   {
+    "label": "Planned issue price (per share)",
+    "value": "KRW 3,165"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Shareholder allocation ratio",
+    "value": "1.0688743203 new shares per existing share"
+   },
+   {
+    "label": "Payment date",
+    "value": "Mar 18, 2027"
+   }
+  ],
+  "why_it_matters": "A rights offering gives existing shareholders the first right to subscribe to new shares, usually in proportion to their holdings, and any shares not taken up may be sold to the public. Such offerings can dilute the ownership of shareholders who do not participate, and the final issue price is often set at a discount to the market price under Korean rules.",
+  "company_short": "ITEK"
+ }
+}

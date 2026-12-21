@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000212",
+ "rcept_dt": "20261221",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000212",
+ "summary": {
+  "headline": "CMES Robotics issues KRW 10bn convertible bonds in private placement, Dec 1, 2026 board decision",
+  "what_happened": "On Dec 1, 2026, CMES Robotics Inc.'s board approved the issuance of a KRW 10bn private, non-guaranteed convertible bond maturing Dec 22, 2031, with a 0.0% coupon and a conversion price of KRW 25,000 per share. The filing is a corrected version that updates the Korea Investment-Kukmin Growth Fund No. 1 (managing partner Korea Investment Partners) as an investor, which was approved by the Small and Medium Business Ministry on Dec 16, 2026, and changes the call option notice periods and the use of proceeds wording.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 25,000 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "400,000 shares (3.27% of total shares outstanding, as stated)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 22, 2031"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "116.1184% of bond face value"
+   },
+   {
+    "label": "Call option size",
+    "value": "Up to KRW 2.7bn (27%)"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to future share issuance if bondholders convert, which may dilute existing shareholders' ownership, and the conversion price can be adjusted if the share price falls under the terms stated in the filing. Call options and put options in such bonds can affect when and how much capital the issuer may receive or redeem.",
+  "company_short": "CMES Robotics"
+ }
+}

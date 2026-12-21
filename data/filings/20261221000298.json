@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000298",
+ "rcept_dt": "20261221",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000298",
+ "summary": {
+  "headline": "KwangjinInd issues KRW 7bn convertible bonds to private investor (amended dates)",
+  "what_happened": "KwangjinInd filed a corrected notice on Dec 21, 2026 amending its July 2, 2026 convertible bond issuance decision. The amendment moves the payment date to Jan 28, 2027 and the maturity date to Jan 28, 2030, with the conversion period now running from Jan 28, 2028 to Dec 27, 2029. The bonds, KRW 7bn in total, are privately placed with the investor S&YG Sustainable Growth Fund No.2.",
+  "key_numbers": [
+   {
+    "label": "Total bond amount",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,702 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "4,112,808 common shares"
+   },
+   {
+    "label": "Maturity date (as amended)",
+    "value": "Jan 28, 2030"
+   },
+   {
+    "label": "Payment date (as amended)",
+    "value": "Jan 28, 2027"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and their terms (conversion price, timing, and early redemption or call rights) determine how and when that could occur. Corrections to schedules like these are typically administrative adjustments to payment and maturity dates.",
+  "company_short": "KwangjinInd"
+ }
+}

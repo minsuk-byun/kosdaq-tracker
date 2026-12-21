@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800410",
+ "rcept_dt": "20261221",
+ "corp_code": "00121969",
+ "corp_name": "에쓰씨엔지니어링",
+ "corp_name_eng": "SC ENGINEERING CO., LTD",
+ "stock_code": "023960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800410",
+ "summary": {
+  "headline": "SC Engineering amends Cheonan 3rd plant EPC contract to KRW 40.99bn",
+  "what_happened": "SC Engineering Co., Ltd. filed a corrected disclosure of a single supply contract for the Cheonan 3rd Plant Mt. Halla EPC construction project with DuPont Specialty Materials Korea. The contract amount was revised from KRW 37.68bn to KRW 40.99bn following a change agreement, with the contract running from May 6, 2026 to Nov 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 40.99bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 37.68bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "23.79% (revised), previously 21.87%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 172.32bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 6, 2026 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to large supply contracts in Korea typically reflect changes to contract value after amendments, which can affect a company's expected order backlog and revenue visibility. Shareholders generally look at such filings to understand the size and timing of contracted work relative to recent sales.",
+  "company_short": "SC Engineering"
+ }
+}

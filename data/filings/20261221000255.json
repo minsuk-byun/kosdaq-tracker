@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000255",
+ "rcept_dt": "20261221",
+ "corp_code": "01397903",
+ "corp_name": "엔젠바이오",
+ "corp_name_eng": "NGeneBio Co., Ltd.",
+ "stock_code": "354200",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000255",
+ "summary": {
+  "headline": "NGeneBio to issue 2,000,000 new shares to a third party at KRW 1,000 each, KRW 2bn raised",
+  "what_happened": "On Nov 10, 2026, NGeneBio's board resolved a third-party allotment rights offering of 2,000,000 new common shares at KRW 1,000 per share, with the proceeds designated for repaying debt. The sole allottee is SH Healthcare Investment Fund No. 1, the company's largest shareholder, and the shares will be held for one year after issuance. The payment date was amended from Dec 21, 2026 to Dec 29, 2026, and the listing date of the new shares was moved from Jan 7, 2027 to Jan 14, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "2,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,000"
+   },
+   {
+    "label": "Amount allocated to debt repayment",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares (amended)",
+    "value": "Jan 14, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders pro rata, which can dilute the ownership stake of current shareholders depending on the number of shares issued relative to shares outstanding. Corrections to payment or listing dates are typically administrative changes that shift the timing of when new shares become tradable.",
+  "company_short": "NGeneBio"
+ }
+}

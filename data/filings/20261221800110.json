@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800110",
+ "rcept_dt": "20261221",
+ "corp_code": "00136271",
+ "corp_name": "신성이엔지",
+ "corp_name_eng": "SHINSUNG E&G Co.,LTD.",
+ "stock_code": "011930",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800110",
+ "summary": {
+  "headline": "SHINSUNG E&G wins KRW 33.1bn P5 office building construction contract from Samsung C&T",
+  "what_happened": "SHINSUNG E&G Co., Ltd. signed a single supply contract for general construction of the P5 office building in Pyeongtaek, Gyeonggi Province, with Samsung C&T Corporation, dated Dec 21, 2026. The contract period runs from Dec 22, 2026 to Jul 31, 2028, with payment terms including a 10% advance payment and monthly progress payments in cash.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excluding VAT)",
+    "value": "KRW 33.1bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "5.83%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 567.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Jul 31, 2028"
+   },
+   {
+    "label": "Advance payment",
+    "value": "10%"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report the size of a new order relative to a company's recent revenue, giving shareholders a sense of the contract's scale and the expected duration of work. The filing notes that contract amounts and construction periods may change as the project progresses.",
+  "company_short": "SHINSUNG E&G"
+ }
+}

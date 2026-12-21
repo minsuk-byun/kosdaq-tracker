@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000365",
+ "rcept_dt": "20261221",
+ "corp_code": "01015160",
+ "corp_name": "PS일렉트로닉스",
+ "corp_name_eng": "Pentastone Electronics, Inc.",
+ "stock_code": "332570",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000365",
+ "summary": {
+  "headline": "Pentastone Electronics issues KRW 26bn zero-coupon convertible bonds via private placement",
+  "what_happened": "On Dec 21, 2026, Pentastone Electronics, Inc. (피에스일렉트로닉스) resolved to issue its 11th series of unguaranteed private convertible bonds (채권형 신종자본증권) with a total face value of KRW 26bn, with a 0.0% coupon, payment and subscription on Dec 29, 2026, and maturity on Dec 29, 2056. The bonds are convertible into 3,201,181 common shares at a conversion price of KRW 8,122 per share, with conversion permitted from Dec 29, 2027, and the proceeds are designated for operating funds.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 26bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 8,122 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,201,181 shares"
+   },
+   {
+    "label": "Coupon rate (initial)",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 29, 2056"
+   },
+   {
+    "label": "Call option cap",
+    "value": "30% of face value"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and their terms (conversion price, interest rate, call options) determine the extent of that effect. Shareholders in Korea typically review these terms and the stated use of proceeds, since private placements are generally subject to fewer disclosure requirements than public offerings.",
+  "company_short": "Pentastone Electronics"
+ }
+}

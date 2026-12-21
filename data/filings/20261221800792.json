@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221800792",
+ "rcept_dt": "20261221",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800792",
+ "summary": {
+  "headline": "Kolon Corporation subsidiary Kolon Global amends Yeosu road construction contract to KRW 121.4bn",
+  "what_happened": "Kolon Global, a subsidiary of Kolon Corporation, filed a corrected disclosure for a public works contract for the Gukdo Route 77 Yeosu Hwataé-Baeg-ya road construction project (Section 2), with the National Land Transportation Ministry's Iksan Regional Land Management Office as counterparty. The contract amount was increased through a change agreement, and the filing states the project was 65.9% complete as of December 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (as amended, incl. VAT)",
+    "value": "KRW 121.4bn"
+   },
+   {
+    "label": "Contract amount (previously reported)",
+    "value": "KRW 117.8bn"
+   },
+   {
+    "label": "Share of revenue (as amended)",
+    "value": "4.67%"
+   },
+   {
+    "label": "Project completion rate (Dec 21, 2026)",
+    "value": "65.9%"
+   },
+   {
+    "label": "Total project contract amount (incl. VAT)",
+    "value": "KRW 218.4bn"
+   },
+   {
+    "label": "Company's stake in total project",
+    "value": "approx. 55.59%"
+   }
+  ],
+  "why_it_matters": "In Korea, disclosures of large supply or construction contracts and amendments inform shareholders about changes in a company's order backlog and expected future revenue. Upward contract amendments are typically disclosed so investors can track how project scope and value evolve over time.",
+  "company_short": "Kolon Corporation"
+ }
+}

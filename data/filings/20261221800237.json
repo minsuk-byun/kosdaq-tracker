@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800237",
+ "rcept_dt": "20261221",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800237",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends Busan Opera House contract to KRW 256.9bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a correction to its single-sales/supply contract disclosure, reporting that a change contract was signed for the Busan Opera House construction project ordered by the Public Procurement Service (Busan Metropolitan City). The contract amount was revised from KRW 226.88bn to KRW 256.91bn, and the contract period end date was extended from Dec 31, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (before correction)",
+    "value": "KRW 226.88bn"
+   },
+   {
+    "label": "Contract amount (after correction)",
+    "value": "KRW 256.91bn"
+   },
+   {
+    "label": "Share of recent revenue (after correction)",
+    "value": "10.48%"
+   },
+   {
+    "label": "Contract period end (after correction)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Contract signed",
+    "value": "May 18, 2018"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures of this type report the size and duration of a company's major orders, which shareholders often use to gauge future revenue visibility. Amendments to contract value or period are typically disclosed so investors can update their understanding of the order's scale and timing.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

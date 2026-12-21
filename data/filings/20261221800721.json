@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800721",
+ "rcept_dt": "20261221",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800721",
+ "summary": {
+  "headline": "KolonGlobal amends road construction contract (Yeosu, Hwataek-Baeya) to KRW 121.4bn",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure for a public works contract for the Hwataek-Baeya road construction project (Section 2) in Yeosu, South Jeolla Province, with the Iksan Regional Land Management Office of the Ministry of Land, Infrastructure and Transport. The contract amount was increased from KRW 117.8bn to KRW 121.4bn following a change contract, and the project was 65.9% complete as of Dec 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 121.4bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 117.8bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "4.67%"
+   },
+   {
+    "label": "Project completion rate (as of Dec 21, 2026)",
+    "value": "65.9%"
+   },
+   {
+    "label": "Company's share of total contract value",
+    "value": "approx. 55.59%"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes in contract value from amendments or scope adjustments, which can affect the expected revenue recognized from a project. Shareholders generally look at such disclosures to understand changes to the size and timing of a company's order backlog.",
+  "company_short": "KolonGlobal"
+ }
+}

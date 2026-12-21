@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000389",
+ "rcept_dt": "20261222",
+ "corp_code": "00618410",
+ "corp_name": "KS인더스트리",
+ "corp_name_eng": "KS Industry Co., Ltd.",
+ "stock_code": "101000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000389",
+ "summary": {
+  "headline": "KS Industry issues KRW 7bn convertible bonds (Round 19); conversion price reset to KRW 842",
+  "what_happened": "KS Industry Co., Ltd. filed a corrected disclosure (amended on Dec 21, 2026) for its decision to issue the 19th round of unsecured, non-guaranteed private convertible bonds with a total face value of KRW 7bn, with proceeds designated as operating funds. The amendment changed the conversion price from KRW 1,623 to KRW 842 per share and raised the number of shares issuable on conversion from 4,313,000 to 8,313,539, with total potential dilution against outstanding shares rising from 50.76% to 91.12% when combined with the existing 15th-round CB.",
+  "key_numbers": [
+   {
+    "label": "Bond issue size (face value)",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Conversion price (as amended)",
+    "value": "KRW 842 per share (previously KRW 1,623)"
+   },
+   {
+    "label": "Shares issuable on conversion (as amended)",
+    "value": "8,313,539 shares (82.37% of total shares)"
+   },
+   {
+    "label": "Combined dilution incl. 15th-round CB (as amended)",
+    "value": "91.12% (previously 50.76%)"
+   },
+   {
+    "label": "Maturity date / interest",
+    "value": "Dec 24, 2029; 0% coupon, 3% yield to maturity"
+   }
+  ],
+  "why_it_matters": "Convertible bond issues allow holders to convert debt into new common shares at a set price, so conversion can increase the number of shares outstanding and dilute existing shareholders' ownership percentage. Price-adjustment clauses determine how much further dilution can occur if the share price falls.",
+  "company_short": "KS Industry"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800453",
+ "rcept_dt": "20261221",
+ "corp_code": "00156354",
+ "corp_name": "지엠비코리아",
+ "corp_name_eng": "GMB Korea Corp.",
+ "stock_code": "013870",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800453",
+ "summary": {
+  "headline": "GMB Korea wins KRW 106.8bn electric water pump supply contract with GM Korea (13.6% of revenue)",
+  "what_happened": "GMB Korea Corp. disclosed a supply contract for electric water pumps for gasoline engine cooling, to be delivered to GM Korea's domestic plants, with a contract amount of KRW 106,839,660,487 (excluding VAT), signed on Dec 18, 2026. The contract runs from Jul 1, 2029 to Dec 31, 2036, with payment of 100% after each month's completed delivery and no advance payment. The filing notes the amount is an estimate based on expected volumes and may change with progress under the framework agreement.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 106.84bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "13.6%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 787.27bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2029 to Dec 31, 2036"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Dec 18, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea typically inform shareholders of a company's new customer commitments and their scale relative to revenue, but contract amounts are often estimates tied to expected volumes and can change as orders are executed.",
+  "company_short": "GMB Korea"
+ }
+}

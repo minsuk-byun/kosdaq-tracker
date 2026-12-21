@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900256",
+ "rcept_dt": "20261221",
+ "corp_code": "01169434",
+ "corp_name": "오가닉티코스메틱",
+ "corp_name_eng": "ORGANIC TEA COSMETICS HOLDINGS COMPANY LIMITED",
+ "stock_code": "900300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900256",
+ "summary": {
+  "headline": "Organic Tea Cosmetics amends subsidiary's KRW 33.0bn China tea supply deal after overachievement",
+  "what_happened": "Organic Tea Cosmetics Holdings filed a corrected disclosure for a single supply contract signed by its subsidiary Namping Shiai Daily Goods Co. The corrected confirmed contract amount is KRW 33,012,941,352 (up from KRW 32,591,842,560), reflecting additional orders from the customer Guangdong Qutong Trading Co., and the contract end date was changed from Dec 31, 2026 to Dec 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Corrected confirmed contract amount",
+    "value": "KRW 33.01bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 32.59bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "22.32%"
+   },
+   {
+    "label": "Contract total in RMB",
+    "value": "RMB 153,007,700"
+   },
+   {
+    "label": "Fulfilment rate vs. initial contract",
+    "value": "101.29%"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections show the size and terms of a company's sales agreements, and corrections typically update figures after orders change. Shareholders generally use such filings to understand revenue exposure to specific customers and contract periods.",
+  "company_short": "Organic Tea Cosmetics"
+ }
+}

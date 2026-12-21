@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900126",
+ "rcept_dt": "20261221",
+ "corp_code": "00540447",
+ "corp_name": "유니테스트",
+ "corp_name_eng": "UniTestInc.",
+ "stock_code": "086390",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900126",
+ "summary": {
+  "headline": "UniTestInc. signs KRW 35.6bn semiconductor test equipment supply deal with SK hynix",
+  "what_happened": "UniTestInc. signed a single supply contract for semiconductor inspection equipment (HBM4 wafer tester) with SK hynix, a domestic counterparty in South Korea. The contract was signed on Dec 18, 2026, with a contract period from Dec 18, 2026 to Jun 15, 2027, and is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 35.6bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "32.34%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 110.2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 to Jun 15, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after equipment delivery, 10% after setup completion"
+   }
+  ],
+  "why_it_matters": "Major supply contracts disclosed under Korean rules are contracts large enough to be material relative to a company's recent revenue, and filings like this typically inform shareholders about the scale and counterparty of a company's business relationships. The filing alone does not indicate its effect on future earnings.",
+  "company_short": "UniTestInc."
+ }
+}

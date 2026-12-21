@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261221900303",
+ "rcept_dt": "20261221",
+ "corp_code": "01139965",
+ "corp_name": "스튜디오미르",
+ "corp_name_eng": "Studio Mir Co., LTD.",
+ "stock_code": "408900",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900303",
+ "summary": {
+  "headline": "Studio Mir signs animation production contract with Riot Games; amount withheld until Jul 20, 2029",
+  "what_happened": "Studio Mir Co., LTD. disclosed on Dec 21, 2026 a single supply contract to produce animation for Riot Games, Inc., a game company, with contract signing dated Dec 19, 2026. The contract period runs from Jan 1, 2027 to Jul 20, 2029, and the contract amount has been withheld from disclosure until Jul 20, 2029 on grounds of confidentiality for business reasons.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed (to be made public after Jul 20, 2029)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Jul 20, 2029"
+   },
+   {
+    "label": "Signing date",
+    "value": "Dec 19, 2026"
+   },
+   {
+    "label": "Most recent revenue (FY2025 consolidated)",
+    "value": "KRW 16.39bn"
+   }
+  ],
+  "why_it_matters": "In Korea, major supply contract filings report the counterparty, scope and period of a deal that may materially affect a company's future revenue, and they are often compared against the company's recent revenue. Where the contract amount is withheld, shareholders generally have less information about the deal's size until the disclosure deadline passes.",
+  "company_short": "Studio Mir"
+ }
+}

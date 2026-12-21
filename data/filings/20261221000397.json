@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000397",
+ "rcept_dt": "20261222",
+ "corp_code": "01228515",
+ "corp_name": "앱튼",
+ "corp_name_eng": "APTN Inc.",
+ "stock_code": "270520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000397",
+ "summary": {
+  "headline": "APTN Inc. amends rights offering: 8,424,599 new shares to Bitmax at KRW 2,374, KRW 20bn debt repayment",
+  "what_happened": "APTN Inc. (Korean name 앱튼) filed a corrected material-event report on a third-party allotment rights offering of 8,424,599 new common shares at KRW 2,374 per share, to be paid in on Dec 30, 2026. The correction reflects a 9:1 free capital reduction with an effective date of Dec 17, 2026, and changes the allottee from Dorothy New Technology Fund No. 81 and others to Bitmax Co., Ltd., which would become the largest shareholder after payment. The stated purpose is debt repayment, with the filing listing KRW 19,999,998,026 for repaying the 9th private convertible bond.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "8,424,599 shares"
+   },
+   {
+    "label": "New share issue price",
+    "value": "KRW 2,374 per share"
+   },
+   {
+    "label": "Debt repayment funding",
+    "value": "KRW 19,999,998,026 (approx. KRW 20bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Free capital reduction ratio",
+    "value": "9:1, effective Dec 17, 2026"
+   },
+   {
+    "label": "Shares locked up",
+    "value": "Entire issue held for 1 year with KSD"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing holders' stakes and may change the controlling shareholder if the allottee acquires a large block. Corrected filings and changes to allottee or pricing are common in such deals, and shareholders typically review the stated use of proceeds and the lock-up terms.",
+  "company_short": "APTN Inc."
+ }
+}

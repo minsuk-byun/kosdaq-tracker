@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900254",
+ "rcept_dt": "20261221",
+ "corp_code": "01169434",
+ "corp_name": "오가닉티코스메틱",
+ "corp_name_eng": "ORGANIC TEA COSMETICS HOLDINGS COMPANY LIMITED",
+ "stock_code": "900300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900254",
+ "summary": {
+  "headline": "Organic Tea Cosmetics subsidiary amends supply deal with China distributor to KRW 21.7bn after overfulfilment",
+  "what_happened": "On Dec 21, 2026, Organic Tea Cosmetics Holdings filed a corrected disclosure of a single supply contract signed by its subsidiary 남평식애일용품 (Nanping Shiai Daily Goods) with distributor 하남구주통의약 (Henan Jiutong Pharmaceutical) for baby cosmetics, daily goods, shoes and clothing sold in China. The correction was made because the counterparty's additional orders pushed the final transaction amount to 104,065,846 RMB, or KRW 21.73bn, with the contract period end date revised from Dec 31, 2026 to Dec 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Final contract amount",
+    "value": "KRW 21.73bn (104,065,846 RMB)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 20.90bn (100,058,806 RMB)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.19%"
+   },
+   {
+    "label": "Fulfilment vs. original contract",
+    "value": "104.00%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to major supply contract disclosures typically reflect changes in contract value or terms, such as additional orders or revised schedules, and help shareholders track the scale of a subsidiary's sales agreements relative to company revenue. Investors usually read these filings to understand how much of a company's business a given contract represents.",
+  "company_short": "Organic Tea Cosmetics"
+ }
+}

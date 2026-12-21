@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221900437",
+ "rcept_dt": "20261221",
+ "corp_code": "00366942",
+ "corp_name": "미코",
+ "corp_name_eng": "MiCo Ltd.",
+ "stock_code": "059090",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)(자회사의 주요경영사항)              (제6회차)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900437",
+ "summary": {
+  "headline": "MiCo Ltd. (subsidiary KoMiCo) issues KRW 150bn private convertible bonds due 2031",
+  "what_happened": "On Dec 21, 2026, the board of KoMiCo Co., Ltd., a subsidiary of MiCo Ltd., approved the issuance of its 6th series of zero-coupon, unsecured, private convertible bonds with a total face value of KRW 150bn, maturing on Dec 29, 2031. The bonds are convertible into KoMiCo common shares at a conversion price of KRW 17,370 per share, and the filing states the conversion would issue 8,635,578 shares, equal to 16.81% of the total shares outstanding. Funds are earmarked for facility investment (KRW 70bn), operating funds (KRW 50bn), and repayment of debt (KRW 30bn), with the bonds subscribed by MiCo Ltd. and financed through borrowings from lenders such as New Begin First Co., Ltd.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 150bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 17,370 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "8,635,578 shares (16.81% of total shares outstanding)"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 29, 2031"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 70bn facilities, KRW 50bn operating funds, KRW 30bn debt repayment"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and the conversion price and share count set out how many shares could be issued. Investors in Korea typically review the conversion terms, put and call options, and the intended use of proceeds to understand potential future share issuance.",
+  "company_short": "MiCo Ltd."
+ }
+}

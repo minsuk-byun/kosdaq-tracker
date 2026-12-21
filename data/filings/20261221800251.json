@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800251",
+ "rcept_dt": "20261221",
+ "corp_code": "00122056",
+ "corp_name": "미창석유공업",
+ "corp_name_eng": "MICHANG OIL IND CO.,LTD",
+ "stock_code": "003650",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800251",
+ "summary": {
+  "headline": "Michang Oil Ind to cancel 226,693 treasury common shares, carrying value KRW 17.0bn",
+  "what_happened": "On Dec 21, 2026, the board of Michang Oil Ind Co., Ltd. resolved to cancel 226,693 common shares that it had already acquired as treasury stock, under the proviso of Article 343(1) of the Commercial Act. The scheduled cancellation date is Jan 18, 2027, which may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "226,693 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "1,739,672 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Scheduled cancellation amount (carrying value)",
+    "value": "KRW 17.0bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "When a Korean company cancels treasury shares, the total number of issued shares falls while share capital stays the same, which changes each remaining shareholder's proportional stake. Such cancellations are generally a capital-structure step that the company takes after buying back its own shares, and the cancellation itself does not by default change a shareholder's economic position.",
+  "company_short": "Michang Oil Industrial"
+ }
+}

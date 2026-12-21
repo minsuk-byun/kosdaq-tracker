@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000376",
+ "rcept_dt": "20261221",
+ "corp_code": "01015160",
+ "corp_name": "PS일렉트로닉스",
+ "corp_name_eng": "Pentastone Electronics, Inc.",
+ "stock_code": "332570",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(교환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000376",
+ "summary": {
+  "headline": "PS Electronics issues KRW 3.32bn exchangeable bonds (14th series) in private placement, due Dec 29, 2031",
+  "what_happened": "PS Electronics' board approved on Dec 21, 2026 the issuance of its 14th series of unregistered, unsecured private exchangeable bonds with a total face value of KRW 3.32bn, zero coupon, maturing Dec 29, 2031. The bonds are exchangeable into 108,476 shares of Hana Micron Co., Ltd. common stock at an exchange price of KRW 30,650 per share, with subscription and payment both on Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 3.32bn"
+   },
+   {
+    "label": "Exchange price per share",
+    "value": "KRW 30,650"
+   },
+   {
+    "label": "Underlying shares for exchange (Hana Micron common stock)",
+    "value": "108,476 shares"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 29, 2031"
+   },
+   {
+    "label": "Use of proceeds (operating funds)",
+    "value": "KRW 3.32bn"
+   }
+  ],
+  "why_it_matters": "Exchangeable bonds give holders the right to convert debt into shares of another listed company, so their issuance can signal financing needs and may lead to future share transfers or dilution-related effects for the issuer's shareholders, depending on conversion terms. Shareholders in Korea typically review the exchange price, put and call options, and the intended use of funds described in such filings.",
+  "company_short": "PS Electronics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000378",
+ "rcept_dt": "20261221",
+ "corp_code": "01116502",
+ "corp_name": "아티스트컴퍼니",
+ "corp_name_eng": "Artist Company Inc.",
+ "stock_code": "321820",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(영업양도결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000378",
+ "summary": {
+  "headline": "Artist Company Inc. corrects business transfer filing; buyer has not paid final KRW 2bn, deal not closed",
+  "what_happened": "Artist Company Inc. filed a correction to its business transfer decision for its platform business, which had been agreed with Rainbow8 Co., Ltd. The buyer did not pay the third installment of KRW 2bn on the scheduled closing date of Dec 21, 2026, so the transfer did not close; the buyer proposed a mutual cancellation, which the company rejected, and the transfer reference date was moved to Dec 24, 2026. The company plans to take legal action if payment is not made and will re-disclose by Jan 29, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total transfer price",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Amount received to date",
+    "value": "KRW 3bn (first KRW 1bn, second KRW 2bn)"
+   },
+   {
+    "label": "Unpaid third installment",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Transfer reference date (revised)",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Planned re-disclosure deadline",
+    "value": "Jan 29, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a business transfer decision is a material event that can change a company's asset and revenue structure, and shareholders may have appraisal rights to demand a buyout of their shares if they opposed the transfer. When a deal is delayed or its closing is disputed, companies usually disclose updates, and the outcome can lead to cancellation, changed terms, or legal claims.",
+  "company_short": "Artist Company"
+ }
+}

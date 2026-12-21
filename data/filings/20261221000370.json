@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000370",
+ "rcept_dt": "20261221",
+ "corp_code": "01015160",
+ "corp_name": "PS일렉트로닉스",
+ "corp_name_eng": "Pentastone Electronics, Inc.",
+ "stock_code": "332570",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(교환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000370",
+ "summary": {
+  "headline": "Pentastone Electronics issues KRW 16bn 0% exchangeable bonds due 2031 (private placement)",
+  "what_happened": "On Dec 21, 2026, Pentastone Electronics, Inc. (PS일렉트로닉스) board approved the issuance of its 12th series of unsecured, bearer-form private exchangeable bonds with a total face value of KRW 16bn, carrying a 0% coupon and maturing on Dec 29, 2031. The bonds are exchangeable into shares of Doosan Tesna common stock at an exchange price of KRW 87,400 per share, with subscription and payment both set for Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 16bn"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 29, 2031"
+   },
+   {
+    "label": "Exchange price",
+    "value": "KRW 87,400 per share"
+   },
+   {
+    "label": "Shares underlying exchange (Doosan Tesna common stock)",
+    "value": "183,066 shares"
+   },
+   {
+    "label": "Stated use of funds",
+    "value": "Operating funds: KRW 16bn (facilities/infrastructure, overseas subsidiary setup and operations, general operations)"
+   }
+  ],
+  "why_it_matters": "Exchangeable bonds are debt securities that can be converted into shares of another listed company, so their issuance can signal a company's financing choices and may affect its balance sheet and the holdings of its shareholders over time. Terms such as put and call options, exchange price adjustments and the holder's ability to exchange are typically defined in the filing and determine how the bonds may be settled.",
+  "company_short": "Pentastone Electronics"
+ }
+}

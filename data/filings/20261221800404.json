@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800404",
+ "rcept_dt": "20261221",
+ "corp_code": "00174527",
+ "corp_name": "HS화성",
+ "corp_name_eng": "HS HWASUNG CO., LTD.",
+ "stock_code": "002460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800404",
+ "summary": {
+  "headline": "HS HWASUNG: Corrected supply contract for Gwangju Metro Line 2 Phase 1 Section 6, KRW 26.7bn",
+  "what_happened": "HS HWASUNG CO., LTD. filed a corrected disclosure for a single supply contract for the Gwangju Metro Line 2 Phase 1 Section 6 construction work. The correction changes the contracting party to the Jeonnam-Gwangju Integrated Special City Urban Railway Construction Headquarters and extends the contract end date from Dec 31, 2026 to May 31, 2027. The contract amount is KRW 26.7bn, including VAT, reflecting the company's 24% share of the total contract amount of KRW 111.2bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, incl. VAT)",
+    "value": "KRW 26.7bn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 111.2bn"
+   },
+   {
+    "label": "Company share of total contract",
+    "value": "24%"
+   },
+   {
+    "label": "Contract amount vs. latest revenue",
+    "value": "6.4% (latest revenue KRW 419.3bn, per 2020 year-end financial statements)"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "May 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply or construction contracts above a set share of recent annual revenue are required under Korean exchange rules and give shareholders information on a company's major orders. Corrections like this one typically update counterparty names or contract periods, and the economic effect depends on the contract's size relative to the company's revenue and on how the work progresses.",
+  "company_short": "HS HWASUNG"
+ }
+}

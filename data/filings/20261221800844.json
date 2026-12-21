@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800844",
+ "rcept_dt": "20261221",
+ "corp_code": "00104786",
+ "corp_name": "미래아이앤지",
+ "corp_name_eng": "MiraeING.Co.,Ltd.",
+ "stock_code": "007120",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800844",
+ "summary": {
+  "headline": "MiraeING signs KRW 666m supply contract with Shinhan Bank for SWIFT filtering system upgrade",
+  "what_happened": "On Dec 21, 2026, MiraeING Co., Ltd. disclosed a supply contract with Shinhan Bank for an upgrade of its SWIFT message filtering system (SafeWatch) for overseas branches. The contract is to be delivered in Korea, runs from Dec 21, 2026 to Jun 30, 2027, and the contract amount excludes VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 666m"
+   },
+   {
+    "label": "Recent revenue (as of end-2025)",
+    "value": "KRW 14.13bn"
+   },
+   {
+    "label": "Contract as share of recent revenue",
+    "value": "4.71%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "No advance payment; paid after inspection is completed"
+   }
+  ],
+  "why_it_matters": "Disclosures of supply contracts like this one generally inform shareholders about a company's order flow and the scale of individual deals relative to its revenue. Contracts of this type are typically assessed by comparing their size with the company's recent sales.",
+  "company_short": "MiraeING"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000149",
+ "rcept_dt": "20261221",
+ "corp_code": "00152260",
+ "corp_name": "카스",
+ "corp_name_eng": "Cas",
+ "stock_code": "016920",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000149",
+ "summary": {
+  "headline": "Cas to buy back up to KRW 600m of its common shares from Dec 22, 2026 to Mar 21, 2027",
+  "what_happened": "Cas Inc. resolved on Dec 21, 2026 to acquire treasury shares, planning to buy 592,300 common shares for an expected amount of KRW 600m through direct on-exchange purchases via Shinhan Investment Corp. The acquisition period runs from Dec 22, 2026 to Mar 21, 2027, and the stated purpose is share price stabilization and enhancing shareholder value. The filing notes the actual amount and number of shares may change with future share price movements.",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "592,300 shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 600m"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 22, 2026 to Mar 21, 2027"
+   },
+   {
+    "label": "Treasury shares held before resolution (common, per filing)",
+    "value": "3,824,051 shares (14.88%)"
+   },
+   {
+    "label": "Maximum daily buy order volume",
+    "value": "59,230 common shares"
+   }
+  ],
+  "why_it_matters": "A share buyback by a Korean listed company generally means the company is repurchasing its own shares on the open market, which can reduce the number of shares outstanding and is often aimed at supporting the share price or returning value to shareholders. Shareholders should note that the actual amount and quantity bought can differ from the plan depending on market prices.",
+  "company_short": "Cas"
+ }
+}

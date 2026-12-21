@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000137",
+ "rcept_dt": "20261221",
+ "corp_code": "00417167",
+ "corp_name": "풍원정밀",
+ "corp_name_eng": "POONGWON PRECISION Co.,Ltd.",
+ "stock_code": "371950",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000137",
+ "summary": {
+  "headline": "Poongwon Precision issues KRW 20bn private convertible bonds (5th series), due Dec 29, 2056",
+  "what_happened": "On Dec 18, 2026, Poongwon Precision's board resolved to issue its 5th series of unguaranteed, privately placed convertible bonds with a total face value of KRW 20bn, subscription and payment both on Dec 29, 2026. The bonds carry a 4.0% coupon and convert into 6,246,096 common shares at KRW 3,202 per share, with conversion possible from Dec 29, 2027. This filing is a correction (amendment) of the original submission dated Dec 18, 2026, which listed a different entity name for the subscriber.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 3,202"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "6,246,096 shares (22.14% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.0% / 9.0%"
+   },
+   {
+    "label": "Use of funds",
+    "value": "KRW 8bn facilities, KRW 8bn operating, KRW 4bn debt repayment"
+   }
+  ],
+  "why_it_matters": "Convertible bonds issued to private investors can lead to new shares being issued if holders convert, which may dilute existing shareholders' ownership and affect per-share value. Terms such as conversion price adjustments and early redemption or put/call rights determine how and when that dilution could occur.",
+  "company_short": "Poongwon Precision"
+ }
+}

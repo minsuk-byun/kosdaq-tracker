@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800317",
+ "rcept_dt": "20261221",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800317",
+ "summary": {
+  "headline": "Samho Development revises Dongbu Expressway underground project contract to KRW 97.2bn (26.86% of revenue)",
+  "what_happened": "Samho Development filed a corrected disclosure for its civil works contract on the Dongbu Expressway underground conversion private investment project (shaft and main tunnel), with Hyundai Engineering & Construction as the counterparty. The contract amount was revised from KRW 81.44bn to KRW 97.20bn due to design changes, with the contract period running from Nov 27, 2024 to Sep 1, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 97.2bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 81.44bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "26.86%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 27, 2024 – Sep 1, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Nov 27, 2024"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes in contract value, often due to design or scope changes, which can affect a company's expected revenue from the project. Shareholders generally look at the revised amount relative to recent revenue and the contract timeline, noting that figures may change as construction progresses.",
+  "company_short": "Samho Development"
+ }
+}

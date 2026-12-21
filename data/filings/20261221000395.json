@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000395",
+ "rcept_dt": "20261222",
+ "corp_code": "01228515",
+ "corp_name": "앱튼",
+ "corp_name_eng": "APTN Inc.",
+ "stock_code": "270520",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000395",
+ "summary": {
+  "headline": "APTN Inc. resolves KRW 11.7bn third-party rights offering of 4,928,390 new shares at KRW 2,374",
+  "what_happened": "On Dec 21, 2026, APTN Inc.'s board approved a third-party allotment rights offering of 4,928,390 new common shares at KRW 2,374 per share, with payment due Dec 30, 2026. The shares will be allotted to Bitmax Co., Ltd., with the proceeds designated for operating funds, and the filing states that Bitmax will become the largest shareholder after payment is completed. All newly issued shares will be held in custody for one year.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "4,928,390"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,374"
+   },
+   {
+    "label": "Funds allocated to operating funds",
+    "value": "KRW 11.7bn"
+   },
+   {
+    "label": "Shares outstanding before the offering",
+    "value": "4,447,434"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically add new shares issued to selected investors instead of existing shareholders, which can dilute existing holdings and may change the controlling shareholder. Shareholders in Korea usually review the issue price, the allottee's identity, and any custody or lock-up terms to understand the potential impact.",
+  "company_short": "APTN Inc."
+ }
+}

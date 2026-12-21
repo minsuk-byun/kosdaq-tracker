@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000108",
+ "rcept_dt": "20261221",
+ "corp_code": "00303703",
+ "corp_name": "CS",
+ "corp_name_eng": "CS CORPORATION",
+ "stock_code": "065770",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000108",
+ "summary": {
+  "headline": "CS Corp to absorb wholly owned Mirae Information Technology in small-scale merger, no new shares issued",
+  "what_happened": "CS Corporation's board on Dec 21, 2026 approved absorbing its wholly owned subsidiary Mirae Information Technology Co., Ltd. through a small-scale merger in which CS survives and Mirae is dissolved without liquidation. The merger ratio is 1.0000000:0.0000000 and no new shares are issued; the merger date is set for Feb 28, 2027.",
+  "key_numbers": [
+   {
+    "label": "CS ownership of Mirae Information Technology",
+    "value": "100.0%"
+   },
+   {
+    "label": "Merger ratio (CS : Mirae)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Mirae total assets (FY2025)",
+    "value": "KRW 17.44bn"
+   },
+   {
+    "label": "Mirae revenue (FY2025)",
+    "value": "KRW 34.09bn"
+   },
+   {
+    "label": "Mirae net income (FY2025)",
+    "value": "KRW 1.72bn"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, mergers of a parent with its wholly owned subsidiary typically involve internal restructuring with no new share issuance, so shareholding and control usually remain unchanged; however, shareholders should review the procedures, since a 20% shareholder objection could prevent the small-scale route and change the timetable.",
+  "company_short": "CS Corp"
+ }
+}

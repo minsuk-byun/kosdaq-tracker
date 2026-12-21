@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261221900180",
+ "rcept_dt": "20261221",
+ "corp_code": "01689035",
+ "corp_name": "민테크",
+ "corp_name_eng": "Mintech Co., Ltd.",
+ "stock_code": "452200",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900180",
+ "summary": {
+  "headline": "Mintech signs KRW 3.4bn SOFC test-system supply contract with Pureun Technology Energy",
+  "what_happened": "On Dec 21, 2026, Mintech Co., Ltd. signed a single supply contract for an SOFC stack module performance-evaluation electrochemical test system with Pureun Technology Energy Co., Ltd. in South Korea. The contract is a fixed-amount agreement (no conditional amount) running from Dec 21, 2026 to Dec 13, 2027, with payment due in cash within 7 days after the buyer receives the payment from its ordering agency; the filing notes that specific delivery timing and location will be set by the buyer's individual purchase orders.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 3.4bn"
+   },
+   {
+    "label": "Recent revenue (as disclosed) of Mintech",
+    "value": "KRW 21,016,073,455"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "16.18%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 13, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are required when a contract is large relative to a company's revenue, so they give shareholders a view of the size and timing of expected business. Such filings are typically a statement of contracted, not yet recognized, sales, and their effect depends on delivery, payment and the company's overall results.",
+  "company_short": "Mintech"
+ }
+}

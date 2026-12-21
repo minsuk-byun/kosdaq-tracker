@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000155",
+ "rcept_dt": "20261221",
+ "corp_code": "00997812",
+ "corp_name": "코미코",
+ "corp_name_eng": "KoMiCo Ltd.",
+ "stock_code": "183300",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155",
+ "summary": {
+  "headline": "KoMiCo Ltd. issues KRW 150bn private convertible bonds due 2031 at KRW 17,370 conversion price",
+  "what_happened": "On Dec 21, 2026, KoMiCo Ltd.'s board approved the issuance of its 6th series of unsecured, private, 0.0% convertible bonds with a total face value of KRW 150bn, maturing Dec 29, 2031, and subscribed by its largest shareholder, 주식회사 미코. The bonds are convertible into common shares at KRW 17,370 per share, with conversion permitted from Dec 29, 2027 to Nov 29, 2031, and the bonds carry put options from Dec 29, 2028 and call options granted to four financial investors.",
+  "key_numbers": [
+   {
+    "label": "Total bond issuance (face value)",
+    "value": "KRW 150bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 17,370 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "8,635,578 shares (16.81% of total shares)"
+   },
+   {
+    "label": "Use of funds: facilities",
+    "value": "KRW 70bn"
+   },
+   {
+    "label": "Use of funds: operating / debt repayment",
+    "value": "KRW 50bn operating; KRW 30bn debt repayment"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new common shares, and their terms (conversion price, put and call options) determine when and how such dilution could occur. Investors typically review the conversion terms and the stated use of proceeds in such filings.",
+  "company_short": "KoMiCo"
+ }
+}

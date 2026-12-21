@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261218000497",
+ "rcept_dt": "20261221",
+ "corp_code": "00118345",
+ "corp_name": "디아이동일",
+ "corp_name_eng": "DI DONG IL CORPORATION",
+ "stock_code": "001530",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
+ "summary": {
+  "headline": "DI DONG IL announces KRW 10.1bn third-party rights offering to Aniai, Inc. at KRW 24,950/share",
+  "what_happened": "On Dec 18, 2026, DI DONG IL's board resolved a third-party allotment rights offering of 406,052 new common shares at KRW 24,950 per share, to Aniai, Inc. for physical AI and robotics business cooperation. The subscription amount is KRW 10,130,997,400, with payment scheduled for Jan 5, 2027, and the proceeds are designated for acquiring securities of Aniai, Inc.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "406,052 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 24,950"
+   },
+   {
+    "label": "Subscription amount",
+    "value": "KRW 10.13bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 5, 2027"
+   },
+   {
+    "label": "Total issued shares after payment",
+    "value": "21,115,820 common shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea typically give a specific investor new shares, which can dilute existing shareholders' ownership and is often tied to a stated business or strategic purpose. Shareholders generally look at the offering price against the market price, the use of proceeds, and any lock-up on the new shares.",
+  "company_short": "DI DONG IL"
+ }
+}

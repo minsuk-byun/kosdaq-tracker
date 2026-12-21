@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800877",
+ "rcept_dt": "20261221",
+ "corp_code": "00152385",
+ "corp_name": "에이프로젠",
+ "corp_name_eng": "Aprogen, Inc",
+ "stock_code": "007460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800877",
+ "summary": {
+  "headline": "Aprogen subsidiary Aptn to issue 8,424,599 shares via third-party placement, KRW 2,374 per share",
+  "what_happened": "Aptn Inc., a subsidiary of Aprogen, Inc, filed a correction to its material-matters report on a third-party allotment rights offering of 8,424,599 common shares at an issue price of KRW 2,374 per share, with payment scheduled for Dec 30, 2026. The filing states the new shares are to be placed with Bitmax Inc., which will become the largest shareholder after payment is completed, and that all shares will be held for one year. The stated purpose is debt repayment, with KRW 19,999,998,026 allocated to redeem the 9th private convertible bond held by the Largo Brick investment partnership.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "8,424,599 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,374"
+   },
+   {
+    "label": "Debt repayment funding",
+    "value": "KRW 20bn (KRW 19,999,998,026)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Shares before issuance",
+    "value": "4,447,434 common shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea typically issue new shares to selected investors rather than existing shareholders, which can dilute existing holdings and may change the largest shareholder. Share issuances used for debt repayment generally reduce a company's outstanding debt obligations but increase the number of shares outstanding.",
+  "company_short": "Aprogen"
+ }
+}

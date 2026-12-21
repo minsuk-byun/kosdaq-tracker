@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900840",
+ "rcept_dt": "20261221",
+ "corp_code": "00484682",
+ "corp_name": "엘오티베큠",
+ "corp_name_eng": "LOTVacuum.Co.,Ltd.",
+ "stock_code": "083310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900840",
+ "summary": {
+  "headline": "LOT Vacuum to acquire 100,000 convertible preferred shares of LOTCES for KRW 21bn (76.63% stake)",
+  "what_happened": "LOT Vacuum Co., Ltd. decided on Dec 17, 2026 to acquire 100,000 convertible preferred shares of LOTCES Co., Ltd., a subsidiary-related issuer, for KRW 21bn in cash, raising its post-acquisition holding to 260,000 shares, or 76.63%. The filing states the seller is IBK BNW Industrial Competitiveness Growth Private Investment Partnership, and the expected acquisition date is Dec 21, 2026, subject to confirmation or change of the payment date.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 21bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "100,000 convertible preferred shares"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "76.63% (260,000 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "8.61%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "6.51%"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type (acquisitions of other companies' shares) generally disclose a company's investment in another entity, including its size relative to equity and assets, and whether the acquisition changes control or group structure. Shareholders typically use such disclosures to understand how the company is deploying capital and restructuring its subsidiaries.",
+  "company_short": "LOT Vacuum"
+ }
+}

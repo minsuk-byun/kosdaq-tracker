@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900614",
+ "rcept_dt": "20261221",
+ "corp_code": "01230255",
+ "corp_name": "한울앤제주",
+ "corp_name_eng": "HanWool & Jeju, Inc.",
+ "stock_code": "276730",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)              (제3자배정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900614",
+ "summary": {
+  "headline": "HanWool & Jeju: Subsidiary JK Ventures plans KRW 12.5bn third-party rights offering",
+  "what_happened": "On Dec 21, 2026, HanWool & Jeju disclosed that its subsidiary JK Ventures Corp. (주식회사 제이케이벤처스) resolved at a board meeting on Dec 18, 2026 to issue 2,500,000 new common shares at KRW 5,000 per share via a third-party allotment to KPL Private Equity Investment Limited Partnership (케이피엘사모투자 합자회사), with payment due Dec 18, 2026 and proceeds of KRW 12.5bn designated as operating funds. The filing states that after the offering the parent's stake will fall from 100% to about 44%, and JK Ventures will be excluded from the consolidated subsidiaries.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "2,500,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Funds to be raised (operating funds)",
+    "value": "KRW 12.5bn"
+   },
+   {
+    "label": "Parent's stake after offering",
+    "value": "about 44% (from 100%)"
+   },
+   {
+    "label": "Subsidiary's total assets (FY2025 basis)",
+    "value": "KRW 7.94bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment of new shares at a subsidiary typically dilutes the parent's ownership and can lead to the subsidiary being deconsolidated, which changes how the parent's financial results are reported. Such filings are generally used to inform investors of changes in ownership structure and the intended use of newly raised capital.",
+  "company_short": "HanWool & Jeju"
+ }
+}

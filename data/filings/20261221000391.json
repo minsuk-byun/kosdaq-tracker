@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000391",
+ "rcept_dt": "20261222",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000391",
+ "summary": {
+  "headline": "RYUK-IL C&S. announces KRW 15bn 4th convertible bond issuance, 3.0% coupon, due Dec 22, 2029",
+  "what_happened": "RYUK-IL C&S., Ltd. resolved on Nov 27, 2026 to issue its 4th series of unsecured, private-placement convertible bonds with a total face value of KRW 15bn, maturing on Dec 22, 2029. The filing was subsequently amended on Dec 21, 2026, changing the maturity interest rate from 0.0% to 3.0% following an agreement needed for electronic registration at KSD, and the subscribers' deposit payments were deferred pending resolution of a lawsuit filed on Dec 4, 2026 seeking to halt the issuance.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Coupon / maturity interest rate",
+    "value": "3.0%"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 2,474"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 22, 2029"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, convertible bond issuances can lead to future share dilution if bondholders convert into common shares, and a put or call option or early-redemption right can affect how and when cash flows back to the company or investors. Filings of this type also often reveal the intended use of proceeds and the parties involved, which shareholders may review when assessing the company's financing.",
+  "company_short": "RYUK-IL C&S."
+ }
+}

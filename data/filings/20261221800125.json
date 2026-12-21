@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800125",
+ "rcept_dt": "20261221",
+ "corp_code": "00105855",
+ "corp_name": "엘에스일렉트릭",
+ "corp_name_eng": "LS ELECTRIC CO., LTD",
+ "stock_code": "010120",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125",
+ "summary": {
+  "headline": "LS Electric amends Widow Hill BESS supply contract in UK; contract value KRW 121.7bn",
+  "what_happened": "LS Electric Co., Ltd. filed a corrected disclosure for a single supply contract, the Widow Hill BESS project in Burnley, UK, with counterparty BURNLEY BESS LIMITED. The correction changes the contract period end date from Feb 28, 2027 to Sep 30, 2027; the contract was signed on Jan 3, 2024, with a contract amount of KRW 121,729,345,200.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 121.7bn"
+   },
+   {
+    "label": "Contract value vs. recent revenue",
+    "value": "3.6%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Sep 30, 2027 (previously Feb 28, 2027)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jan 3, 2024"
+   },
+   {
+    "label": "Contract amount in GBP",
+    "value": "GBP 74,232,000 (incl. 20% VAT)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type inform shareholders about the size and timing of a company's large orders, and corrections to contract periods can signal changes in project schedules that may be subject to permitting and construction progress. Contract amounts may also be subject to change as projects proceed.",
+  "company_short": "LS Electric"
+ }
+}

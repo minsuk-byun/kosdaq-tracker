@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800794",
+ "rcept_dt": "20261221",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800794",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends KRW 112.7bn Saemangeum reclamation works contract",
+  "what_happened": "Kye-Ryong Construction Industrial amended its disclosure on a public works contract for the Saemangeum reclamation project (agricultural-bio land, Zone 3) in Gunsan, Jeonbuk, awarded by Korea Rural Community Corporation. The filing corrects the contract amount from KRW 111.5bn to KRW 112.7bn, with the company's 60% share stated as the contract value including VAT. The contract period runs from Nov 22, 2021 to Dec 17, 2027.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (company share, incl. VAT)",
+    "value": "KRW 112.7bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 111.5bn"
+   },
+   {
+    "label": "Amended amount as % of recent revenue",
+    "value": "5.12%"
+   },
+   {
+    "label": "Total contract amount (amended, 100% basis)",
+    "value": "KRW 187.9bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 22, 2021 to Dec 17, 2027"
+   }
+  ],
+  "why_it_matters": "Amended contract disclosures in Korea generally indicate a change to a previously reported contract value, often due to adjustments in the agreed scope or amount, and are required so that investors have accurate information on the company's order backlog. Such filings are typically informational updates to existing contracts rather than new business wins.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

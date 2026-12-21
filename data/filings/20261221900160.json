@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900160",
+ "rcept_dt": "20261221",
+ "corp_code": "00574611",
+ "corp_name": "SDN",
+ "corp_name_eng": "SDN Company Ltd.",
+ "stock_code": "099220",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900160",
+ "summary": {
+  "headline": "SDN signs KRW 16.66bn EPC contract for Yunnan BESS project with Ensolve",
+  "what_happened": "SDN Company Ltd. signed an EPC construction contract with Ensolve Co., Ltd. for the Yunnan BESS long-duration ESS project, located in Sinan County, Jeollanam-do (Gwangju integrated special city). The scope covers civil, architectural and electrical design, equipment procurement, construction, grid connection (154kV underground line), commissioning and permit procedures, for a facility of 97.23MW PCS and 645.83MWh batteries. The contract period runs from Dec 18, 2026 to Jun 30, 2028.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 16.66bn"
+   },
+   {
+    "label": "Contract amount as % of SDN's recent revenue",
+    "value": "19.05%"
+   },
+   {
+    "label": "Advance payment",
+    "value": "10% (KRW 1.67bn)"
+   },
+   {
+    "label": "Interim payment",
+    "value": "80% (KRW 13.33bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 to Jun 30, 2028"
+   }
+  ],
+  "why_it_matters": "Major supply contracts disclosed in Korea show a company's newly secured order value relative to its recent sales, and the filing sets out payment terms and the contract period. Such contracts can be subject to adjustment for design changes or supply cost changes, and the timing may shift with permits and construction progress, as the filing notes.",
+  "company_short": "SDN"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800258",
+ "rcept_dt": "20261221",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800258",
+ "summary": {
+  "headline": "Development Advance Solution signs KRW 30.2bn EPC contract for Busan fuel cell power project",
+  "what_happened": "On Dec 21, 2026, Development Advance Solution Co., Ltd. signed a single supply contract, classified as a construction order, for the Busan Myeongji 3rd-stage fuel cell power generation project EPC. The counterparty is Myeongji 3-ho Energy Co., Ltd., a subsidiary of the company established for this project, and the work is scheduled to run from Feb 1, 2027 to Mar 31, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 30.18bn"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 43.12bn"
+   },
+   {
+    "label": "Company's obligation share (joint contract)",
+    "value": "70% of total contract value"
+   },
+   {
+    "label": "Ratio to latest revenue",
+    "value": "11.05% of revenue (based on 2025 year-end consolidated statements)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 1, 2027 to Mar 31, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures report the size of a new order relative to recent revenue, allowing shareholders to gauge its scale and potential effect on future revenue. Contract amounts and periods may change with construction progress, so the filed figures are estimates subject to revision.",
+  "company_short": "Development Advance Solution"
+ }
+}

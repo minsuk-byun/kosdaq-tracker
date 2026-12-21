@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000374",
+ "rcept_dt": "20261221",
+ "corp_code": "01015160",
+ "corp_name": "PS일렉트로닉스",
+ "corp_name_eng": "Pentastone Electronics, Inc.",
+ "stock_code": "332570",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(교환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000374",
+ "summary": {
+  "headline": "Pentastone Electronics issues KRW 977.6m private exchangeable bonds, due Dec 29, 2031",
+  "what_happened": "On Dec 21, 2026, Pentastone Electronics' board approved the issuance of its 13th series of unsecured, private exchangeable bonds totaling KRW 977.6m, with 0% coupon and maturity on Dec 29, 2031. The bonds are exchangeable into 16,000 shares of Haesung DS Co., Ltd. common stock at an exchange price of KRW 61,100 per share, with an exchange period from Jan 9, 2027 to Nov 29, 2031.",
+  "key_numbers": [
+   {
+    "label": "Total bond issuance amount",
+    "value": "KRW 977.6m"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Exchange price per share",
+    "value": "KRW 61,100"
+   },
+   {
+    "label": "Underlying shares for exchange",
+    "value": "16,000 shares of Haesung DS Co., Ltd. common stock"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 29, 2031"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "Operating funds (KRW 977.6m), including infrastructure for business expansion and overseas subsidiary setup"
+   }
+  ],
+  "why_it_matters": "Exchangeable bonds give holders the option to convert debt into shares of another listed company, so they can dilute or create exposure to that underlying company's stock rather than the issuer's own shares. Filings like this typically also include put and call options and price-adjustment terms that determine when and how bonds may be redeemed or converted.",
+  "company_short": "Pentastone Electronics"
+ }
+}

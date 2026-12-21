@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900195",
+ "rcept_dt": "20261221",
+ "corp_code": "00257732",
+ "corp_name": "한국정밀기계",
+ "corp_name_eng": "HNK MACHINE TOOL CO.,LTD.",
+ "stock_code": "101680",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900195",
+ "summary": {
+  "headline": "HNK Machine Tool signs KRW 6.36bn CNC supply contract with Inhwa Jeonggong",
+  "what_happened": "HNK Machine Tool Co., Ltd. disclosed on Dec 21, 2026 that it signed a single supply contract for CNC planomillers and other equipment with Inhwa Jeonggong Co., Ltd., a marine engine parts business, to be supplied from Changwon, Gyeongnam. The fixed contract amount is KRW 6.36bn, with a contract period from Dec 21, 2026 to Mar 20, 2028.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 6.36bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "20.8%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Mar 20, 2028"
+   },
+   {
+    "label": "Payment terms (main equipment)",
+    "value": "60% deposit in cash at signing, 30% interim payment in cash on delivery, 10% balance in cash after installation and trial operation"
+   },
+   {
+    "label": "Option payment terms",
+    "value": "30% deposit in cash at signing, 70% balance in cash on delivery"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures like this one generally show the size of a company's new orders relative to its recent sales, and the payment schedule indicates how quickly cash is expected to come in. Shareholders often use such filings to gauge order flow, though contract amounts and periods can change as the disclosure process proceeds.",
+  "company_short": "HNK Machine Tool"
+ }
+}

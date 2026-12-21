@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261221800418",
+ "rcept_dt": "20261221",
+ "corp_code": "00156150",
+ "corp_name": "엑시큐어하이트론",
+ "corp_name_eng": "EXICURE HITRON INC.",
+ "stock_code": "019490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800418",
+ "summary": {
+  "headline": "EXICURE HITRON: Contract extended to Dec 31, 2027 for KRW 2bn AI safety system supply to Carecare",
+  "what_happened": "EXICURE HITRON INC. filed a corrected disclosure on Dec 21, 2026, for a supply contract for its AI safety management system products with Carecare Inc. The correction extends the contract period end date from Dec 31, 2026 to Dec 31, 2027, as the contract was extended. The original contract was signed on May 7, 2024.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 7, 2024 to Dec 31, 2027"
+   },
+   {
+    "label": "Previous contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Share of latest revenue (2023 financials)",
+    "value": "36.33%"
+   }
+  ],
+  "why_it_matters": "Disclosures of major supply contracts in Korea typically inform shareholders about the size and duration of a company's revenue commitments, and corrections to contract terms such as extensions can change the expected timing of that revenue. Contract amounts and periods may change as work progresses, as the filing itself notes.",
+  "company_short": "EXICURE HITRON"
+ }
+}

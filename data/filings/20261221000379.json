@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000379",
+ "rcept_dt": "20261221",
+ "corp_code": "01015160",
+ "corp_name": "PS일렉트로닉스",
+ "corp_name_eng": "Pentastone Electronics, Inc.",
+ "stock_code": "332570",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000379",
+ "summary": {
+  "headline": "Pentastone Electronics issues KRW 20bn zero-coupon convertible bond to private investor",
+  "what_happened": "On Dec 21, 2026, Pentastone Electronics, Inc. (PS일렉트로닉스) resolved to issue its 15th unsecured, non-guaranteed private convertible bond (bond-type hybrid securities) with a total par value of KRW 20bn, to Paratus Value-Up Private Investment Limited Partnership. The bond carries a 0.0% coupon, matures on Jan 5, 2057, and is convertible into 2,462,447 common shares at KRW 8,122 per share from Jan 5, 2028; the company states the proceeds will fund operating capital.",
+  "key_numbers": [
+   {
+    "label": "Total bond issue amount",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 8,122 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,462,447 shares (5.09% of total shares outstanding)"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0% (rising to 8.0% after 3 years)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 5, 2057"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders later convert into new shares at the stated conversion price. Terms such as call options, conversion price adjustments and early redemption rights determine how and when such dilution or cash flows may occur.",
+  "company_short": "Pentastone Electronics"
+ }
+}

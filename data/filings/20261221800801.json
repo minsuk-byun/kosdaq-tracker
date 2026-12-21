@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221800801",
+ "rcept_dt": "20261221",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800801",
+ "summary": {
+  "headline": "Kyeryong Construction amends contract value for Gangneung–Jeaejin rail project to KRW 149.6bn",
+  "what_happened": "Kyeryong Construction Industrial filed a corrected disclosure on Dec 21, 2026 amending the contract amount for its Gangneung–Jeaejin single-track electrified railway Section 1 construction project, with the contract amount revised from KRW 145.3bn to KRW 149.6bn. The company's share of the total contract is 45%, and the amounts include VAT; the total contract amount was revised from KRW 322.8bn to KRW 332.4bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 149.6bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 145.3bn"
+   },
+   {
+    "label": "Revised total contract amount",
+    "value": "KRW 332.4bn"
+   },
+   {
+    "label": "Company share of total contract",
+    "value": "45%"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.07%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 8, 2023 to Sep 7, 2028"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically reflect changes in contract value after the original disclosure, which may affect a company's expected order backlog and revenue recognition over the project period. Shareholders generally use such filings to track updates to the scale of major contracts.",
+  "company_short": "Kyeryong Construction"
+ }
+}

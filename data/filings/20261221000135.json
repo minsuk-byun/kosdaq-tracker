@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000135",
+ "rcept_dt": "20261221",
+ "corp_code": "00317681",
+ "corp_name": "메타바이오메드",
+ "corp_name_eng": "METABIOMED.CO.,LTD",
+ "stock_code": "059210",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135",
+ "summary": {
+  "headline": "METABIOMED to buy back up to 3.2m shares via tender offer for KRW 17.6bn",
+  "what_happened": "On Dec 21, 2026, METABIOMED's board resolved to acquire up to 3,200,000 ordinary shares through a tender offer (공개매수) at KRW 5,500 per share, with an expected total of KRW 17.6bn. The acquisition period is expected to run from Dec 22, 2026 to Jan 11, 2027, with KB Securities as the brokerage. The company stated it plans to cancel the acquired shares by profit-based retirement within one year after the tender offer ends, though no specific cancellation date has been set.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition (ordinary shares)",
+    "value": "3,200,000 shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 17.6bn"
+   },
+   {
+    "label": "Tender offer price",
+    "value": "KRW 5,500 per share"
+   },
+   {
+    "label": "Treasury shares held before resolution",
+    "value": "285,013 shares (1.07%)"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 22, 2026 to Jan 11, 2027"
+   }
+  ],
+  "why_it_matters": "Share buybacks followed by cancellation are generally aimed at returning value to shareholders by reducing the number of shares outstanding, which can raise each remaining share's claim on the company. Tender offers are a formal method in which the company invites all shareholders to offer shares at a set price, and the final number bought depends on how many shareholders tender.",
+  "company_short": "METABIOMED"
+ }
+}

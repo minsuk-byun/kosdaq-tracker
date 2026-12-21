@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900873",
+ "rcept_dt": "20261221",
+ "corp_code": "01409095",
+ "corp_name": "비트맥스",
+ "corp_name_eng": "BITMAX CO., LTD",
+ "stock_code": "377030",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900873",
+ "summary": {
+  "headline": "Bitmax to acquire 75.02% of APTEN Co., Ltd. via KRW 31.7bn rights issue, Dec 21, 2026",
+  "what_happened": "On Dec 21, 2026, Bitmax's board resolved to acquire 13,352,989 shares of APTEN Co., Ltd. through a third-party allotment paid-in capital increase, for a total acquisition amount of KRW 31.7bn. Following completion, Bitmax would hold 75.02% of APTEN and become its largest shareholder. The planned acquisition date is Dec 30, 2026, and the stated purpose is business expansion and securing a new growth engine.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 31.7bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "13,352,989 shares"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "75.02%"
+   },
+   {
+    "label": "Acquisition amount vs. total assets (Bitmax, latest fiscal year-end)",
+    "value": "29.58%"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Acquisitions of a controlling stake through a third-party allotment capital increase are generally disclosed so shareholders can assess the scale of the investment relative to the company's size and its strategic rationale. Such transactions can affect a company's capital structure, cash position and future business direction.",
+  "company_short": "Bitmax"
+ }
+}

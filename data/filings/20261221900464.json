@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900464",
+ "rcept_dt": "20261221",
+ "corp_code": "00545734",
+ "corp_name": "아미코젠",
+ "corp_name_eng": "Amicogen, Inc.",
+ "stock_code": "092040",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900464",
+ "summary": {
+  "headline": "Amicogen: largest shareholder changes to Doosung Distribution after KRW 8bn rights issue",
+  "what_happened": "Amicogen, Inc. reported a change in its largest shareholder, effective Dec 21, 2026. The change followed completion of payment for a third-party allotment rights issue resolved by the board on Dec 10, 2026, in which Doosung Distribution Co., Ltd. and P&I Holdings Co., Ltd. each acquired 3,600,360 new common shares. Doosung Distribution, with related parties, now holds 8,391,060 shares (10.78%), up from Mapartners Investment Partnership's 2,611,541 shares (3.70%) before the change.",
+  "key_numbers": [
+   {
+    "label": "Previous largest shareholder stake",
+    "value": "2,611,541 shares (3.70%)"
+   },
+   {
+    "label": "New largest shareholder group stake",
+    "value": "8,391,060 shares (10.78%)"
+   },
+   {
+    "label": "Total issue amount (third-party allotment)",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "New share issue price",
+    "value": "KRW 1,111 per share"
+   },
+   {
+    "label": "Change effective date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder typically signals a shift in control or influence over a listed company, which can affect corporate strategy, management appointments and the outlook for minority shareholders. Under Korean rules, such changes must be disclosed promptly so investors can assess the new controlling party's intentions and stake.",
+  "company_short": "Amicogen"
+ }
+}

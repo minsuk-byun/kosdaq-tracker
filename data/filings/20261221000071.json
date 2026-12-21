@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000071",
+ "rcept_dt": "20261221",
+ "corp_code": "01074862",
+ "corp_name": "메가스터디교육",
+ "corp_name_eng": "MegaStudyEdu Co. Ltd",
+ "stock_code": "215200",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071",
+ "summary": {
+  "headline": "MegaStudyEdu signs KRW 10bn share buyback trust contract with Samsung Securities, runs to Jun 21, 2027",
+  "what_happened": "On Dec 21, 2026, MegaStudyEdu's board resolved to enter a share buyback trust contract worth KRW 10bn with Samsung Securities as the contracted institution, for the purpose of stabilizing the share price and enhancing shareholder value. The contract period runs from Dec 21, 2026 to Jun 21, 2027, and the company expects to acquire 251,572 common shares at a planned price of KRW 39,750 per share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jun 21, 2027"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "251,572 common shares"
+   },
+   {
+    "label": "Planned acquisition price per share",
+    "value": "KRW 39,750"
+   },
+   {
+    "label": "Treasury shares held before contract (common)",
+    "value": "531,402 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts are typically entered into to stabilize the share price or return value to shareholders; the company may later cancel repurchased shares or hold them, which can affect the number of shares outstanding. The actual number of shares acquired may differ from the planned figure depending on share price movements.",
+  "company_short": "MegaStudyEdu"
+ }
+}

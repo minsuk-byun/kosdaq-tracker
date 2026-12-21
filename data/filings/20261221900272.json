@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900272",
+ "rcept_dt": "20261221",
+ "corp_code": "01584183",
+ "corp_name": "퀄리타스반도체",
+ "corp_name_eng": "QUALITAS SEMICONDUCTOR CO., LTD.",
+ "stock_code": "432720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900272",
+ "summary": {
+  "headline": "Qualitas Semiconductor signs KRW 2.36bn semiconductor IP licence deal with Korean chipmaker",
+  "what_happened": "Qualitas Semiconductor disclosed a single supply contract for a semiconductor design IP (intellectual property) licence with an undisclosed domestic Korean semiconductor company, at the counterparty's request for confidentiality. The contract period runs from Dec 22, 2025 to Dec 21, 2026, and the total contract value is KRW 2.36bn, of which KRW 2.13bn is firm and KRW 236m is conditional on completion of MPW MTO for the applicable product.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 2.36bn"
+   },
+   {
+    "label": "Firm contract amount",
+    "value": "KRW 2.13bn"
+   },
+   {
+    "label": "Conditional contract amount",
+    "value": "KRW 236m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2025 to Dec 21, 2026"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "38.92%"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report the size of a deal relative to the company's recent revenue, so shareholders can gauge its scale against the business. Conditional amounts depend on future milestones and may not be received, and contract terms can change.",
+  "company_short": "Qualitas Semiconductor"
+ }
+}

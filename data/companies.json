@@ -6558,5 +6558,185 @@
   "est_dt": "19580901",
   "hm_url": "www.hwasung.com",
   "induty_code": "41112"
+ },
+ "01015160": {
+  "corp_name": "(주)피에스일렉트로닉스",
+  "corp_name_eng": "Pentastone Electronics, Inc.",
+  "stock_code": "332570",
+  "corp_cls": "K",
+  "ceo_nm": "유대규",
+  "est_dt": "20061201",
+  "hm_url": "www.pselectronics.co.kr",
+  "induty_code": "26299"
+ },
+ "01596920": {
+  "corp_name": "알지노믹스(주)",
+  "corp_name_eng": "Rznomics Inc.",
+  "stock_code": "476830",
+  "corp_cls": "K",
+  "ceo_nm": "이성욱",
+  "est_dt": "20170829",
+  "hm_url": "www.rznomics.com/",
+  "induty_code": "70113"
+ },
+ "01512575": {
+  "corp_name": "주식회사 코어라인소프트",
+  "corp_name_eng": "Coreline Soft Co., Ltd",
+  "stock_code": "384470",
+  "corp_cls": "K",
+  "ceo_nm": "김진국",
+  "est_dt": "20120917",
+  "hm_url": "www.corelinesoft.com",
+  "induty_code": "58222"
+ },
+ "00300405": {
+  "corp_name": "(주)오리엔트정공",
+  "corp_name_eng": "Orient Precision Industries Inc.",
+  "stock_code": "065500",
+  "corp_cls": "K",
+  "ceo_nm": "장재진, 박영동",
+  "est_dt": "19870625",
+  "hm_url": "www.orientpi.co.kr",
+  "induty_code": "303"
+ },
+ "00541349": {
+  "corp_name": "(주)셀트리온제약",
+  "corp_name_eng": "Celltrion Pharm Inc.",
+  "stock_code": "068760",
+  "corp_cls": "K",
+  "ceo_nm": "유영호",
+  "est_dt": "20001117",
+  "hm_url": "www.celltrionph.com",
+  "induty_code": "212"
+ },
+ "00660750": {
+  "corp_name": "하나머티리얼즈(주)",
+  "corp_name_eng": "Hana Materials Inc.",
+  "stock_code": "166090",
+  "corp_cls": "K",
+  "ceo_nm": "김현주",
+  "est_dt": "20070123",
+  "hm_url": "hanamts.com",
+  "induty_code": "2612"
+ },
+ "00152260": {
+  "corp_name": "(주)카스",
+  "corp_name_eng": "Cas",
+  "stock_code": "016920",
+  "corp_cls": "K",
+  "ceo_nm": "김태인",
+  "est_dt": "19830419",
+  "hm_url": "www.cas.co.kr",
+  "induty_code": "465"
+ },
+ "00997812": {
+  "corp_name": "(주)코미코",
+  "corp_name_eng": "KoMiCo Ltd.",
+  "stock_code": "183300",
+  "corp_cls": "K",
+  "ceo_nm": "최용하",
+  "est_dt": "20130813",
+  "hm_url": "www.komico.com",
+  "induty_code": "29271"
+ },
+ "00303703": {
+  "corp_name": "(주)씨에스",
+  "corp_name_eng": "CS CORPORATION",
+  "stock_code": "065770",
+  "corp_cls": "K",
+  "ceo_nm": "최규훈, 김태연(각자 대표이사)",
+  "est_dt": "19990203",
+  "hm_url": "www.cs-holdings.co.kr",
+  "induty_code": "2642"
+ },
+ "01139965": {
+  "corp_name": "주식회사 스튜디오미르",
+  "corp_name_eng": "Studio Mir Co., LTD.",
+  "stock_code": "408900",
+  "corp_cls": "K",
+  "ceo_nm": "유재명",
+  "est_dt": "20101028",
+  "hm_url": "www.studiomir.co.kr/",
+  "induty_code": "59112"
+ },
+ "00239639": {
+  "corp_name": "(주)삼표시멘트",
+  "corp_name_eng": "SAMPYO Cement Co., Ltd.",
+  "stock_code": "038500",
+  "corp_cls": "K",
+  "ceo_nm": "배동환, 이원진(각자대표)",
+  "est_dt": "19901222",
+  "hm_url": "www.sampyocement.co.kr",
+  "induty_code": "239"
+ },
+ "01169434": {
+  "corp_name": "오가닉티코스메틱스홀딩스컴퍼니리미티드",
+  "corp_name_eng": "ORGANIC TEA COSMETICS HOLDINGS COMPANY LIMITED",
+  "stock_code": "900300",
+  "corp_cls": "K",
+  "ceo_nm": "채정망",
+  "est_dt": "20121127",
+  "hm_url": "",
+  "induty_code": "64992"
+ },
+ "01074862": {
+  "corp_name": "메가스터디교육(주)",
+  "corp_name_eng": "MegaStudyEdu Co. Ltd",
+  "stock_code": "215200",
+  "corp_cls": "K",
+  "ceo_nm": "손성은",
+  "est_dt": "20000712",
+  "hm_url": "www.megastudy.net",
+  "induty_code": "85503"
+ },
+ "01689035": {
+  "corp_name": "주식회사 민테크",
+  "corp_name_eng": "Mintech Co., Ltd.",
+  "stock_code": "452200",
+  "corp_cls": "K",
+  "ceo_nm": "홍영진",
+  "est_dt": "20150616",
+  "hm_url": "www.g-mintech.co.kr",
+  "induty_code": "27212"
+ },
+ "00156354": {
+  "corp_name": "지엠비코리아(주)",
+  "corp_name_eng": "GMB Korea Corp.",
+  "stock_code": "013870",
+  "corp_cls": "Y",
+  "ceo_nm": "정세영, 송병영",
+  "est_dt": "19790320",
+  "hm_url": "www.gmb.co.kr",
+  "induty_code": "303"
+ },
+ "00121969": {
+  "corp_name": "에쓰씨엔지니어링(주)",
+  "corp_name_eng": "SC ENGINEERING CO., LTD",
+  "stock_code": "023960",
+  "corp_cls": "Y",
+  "ceo_nm": "송한규",
+  "est_dt": "19710114",
+  "hm_url": "www.sc-eng.com",
+  "induty_code": "41225"
+ },
+ "00122056": {
+  "corp_name": "미창석유공업(주)",
+  "corp_name_eng": "MICHANG OIL IND CO.,LTD",
+  "stock_code": "003650",
+  "corp_cls": "Y",
+  "ceo_nm": "유재순",
+  "est_dt": "19621227",
+  "hm_url": "www.michang.co.kr",
+  "induty_code": "19221"
+ },
+ "00136271": {
+  "corp_name": "주식회사 신성이엔지",
+  "corp_name_eng": "SHINSUNG E&G Co.,LTD.",
+  "stock_code": "011930",
+  "corp_cls": "Y",
+  "ceo_nm": "이지선",
+  "est_dt": "19770120",
+  "hm_url": "www.shinsungeng.com",
+  "induty_code": "2612"
  }
 }

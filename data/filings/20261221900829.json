@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221900829",
+ "rcept_dt": "20261221",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900829",
+ "summary": {
+  "headline": "Kumyang Green Power: largest shareholder Lee Yun-cheol extends share pledge with NH Investment & Securities, KRW 5bn secured",
+  "what_happened": "Kumyang Green Power filed a corrected disclosure on Dec 21, 2026, updating the period of a share pledge agreement tied to a change in largest shareholder. Largest shareholder Lee Yun-cheol pledged shares to NH Investment & Securities as collateral for loans of KRW 2.5bn in total, with secured amounts totaling KRW 5bn. The pledge agreement was renewed on Dec 18, 2026, and the pledge period now ends on Jun 16, 2027, previously Dec 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Borrowed amount (total)",
+    "value": "KRW 2.5bn"
+   },
+   {
+    "label": "Secured amount (total)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Largest shareholder's shares held (as of filing)",
+    "value": "2,135,000 shares (17.62%)"
+   },
+   {
+    "label": "Shares held if all pledges enforced",
+    "value": "1,620,973 shares (13.37%)"
+   },
+   {
+    "label": "Cumulative shares pledged",
+    "value": "514,027 shares"
+   },
+   {
+    "label": "Pledge period end date (revised)",
+    "value": "Jun 16, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, share pledge disclosures by largest shareholders generally indicate that a major shareholder has used company shares as collateral for personal borrowing. Shareholders typically watch such filings because, if the borrower fails to meet the required collateral maintenance ratio or additional payment obligations, the pledged shares may be enforced and sold, potentially affecting ownership levels.",
+  "company_short": "Kumyang Green Power"
+ }
+}

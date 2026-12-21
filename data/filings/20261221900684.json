@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900684",
+ "rcept_dt": "20261221",
+ "corp_code": "01516933",
+ "corp_name": "덕양에너젠",
+ "corp_name_eng": "DEOKYANG ENERGEN CORPORATION",
+ "stock_code": "0001A0",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900684",
+ "summary": {
+  "headline": "Deokyang Energen: subsidiary MeEn to acquire 4.28m DKME shares for KRW 12.84bn in cash",
+  "what_happened": "Deokyang Energen disclosed that its subsidiary MeEn Company, Inc. (주식회사 민컴퍼니) decided on Dec 18, 2026 to acquire 4,280,000 common shares of DKME Co., Ltd. (디케이엠이 주식회사) for a total of KRW 12.84bn in cash via off-market trade. After the acquisition, MeEn would hold 4,760,945 shares, or 8.92%, of DKME. The filing states the transaction is in two parts: a first tranche of KRW 9.0bn with closing on Dec 18, 2026, and a second tranche of KRW 3.84bn with closing scheduled for Dec 17, 2027.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount (total)",
+    "value": "KRW 12.84bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "4,280,000 shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "8.92% (4,760,945 shares)"
+   },
+   {
+    "label": "Subsidiary's consolidated assets as % of group's consolidated assets",
+    "value": "12.74%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 17, 2027"
+   }
+  ],
+  "why_it_matters": "Acquisitions of equity stakes in other companies by a listed group or its subsidiaries are typically disclosed so shareholders can see how capital is being deployed, including the size of the investment relative to group assets and any changes in ownership of related companies. Such filings are often amended when terms such as the acquisition method or scheduled date change, as this filing was.",
+  "company_short": "Deokyang Energen"
+ }
+}

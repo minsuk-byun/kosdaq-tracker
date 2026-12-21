@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000280",
+ "rcept_dt": "20261221",
+ "corp_code": "01512575",
+ "corp_name": "코어라인소프트",
+ "corp_name_eng": "Coreline Soft Co., Ltd",
+ "stock_code": "384470",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000280",
+ "summary": {
+  "headline": "Coreline Soft announces third-party rights offering of 566,171 shares, KRW 1.31bn raised at KRW 2,305/share",
+  "what_happened": "On Dec 21, 2026, Coreline Soft's board approved a third-party allotment rights offering of 566,171 common shares at KRW 2,305 per share, with payment due Dec 29, 2026. Proceeds of KRW 1,305,024,155 are earmarked for operating funds, specifically R&D and operating costs for AI medical imaging analysis software. The new shares are to be deposited with the Korea Securities Depository for one year and are expected to list on Jan 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "566,171"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,305"
+   },
+   {
+    "label": "Funds raised for operating purposes",
+    "value": "KRW 1.31bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Shares outstanding before offering (common)",
+    "value": "17,946,333"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea dilute existing shareholders' stakes and can signal a company's need for capital, while the placement of shares with insiders or partners and lock-up commitments can align those recipients with long-term shareholder interests. Investors typically review the issue price against the reference share price and the lock-up terms when assessing such filings.",
+  "company_short": "Coreline Soft"
+ }
+}

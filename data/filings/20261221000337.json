@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000337",
+ "rcept_dt": "20261221",
+ "corp_code": "01596920",
+ "corp_name": "알지노믹스",
+ "corp_name_eng": "Rznomics Inc.",
+ "stock_code": "476830",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000337",
+ "summary": {
+  "headline": "Rznomics issues KRW 50bn private convertible bond to fund operations, conversion at KRW 37,400",
+  "what_happened": "On Dec 21, 2026, Rznomics Inc.'s board approved the issuance of an unregistered, non-guaranteed private convertible bond with a total face value of KRW 50bn, with a maturity date of Jan 20, 2032 and a 0.0% coupon. The bonds are convertible into common shares at an initial conversion price of KRW 37,400 per share, and the subscription and payment date is Jan 20, 2027, paid in cash. The sole named subscriber is Eion Global RNA Private Equity Limited Partnership (provisional name, to be finalized after the PEF is established), and the proceeds are designated for operating funds.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 50bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 37,400 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,336,898 shares (4.74% of total shares outstanding)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 20, 2032"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0% (maturity guaranteed yield 2.0%)"
+   },
+   {
+    "label": "Minimum adjusted conversion price",
+    "value": "KRW 26,200"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and conversion prices may be adjusted under the terms of the bond if the share price falls. Investors typically review the conversion price, put and call option terms, and the subscriber's identity when assessing such filings.",
+  "company_short": "Rznomics"
+ }
+}

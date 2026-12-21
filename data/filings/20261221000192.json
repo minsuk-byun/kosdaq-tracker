@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000192",
+ "rcept_dt": "20261221",
+ "corp_code": "01693922",
+ "corp_name": "지슨",
+ "corp_name_eng": "GITSN, Inc.",
+ "stock_code": "446840",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000192",
+ "summary": {
+  "headline": "GITSN plans rights offering of 1,084,990 common shares at KRW 2,765 (KRW 3.0bn)",
+  "what_happened": "On Dec 21, 2026, the board of GITSN, Inc. approved a general public rights offering of 1,084,990 common shares with a par value of KRW 500 per share. The expected issue price is KRW 2,765 per share, a 30% discount to the reference price, and the funds are earmarked for operating capital. Subscription is scheduled for Dec 28, 2026, payment for Dec 30, 2026, and the new shares are expected to list on Jan 13, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,084,990"
+   },
+   {
+    "label": "Expected issue price per share",
+    "value": "KRW 2,765"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 3.0bn (KRW 2,999,997,350)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "11,015,237"
+   },
+   {
+    "label": "Subscription date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering to the general public adds new shares to the market, which can dilute existing shareholders' ownership and per-share value if they do not participate. The issue price is set at a discount to the market reference price, and the final price is determined by the subscription-period share price.",
+  "company_short": "GITSN"
+ }
+}

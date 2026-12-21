@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261221000210",
+ "rcept_dt": "20261221",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000210",
+ "summary": {
+  "headline": "CMES Robotics: KRW 10bn third-party rights offering of preferred shares at KRW 22,049 per share",
+  "what_happened": "CMES Robotics Inc. filed a corrected disclosure (amending its Dec 1, 2026 filing) on a third-party allotment of 453,534 registered convertible preferred shares, with payment due Dec 22, 2026. The correction revised the premium/discount basis, the use-of-funds description, the status of the allottee investment fund (Hankook-Kukmin Growth Fund No. 1, approved by the Ministry of SMEs and Startups on Dec 16, 2026), and the allottee details.",
+  "key_numbers": [
+   {
+    "label": "Issue price per share",
+    "value": "KRW 22,049"
+   },
+   {
+    "label": "Total issue price",
+    "value": "KRW 9,999,971,166 (approx. KRW 10bn)"
+   },
+   {
+    "label": "New shares (convertible preferred)",
+    "value": "453,534 shares"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 22,049"
+   },
+   {
+    "label": "Premium applied to reference price",
+    "value": "10.8188%"
+   },
+   {
+    "label": "Lock-up period",
+    "value": "1 year"
+   }
+  ],
+  "why_it_matters": "Third-party allotments of new shares can dilute existing shareholders' ownership and per-share value, and convertible preferred shares may add future dilution when converted into common shares. Shareholders typically look at the issue price relative to market price, the use of proceeds, and any conversion or call-option terms in such filings.",
+  "company_short": "CMES Robotics"
+ }
+}

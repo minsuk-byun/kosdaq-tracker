@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900469",
+ "rcept_dt": "20261221",
+ "corp_code": "00300405",
+ "corp_name": "오리엔트정공",
+ "corp_name_eng": "Orient Precision Industries Inc.",
+ "stock_code": "065500",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900469",
+ "summary": {
+  "headline": "Orient Precision Industries to cancel 4,937 treasury common shares, KRW 9.99m book value",
+  "what_happened": "Orient Precision Industries Inc.'s board approved on Dec 21, 2026 the cancellation of 4,937 common shares that the company already holds as treasury stock, with cancellation scheduled for Dec 30, 2026. The shares were acquired on Dec 14, 2026 when fractional shares arising from a share consolidation were processed, and the filing states this is all of the company's treasury stock. The filing says the total issued shares will fall from 17,871,456 to 17,866,519, with no reduction in share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "4,937"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "17,871,456"
+   },
+   {
+    "label": "Expected estimated cancellation amount (book value)",
+    "value": "KRW 9,992,488"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cancellation of treasury shares reduces the total number of issued shares, which can change each remaining shareholder's proportional stake, while share capital is typically unchanged when the cancellation is done by board resolution without a capital reduction procedure. Such filings are usually routine housekeeping that follows earlier share consolidation or buyback activity.",
+  "company_short": "Orient Precision Industries"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800749",
+ "rcept_dt": "20261221",
+ "corp_code": "00129420",
+ "corp_name": "까뮤이앤씨",
+ "corp_name_eng": "CAMUS ENGINEERING & CONSTRUCTION Inc.",
+ "stock_code": "013700",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800749",
+ "summary": {
+  "headline": "CAMUS E&C amends KRW 20.8bn Pyeongtaek P5 precast supply contract with Samsung E&A",
+  "what_happened": "CAMUS ENGINEERING & CONSTRUCTION Inc. filed a corrected report on its supply contract for precast concrete (PC) manufacturing and delivery for the Pyeongtaek Electronics P5 complex construction project in Pyeongtaek, Gyeonggi Province. The amendment changed the contract amount from KRW 20.55bn to KRW 20.80bn, the counterparty from Samsung Engineering to Samsung E&A, and the contract end date from Dec 31, 2026 to Dec 31, 2027. The filing states the amounts include VAT and that the contract amount and period may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (incl. VAT)",
+    "value": "KRW 20.80bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 20.55bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "10.7%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 27, 2023 to Dec 31, 2027"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 195.14bn (end-2022 basis)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korean filings typically update the contract value, period, or counterparty name, often as projects progress or after corporate restructuring of the client. For shareholders, such amendments are generally informational and show the revised scope of an existing contract rather than a new business win.",
+  "company_short": "CAMUS E&C"
+ }
+}

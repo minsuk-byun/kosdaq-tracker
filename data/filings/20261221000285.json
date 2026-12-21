@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221000285",
+ "rcept_dt": "20261221",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000285",
+ "summary": {
+  "headline": "SEMPIO to merge into Sempio Foods, 1 : 2.0881235 exchange ratio; buyback price KRW 61,707",
+  "what_happened": "Sempio Foods Co. will absorb-merge Sempio Co. (the surviving company is Sempio Foods Co.) with a share exchange ratio of 1 : 2.0881235, decided by the board on Oct 30, 2026. The merger is scheduled to take effect on Mar 1, 2027, and the filing sets out a dissenting shareholder appraisal right with a stated buyback price of KRW 61,707 per share, with payment expected on Feb 19, 2027.",
+  "key_numbers": [
+   {
+    "label": "Exchange ratio (Sempio Foods : Sempio)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Scheduled merger effective date",
+    "value": "Mar 1, 2027"
+   },
+   {
+    "label": "Stated appraisal (buyback) price per share",
+    "value": "KRW 61,707"
+   },
+   {
+    "label": "Scheduled buyback payment date",
+    "value": "Feb 19, 2027"
+   },
+   {
+    "label": "New shares to be issued by Sempio Foods",
+    "value": "4,208,546 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings like this typically set out how shareholders of the merging companies will receive shares of the surviving company and give dissenting shareholders the right to ask the company to buy back their shares at a stated price. Shareholders should review the exchange ratio, the buyback procedure and deadlines, and any conditions that could cause the agreement to be terminated.",
+  "company_short": "Sempio"
+ }
+}

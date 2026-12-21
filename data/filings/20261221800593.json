@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800593",
+ "rcept_dt": "20261221",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800593",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 222bn Sejong-Anseong highway contract with Korea Expressway Corp.",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure on Dec 21, 2026 for a single construction contract with Korea Expressway Corporation for the Sejong-Anseong highway construction (Lot 1). The correction reflects a construction contract change: the company's contract amount was revised from KRW 205bn to KRW 222bn (the 80% company share, VAT included), with the contract period running from Dec 27, 2019 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 80% share, VAT included)",
+    "value": "KRW 222bn"
+   },
+   {
+    "label": "Previous contract amount as stated in the filing",
+    "value": "KRW 205bn"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 278bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 27, 2019 to Dec 31, 2027"
+   },
+   {
+    "label": "Stated ratio to recent revenue",
+    "value": "141.52%"
+   }
+  ],
+  "why_it_matters": "Corrective filings for supply or construction contracts typically indicate that previously disclosed contract terms, such as amounts or periods, have been revised, often through a change order. For shareholders in Korea, such filings provide updated information on the scale of a company's disclosed contracts, though the amounts may still change as construction progresses.",
+  "company_short": "Namkwang E&C"
+ }
+}

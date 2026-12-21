@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900182",
+ "rcept_dt": "20261221",
+ "corp_code": "00962393",
+ "corp_name": "포인트모바일",
+ "corp_name_eng": "POINT MOBILE Co., Ltd.",
+ "stock_code": "318020",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900182",
+ "summary": {
+  "headline": "POINT MOBILE wins KRW 18.3bn supply contract for PM84P terminals to Amazon's US operations via agent 3MD",
+  "what_happened": "POINT MOBILE signed a single supply contract on Dec 18, 2026 to supply PM84P terminals in the United States, with a total contract amount of KRW 18,287,088,483. The order is placed through 3MD Inc. (DBA Denali Advanced Integration), a US agent, under a master purchase agreement between POINT MOBILE and Amazon, with delivery on DDP terms and payment within 105 days of delivery.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 18.29bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "20.97%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 87.20bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 18, 2026 to May 16, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% within 105 days of delivery (DDP)"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this size relative to annual revenue are disclosed so shareholders can gauge potential effects on near-term sales, though amounts may change as the contract progresses and revenue is recognized only upon final delivery to the end customer.",
+  "company_short": "POINT MOBILE"
+ }
+}

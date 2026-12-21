@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221900354",
+ "rcept_dt": "20261221",
+ "corp_code": "01584183",
+ "corp_name": "퀄리타스반도체",
+ "corp_name_eng": "QUALITAS SEMICONDUCTOR CO., LTD.",
+ "stock_code": "432720",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900354",
+ "summary": {
+  "headline": "Qualitas Semiconductor signs KRW 664m IP licence supply contract with ADTechnology (Dec 21, 2026)",
+  "what_happened": "On Dec 21, 2026, Qualitas Semiconductor disclosed a single supply contract for a semiconductor design IP (intellectual property) licence with counterparty ADTechnology Co., Ltd. The contract is unconditional, with a fixed contract value of KRW 663,745,500, and runs from Dec 21, 2026 to Dec 20, 2027. The filing states the amount is equivalent to USD 495,000 converted at the Dec 21, 2026 base rate of USD/KRW 1,340.90, and that payment is due within 30 days after payment conditions are met.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract value",
+    "value": "KRW 663,745,500 (about KRW 664m)"
+   },
+   {
+    "label": "Contract value in USD",
+    "value": "USD 495,000"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.41% (vs. recent revenue of KRW 5,350,047,190)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 20, 2027"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 164,511,629,858 (about KRW 164.5bn)"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are reported when they exceed a set share of a company's recent revenue, so investors can gauge how material a deal is to the company's business. The size and terms of such contracts, including payment conditions and duration, are typically reviewed by shareholders to understand near-term revenue visibility.",
+  "company_short": "Qualitas Semiconductor"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261221800876",
+ "rcept_dt": "20261221",
+ "corp_code": "00152385",
+ "corp_name": "에이프로젠",
+ "corp_name_eng": "Aprogen, Inc",
+ "stock_code": "007460",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800876",
+ "summary": {
+  "headline": "Aprogen unit Aptn plans KRW 11.7bn third-party rights offering at KRW 2,374 per share",
+  "what_happened": "On Dec 21, 2026, the board of Aptn Inc., a subsidiary of Aprogen, Inc, decided on a third-party allotment rights offering of 4,928,390 common shares at KRW 2,374 per share, with payment due Dec 30, 2026. The proceeds are designated for operating funds, with KRW 11,700m scheduled for 2027, and the new shares will be subject to a one-year lock-up; the filing states that after payment, the largest shareholder will change to Bitmax Co., Ltd.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "4,928,390 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,374"
+   },
+   {
+    "label": "Planned operating funds raised",
+    "value": "KRW 11.7bn"
+   },
+   {
+    "label": "Pre-offering total shares outstanding",
+    "value": "4,447,434 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering typically issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake and may change the controlling shareholder. Lock-up periods on newly issued shares are commonly used to limit near-term selling by the allottees.",
+  "company_short": "Aprogen"
+ }
+}
