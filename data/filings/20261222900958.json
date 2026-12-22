@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222900958",
+ "rcept_dt": "20261222",
+ "corp_code": "00534729",
+ "corp_name": "디티에스",
+ "corp_name_eng": "DTS Inc.",
+ "stock_code": "0015M0",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900958",
+ "summary": {
+  "headline": "DTS Inc. signs KRW 15.0bn LNG combined-cycle power plant (ACC) supply contract",
+  "what_happened": "DTS Inc. disclosed a single supply contract for LNG combined-cycle power generation equipment (ACC) with a global plant EPC company, signed on Dec 21, 2026. The confirmed contract amount is KRW 15.0bn, equal to USD 11.2m converted at 1,340.90 won per USD, excluding VAT; the contract period runs from Dec 21, 2026 to Jun 21, 2028, and delivery is to Gunsan port (FOB). The counterparty's name, the project name and the destination country are withheld under a confidentiality undertaking until the disclosure deadline of Jun 21, 2028.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 15.0bn (USD 11.2m)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.52% (recent revenue KRW 142.7bn, 2025 year-end standalone)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jun 21, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Paid within 45 days of invoice receipt by telegraphic transfer; advance payment applies"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed in Korea show the size of a company's individual orders relative to its recent revenue, and can be affected by exchange-rate changes and later adjustments to amounts or dates. Disclosures that withhold counterparty and project details are common where confidentiality obligations apply.",
+  "company_short": "DTS Inc."
+ }
+}

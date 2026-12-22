@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222000463",
+ "rcept_dt": "20261222",
+ "corp_code": "01075126",
+ "corp_name": "한국첨단솔루션",
+ "corp_name_eng": "Hankook Advanced Solutions Co., Ltd.",
+ "stock_code": "223310",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000463",
+ "summary": {
+  "headline": "Hankook Advanced Solutions to issue 1,047,668 new shares via third-party rights offering, KRW 2bn raised",
+  "what_happened": "On Dec 22, 2026, Hankook Advanced Solutions' board resolved a third-party allotment rights offering of 1,047,668 new common shares at KRW 1,909 per share, against 13,638,363 shares outstanding before the issuance. The proceeds are designated for operating funds (personnel costs, etc.), and the payment date is Dec 30, 2026, with the allottee being (주)한국첨단소재, a related party of the largest shareholder.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,047,668 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,909 (10% discount to reference price of KRW 2,120.46)"
+   },
+   {
+    "label": "Shares outstanding before issuance",
+    "value": "13,638,363 shares"
+   },
+   {
+    "label": "Funds raised for operating funds",
+    "value": "KRW 2bn (KRW 1,999,998,212)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Expected listing date",
+    "value": "Jan 21, 2027"
+   }
+  ],
+  "why_it_matters": "Rights offerings and third-party allotments generally increase the number of shares outstanding, which can dilute existing shareholders' ownership percentage and, depending on the issue price relative to market price, their per-share economic interest. Shares issued in private placements are typically subject to a holding restriction, and related-party allottees may affect corporate governance considerations.",
+  "company_short": "Hankook Advanced Solutions"
+ }
+}

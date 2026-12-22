@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222800701",
+ "rcept_dt": "20261222",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800701",
+ "summary": {
+  "headline": "Namkwang E&C corrects contract filing: KRW 34.67bn Daegu Yeonho public housing works, end date pending",
+  "what_happened": "Namkwang Engineering & Construction filed a correction to its supply contract disclosure for the Daegu Yeonho Public Housing District site development works, with the Korea Land & Housing Corporation as counterparty. The correction, filed on Dec 22, 2026, was made because the construction deadline has come due, and the company states it is negotiating a construction period extension with the client and will file a further correction if a change contract is signed.",
+  "key_numbers": [
+   {
+    "label": "Company's share of contract amount (incl. VAT)",
+    "value": "KRW 34.67bn"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 115.58bn"
+   },
+   {
+    "label": "Company's stake applied",
+    "value": "30%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 31, 2021"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 30, 2021"
+   },
+   {
+    "label": "Recent revenue vs. contract (reference: 2020 year-end consolidated)",
+    "value": "KRW 237.96bn (14.57% ratio stated in filing)"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to major supply contract filings usually reflect changes in key terms such as completion deadlines, amounts, or scope, which can affect the timing and size of expected revenue for shareholders. Filings that note ongoing negotiations on contract extensions signal that terms may still change before the next update.",
+  "company_short": "Namkwang E&C"
+ }
+}

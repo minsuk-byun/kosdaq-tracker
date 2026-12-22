@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800531",
+ "rcept_dt": "20261222",
+ "corp_code": "00193328",
+ "corp_name": "수산인더스트리",
+ "corp_name_eng": "SOOSAN INDUSTRIES CO., LTD.",
+ "stock_code": "126720",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800531",
+ "summary": {
+  "headline": "Soosan Industries amends KRW 102.8bn coal handling maintenance contract with KOMIPO",
+  "what_happened": "Soosan Industries filed a corrected disclosure for a single supply contract for coal handling equipment routine maintenance work at Boryeong Thermal Power Plant Units 1-8, with Korea Midland Power Co., Ltd. as the counterparty. The correction reflects an extension of the contract period end date from Dec 31, 2026 to Jun 30, 2027, following receipt of an official notice on the extension. The filing states that contract amounts and periods may change depending on construction progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 102.82bn (VAT included)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 303.54bn"
+   },
+   {
+    "label": "Revenue ratio",
+    "value": "33.87%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 1, 2015 to Jun 30, 2027"
+   },
+   {
+    "label": "Total joint-contract amount",
+    "value": "KRW 128.52bn (Soosan's share: 80%)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract is large relative to a company's recent revenue, and they often include amendments such as period extensions or changes in amounts. For shareholders, such filings generally indicate changes in the scale or timing of a company's contracted work, which can affect expected future revenue.",
+  "company_short": "Soosan Industries"
+ }
+}

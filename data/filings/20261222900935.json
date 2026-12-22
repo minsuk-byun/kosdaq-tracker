@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900935",
+ "rcept_dt": "20261222",
+ "corp_code": "01397903",
+ "corp_name": "엔젠바이오",
+ "corp_name_eng": "NGeneBio Co., Ltd.",
+ "stock_code": "354200",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900935",
+ "summary": {
+  "headline": "NGeneBio to acquire 100% of Solar AM Holdings for KRW 2bn cash; closing set for Dec 30, 2026",
+  "what_happened": "NGeneBio Co., Ltd. decided to acquire all 22,000 shares (100%) of Solar AM Holdings Co., Ltd., a solar power EPC and generation company, for KRW 2bn in cash via purchase of existing shares. The board approved the deal on Nov 10, 2026, and the amended filing moves the scheduled acquisition date from Dec 29, 2026 to Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Shares acquired / stake after deal",
+    "value": "22,000 shares / 100%"
+   },
+   {
+    "label": "Scheduled acquisition date (amended)",
+    "value": "Dec 30, 2026 (previously Dec 29, 2026)"
+   },
+   {
+    "label": "Acquirer's equity as stated in filing",
+    "value": "KRW 29,799,856,555 (6.71% of equity)"
+   },
+   {
+    "label": "Target's capital stock",
+    "value": "KRW 220m"
+   }
+  ],
+  "why_it_matters": "Acquisitions of this type generally involve a Korean listed company buying a controlling or full stake in another company, often to enter a new business line; shareholders typically look at the consideration size relative to the acquirer's equity and the stated strategic purpose. The amendment here only changes the scheduled closing date.",
+  "company_short": "NGeneBio"
+ }
+}

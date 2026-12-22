@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222900589",
+ "rcept_dt": "20261222",
+ "corp_code": "00199076",
+ "corp_name": "동일기연",
+ "corp_name_eng": "DongilTechnology",
+ "stock_code": "032960",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900589",
+ "text": "동일기연/주식소각 결정/(2026.12.22)주식소각 결정\n주식소각 결정\n1. 소각할 주식의 종류와 수\n보통주식(주)\n735,109\n종류주식(주)\n-\n2. 발행주식총수\n보통주식(주)\n17,592,975\n종류주식(주)\n-\n3. 1주당 가액(원)\n100\n4. 소각예정금액(원)\n1,914,958,945\n5. 소각을 위한 자기주식 취득 예정기간\n시작일\n-\n종료일\n-\n6. 소각할 주식의 취득방법\n기취득 자기주식\n7. 소각 예정일\n2026-12-31\n8. 자기주식 취득 위탁 투자중개업자\n-\n9. 이사회결의일\n2026-12-22\n-사외이사 참석여부\n참석(명)\n2\n불참(명)\n0\n-감사(감사위원) 참석여부\n참석\n10. 공정거래위원회 신고대상 여부\n미해당\n11. 기타 투자판단에 참고할 사항\n- 본 주식소각은 자기주식을 상법 제343조 제1항 단서에 의거하여 소각하는 건으로 주식수만 감소하며 자본금의 감소는 없습니다. - 주식소각의 목적은 '주주가치 제고'입니다. - 상기 '2. 발행주식 총수'는 주식 소각 전 주식 수 이며, 소각 완료 후 보통주 발행주식 총수는 16,857,866주로 변경될 예정입니다. - 상기 '4.소각예정금액(원)'은 소각대상 자기주식수와 이사회 결의일 전일 당사의 보통주 종가를 곱한 금액입니다. - 7. 소각예정일은 관계 기관과의 협의 등에 따라 변경될 수 있습니다. - 기취득한 자기주식을 소각하는 경우이므로 본 공시로 자기주식 처분 공시를 갈음합니다.\n※관련공시\n-",
+ "summary": {
+  "headline": "DongilTechnology cancels 735,109 treasury shares worth about KRW 1.9bn",
+  "what_happened": "On Dec 22, 2026, DongilTechnology's board approved cancelling 735,109 common shares that the company had already acquired as treasury stock, with an estimated cancellation value of KRW 1.91bn. The cancellation is scheduled for Dec 31, 2026, and the company states it aims to enhance shareholder value; the cancellation reduces the number of shares but does not reduce share capital.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "735,109"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 1.91bn"
+   },
+   {
+    "label": "Common shares outstanding before cancellation",
+    "value": "17,592,975"
+   },
+   {
+    "label": "Common shares outstanding after cancellation (as stated)",
+    "value": "16,857,866"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock reduce the total number of shares outstanding, which changes each shareholder's proportional ownership, without necessarily changing the company's share capital. Such filings are generally disclosed so investors can track changes in the share count and the company's treasury stock holdings.",
+  "company_short": "DongilTechnology"
+ },
+ "held_reasons": [
+  "number not in source: 1.9bn"
+ ]
+}

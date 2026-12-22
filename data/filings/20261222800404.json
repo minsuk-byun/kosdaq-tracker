@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800404",
+ "rcept_dt": "20261222",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800404",
+ "summary": {
+  "headline": "HJ Shipbuilding wins KRW 54.8bn strategic mineral storage base construction contract from PPS",
+  "what_happened": "HJ Shipbuilding & Construction signed a construction contract on Dec 22, 2026 for the national strategic mineral dedicated storage base construction project, with the Public Procurement Service (Joint Procurement) as counterparty. The project covers warehouse facilities at Osik-do-dong, Gunsan-si, Jeollabuk-do, with a total floor area of 114,937㎡ and a contract period from Jan 22, 2027 to Oct 24, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company's 60% share, excl. VAT)",
+    "value": "KRW 54.8bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "2.74%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 2.0tn"
+   },
+   {
+    "label": "Total floor area",
+    "value": "114,937㎡"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 22, 2027 – Oct 24, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract filings in Korea disclose new orders that can affect a company's future revenue and backlog, and the filing notes that contract period and amount may change under the construction contract terms. Such disclosures are generally used by shareholders to gauge the scale of newly secured work relative to the company's existing revenue base.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

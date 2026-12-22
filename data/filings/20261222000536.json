@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222000536",
+ "rcept_dt": "20261222",
+ "corp_code": "00252269",
+ "corp_name": "아이에이",
+ "corp_name_eng": "iA, Inc.",
+ "stock_code": "038880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000536",
+ "summary": {
+  "headline": "iA, Inc. issues KRW 5bn 9th-round convertible bonds in private placement, due Jul 21, 2031",
+  "what_happened": "iA, Inc. (the company) decided on July 13, 2026 to issue its 9th-round unregistered, interest-bearing, non-guaranteed private convertible bonds, with a face amount of KRW 5bn, to Cactus Oasis 3rd Investment Fund. The bonds carry a 0.0% coupon, a maturity date of Jul 21, 2031, and a conversion price of KRW 2,573 per share, and this correction filing (dated Dec 22, 2026) amends the company's stated remaining articles-of-incorporation issuance limit from KRW 55.5bn to KRW 113.5bn.",
+  "key_numbers": [
+   {
+    "label": "Face amount of 9th-round bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,573 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,943,256 shares (20.55% of total shares)"
+   },
+   {
+    "label": "Corrected remaining issuance limit (articles)",
+    "value": "KRW 113.5bn (previously KRW 55.5bn)"
+   },
+   {
+    "label": "Maturity guaranteed redemption yield",
+    "value": "8.0% simple annual interest on principal"
+   },
+   {
+    "label": "Put option start date",
+    "value": "Jul 21, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances generally give bondholders the right to convert debt into new shares at a set price, so they can dilute existing shareholders' ownership if conversion occurs. Correction filings of this kind typically update previously reported figures, such as remaining issuance capacity under the articles of incorporation, and shareholders may wish to review the amended details.",
+  "company_short": "iA, Inc."
+ }
+}

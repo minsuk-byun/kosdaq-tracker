@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000335",
+ "rcept_dt": "20261222",
+ "corp_code": "00120872",
+ "corp_name": "MH머트리얼즈",
+ "corp_name_eng": "MH MATERIALS Co., Ltd.",
+ "stock_code": "001080",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335",
+ "summary": {
+  "headline": "MH MATERIALS to buy back KRW 5bn of its own shares, with cancellation planned within one year",
+  "what_happened": "On Dec 22, 2026, MH MATERIALS' board resolved to acquire up to 996,015 common shares for an expected KRW 5bn through on-exchange purchases on the KOSPI market, with the buyback period running from Dec 23, 2026 to Mar 22, 2027. The company stated it plans to cancel all shares acquired after the buyback is completed, within one year of acquisition under the Commercial Act.",
+  "key_numbers": [
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Expected shares to be acquired",
+    "value": "996,015 common shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 23, 2026 to Mar 22, 2027"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "99,601 common shares"
+   },
+   {
+    "label": "Treasury shares held before this resolution (excl. trust)",
+    "value": "7,083,472 common shares (20.17%)"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback resolutions of this kind are generally announced to return value to shareholders, and any shares later cancelled reduce the total number of shares outstanding. Buybacks are executed over a set period and the final number of shares acquired may differ from the planned figure depending on share price movements.",
+  "company_short": "MH MATERIALS"
+ }
+}

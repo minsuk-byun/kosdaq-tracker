@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900114",
+ "rcept_dt": "20261222",
+ "corp_code": "01062177",
+ "corp_name": "제놀루션",
+ "corp_name_eng": "GENOLUTION INC.",
+ "stock_code": "225220",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900114",
+ "summary": {
+  "headline": "GENOLUTION signs KRW 1.04bn supply contract for CFX Opus 96 Dx System with Wells Bio",
+  "what_happened": "GENOLUTION INC. disclosed on Dec 22, 2026 a single supply contract for the CFX Opus 96 Dx System with counterparty Wells Bio Co., Ltd., for sales within South Korea. The confirmed contract amount is KRW 1.036bn (excluding VAT), equal to 11.02% of the company's recent revenue, with a contract period running from Dec 22, 2026 to Jan 31, 2028. Payment is 30% as a down payment, 20% as an interim payment, and 50% as a balance payable in 12 installments.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.036bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "11.02%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 9.404bn"
+   },
+   {
+    "label": "Contract period end (balance payment expected)",
+    "value": "Jan 31, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% deposit / 20% interim / 50% balance in 12 installments"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract's size relative to a company's revenue is significant, and they inform shareholders of the scale and timing of expected sales. Payment schedules, contract periods and conditions may change as the contract progresses, so the filing's figures are not guaranteed outcomes.",
+  "company_short": "GENOLUTION"
+ }
+}

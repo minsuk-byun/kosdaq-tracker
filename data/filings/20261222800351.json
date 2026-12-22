@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222800351",
+ "rcept_dt": "20261222",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction cancels 5,941 treasury common shares worth KRW 1.42bn",
+  "what_happened": "On Dec 22, 2026, the board of HJ Shipbuilding & Construction resolved to cancel 5,941 common shares it already holds as treasury stock, without a capital reduction procedure, under the proviso to Article 343(1) of the Korean Commercial Act. The scheduled cancellation date is Dec 23, 2026, and the estimated cancellation amount is KRW 1.42bn based on book value as of the board resolution date. After cancellation, the total number of issued common shares is expected to fall from 90,295,344 to 90,289,403.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "5,941"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 1.42bn"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "90,295,344"
+   },
+   {
+    "label": "Issued common shares after cancellation (expected)",
+    "value": "90,289,403"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of issued shares, so each remaining shareholder's proportional stake rises slightly, while the company's capital stock is typically unchanged when no capital reduction procedure is used. The scheduled date may change depending on coordination with authorities, as noted in the filing.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

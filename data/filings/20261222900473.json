@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222900473",
+ "rcept_dt": "20261222",
+ "corp_code": "00105466",
+ "corp_name": "KCC건설",
+ "corp_name_eng": "KCC ENGINEERING & CONSTRUCTION CO., LTD.",
+ "stock_code": "021320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900473",
+ "summary": {
+  "headline": "KCC E&C wins KRW 128.6bn road construction contract for Seosan–Yeongdeok expressway section",
+  "what_happened": "KCC ENGINEERING & CONSTRUCTION CO., LTD. disclosed a corrected filing of a single supply contract, a construction contract for Section 2 of the Daesan–Dangjin segment of the Seosan–Yeongdeok expressway (Route 30), with the counterparty Korea Expressway Corporation. The contract amount was revised to KRW 128.6bn from KRW 122.0bn, due to a change agreement. The contract period runs from Nov 27, 2023 to Aug 26, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (revised)",
+    "value": "KRW 128.6bn"
+   },
+   {
+    "label": "Contract amount (previous)",
+    "value": "KRW 122.0bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.80%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 27, 2023 – Aug 26, 2029"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report the size of a new or amended order relative to a company's recent revenue, which helps shareholders gauge its potential effect on future sales. Amendments to contract amounts are usually disclosed when changes are agreed under the contract terms, and the final value may still change depending on project conditions.",
+  "company_short": "KCC E&C"
+ }
+}

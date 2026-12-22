@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800793",
+ "rcept_dt": "20261222",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800793",
+ "summary": {
+  "headline": "DL E&C amends Suctaek E-zone redevelopment contract; value revised to KRW 398.5bn",
+  "what_happened": "DL E&C filed a corrected disclosure for a supply contract, citing a change agreement signed in October 2025 that revised the contract amount from KRW 386.8bn to KRW 398.5bn, with a contract period from Mar 25, 2026 to Dec 24, 2029. The filing states the company's share is 37% of the total contract value of KRW 1,077.1bn, and that the original 2020 contract had not met disclosure thresholds at the time.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 398.5bn (previously KRW 386.8bn)"
+   },
+   {
+    "label": "Share of revenue (2024 consolidated)",
+    "value": "4.79% (previously 4.65%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 25, 2026 to Dec 24, 2029"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 1,077.1bn (company share 37%)"
+   },
+   {
+    "label": "Project scope",
+    "value": "26 residential buildings (B6 to 35F) and ancillary facilities, Suctaek-dong, Guri-si, Gyeonggi-do"
+   }
+  ],
+  "why_it_matters": "Corrective filings of this type generally indicate that a previously disclosed or undisclosed contract was amended, which can change the reported size and timing of a company's order backlog and revenue expectations. Shareholders typically review such changes to understand updated contract values and their share of company revenue.",
+  "company_short": "DL E&C"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900180",
+ "rcept_dt": "20261222",
+ "corp_code": "00150536",
+ "corp_name": "진양제약",
+ "corp_name_eng": "JIN YANG PHARMACEUTICAL. CO., LTD",
+ "stock_code": "007370",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900180",
+ "summary": {
+  "headline": "Jin Yang Pharmaceutical declares KRW 150 per share cash dividend, totaling KRW 2.12bn",
+  "what_happened": "On Dec 22, 2026, Jin Yang Pharmaceutical's board decided on a year-end cash dividend of KRW 150 per common share, with a record date of Dec 31, 2026. The total dividend amount is KRW 2,120,188,050, and the proposal will be submitted to the annual general meeting for the 49th fiscal year (Jan 1 to Dec 31, 2026), where it may be changed.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 150 (30% of KRW 500 par value)"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 2.12bn"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "4.1%"
+   },
+   {
+    "label": "Total issued shares",
+    "value": "14,134,587 shares"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type is a board proposal that typically becomes effective only after shareholder approval at the general meeting, and shareholders on the record date are generally the ones entitled to receive the payment. Payment is usually made within one month of the general meeting, as required by the Commercial Act.",
+  "company_short": "Jin Yang Pharmaceutical"
+ }
+}

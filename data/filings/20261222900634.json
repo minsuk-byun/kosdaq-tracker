@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900634",
+ "rcept_dt": "20261222",
+ "corp_code": "01336762",
+ "corp_name": "스피어",
+ "corp_name_eng": "Sphere Corp.",
+ "stock_code": "347700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900634",
+ "summary": {
+  "headline": "Sphere Corp. amends KRW 17.7bn special-alloy raw material supply deal with US space launch firm",
+  "what_happened": "Sphere Corp. filed a corrected disclosure on Dec 22, 2026 for its single supply contract, citing changes to the delivery schedule. The contract end date was moved from Dec 30, 2026 to Jan 25, 2027, and the disclosure-deferral deadline was moved to the same date. The filing states the contract, for special alloy raw materials supplied to a US global aerospace launch company, is worth KRW 17,732,583,000 (USD 13,042,500), equal to 18.54% of the company's 2025 consolidated revenue.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 17.7bn"
+   },
+   {
+    "label": "Share of 2025 revenue",
+    "value": "18.54%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 25, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Delivery progress",
+    "value": "approx. 62.6%"
+   },
+   {
+    "label": "Payment progress",
+    "value": "approx. 61.0%"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind typically signal the size of a company's order backlog and can affect expected revenue timing for shareholders. Corrections to delivery or contract end dates usually indicate that schedules have shifted, which investors may want to track in later filings.",
+  "company_short": "Sphere Corp."
+ }
+}

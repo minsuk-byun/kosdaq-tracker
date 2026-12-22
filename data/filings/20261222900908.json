@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900908",
+ "rcept_dt": "20261222",
+ "corp_code": "00356839",
+ "corp_name": "중앙오션",
+ "corp_name_eng": "MEDICOX Co., Ltd.",
+ "stock_code": "054180",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900908",
+ "summary": {
+  "headline": "MEDICOX: Largest shareholder changes to 씨오홀딩스투자조합 (36.71%) via rights issue on Dec 22, 2026",
+  "what_happened": "On Dec 22, 2026, the largest shareholder of MEDICOX Co., Ltd. (filed as 중앙오션) changed from 케이지투자조합 to 씨오홀딩스투자조합 after the latter completed payment for a third-party allotment rights issue. The filing states 씨오홀딩스투자조합 acquired 3,206,413 new shares, which it says are subject to a one-year lock-up from the planned listing date of Jan 12, 2027. The filing states the purpose is management normalization and management participation, and that a new director appointment is planned at an extraordinary shareholders' meeting scheduled for Jan 29, 2027.",
+  "key_numbers": [
+   {
+    "label": "Post-change ownership of new largest shareholder",
+    "value": "36.71%"
+   },
+   {
+    "label": "Pre-change ownership of former largest shareholder",
+    "value": "16.89%"
+   },
+   {
+    "label": "New shares acquired by 씨오홀딩스투자조합",
+    "value": "3,206,413 shares"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Equity funding paid by acquirer",
+    "value": "KRW 3.2bn"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder, particularly through a third-party allotment, typically signals a shift in控制 and strategic direction, and can affect shareholder dilution and future governance decisions. Investors generally look to the stated purpose, lock-up terms, and planned board changes described in such filings.",
+  "company_short": "MEDICOX"
+ }
+}

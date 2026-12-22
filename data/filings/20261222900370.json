@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900370",
+ "rcept_dt": "20261222",
+ "corp_code": "00116408",
+ "corp_name": "동신건설",
+ "corp_name_eng": "DongshinEngineering&Construction",
+ "stock_code": "025950",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900370",
+ "summary": {
+  "headline": "DongshinEngineering&Construction amends KRW 22.0bn road contract in Iksan, Jeonbuk",
+  "what_happened": "DongshinEngineering&Construction filed a corrected disclosure (dated Dec 22, 2026) for its single supply contract for the Sunchang Ingye-Ssangchi (Section 1) road facility improvement project in Iksan City, Jeonbuk. The confirmed contract amount was revised from KRW 20.56bn to KRW 21.98bn, with the company citing a quantity adjustment following a change in the construction implementation plan. The contract period runs from Dec 28, 2022 to Nov 25, 2028, with the counterparty listed as the Iksan Regional Land Management Office under the Ministry of Land, Infrastructure and Transport.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount (excl. VAT)",
+    "value": "KRW 21.98bn"
+   },
+   {
+    "label": "Previously reported confirmed contract amount",
+    "value": "KRW 20.56bn"
+   },
+   {
+    "label": "Ratio to recent revenue, as revised",
+    "value": "38.26%"
+   },
+   {
+    "label": "Recent revenue",
+    "value": "KRW 57.43bn"
+   },
+   {
+    "label": "Company's share of total contract (incl. VAT)",
+    "value": "50% of KRW 48.35bn"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected single supply contract filings typically reflect changes to contract value or scope after the original disclosure, which can affect the revenue a company expects to recognize from a project. Shareholders generally use such filings to track changes in a company's order backlog and the size of individual contracts relative to revenue.",
+  "company_short": "DongshinEngineering&Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000621",
+ "rcept_dt": "20261222",
+ "corp_code": "00642541",
+ "corp_name": "제이에스링크",
+ "corp_name_eng": "JS Link, Inc.",
+ "stock_code": "127120",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000621",
+ "summary": {
+  "headline": "JS Link plans KRW 10bn third-party rights offering to fund magnet raw materials",
+  "what_happened": "On Dec 22, 2026, JS Link's board approved a third-party allotment of 513,849 new common shares at KRW 19,461 per share, with payment due Feb 26, 2027. The company will raise KRW 10bn as operating funds to secure raw material supply under a long-term magnet supply contract. All of the new shares will be allotted to CEO Park Jin-soo, who is also the largest shareholder's largest shareholder.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "513,849"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 19,461"
+   },
+   {
+    "label": "Amount raised (operating funds)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 26, 2027"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "-10%"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders, so it can increase the total share count and dilute existing holdings, with the impact depending on the terms and allottee. Shareholders in Korea typically review the issue price against the reference price and the stated use of funds.",
+  "company_short": "JS Link"
+ }
+}

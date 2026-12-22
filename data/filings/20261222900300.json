@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900300",
+ "rcept_dt": "20261222",
+ "corp_code": "01366000",
+ "corp_name": "태성",
+ "corp_name_eng": "TAESUNG CO.,LTD.",
+ "stock_code": "323280",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900300",
+ "summary": {
+  "headline": "TAESUNG signs KRW 13.8bn overseas supply contract for PCB production line",
+  "what_happened": "TAESUNG CO.,LTD. disclosed a single supply contract for a PCB manufacturing component production line, sold to an overseas counterparty that is not named in the filing. The confirmed contract amount is KRW 13.76bn (USD 10.26m), with the contract signed on Dec 21, 2026 and a period running from Dec 21, 2026 to Feb 24, 2028.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 13.76bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 10.26m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "36.34% of recent revenue (KRW 37.86bn, FY2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Feb 24, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% paid 60 days after shipment; 10% paid after final inspection"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the size of a company's order backlog and how large a deal is relative to its revenue. Investors usually look at the payment terms, timing of delivery, and whether the contract amount is firm or conditional.",
+  "company_short": "TAESUNG"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000593",
+ "rcept_dt": "20261222",
+ "corp_code": "00356839",
+ "corp_name": "중앙오션",
+ "corp_name_eng": "MEDICOX Co., Ltd.",
+ "stock_code": "054180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000593",
+ "summary": {
+  "headline": "MEDICOX: KRW 3.2bn third-party rights offering at KRW 998/share after partial payment shortfall",
+  "what_happened": "MEDICOX Co., Ltd. filed a corrected disclosure on Dec 22, 2026 for a third-party allotment rights offering of 3,206,413 common shares at KRW 998 per share, reduced from 4,008,016 shares because the subscriber partially failed to pay. The company's operating funds raise was corrected to KRW 3,200,000,174 (from KRW 3,999,999,968), with the board decision dated Dec 22, 2026; the offering was allotted to 씨오홀딩스투자조합, which is expected to become the largest shareholder, subject to a one-year lock-up.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "3,206,413 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 998 (9.93% discount to KRW 1,108 external valuation)"
+   },
+   {
+    "label": "Operating funds raised (corrected)",
+    "value": "KRW 3.2bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 12, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings can dilute existing shareholders and may change the largest shareholder, and lock-up commitments limit when new shares can be sold. Corrections to offering terms, such as a partial payment shortfall, are typically disclosed so investors can reassess the transaction's final size and structure.",
+  "company_short": "MEDICOX (Joongang Ocean)"
+ }
+}

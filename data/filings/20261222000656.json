@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000656",
+ "rcept_dt": "20261222",
+ "corp_code": "00252269",
+ "corp_name": "아이에이",
+ "corp_name_eng": "iA, Inc.",
+ "stock_code": "038880",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000656",
+ "summary": {
+  "headline": "iA, Inc. Issues KRW 6bn Private Convertible Bonds (10th Series) Due 2031",
+  "what_happened": "On Dec 22, 2026, iA, Inc. resolved to issue its 10th series of unsecured, private convertible bonds with a total face value of KRW 6bn, with a maturity date of Dec 30, 2031, and a 0.0% coupon. The proceeds are designated as operating funds, specifically for required operating funds and repayment of accounts payable, including a payable related to the acquisition of DCE Solution shares on Jan 5, 2026. Payment is due in cash on Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 6bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,819 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,128,414 shares (22.07% of total shares)"
+   },
+   {
+    "label": "Coupon rate / yield at maturity",
+    "value": "0.0% coupon / 8.0% maturity guaranteed yield"
+   },
+   {
+    "label": "Holder put option (early redemption) first date",
+    "value": "Dec 30, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and the conversion price may be adjusted under the terms of the bond. Early redemption rights and default-related terms also affect the company's future cash obligations.",
+  "company_short": "iA, Inc."
+ }
+}

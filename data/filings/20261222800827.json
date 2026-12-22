@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800827",
+ "rcept_dt": "20261222",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800827",
+ "summary": {
+  "headline": "Taeyoung E&C amends Seobusan admin complex contract period; contract worth KRW 120.82bn",
+  "what_happened": "Taeyoung Engineering & Construction filed a corrected disclosure for its supply contract for the Seobusan Administrative Complex construction project, awarded by Busan Urban Corporation. The correction changes the contract period end date from Jun 12, 2026 to Jun 12, 2030 (the start date of Jun 19, 2026 is unchanged); the correction was made due to a change in the contract period. The filing states the contract amount is KRW 120.82bn excluding VAT, representing the company's share of 41.74%.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 120.82bn"
+   },
+   {
+    "label": "Company's contract share",
+    "value": "41.74%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2026 to Jun 12, 2030 (corrected end date)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.56%"
+   },
+   {
+    "label": "Recent revenue (2025 year-end consolidated)",
+    "value": "KRW 2,174.48bn"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea generally indicate that previously disclosed terms, such as the contract period, have changed, and that investors should refer to the amended figures. Contract amounts and schedules in such filings may also change as construction progresses.",
+  "company_short": "Taeyoung E&C"
+ }
+}

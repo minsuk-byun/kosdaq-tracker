@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800756",
+ "rcept_dt": "20261222",
+ "corp_code": "00125080",
+ "corp_name": "AK홀딩스",
+ "corp_name_eng": "AK Holdings, Inc.",
+ "stock_code": "006840",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800756",
+ "summary": {
+  "headline": "AK Holdings' subsidiary AK Innovation Services plans KRW 30.3bn rights offering via debt-to-equity conversion",
+  "what_happened": "On Dec 22, 2026, AK Holdings' subsidiary AK Innovation Services Co., Ltd. decided on a rights offering of 5,300,000 new common shares at KRW 5,711 per share, to be allocated to existing shareholders, with the subscription and payment dates set for Dec 22 and Dec 23, 2026. The offering converts part of a loan that AK Holdings extended to the subsidiary (KRW 45.5bn outstanding) into equity, with approximately KRW 30.3bn of the loan being converted.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "5,300,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 5,711"
+   },
+   {
+    "label": "Amount of loan converted to equity (approx.)",
+    "value": "KRW 30.3bn"
+   },
+   {
+    "label": "Outstanding loan balance before conversion",
+    "value": "KRW 45.5bn"
+   },
+   {
+    "label": "Subsidiary total assets (FY2025 audit)",
+    "value": "KRW 57.2bn"
+   }
+  ],
+  "why_it_matters": "Rights offerings give existing shareholders the first opportunity to subscribe to new shares in proportion to their holdings, and when a parent company converts loans into equity at a subsidiary, it typically changes the subsidiary's capital structure and the parent's claim on it rather than bringing in new outside capital. Shareholders generally need to decide whether to exercise or let their rights lapse within the subscription period.",
+  "company_short": "AK Holdings"
+ }
+}

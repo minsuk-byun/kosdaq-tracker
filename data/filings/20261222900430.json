@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900430",
+ "rcept_dt": "20261222",
+ "corp_code": "00318316",
+ "corp_name": "대아티아이",
+ "corp_name_eng": "DAEA TI CO., LTD.",
+ "stock_code": "045390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900430",
+ "summary": {
+  "headline": "DAEA TI amends KRW 14.66bn Busan–Masan rail signalling supply contract with SK E&C; end date extended to Jun 30, 2027",
+  "what_happened": "DAEA TI CO., LTD. filed a corrected disclosure for its single supply contract for the signalling works on the Busan–Masan double-track railway track/system package (main line), with SK건설(주) as the counterparty. The amendment changed the contract period end date from Dec 31, 2026 to Jun 30, 2027 and raised the contract amount from KRW 14,535,660,000 to KRW 14,661,292,000.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 14.66bn (14,661,292,000 won)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 14.54bn (14,535,660,000 won)"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Share of recent revenue (as amended)",
+    "value": "17.09%"
+   },
+   {
+    "label": "Recent revenue used for ratio",
+    "value": "KRW 85.79bn (85,793,070,822 won, as of end-2017)"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a specific contract's value relative to a company's revenue, and corrections like this one usually reflect changes to contract terms or amounts rather than a new business relationship. Shareholders typically use such filings to gauge the size and timing of a company's order backlog.",
+  "company_short": "DAEA TI"
+ }
+}

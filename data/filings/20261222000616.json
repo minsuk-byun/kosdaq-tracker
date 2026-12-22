@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222000616",
+ "rcept_dt": "20261222",
+ "corp_code": "00561723",
+ "corp_name": "쏘닉스",
+ "corp_name_eng": "SAWNICS INC.",
+ "stock_code": "088280",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000616",
+ "summary": {
+  "headline": "SAWNICS INC. issues KRW 10bn convertible bonds via private placement, due 2032",
+  "what_happened": "SAWNICS INC. (쏘닉스) resolved on Dec 22, 2026 to issue its 1st series of unsecured, private-placement convertible bonds with a total face value of KRW 10bn, maturing on Jan 5, 2032, with 0.0% coupon. The bonds are convertible into common shares at a conversion price of KRW 4,637 per share, with the conversion period running from Jan 5, 2028 to Dec 5, 2031, and the subscription and payment date set for Jan 5, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 4,637"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "2,156,566 shares (11.08% of total shares)"
+   },
+   {
+    "label": "Funds for facilities / operations",
+    "value": "KRW 3bn facilities; KRW 7bn operating funds"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 5, 2032"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances in Korea can lead to dilution of existing shareholders if the bonds are converted into new shares, and they may also carry put or call rights that affect the timing of cash repayment or resale. Private placements are generally made to selected investors rather than offered publicly.",
+  "company_short": "SAWNICS"
+ }
+}

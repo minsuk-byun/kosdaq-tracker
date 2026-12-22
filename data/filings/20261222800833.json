@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800833",
+ "rcept_dt": "20261222",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800833",
+ "summary": {
+  "headline": "DL Holdings: subsidiary DL E&C amends Suteck E redevelopment contract, KRW 398.5bn",
+  "what_happened": "DL Holdings disclosed that its subsidiary DL E&C Co., Ltd. has amended a supply contract for the Suteck E zone housing redevelopment project in Gumi-si, Gyeonggi-do, with the Suteck E housing redevelopment association. The amended contract amount is KRW 398.5bn (excluding VAT), against KRW 386.8bn in the original filing, and the contract period runs from Mar 25, 2026 to Dec 24, 2029. The filing states the original contract was signed on Oct 31, 2025 and the disclosure was corrected because the amendment changed the amount and period.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 398.5bn (excl. VAT)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 386.8bn"
+   },
+   {
+    "label": "Share of revenue (latest, per filing)",
+    "value": "4.79%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 25, 2026 to Dec 24, 2029"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 1,077.1bn (DL Holdings' share: 37%)"
+   }
+  ],
+  "why_it_matters": "Single supply or construction contract disclosures in Korea inform shareholders of large order wins or changes that can affect a company's future revenue and backlog. Amendments to previously disclosed contracts are typically reported so investors can see updated values and timing.",
+  "company_short": "DL Holdings"
+ }
+}

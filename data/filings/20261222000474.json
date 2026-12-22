@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000474",
+ "rcept_dt": "20261222",
+ "corp_code": "00195229",
+ "corp_name": "미스토홀딩스",
+ "corp_name_eng": "Misto Holdings Corporation",
+ "stock_code": "081660",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000474",
+ "summary": {
+  "headline": "Misto Holdings to buy back KRW 10bn of common shares on the open market, Dec 23, 2026–Mar 22, 2027",
+  "what_happened": "Misto Holdings Corporation's board resolved on Dec 22, 2026 to acquire up to 335,008 common shares for an expected KRW 10bn, through on-exchange purchases via Eugene Investment & Securities, over a period from Dec 23, 2026 to Mar 22, 2027. The company stated the purpose as reducing share price volatility and enhancing shareholder value through cancellation of the repurchased shares.",
+  "key_numbers": [
+   {
+    "label": "Planned shares to acquire",
+    "value": "335,008 common shares"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 23, 2026 to Mar 22, 2027"
+   },
+   {
+    "label": "Treasury shares held before resolution",
+    "value": "804,654 common shares (1.52%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "37,735 common shares"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback decisions like this generally signal that a company may use repurchased shares to steady its share price or, if the shares are cancelled, to reduce the total number of shares outstanding. Shareholders' actual exposure depends on how much is purchased and whether the shares are ultimately cancelled, which the filing says will be decided later by a separate board resolution.",
+  "company_short": "Misto Holdings"
+ }
+}

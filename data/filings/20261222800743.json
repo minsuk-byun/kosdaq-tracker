@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800743",
+ "rcept_dt": "20261222",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800743",
+ "summary": {
+  "headline": "DL E&C amends ICN11 Data Center contract, raising value to KRW 1.10tn (13.21% of sales)",
+  "what_happened": "DL E&C CO.,LTD. filed a corrected disclosure on Dec 22, 2026, reporting a change to its contract for the ICN11 Data Center project, with the counterparty Digital Seoul 2 Ltd. The corrected contract amount is KRW 1,098,751,279,725 (excluding VAT), up from KRW 936,113,643,859 in the original filing, and the filing states the contract period runs from May 25, 2025 to Oct 28, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 1.10tn (KRW 1,098,751,279,725)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 936bn (KRW 936,113,643,859)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "13.21%"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated)",
+    "value": "KRW 8.32tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 25, 2025 to Oct 28, 2028"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically show the size of a company's order backlog relative to its recent sales, and amendments can reflect changes in project scope or value that may be revised further as work progresses. Under the filing, payments are made monthly based on construction progress, and the amounts and period may change with the project's status.",
+  "company_short": "DL E&C"
+ }
+}

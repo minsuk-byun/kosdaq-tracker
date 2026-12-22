@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900652",
+ "rcept_dt": "20261222",
+ "corp_code": "00556712",
+ "corp_name": "힘스",
+ "corp_name_eng": "HIMS CO., LTD.",
+ "stock_code": "238490",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900652",
+ "summary": {
+  "headline": "HIMS CO., LTD. signs KRW 9.99bn display manufacturing equipment supply contract with Samsung Display",
+  "what_happened": "On Dec 22, 2026, HIMS CO., LTD. signed a single supply contract for display manufacturing equipment with Samsung Display, a company engaged in display panel production and sales, in South Korea. The contract is unconditional, with a fixed contract amount of KRW 9.99bn, and runs from Dec 22, 2026 to Mar 31, 2028, though the end date may be changed by mutual agreement.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 9.99bn"
+   },
+   {
+    "label": "Recent revenue (2025 separate financials)",
+    "value": "KRW 59.26bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "16.9%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Mar 31, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance 30%, interim 60%, balance 10%"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are typically disclosed so shareholders can see the size of a company's order backlog relative to its revenue. Payment schedules and end dates can change, and the stated contract value does not by itself indicate the eventual profit.",
+  "company_short": "HIMS"
+ }
+}

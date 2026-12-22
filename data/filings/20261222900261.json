@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900261",
+ "rcept_dt": "20261222",
+ "corp_code": "00601191",
+ "corp_name": "하나기술",
+ "corp_name_eng": "HANA TECHNOLOGY CO.,LTD.",
+ "stock_code": "299030",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900261",
+ "summary": {
+  "headline": "HANA TECHNOLOGY extends supply contract end date to Jun 29, 2027; contract value KRW 22.74bn",
+  "what_happened": "HANA TECHNOLOGY filed a corrected disclosure for its single supply contract for a secondary battery high-speed stacking mass-production line, with a customer in France. At the customer's request, the contract period end date was changed from Dec 29, 2026 to Jun 29, 2027, and the disclosure hold period was extended accordingly. The company states its equipment has been delivered and is currently undergoing SAT, with a contract fulfillment rate of 68.80% based on payments received as of the filing date.",
+  "key_numbers": [
+   {
+    "label": "Contract value",
+    "value": "KRW 22.74bn (EUR 16,115,000.00)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "19.97%"
+   },
+   {
+    "label": "Contract fulfillment rate (payments basis)",
+    "value": "68.80%"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Jun 29, 2027 (previously Dec 29, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 18, 2023"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically inform shareholders of a company's major contracts, their size relative to recent revenue, and changes to timing or terms that may affect when revenue is recognized. Corrections to contract periods are usually disclosed so investors can update their understanding of the contract's schedule.",
+  "company_short": "HANA TECHNOLOGY"
+ }
+}

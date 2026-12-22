@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800732",
+ "rcept_dt": "20261222",
+ "corp_code": "00159102",
+ "corp_name": "DB손해보험",
+ "corp_name_eng": "DB INSURANCE CO.,LTD",
+ "stock_code": "005830",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800732",
+ "summary": {
+  "headline": "DB INSURANCE cancels 4,856,880 treasury common shares worth KRW 815bn, effective Dec 28, 2026",
+  "what_happened": "On Dec 22, 2026, DB Insurance's board of directors resolved to cancel 4,856,880 common shares that the company had already acquired as treasury stock, with an estimated cancellation amount of KRW 814,984,464,000. The scheduled cancellation date is Dec 28, 2026, which may change depending on consultations with relevant authorities; the filing states the total issued share count decreases but the share capital does not.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "4,856,880"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "65,500,349"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 815bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the number of issued shares outstanding, which changes each remaining shareholder's proportional ownership, while leaving share capital unchanged when the shares were acquired under distributable-profit rules. Investors typically review such filings to understand how a company is managing its capital and shareholder returns.",
+  "company_short": "DB Insurance"
+ }
+}

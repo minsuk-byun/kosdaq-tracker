@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900959",
+ "rcept_dt": "20261222",
+ "corp_code": "00534729",
+ "corp_name": "디티에스",
+ "corp_name_eng": "DTS Inc.",
+ "stock_code": "0015M0",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900959",
+ "summary": {
+  "headline": "DTS Inc. signs KRW 18.9bn supply contract for overseas air separation unit project heat exchangers",
+  "what_happened": "DTS Inc. disclosed a supply contract for air-cooled heat exchangers (AFC) for an overseas air separation unit (ASU) project, with a contract period from Dec 21, 2026 to Dec 15, 2027. The confirmed contract amount is KRW 18.9bn excluding VAT, consisting of two contracts with the same counterparty signed on the same day, and the counterparty has requested non-disclosure of its name and project details until Dec 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 18.9bn"
+   },
+   {
+    "label": "Recent revenue (2025 year-end, standalone) as stated",
+    "value": "KRW 14.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.28%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 15, 2027"
+   },
+   {
+    "label": "Advance payment (1st installment)",
+    "value": "10% of total order amount"
+   }
+  ],
+  "why_it_matters": "In Korea, large supply contract disclosures are required filings that inform shareholders of the size of a new order relative to the company's revenue, and they often include payment terms and cancellation provisions that can affect the timing of cash flows. Such filings can also contain conditional terms and currency-conversion details that may change over the project's life.",
+  "company_short": "DTS Inc."
+ }
+}

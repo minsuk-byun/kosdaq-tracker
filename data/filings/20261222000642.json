@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222000642",
+ "rcept_dt": "20261222",
+ "corp_code": "00252269",
+ "corp_name": "아이에이",
+ "corp_name_eng": "iA, Inc.",
+ "stock_code": "038880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000642",
+ "summary": {
+  "headline": "iA, Inc. withdraws its shareholder rights offering after SEC-review delays; board also approves private CB issuance",
+  "what_happened": "On Dec 22, 2026, iA, Inc.'s board resolved to withdraw the rights offering it had decided on Aug 18, 2026, after the Financial Supervisory Service requested amended filings three times and the offering timeline could not proceed as planned. The same day, the board approved the issuance of the 10th unsecured private convertible bond, which is described in a separate filing.",
+  "key_numbers": [
+   {
+    "label": "Board resolution date (rights offering withdrawal)",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Original board resolution date (rights offering)",
+    "value": "Aug 18, 2026"
+   },
+   {
+    "label": "FSS amendment requests received",
+    "value": "3 (Aug 27, Sep 28, Oct 26, 2026)"
+   },
+   {
+    "label": "Independent directors attending the board meeting",
+    "value": "2"
+   }
+  ],
+  "why_it_matters": "In Korea, a withdrawal of a rights offering means the planned issuance of new shares to existing shareholders will not take place, so shareholders are not offered the subscription right at that time. Convertible bond issuances can lead to future share dilution if the bonds are converted, and investors usually review the separate filing for the terms.",
+  "company_short": "iA, Inc."
+ }
+}

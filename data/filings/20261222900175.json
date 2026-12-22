@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900175",
+ "rcept_dt": "20261222",
+ "corp_code": "00365457",
+ "corp_name": "제이티",
+ "corp_name_eng": "JT Corporation.",
+ "stock_code": "089790",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900175",
+ "summary": {
+  "headline": "JT Corporation signs KRW 12.1bn supply contract with Samsung Electronics, equal to 31.64% of sales",
+  "what_happened": "JT Corporation signed a single supply contract with Samsung Electronics Co., Ltd. on Dec 21, 2026, covering the supply of a sorter, with a contract period from Dec 21, 2026 to Dec 31, 2027. The firm, unconditional contract amount is KRW 12.14bn excluding VAT, and the filing states this equals 31.64% of JT Corporation's most recent annual revenue (2025).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 12.14bn (excluding VAT)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "31.64%"
+   },
+   {
+    "label": "Recent revenue (2025)",
+    "value": "KRW 38.38bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after inspection; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed so shareholders can see the size of a company's new business relative to its recent revenue. Payment timing, inspection schedules and customer circumstances can change the actual contract period and revenue recognition.",
+  "company_short": "JT Corporation"
+ }
+}

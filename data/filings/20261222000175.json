@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000175",
+ "rcept_dt": "20261222",
+ "corp_code": "00126089",
+ "corp_name": "DH오토넥스",
+ "corp_name_eng": "DHAUTONEX CO.,LTD",
+ "stock_code": "000300",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175",
+ "summary": {
+  "headline": "DH Autonex to absorb wholly owned unit Daeyou Plus Asset Management via small merger",
+  "what_happened": "DH Autonex Co., Ltd. (listed on KOSPI) signed a merger agreement on Oct 28, 2026 to absorb its wholly owned subsidiary Daeyou Plus Asset Management Co., Ltd., which is under court-supervised rehabilitation. The merger is a no-new-shares small merger with an exchange ratio of 1.0000000 : 0.0000000, and the merger date is Dec 22, 2026, subject to the Seoul Rehabilitation Court's approval.",
+  "key_numbers": [
+   {
+    "label": "Merger agreement date",
+    "value": "Oct 28, 2026"
+   },
+   {
+    "label": "Scheduled merger date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Exchange ratio (DH Autonex : Daeyou Plus)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Daeyou Plus total assets (FY2025)",
+    "value": "KRW 3.6m"
+   },
+   {
+    "label": "Daeyou Plus total liabilities (FY2025)",
+    "value": "KRW 32.7m"
+   }
+  ],
+  "why_it_matters": "In Korea, small mergers of wholly owned subsidiaries without new share issuance typically consolidate corporate structure and reduce administrative costs, with no change to the parent's shareholder base or share count. Shareholders of the surviving company are generally not granted share purchase rights in such procedures, and shareholders holding 20% or more of the shares can object within two weeks and block the simplified procedure.",
+  "company_short": "DH Autonex"
+ }
+}

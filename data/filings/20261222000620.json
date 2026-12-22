@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000620",
+ "rcept_dt": "20261222",
+ "corp_code": "01344336",
+ "corp_name": "신테카바이오",
+ "corp_name_eng": "SyntekaBio,Inc.",
+ "stock_code": "226330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000620",
+ "summary": {
+  "headline": "SyntekaBio amends rights offering: KRW 2.0bn third-party allotment at KRW 879 per share",
+  "what_happened": "SyntekaBio filed a corrected major-matters report for a third-party allotment rights offering of 2,275,312 new common shares, with the subscription date moved to Jan 27, 2027 and the payment date to Jan 29, 2027. The planned issue price is KRW 879, a 10% discount to the reference price of KRW 977, and the offering proceeds are earmarked for operating funds.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "2,275,312"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 879"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 2.0bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Shares issued to (주)루츠",
+    "value": "2,275,312"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings add new shares to the company's capital and can dilute existing shareholders' stakes, with the issue price and any discount to the reference price shaping the economic impact. Filings that are corrected multiple times often signal changes in investor arrangements or timing, which shareholders typically review closely.",
+  "company_short": "SyntekaBio"
+ }
+}

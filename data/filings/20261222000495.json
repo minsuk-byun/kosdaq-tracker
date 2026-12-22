@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000495",
+ "rcept_dt": "20261222",
+ "corp_code": "01302853",
+ "corp_name": "아이씨에이치",
+ "corp_name_eng": "ICH Co., Ltd.",
+ "stock_code": "368600",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000495",
+ "summary": {
+  "headline": "ICH Co., Ltd. announces KRW 5bn third-party rights offering of 1,436,782 new common shares",
+  "what_happened": "On Dec 22, 2026, ICH Co., Ltd.'s board approved a third-party allotment rights offering of 1,436,782 new common shares at KRW 3,480 per share, with payment due Jan 15, 2027. The proceeds are to be used for debt repayment, specifically to redeem the 3rd unsecured private convertible bond issued Jan 22, 2025, and the new shares are allotted to 에이치와이스마트에이아이제1호 투자조합 (H&Y Smart AI No.1 Investment Partnership).",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,436,782"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,480"
+   },
+   {
+    "label": "Total funds for debt repayment",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "5,292,759"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea give new shares to a selected investor rather than existing shareholders pro rata, so existing shareholders may see their ownership percentage diluted unless they participate. Shares issued this way are often subject to lock-up or transfer restrictions for a period, as this filing describes.",
+  "company_short": "ICH Co., Ltd."
+ }
+}

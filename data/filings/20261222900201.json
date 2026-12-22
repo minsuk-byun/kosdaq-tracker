@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900201",
+ "rcept_dt": "20261222",
+ "corp_code": "00318316",
+ "corp_name": "대아티아이",
+ "corp_name_eng": "DAEA TI CO., LTD.",
+ "stock_code": "045390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900201",
+ "summary": {
+  "headline": "DAEA TI amends Manila Line 7 signalling supply contract; end date extended to Dec 31, 2028 (KRW 14.0bn)",
+  "what_happened": "DAEA TI CO., LTD. filed a corrected disclosure for its supply contract for signalling systems (Manila E&M project, Line 7) with counterparty Hyundai Rotem, in the Philippines. The correction changes the contract period end date from Dec 22, 2026 to Dec 31, 2028; the company states it is still negotiating detailed changes with the counterparty and will file a further correction once the amended contract is finalised.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 14.02bn"
+   },
+   {
+    "label": "Contract period end (revised, expected)",
+    "value": "Dec 31, 2028 (previously Dec 22, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 7, 2017"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.96%"
+   },
+   {
+    "label": "Recent revenue (end-2015 consolidated)",
+    "value": "KRW 82.63bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report the value and duration of a company's major orders, which can indicate changes in expected future revenue for shareholders. Changes to contract end dates are often corrections to the timing of contract performance rather than changes in the contract's scope or value, and the company has indicated the new dates are provisional.",
+  "company_short": "DAEA TI"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000465",
+ "rcept_dt": "20261222",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465",
+ "summary": {
+  "headline": "FreeT, Inc. to issue 1.6m new shares via third-party allotment at KRW 2,500 each, KRW 4bn total",
+  "what_happened": "FreeT, Inc.'s board approved a third-party allotment rights offering of 1,600,000 new common shares at KRW 2,500 per share, with the funds designated for investment purposes. The allottee is 프리즘성장투자1호조합 (Prism Growth Investment No. 1 Fund), a fund newly established in 2026, and the filing states that upon payment the company's largest shareholder will change to this fund. The filing also corrects the subscription date, payment date (now Dec 31, 2026) and listing date (now Jan 18, 2027) of the original December 14, 2026 filing.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,600,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Funds designated for other purposes (investment funds)",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Scheduled listing date of new shares (as corrected)",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings involve new shares issued to selected investors rather than existing shareholders, which can dilute existing holders and may change the controlling shareholder when the allottee acquires a large stake. Shares issued this way are often subject to a lock-up period, and corrections to payment or listing dates are typically administrative adjustments that shareholders should check against the latest filing.",
+  "company_short": "FreeT"
+ }
+}

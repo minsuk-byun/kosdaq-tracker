@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900259",
+ "rcept_dt": "20261222",
+ "corp_code": "00601191",
+ "corp_name": "하나기술",
+ "corp_name_eng": "HANA TECHNOLOGY CO.,LTD.",
+ "stock_code": "299030",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900259",
+ "summary": {
+  "headline": "Hana Technology amends 2023 battery assembly line contract; end date moved to May 31, 2027, value KRW 12.44bn",
+  "what_happened": "Hana Technology filed a corrected disclosure on Dec 22, 2026 for its supply contract to supply a turnkey secondary battery assembly line equipment to a customer in France. The contract end date was changed from Jan 31, 2027 to May 31, 2027 at the customer's request, and the company states its equipment has been delivered and the SAT is in progress, with 77.96% of the contract performed by payments received as of the filing date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 12.44bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.92%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 15, 2023 to May 31, 2027"
+   },
+   {
+    "label": "Contract performance rate (payments received)",
+    "value": "77.96%"
+   },
+   {
+    "label": "Amended contract amount",
+    "value": "EUR 8,815,647 (originally EUR 9,996,731)"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply-contract filings typically show changes to contract value, period, or delivery terms that shareholders use to track the status of previously announced orders and the revenue they may contribute. Such amendments are generally disclosed so investors can account for possible changes in timing or value of expected revenue.",
+  "company_short": "Hana Technology"
+ }
+}

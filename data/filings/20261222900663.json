@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900663",
+ "rcept_dt": "20261222",
+ "corp_code": "01049422",
+ "corp_name": "썸에이지",
+ "corp_name_eng": "Thumbage Co., Ltd.",
+ "stock_code": "208640",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900663",
+ "summary": {
+  "headline": "Thumbage sells five game IPs to subsidiary Champions Studio for KRW 1bn",
+  "what_happened": "On Dec 22, 2026, Thumbage Co., Ltd. signed a contract to sell all intellectual property rights to five of its games to Champions Studio Co., Ltd., a company in which Thumbage holds a 100% stake. The contract is unconditional and covers domestic sales in South Korea, with the sale price to be paid in cash in full within 30 days of the delivery completion date, and the contract period runs from Dec 22, 2026 to Dec 28, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Ratio to Thumbage's latest revenue",
+    "value": "16.62%"
+   },
+   {
+    "label": "Thumbage's latest revenue (FY2025 consolidated)",
+    "value": "KRW 6.02bn"
+   },
+   {
+    "label": "Counterparty's latest revenue (FY2025 standalone)",
+    "value": "KRW 2.66bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Disclosures of major sales contracts in Korea let shareholders see the size of a deal relative to a company's revenue and whether it involves related parties, which can bear on how the transaction is assessed. Transactions with wholly owned subsidiaries are sometimes intra-group reorganizations rather than third-party sales, so their economic effect on the group can differ from their headline value.",
+  "company_short": "Thumbage"
+ }
+}

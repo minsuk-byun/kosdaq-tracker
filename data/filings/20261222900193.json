@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900193",
+ "rcept_dt": "20261222",
+ "corp_code": "01283974",
+ "corp_name": "삐아",
+ "corp_name_eng": "BBIA.CO.,LTD.",
+ "stock_code": "451250",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900193",
+ "summary": {
+  "headline": "BBIA cancels 204,960 treasury common shares, carrying value KRW 1.48bn, on Dec 22, 2026",
+  "what_happened": "On Dec 22, 2026, BBIA.CO.,LTD.'s board resolved to cancel 204,960 common shares held as treasury stock, out of 9,834,200 issued common shares before cancellation. The shares were acquired under a trust contract for treasury stock disclosed on Dec 10, 2024 (contract amount KRW 2bn), with the stated purpose of stabilizing the share price and enhancing shareholder value; the scheduled cancellation date is Dec 28, 2026.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "204,960"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "9,834,200"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 1.48bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares, which can change each remaining shareholder's proportional stake, while the share capital itself is not reduced in this type of cancellation. Such filings are typically the final step after a company has bought back its own shares, and the board approval is made under the Commercial Act's allowance for cancellation within distributable profits.",
+  "company_short": "BBIA"
+ }
+}

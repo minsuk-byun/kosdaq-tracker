@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800262",
+ "rcept_dt": "20261222",
+ "corp_code": "00367844",
+ "corp_name": "자이에스앤디",
+ "corp_name_eng": "Xi S&D Inc.",
+ "stock_code": "317400",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800262",
+ "summary": {
+  "headline": "Xi S&D wins KRW 146.9bn Seoul Mapo apartment construction contract (amended)",
+  "what_happened": "Xi S&D Inc. filed a corrected disclosure for a major construction contract with Shinchon A10PFV Co., Ltd. for a residential and commercial complex in Nogosan-dong, Mapo-gu, Seoul, with a contract amount of KRW 146.9bn (VAT excluded), up from KRW 121.2bn in the earlier filing. The correction was made for a change in the contract amount and the project's building height, which the filing describes as B7 to 44 floors (previously 42 floors). The contract was signed on Jul 2, 2026, and the construction period is 54 months from actual construction start.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 146.9bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 121.2bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.59%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 1.39tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "54 months from actual construction start"
+   }
+  ],
+  "why_it_matters": "Major construction contract disclosures in Korea inform shareholders of a company's order backlog and the scale of projects it has secured, which can affect expectations for future revenue. Amendments usually reflect changes in contract value or project scope, and the amounts remain subject to permit and construction-progress adjustments as noted in the filing.",
+  "company_short": "Xi S&D"
+ }
+}

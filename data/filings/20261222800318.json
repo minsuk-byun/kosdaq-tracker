@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800318",
+ "rcept_dt": "20261222",
+ "corp_code": "00120872",
+ "corp_name": "MH머트리얼즈",
+ "corp_name_eng": "MH MATERIALS Co., Ltd.",
+ "stock_code": "001080",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800318",
+ "summary": {
+  "headline": "MH MATERIALS to cancel 1,390,752 treasury common shares, worth KRW 6.33bn",
+  "what_happened": "On Dec 22, 2026, MH MATERIALS' board resolved to cancel 1,390,752 common shares that the company had already acquired as treasury stock, with a scheduled cancellation amount of KRW 6.33bn based on book value as of the board date. The cancellation is scheduled for Jan 18, 2027, and will reduce the total number of issued common shares from 35,114,960 to 33,724,208, with no reduction in share capital. The filing notes the scheduled date may change depending on consultations with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,390,752"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 6.33bn"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "35,114,960"
+   },
+   {
+    "label": "Total issued common shares after cancellation (scheduled)",
+    "value": "33,724,208"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 18, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the total number of issued shares without changing share capital, so each remaining shareholder's proportional ownership of the company generally increases. Such filings are typically made to retire shares a company has bought back and no longer intends to hold.",
+  "company_short": "MH MATERIALS"
+ }
+}

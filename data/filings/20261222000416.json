@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000416",
+ "rcept_dt": "20261222",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000416",
+ "summary": {
+  "headline": "FreeT, Inc. decides KRW 2.9bn third-party rights offering of 1,160,000 shares at KRW 2,500",
+  "what_happened": "FreeT, Inc. (프리티) filed a corrected report on its board-approved third-party allotment capital increase, issuing 1,160,000 new common shares at KRW 2,500 per share to PreBS No.1 Fund, which the filing describes as a related party of the CEO and expected to become the largest shareholder once payment is made. The corrections moved the subscription date to Dec 22, 2026, the payment date to Dec 30, 2026, and the expected listing date of the new shares to Jan 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "1,160,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 2.9bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment capital increases issue new shares to selected investors rather than existing shareholders, which can dilute existing holdings and may change the largest shareholder. Corrections to payment or listing schedules are common in such filings and usually reflect adjustments to the timetable agreed with the allottee.",
+  "company_short": "FreeT"
+ }
+}

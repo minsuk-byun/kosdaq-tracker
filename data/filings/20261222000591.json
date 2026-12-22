@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000591",
+ "rcept_dt": "20261222",
+ "corp_code": "01141599",
+ "corp_name": "아리바이오LAB",
+ "corp_name_eng": "ARIBIOLAB",
+ "stock_code": "261780",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000591",
+ "summary": {
+  "headline": "ARIBIOLAB corrects 3rd-party rights offering: payment date moved to Dec 30, 2026; KRW 18bn raised",
+  "what_happened": "ARIBIOLAB filed a correction to its earlier third-party rights offering disclosure, moving the payment date from Dec 23, 2026 to Dec 30, 2026 and the listing date of the new shares from Jan 12, 2027 to Jan 20, 2027. The offering covers 5,196,304 new common shares at KRW 3,464 per share, with the proceeds designated as operating funds, and the shares will be held in custody for one year.",
+  "key_numbers": [
+   {
+    "label": "Revised payment date",
+    "value": "Dec 30, 2026 (previously Dec 23, 2026)"
+   },
+   {
+    "label": "Revised listing date of new shares",
+    "value": "Jan 20, 2027 (previously Jan 12, 2027)"
+   },
+   {
+    "label": "New common shares issued",
+    "value": "5,196,304 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 3,464"
+   },
+   {
+    "label": "Funds to be raised (operating funds)",
+    "value": "KRW 18bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering allots new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake and may coincide with changes in major shareholder ownership. A correction to the payment or listing dates typically reflects schedule changes agreed with counterparties and does not by itself change the offering terms.",
+  "company_short": "ARIBIOLAB"
+ }
+}

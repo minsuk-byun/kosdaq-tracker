@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222800814",
+ "rcept_dt": "20261222",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800814",
+ "summary": {
+  "headline": "Dongbu Corporation wins KRW 444.63bn construction contract for AMKOR Technology Korea plant in Gwangju",
+  "what_happened": "Dongbu Corporation signed a single supply contract to carry out the D2&E building expansion construction project at AMKOR Technology Korea's Gwangju facility, with the contract signed on Dec 21, 2026. The contract runs from Dec 21, 2026 to Jun 23, 2028, and payments are structured as progress payments, with an advance payment included.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 444.63bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "25.28%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 1,758.63bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Jun 23, 2028"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea inform shareholders of a company's order backlog and the scale of new work relative to recent revenue. Contract amounts and schedules can change as project progress varies, so the filed figures are not necessarily final.",
+  "company_short": "Dongbu Corporation"
+ }
+}

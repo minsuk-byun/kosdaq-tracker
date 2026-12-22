@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900667",
+ "rcept_dt": "20261222",
+ "corp_code": "00220057",
+ "corp_name": "GC메디아이",
+ "corp_name_eng": "GC MediAI Corporation",
+ "stock_code": "032620",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900667",
+ "summary": {
+  "headline": "GC MediAI: GC Care releases 244,993 pledged shares, pledge amount down to KRW 107.2bn",
+  "what_happened": "On Dec 22, 2026, a share pledge contract between Daishin Securities (secured party) and GC Care (pledgor, largest shareholder) was partially released after repayment of part of the borrowings, returning 244,993 pledged shares and reducing the related pledge amount by KRW 795m. The filing states the release does not involve a change of the largest shareholder, and that GC Care held 27,482,155 shares, or 52.65%, as of the filing date.",
+  "key_numbers": [
+   {
+    "label": "Pledged shares released",
+    "value": "244,993 shares"
+   },
+   {
+    "label": "Pledge amount released",
+    "value": "KRW 795m"
+   },
+   {
+    "label": "Total pledged shares before / after",
+    "value": "26,727,148 / 26,482,155 shares"
+   },
+   {
+    "label": "Total pledge amount before / after",
+    "value": "KRW 108.0bn / KRW 107.2bn"
+   },
+   {
+    "label": "GC Care shareholding (as of filing)",
+    "value": "27,482,155 shares, 52.65%"
+   }
+  ],
+  "why_it_matters": "In Korea, a release of share pledges usually reflects a reduction in the largest shareholder's borrowings secured by its shares, and such filings typically disclose whether the release affects control. Shareholders generally look at the remaining pledged shares, since a larger pledge can raise the possibility of a future change in the largest shareholder if the loans are not repaid.",
+  "company_short": "GC MediAI"
+ }
+}

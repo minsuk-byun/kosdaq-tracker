@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900437",
+ "rcept_dt": "20261222",
+ "corp_code": "00389998",
+ "corp_name": "한성크린텍",
+ "corp_name_eng": "HANSUNG CLEANTECH CO., LTD.",
+ "stock_code": "066980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900437",
+ "summary": {
+  "headline": "HANSUNG CLEANTECH signs KRW 27.5bn supply contract for Pyeongtaek P5 Ph1 facility work",
+  "what_happened": "HANSUNG CLEANTECH CO., LTD. disclosed a corrected filing for a single supply contract for the Pyeongtaek P5 Ph1 ultrapure water complex facility construction (설비공사A), with counterparty Samsung E&A Co., Ltd. The contract amount was revised from KRW 26.36bn to KRW 27.49bn under a revised contract, and the contract was signed on Jun 17, 2026, with a period from Jun 17, 2026 to Jul 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised, excl. VAT)",
+    "value": "KRW 27.49bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 26.36bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue (as stated)",
+    "value": "13.75%"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 199.85bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 17, 2026 to Jul 31, 2027"
+   }
+  ],
+  "why_it_matters": "A single supply contract disclosure reports a specific order that a company has won, with its size relative to recent revenue. Amendments to contract amounts are typically disclosed so shareholders can track changes in the expected value of an order, which may be adjusted as construction progresses.",
+  "company_short": "HANSUNG CLEANTECH"
+ }
+}

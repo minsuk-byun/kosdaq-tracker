@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800804",
+ "rcept_dt": "20261222",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800804",
+ "summary": {
+  "headline": "Namkwang E&C amends road construction contract in Gangwon to KRW 74.0bn (31.35% of revenue)",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure (dated Dec 22, 2026) for a construction contract for the Gukdo Route 42 Hoengseong Anheung-Bangnim 1 road construction project in Gangwon Province, awarded through the Public Procurement Service. The correction reflects a construction contract change, which raised the company's share of the contract amount from KRW 73.4bn to KRW 74.0bn, and the contract period runs from May 14, 2020 to Sep 8, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 75% share, incl. VAT)",
+    "value": "KRW 74.0bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 73.4bn"
+   },
+   {
+    "label": "Total contract amount (100%, incl. VAT)",
+    "value": "KRW 98.7bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "31.35%"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 236.2bn (end-2019 consolidated financials)"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea generally inform shareholders of changes to previously disclosed contract values, which can affect the scale of a company's order backlog and expected revenue. Such amendments often arise from changes in construction scope or progress during the project period.",
+  "company_short": "Namkwang E&C"
+ }
+}

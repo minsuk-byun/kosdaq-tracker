@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800251",
+ "rcept_dt": "20261222",
+ "corp_code": "00116268",
+ "corp_name": "동성제약",
+ "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "002210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800251",
+ "summary": {
+  "headline": "Dongsung Pharmaceutical corrects Vietnam distribution deal value to KRW 0 after amount error",
+  "what_happened": "Dongsung Pharmaceutical filed a correction to its Dec 12, 2023 single-sale supply contract with DONG NAM DUOC NHI THIEN DUONG JOINT STOCK COMPANY in Vietnam, changing the contract amount from KRW 9,383,791,230 to 0 because the original figure was misstated. The filing states that no revenue had been realized under the contract (0% fulfillment), that the company had previously counted revenue from a separate additional contract toward this one and has now excluded it, and that the contract expired on Dec 12, 2026 without an extension, with the company attributing non-performance to local product non-approval.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 0 (previously KRW 9,383,791,230, approx. KRW 9.4bn)"
+   },
+   {
+    "label": "Contract value in USD (3-year total)",
+    "value": "USD 7,118,100"
+   },
+   {
+    "label": "Fulfillment rate as of Dec 14, 2026",
+    "value": "0%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 12, 2023 to Dec 12, 2026"
+   },
+   {
+    "label": "Revenue (2022 income statement) cited for ratio",
+    "value": "KRW 93,328,194,834"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures generally signal that previously reported contract values or performance figures were inaccurate, which can affect how investors judge the size and reliability of a company's announced business. Contract expiry or non-performance notices in Korea are typically disclosed so shareholders can reassess the revenue expectations associated with those agreements.",
+  "company_short": "Dongsung Pharmaceutical"
+ }
+}

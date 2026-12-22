@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222800488",
+ "rcept_dt": "20261222",
+ "corp_code": "00195229",
+ "corp_name": "미스토홀딩스",
+ "corp_name_eng": "Misto Holdings Corporation",
+ "stock_code": "081660",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800488",
+ "summary": {
+  "headline": "Misto Holdings to cancel 804,654 treasury shares, worth KRW 35bn, on Dec 29, 2026",
+  "what_happened": "On Dec 22, 2026, Misto Holdings' board resolved to cancel 804,654 common shares that the company already holds as treasury stock, with a planned cancellation amount of KRW 35bn. The cancellation is scheduled for Dec 29, 2026, and the filing states it is funded from distributable retained earnings under Article 343 of the Commercial Act; share capital is not reduced.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "804,654 shares"
+   },
+   {
+    "label": "Share cancellation planned amount",
+    "value": "KRW 35bn (34,999,925,425 won)"
+   },
+   {
+    "label": "Total common shares issued (as of Dec 22, 2026)",
+    "value": "53,091,840 shares"
+   },
+   {
+    "label": "Shares to be cancelled as % of issued common shares",
+    "value": "1.5%"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 1,000"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a treasury share cancellation generally reduces the total number of shares issued, which can change each remaining shareholder's proportional stake, while share capital is typically unchanged when, as stated here, the cancellation is funded from retained earnings. Such filings are usually a disclosure of how a company is handling shares it has previously bought back.",
+  "company_short": "Misto Holdings"
+ }
+}

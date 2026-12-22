@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900882",
+ "rcept_dt": "20261222",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900882",
+ "summary": {
+  "headline": "TSI Co., Ltd. amends supply contract end date to Jun 30, 2027; contract worth KRW 18.02bn",
+  "what_happened": "TSI Co., Ltd. filed a corrected disclosure on Dec 22, 2026 for a single supply contract for a mixing system. The only change was the contract period end date, which was revised from Dec 31, 2026 to Jun 30, 2027, and the filing notes the end date may change depending on construction schedules.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 18.02bn"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated basis)",
+    "value": "KRW 148.78bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.11%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Oct 27, 2023"
+   }
+  ],
+  "why_it_matters": "Amended supply contract filings in Korea generally indicate a change to the timing or terms of a previously disclosed contract, which shareholders may use to update their understanding of expected revenue timing. Such filings often note that contract details may be withheld for confidentiality reasons and that changes or cancellations are possible.",
+  "company_short": "TSI Co., Ltd."
+ }
+}

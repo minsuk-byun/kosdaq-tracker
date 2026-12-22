@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900314",
+ "rcept_dt": "20261222",
+ "corp_code": "01153293",
+ "corp_name": "제이엘케이",
+ "corp_name_eng": "JLK, Inc.",
+ "stock_code": "322510",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900314",
+ "summary": {
+  "headline": "JLK, Inc. Corrects Supply Contract Filing: KRW 1bn AI Chest X-ray Deal with Remedy, 29.28% of Sales",
+  "what_happened": "JLK, Inc. filed a corrected disclosure for a single supply contract for its JVIEWER-X AI-based chest X-ray lung image analysis solution, with counterparty Remedy Inc. (주식회사 레메디), signed on Nov 27, 2023 and running through Dec 31, 2026. The correction added the contract's progress: as of the filing date, KRW 750m (excluding VAT) of the KRW 1bn contract value had been performed and KRW 340m (excluding VAT) had been received, and the company plans to recover the remaining contract amount through a lawsuit seeking payment of unpaid amounts for delivered goods.",
+  "key_numbers": [
+   {
+    "label": "Contract value (excl. VAT)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract value as % of recent sales",
+    "value": "29.28%"
+   },
+   {
+    "label": "Performed amount (excl. VAT)",
+    "value": "KRW 750m"
+   },
+   {
+    "label": "Payment received (excl. VAT)",
+    "value": "KRW 340m"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 27, 2023 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically made when a contract exceeds a set share of a company's recent sales, giving shareholders information about the size and timing of a specific order. Corrections that add payment progress or collection plans, as in this case, generally indicate changes in how the contract is being executed or paid.",
+  "company_short": "JLK"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900291",
+ "rcept_dt": "20261222",
+ "corp_code": "00306162",
+ "corp_name": "상상인",
+ "corp_name_eng": "Sangsangin Co., Ltd.",
+ "stock_code": "038540",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900291",
+ "summary": {
+  "headline": "Sangsangin cancels 4,018,938 treasury common shares worth KRW 14.2bn",
+  "what_happened": "On Dec 22, 2026, Sangsangin's board approved cancelling 4,018,938 common shares that the company had already repurchased as treasury stock, with an expected cancellation date of Jan 7, 2027. The filing states the cancellation reduces the total number of issued shares only, with no reduction in share capital, and that its stated purpose is to enhance shareholder value. The expected cancellation amount is KRW 14.2bn, based on book value as of the board resolution date.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "4,018,938 shares"
+   },
+   {
+    "label": "Total issued common shares (before cancellation)",
+    "value": "55,328,313 shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 14.2bn"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "Expected cancellation date",
+    "value": "Jan 7, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares generally reduces the total number of shares outstanding, so each remaining share represents a slightly larger proportional stake in the company. Such cancellations are typically disclosed as a shareholder-return measure, and the filing notes that changes to the scheduled date may occur during consultation with authorities.",
+  "company_short": "Sangsangin"
+ }
+}

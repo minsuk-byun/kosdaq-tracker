@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222900195",
+ "rcept_dt": "20261222",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900195",
+ "summary": {
+  "headline": "DongwonDevelopment amends Busan admin complex contract; term extended to Jun 12, 2030, value KRW 72.37bn",
+  "what_happened": "DongwonDevelopment filed a corrected disclosure for its supply contract for the construction of the Seobusan administrative complex town in Busan, with counterparty Busan Urban Corporation. The correction changes the contract end date from Mar 2, 2030 to Jun 12, 2030, and the stated reason is a change to the contract period. The filing states the contract amount is KRW 72.37bn (excluding VAT), reflecting the company's 25% share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, excl. VAT)",
+    "value": "KRW 72.37bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2026 to Jun 12, 2030"
+   },
+   {
+    "label": "Revised end date (previously Mar 2, 2030)",
+    "value": "Jun 12, 2030"
+   },
+   {
+    "label": "Share of recent revenue (2025 consolidated)",
+    "value": "18.68% of KRW 387.34bn"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings generally indicate changes to previously disclosed contract terms, such as duration or value, which can affect the timing of expected revenue recognition for shareholders. The scale of a contract relative to recent revenue is typically what investors use to gauge its potential significance.",
+  "company_short": "DongwonDevelopment"
+ }
+}

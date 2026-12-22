@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222800326",
+ "rcept_dt": "20261222",
+ "corp_code": "00168331",
+ "corp_name": "온타이드",
+ "corp_name_eng": "ONTIDE Corp.",
+ "stock_code": "005320",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800326",
+ "summary": {
+  "headline": "ONTIDE Corp. to cancel 2,087,682 redeemable convertible preferred shares for KRW 4.28bn on Dec 24, 2026",
+  "what_happened": "ONTIDE Corp. filed a corrected notice of a share cancellation decided by its board on Nov 18, 2026, covering 2,087,682 redeemable convertible preferred shares issued in May 2023. The planned cancellation date was changed from the original filing to Dec 24, 2026, and the filing notes this date is the KSD cancellation processing reference date, which may differ from the listing change date and may be changed through coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (preferred)",
+    "value": "2,087,682 shares"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 4.28bn"
+   },
+   {
+    "label": "Principal included in redemption",
+    "value": "KRW 4.00bn"
+   },
+   {
+    "label": "Interest included in redemption",
+    "value": "KRW 280m"
+   },
+   {
+    "label": "Planned cancellation date",
+    "value": "Dec 24, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Nov 18, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of this type typically reduce the number of outstanding shares of the relevant class, usually following a redemption of shares under their stated terms. Shareholders holding the affected class may see their shares retired and paid out according to the redemption conditions.",
+  "company_short": "ONTIDE"
+ }
+}

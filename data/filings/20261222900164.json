@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900164",
+ "rcept_dt": "20261222",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900164",
+ "summary": {
+  "headline": "YEST signs KRW 11.17bn supply contract with Korea ULVAC for sputter equipment",
+  "what_happened": "YEST Co., Ltd. signed a single supply contract to supply sputter equipment (스파터 장비) to Korea ULVAC, a domestic counterparty, with a contract period from Jul 20, 2026 to Dec 31, 2026. The contract value is KRW 11.17bn, equal to 12.83% of YEST's most recent revenue as stated in the filing. This amended filing removes the earlier disclosure deferral, which the company said was lifted after the deferral period expired.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 11.17bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "12.83%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 20, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance payment; 70% balance due 60 days after delivery"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 429.45bn"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are typically reported when their size relative to a company's revenue is significant, giving shareholders information about the order volume and payment structure. Contracts of this type generally carry risks of amendment or termination, which the filing itself notes investors should consider.",
+  "company_short": "YEST"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800614",
+ "rcept_dt": "20261222",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800614",
+ "summary": {
+  "headline": "Namkwang E&C wins KRW 131.2bn apartment construction contract in Bucheon, Gyeonggi",
+  "what_happened": "Namkwang Engineering & Construction disclosed on Dec 22, 2026 that it signed a construction contract for the Bucheon Daejang A-11BL and A-15BL apartment project, ordered by the Public Procurement Service for the Korea Land and Housing Corporation. The contract covers 17 apartment buildings with 933 units on a site in Daejang-dong, Oh-jeong-gu, Bucheon, with the contract period running from Dec 30, 2026 to Nov 5, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 131.18bn"
+   },
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 174.90bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "36.70%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 357.45bn"
+   },
+   {
+    "label": "Total floor area",
+    "value": "104,053.41 sqm"
+   }
+  ],
+  "why_it_matters": "Large single supply or construction contracts in Korea are disclosed because they can materially affect a construction company's future revenue and order backlog over the contract period. Payment terms, such as progress-based billing, and any changes during construction can also affect the timing of cash flows.",
+  "company_short": "Namkwang E&C"
+ }
+}

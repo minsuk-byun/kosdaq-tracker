@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222800806",
+ "rcept_dt": "20261222",
+ "corp_code": "00158501",
+ "corp_name": "에스원",
+ "corp_name_eng": "S-1 CORPORATION",
+ "stock_code": "012750",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800806",
+ "summary": {
+  "headline": "S-1 Corp signs KRW 111.6bn building management contract with Samsung Seoul Hospital",
+  "what_happened": "S-1 Corporation signed a building management outsourcing contract with Samsung Seoul Hospital, a related company, on Dec 22, 2026. The contract covers a three-year period from Jan 1, 2027 to Dec 31, 2029, with billing and payment monthly, and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, 3 years)",
+    "value": "KRW 111.6bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 2,889.4bn"
+   },
+   {
+    "label": "Contract amount as % of revenue",
+    "value": "3.86%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2029"
+   }
+  ],
+  "why_it_matters": "Large supply or service contracts are disclosed so shareholders can gauge potential changes in a company's future revenue. Contracts with related companies are typically also disclosed for transparency about intra-group transactions.",
+  "company_short": "S-1 Corp"
+ }
+}

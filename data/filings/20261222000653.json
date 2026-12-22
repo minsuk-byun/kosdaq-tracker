@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000653",
+ "rcept_dt": "20261222",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000653",
+ "summary": {
+  "headline": "Sambu Construction issues KRW 10bn convertible bonds via private placement, due Dec 31, 2029",
+  "what_happened": "On Dec 22, 2026, Sambu Construction's board approved the issuance of its 72nd unsecured private convertible bonds with a total face value of KRW 10bn, maturing Dec 31, 2029. The bonds are convertible into common shares at an initial conversion price of KRW 1,000 per share, with the conversion period running from Jan 1, 2028 to Nov 30, 2029, and payment due Dec 31, 2026. The sole subscriber named in the filing is Arc Partnership No. 1 (아크조합 제1호).",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 1,000 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "10,000,000 shares (25.55% of total shares)"
+   },
+   {
+    "label": "Coupon rate / maturity yield",
+    "value": "3.0% coupon / 4.0% maturity yield"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 31, 2029"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders' stake if the bonds are converted into new shares, and conversion price adjustment terms determine how many shares may eventually be issued. Private placements are typically sold to selected investors rather than offered to the general public, and contractual terms such as early redemption and call options can affect the timing and value of conversion.",
+  "company_short": "Sambu Construction"
+ }
+}

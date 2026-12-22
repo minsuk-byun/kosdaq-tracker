@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800862",
+ "rcept_dt": "20261222",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800862",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C wins KRW 120.8bn West Busan admin complex contract; period amended",
+  "what_happened": "TY Holdings reported that its subsidiary Taeyoung Engineering & Construction Co., Ltd. (Taeyoung E&C) signed a construction contract for the West Busan Administrative Complex project with Busan Urban Corporation, with the contract dated Jun 5, 2026. This December 22, 2026 amended filing changes the contract end date from Jun 12, 2030 to... the filing lists the amended end date as Jun 12, 2030, with the original start date of Jun 19, 2026 unchanged, and the filing states the reason for amendment as a change in contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 120.8bn"
+   },
+   {
+    "label": "Company's share of contract",
+    "value": "41.74%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated, subsidiary)",
+    "value": "KRW 2.17tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2026 to Jun 12, 2030"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Mar 2, 2030"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed under Korean rules typically indicate a subsidiary's order intake and may affect the parent company's future revenue, subject to project progress and possible changes in contract terms. Amendments to contract periods are commonly disclosed so shareholders can track schedule changes.",
+  "company_short": "TY Holdings"
+ }
+}

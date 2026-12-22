@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900481",
+ "rcept_dt": "20261222",
+ "corp_code": "01152470",
+ "corp_name": "펄어비스",
+ "corp_name_eng": "PearlAbyss Corp.",
+ "stock_code": "263750",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900481",
+ "summary": {
+  "headline": "PearlAbyss cancels 3,006,938 treasury common shares, carrying value KRW 100bn, on Dec 24, 2026",
+  "what_happened": "On Dec 22, 2026, PearlAbyss Corp.'s board resolved to cancel 3,006,938 common shares that the company had already acquired as treasury stock, with a scheduled cancellation date of Dec 24, 2026. The estimated cancellation amount, which is the book value of the shares, is KRW 100bn, and the filing states that the cancellation does not reduce capital stock. The company notes that the scheduled date may change through consultation with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "3,006,938"
+   },
+   {
+    "label": "Total common shares issued",
+    "value": "62,843,910"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 100bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the number of shares outstanding without reducing capital stock, which can change each remaining shareholder's proportional ownership. Under Korean Commercial Act provisions, such cancellations are typically carried out by board resolution within distributable profits.",
+  "company_short": "PearlAbyss"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261222800207",
+ "rcept_dt": "20261222",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800207",
+ "summary": {
+  "headline": "Hanshin Construction amends Pyeongtaek–Osong rail contract to KRW 60.5bn share (from KRW 61.3bn)",
+  "what_happened": "Hanshin Construction Co., Ltd. filed a corrected disclosure for its single supply contract for the Pyeongtaek–Osong 2nd double-track rail project, Section 1, with the Korea National Railway (국가철도공단). The correction reduces the company's contract amount from KRW 61.28bn to KRW 60.50bn, citing a change in contract amount, and reduces the total construction value from KRW 527.63bn to KRW 520.99bn. The contract period runs from May 31, 2023 to May 30, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share)",
+    "value": "KRW 60.5bn (previously KRW 61.3bn)"
+   },
+   {
+    "label": "Corrected total construction value",
+    "value": "KRW 521.0bn (previously KRW 527.6bn)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 1.22tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 31, 2023 to May 30, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to large supply contract disclosures typically reflect revised contract values or terms, which investors often review to update their understanding of a company's order backlog. Such amendments are generally routine adjustments as construction projects progress, and the filing notes the amounts may change further.",
+  "company_short": "Hanshin Construction"
+ }
+}

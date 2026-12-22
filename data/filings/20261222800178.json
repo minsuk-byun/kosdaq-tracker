@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800178",
+ "rcept_dt": "20261222",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800178",
+ "summary": {
+  "headline": "HJ Shipbuilding amends Osong Expressway construction contract to KRW 168.6bn (9.93% of sales)",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure for a contract amendment on the Expressway No. 292 Osong Branch construction project with the Korea Expressway Corporation. The company's share of the contract amount was revised from KRW 161.8bn to KRW 168.6bn, and the contract end date was extended from Dec 31, 2026 to Mar 31, 2027. The filing states the amendment was made by a change contract, and that the total contract amount was revised from KRW 201.9bn to KRW 210.4bn.",
+  "key_numbers": [
+   {
+    "label": "Company's contract amount (revised)",
+    "value": "KRW 168.6bn (previously KRW 161.8bn)"
+   },
+   {
+    "label": "Share of recent sales (revised)",
+    "value": "9.93% (previously 9.53%)"
+   },
+   {
+    "label": "Total project contract amount (revised)",
+    "value": "KRW 210.4bn (previously KRW 201.9bn)"
+   },
+   {
+    "label": "Recent sales (2018 year-end consolidated basis)",
+    "value": "KRW 1.70tn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Disclosures of large construction or supply contracts in Korea are required so shareholders can see a company's order backlog and the scale of projects relative to its sales. Amendments to contract value or term are typically reported so investors can track how expected revenue from an existing project has changed.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

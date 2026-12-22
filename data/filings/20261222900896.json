@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900896",
+ "rcept_dt": "20261222",
+ "corp_code": "00252269",
+ "corp_name": "아이에이",
+ "corp_name_eng": "iA, Inc.",
+ "stock_code": "038880",
+ "corp_cls": "K",
+ "report_nm": "기타주요경영사항              (주주배정 유상증자 결정 철회)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900896",
+ "summary": {
+  "headline": "iA, Inc. withdraws KRW 3.7m-share rights offering decided Aug 18, 2026",
+  "what_happened": "On Dec 22, 2026, iA, Inc. withdrew the rights offering of 3,700,000 registered common shares that its board had approved on Aug 18, 2026, citing a prolonged correction process after the Financial Supervisory Service requested three rounds of amended securities filings. The company said continuing the offering was no longer in the interests of the company and its shareholders, so the board decided on the withdrawal. The same day, the board also resolved to issue its 10th unsecured private convertible bond.",
+  "key_numbers": [
+   {
+    "label": "Shares originally planned for rights offering",
+    "value": "3,700,000 registered common shares"
+   },
+   {
+    "label": "Original board approval date",
+    "value": "Aug 18, 2026"
+   },
+   {
+    "label": "Withdrawal decision date",
+    "value": "Dec 22, 2026"
+   },
+   {
+    "label": "FSS amendment requests received",
+    "value": "3 (Aug 27, Sep 28, Oct 26, 2026)"
+   },
+   {
+    "label": "Amended securities filings submitted",
+    "value": "2 (Sep 15 and Oct 15, 2026)"
+   }
+  ],
+  "why_it_matters": "A withdrawal of a rights offering means existing shareholders will not be offered the new shares on the terms previously announced, and the company's planned funding from that issuance will not proceed as scheduled. Shareholders in Korea typically watch such withdrawals alongside any new financing decisions, such as convertible bond issues, to understand how the company's capital raising has changed.",
+  "company_short": "iA, Inc."
+ }
+}

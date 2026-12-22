@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222000454",
+ "rcept_dt": "20261222",
+ "corp_code": "00602172",
+ "corp_name": "와이엠티",
+ "corp_name_eng": "YMT CO., LTD.",
+ "stock_code": "251370",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000454",
+ "summary": {
+  "headline": "YMT to buy back up to KRW 3bn of its common shares on KOSDAQ, Dec 23, 2026–Mar 22, 2027",
+  "what_happened": "YMT CO., LTD. decided on Dec 22, 2026 to acquire up to 495,049 common shares for up to KRW 3bn through on-exchange purchases on the KOSDAQ market, via Mirae Asset Securities, over an expected period from Dec 23, 2026 to Mar 22, 2027. The stated purposes are share cancellation to enhance shareholder value and use in employee performance rewards; cancellation shares are to be retired within one year of acquisition.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Planned number of common shares",
+    "value": "495,049"
+   },
+   {
+    "label": "Expected acquisition period",
+    "value": "Dec 23, 2026 to Mar 22, 2027"
+   },
+   {
+    "label": "Common shares held before decision",
+    "value": "56,369 (0.31%)"
+   },
+   {
+    "label": "Daily buy order limit (base figure)",
+    "value": "49,504 shares"
+   },
+   {
+    "label": "Reference closing price (Dec 21, 2026)",
+    "value": "KRW 6,060 per share"
+   }
+  ],
+  "why_it_matters": "Share buybacks like this generally signal that a company is using its own capital to repurchase shares, which can reduce the number of shares outstanding if they are cancelled, or be used for employee compensation. Actual purchase volumes and timing can differ from the plan, and the number of shares acquired depends on share price movements.",
+  "company_short": "YMT"
+ }
+}

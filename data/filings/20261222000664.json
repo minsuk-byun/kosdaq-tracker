@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000664",
+ "rcept_dt": "20261222",
+ "corp_code": "01397903",
+ "corp_name": "엔젠바이오",
+ "corp_name_eng": "NGeneBio Co., Ltd.",
+ "stock_code": "354200",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000664",
+ "summary": {
+  "headline": "NGeneBio plans KRW 2bn third-party rights offering of 2,000,000 new shares at KRW 1,000 par",
+  "what_happened": "NGeneBio Co., Ltd.'s board on Nov 10, 2026 approved a third-party allotment rights offering of 2,000,000 new common shares at KRW 1,000 per share, with proceeds of KRW 2bn earmarked for operating funds. The filing was amended on Dec 22, 2026, which changed the payment date from Dec 29, 2026 to Mar 31, 2027, the new-share listing date from Jan 14, 2027 to Apr 15, 2027, and the use of proceeds from a split between debt repayment and operating funds to operating funds only.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "2,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,000"
+   },
+   {
+    "label": "Total proceeds (operating funds)",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Planned listing date of new shares (amended)",
+    "value": "Apr 15, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing shareholders' ownership and may be accompanied by lock-up or holding restrictions on the new shares. Amendments to payment or listing dates are typically disclosed so investors can track changes to when the capital is raised and when the new shares begin trading.",
+  "company_short": "NGeneBio"
+ }
+}

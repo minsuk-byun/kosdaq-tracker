@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222900812",
+ "rcept_dt": "20261222",
+ "corp_code": "01169434",
+ "corp_name": "오가닉티코스메틱",
+ "corp_name_eng": "ORGANIC TEA COSMETICS HOLDINGS COMPANY LIMITED",
+ "stock_code": "900300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900812",
+ "summary": {
+  "headline": "Organic Tea Cosmetics' China subsidiary signs KRW 33bn tea leaf supply deal with Guangdong buyer",
+  "what_happened": "The company's subsidiary Nanping Shiai Daily Necessities Co., Ltd. signed a tea leaf sales contract with Guangdong Qutong Trading Co., Ltd. in China, with the contract period running from May 6, 2026 to Dec 21, 2026. The total contract amount is stated as KRW 33,012,941,352, and the filing notes that the buyer's additional orders pushed the final transaction value to 153,007,700 RMB, a 101.29% fulfillment rate against the initial contract. This report is a correction filed Dec 22, 2026 to fix a typo (the original amendment item listed the contract date year as 2025 instead of 2026).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (as stated)",
+    "value": "KRW 33bn"
+   },
+   {
+    "label": "Final transaction value",
+    "value": "153,007,700 RMB"
+   },
+   {
+    "label": "Fulfillment vs. initial contract",
+    "value": "101.29%"
+   },
+   {
+    "label": "Contract sales ratio to subsidiary revenue",
+    "value": "22.32%"
+   },
+   {
+    "label": "Subsidiary's most recent revenue",
+    "value": "KRW 147.9bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 6, 2026 to Dec 21, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, single-sales or supply contract disclosures report a company's significant new commercial agreements, which can indicate the scale of a business relationship relative to recent revenue. Corrections like this one typically fix clerical details and do not by themselves change the underlying deal.",
+  "company_short": "Organic Tea Cosmetics"
+ }
+}

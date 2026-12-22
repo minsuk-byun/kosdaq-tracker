@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800413",
+ "rcept_dt": "20261222",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800413",
+ "summary": {
+  "headline": "Namkwang E&C corrects KRW 68.5bn rail construction contract, 28.81% of recent revenue",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for a construction contract won on Oct 5, 2021 with the Korea Rail Network Authority for the Gyeongbu High-Speed Line safety-vulnerable section (Daejeon North Connection Line) Phase 1. The correction, filed Dec 22, 2026, updated the company's contract amount to KRW 68.55bn (from KRW 68.24bn) and the share of recent revenue to 28.81% (from 28.68%), reflecting a change in the total contract value to KRW 152.33bn (from KRW 151.65bn); the filing states the reason as a change to the construction contract.",
+  "key_numbers": [
+   {
+    "label": "Company's contract amount (corrected)",
+    "value": "KRW 68.55bn (VAT included)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 68.24bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "28.81% (previously 28.68%)"
+   },
+   {
+    "label": "Total contract value (corrected)",
+    "value": "KRW 152.33bn, of which the company's stake is 45%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 6, 2021 to Oct 5, 2029"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update contract values or terms after changes in construction scope or progress, and they generally indicate revised expected revenue from a previously disclosed contract rather than a new order. Shareholders may use such filings to track the size and duration of a company's disclosed backlog.",
+  "company_short": "Namkwang E&C"
+ }
+}

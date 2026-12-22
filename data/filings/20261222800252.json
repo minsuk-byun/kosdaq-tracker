@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222800252",
+ "rcept_dt": "20261222",
+ "corp_code": "00116268",
+ "corp_name": "동성제약",
+ "corp_name_eng": "DONGSUNG PHARMACEUTICAL CO.,LTD",
+ "stock_code": "002210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800252",
+ "summary": {
+  "headline": "Dongsung Pharmaceutical corrects supply contract amount; KRW 7.8bn deal now shown as 0 and terminated",
+  "what_happened": "Dongsung Pharmaceutical filed a correction to its single supply contract disclosure, stating the contract amount had been entered incorrectly; the corrected contract amount is recorded as 0, down from KRW 7.8bn in the original filing. The filing states that as of the disclosure submission date (Dec 18, 2026) revenue recognized under the contract was 0 of the KRW 7.8bn amount, that the contract period ended on Dec 19, 2026 without an extension or agreement on continued supply, and that the existing contract has therefore ended.",
+  "key_numbers": [
+   {
+    "label": "Original contract amount (as corrected from)",
+    "value": "KRW 7.8bn"
+   },
+   {
+    "label": "Corrected contract amount",
+    "value": "0"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 20, 2024 to Dec 19, 2026"
+   },
+   {
+    "label": "Revenue recognized / fulfillment rate",
+    "value": "0 / 0%"
+   },
+   {
+    "label": "Recent revenue referenced in filing",
+    "value": "KRW 88.6bn (2023 basis)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically inform shareholders of significant sales agreements and their scale relative to revenue, and corrections or terminations are usually filed to update the market on whether previously reported contract values will be realized. Such filings can change how investors read the company's previously announced order backlog.",
+  "company_short": "Dongsung Pharmaceutical"
+ }
+}

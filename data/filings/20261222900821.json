@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222900821",
+ "rcept_dt": "20261222",
+ "corp_code": "01169434",
+ "corp_name": "오가닉티코스메틱",
+ "corp_name_eng": "ORGANIC TEA COSMETICS HOLDINGS COMPANY LIMITED",
+ "stock_code": "900300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900821",
+ "summary": {
+  "headline": "Organic Tea Cosmetics unit signs KRW 21.7bn China supply contract, 13.19% of sales",
+  "what_happened": "Subsidiary Nanping Shiyi Daily Goods Co., Ltd. signed a supply contract for infant cosmetics, daily necessities, shoes and clothing with Hanan Guzhou Tongyi Pharmaceutical Co., Ltd., a distributor acting as agent, for sales in China from Jan 1, 2026 to Dec 21, 2026. The contract was signed on Dec 15, 2025, with a total value of RMB 104,065,846 (KRW 21,734,151,937), which the filing states is 104.00% of the initial contract amount due to additional orders. This amended filing was submitted to reflect that the company has completed the same type of contract in the past three years.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 21.7bn (RMB 104,065,846)"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "13.19%"
+   },
+   {
+    "label": "Subsidiary's recent sales",
+    "value": "KRW 164.7bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 21, 2026"
+   },
+   {
+    "label": "Fulfilment vs. initial contract",
+    "value": "104.00%"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of major single-sales or supply contracts disclose a sizeable agreement relative to a company's sales so that shareholders can gauge its scale against recent revenue. Amended filings like this one typically update earlier disclosures with new facts, such as completed performance under similar past contracts.",
+  "company_short": "Organic Tea Cosmetics"
+ }
+}

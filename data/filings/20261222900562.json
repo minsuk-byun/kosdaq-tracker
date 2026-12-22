@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261222900562",
+ "rcept_dt": "20261222",
+ "corp_code": "00403766",
+ "corp_name": "한국첨단소재",
+ "corp_name_eng": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+ "stock_code": "062970",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900562",
+ "summary": {
+  "headline": "Korea Advanced Materials to acquire 7.13% of Korean Advanced Solution for KRW 2.0bn via rights offering",
+  "what_happened": "On Dec 22, 2026, Korea Advanced Materials Co., Ltd. decided to acquire 1,047,668 newly issued shares of (Ju)Korea Advanced Solution, a related company, through a cash capital contribution in a third-party allotment rights offering, for a total of KRW 1,999,998,212. The acquisition is scheduled for Dec 30, 2026, and the board approved it on Dec 22, 2026, with one independent director attending and the audit committee attending.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 1,999,998,212"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "1,047,668 shares"
+   },
+   {
+    "label": "Post-acquisition ownership",
+    "value": "7.13%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "4.83%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "10.85%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's investment in another company, typically a related company, and usually state the amount, the ownership stake gained and the stated purpose. For shareholders in Korea, such investments can affect the company's cash position and its exposure to the investee's business, and the filing itself is a disclosure of the transaction rather than a judgment on its outcome.",
+  "company_short": "Korea Advanced Materials"
+ }
+}
