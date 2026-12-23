@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000782",
+ "rcept_dt": "20261223",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000782",
+ "summary": {
+  "headline": "ITM Semiconductor issues KRW 25bn 4.6% private convertible bonds (8th series)",
+  "what_happened": "On Dec 11, 2026, ITM Semiconductor's board approved the issuance of its 8th series of unsecured, private convertible bonds (classified as hybrid capital securities) with a total principal of KRW 25bn, maturing Dec 23, 2056, with a 4.6% coupon. The bonds are placed with NICE Payments Co., Ltd., and the proceeds are earmarked for operating funds, repayment of debt, and related uses. This filing is a corrected version (filed Dec 23, 2026) that amends the wording of the early redemption provisions.",
+  "key_numbers": [
+   {
+    "label": "Total issue amount",
+    "value": "KRW 25bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.6% / 4.60%"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 6,334 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,946,952 shares (14.82% of total shares)"
+   },
+   {
+    "label": "Use of proceeds",
+    "value": "KRW 8bn operating funds; KRW 17bn debt repayment"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 23, 2056"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to future dilution of existing shareholders if bondholders convert into new shares, and the conversion price and adjustment terms determine how many shares may be issued. Features such as issuer-optional interest deferral and early redemption rights mean the terms can change in ways that affect bondholders' expected returns and the company's capital structure over time.",
+  "company_short": "ITM Semiconductor"
+ }
+}

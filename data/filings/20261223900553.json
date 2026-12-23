@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900553",
+ "rcept_dt": "20261223",
+ "corp_code": "00250137",
+ "corp_name": "와이어블",
+ "corp_name_eng": "Wiable Corp.",
+ "stock_code": "065530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900553",
+ "summary": {
+  "headline": "Wiable Corp. amends rail LTE-R supply contract with KRW 10.18bn final contract value",
+  "what_happened": "Wiable Corp. filed a corrected disclosure on Dec 23, 2026 for a single supply contract with the Korea Rail Network Authority (National Railroad Park) for the Gyeongwon Line improvement project and one other project, covering railway integrated wireless network (LTE-R) procurement and installation. The correction was made because the contract amount changed, raising the confirmed contract amount from KRW 10,141,421,633 to KRW 10,175,066,633 (VAT excluded, representing the company's 50% share of the total project value).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (after correction)",
+    "value": "KRW 10.18bn"
+   },
+   {
+    "label": "Confirmed contract amount (before correction)",
+    "value": "KRW 10.14bn"
+   },
+   {
+    "label": "Share of recent revenue (after correction)",
+    "value": "11.44%"
+   },
+   {
+    "label": "Recent revenue (2020, K-IFRS separate financials)",
+    "value": "KRW 88.96bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 20, 2021 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections like this one typically inform shareholders of changes to the value, scope, or timing of a company's major contracts, which can affect expected revenue. Amendments to contract amounts are commonly made as project costs are finalized during execution.",
+  "company_short": "Wiable Corp."
+ }
+}

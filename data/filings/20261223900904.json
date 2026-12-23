@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900904",
+ "rcept_dt": "20261223",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900904",
+ "summary": {
+  "headline": "ITM Semiconductor: Largest shareholder changes to Omega 7 Co., Ltd via third-party rights offering (40.0% stake)",
+  "what_happened": "On Dec 23, 2026, the largest shareholder of ITM Semiconductor Co., Ltd changed from NICE Holdings Co., Ltd and 10 related parties (56.8% stake, 12,875,801 shares) to Omega 7 Yuhan Hoesa and 6 related parties (40.0% stake, 15,084,877 shares). The change resulted from a third-party allotment rights offering, with the intent to take part in management, and the filing states that new executive appointments are planned.",
+  "key_numbers": [
+   {
+    "label": "Previous largest shareholder stake",
+    "value": "56.8% (12,875,801 shares)"
+   },
+   {
+    "label": "New largest shareholder stake",
+    "value": "40.0% (15,084,877 shares)"
+   },
+   {
+    "label": "Funds used for acquisition (self-funded)",
+    "value": "KRW 85bn"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder can signal a shift in who controls the company and may be followed by changes in management or strategy, as the acquirer's stated plans indicate here. Shares issued through a third-party allotment rights offering are often subject to a holding period, which limits near-term sales by the new holders.",
+  "company_short": "ITM Semiconductor"
+ }
+}

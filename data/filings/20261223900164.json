@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223900164",
+ "rcept_dt": "20261223",
+ "corp_code": "01021666",
+ "corp_name": "덕산테코피아",
+ "corp_name_eng": "Duksan Techopia Co., Ltd.",
+ "stock_code": "317330",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900164",
+ "summary": {
+  "headline": "Duksan Techopia to cancel 49,775 treasury shares, worth KRW 1.0bn, on Jan 6, 2027",
+  "what_happened": "On Dec 23, 2026, Duksan Techopia's board approved the cancellation of 49,775 common shares that the company had already acquired as treasury stock. The estimated cancellation amount is KRW 999,993,700, based on the book value of the shares as of the board date, and the scheduled cancellation date is Jan 6, 2027. The filing states this step implements a shareholder protection measure approved at the Nov 4, 2026 extraordinary general meeting relating to approval of a listing of a subsidiary.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "49,775"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 1.0bn (KRW 999,993,700)"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "20,476,584"
+   },
+   {
+    "label": "Issued common shares after cancellation (expected)",
+    "value": "20,426,809"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 6, 2027"
+   }
+  ],
+  "why_it_matters": "When a Korean company cancels treasury shares, the total number of issued shares falls while share capital is typically unchanged, so each remaining shareholder's proportional stake rises slightly. Such filings are often disclosed to confirm the timing and size of the reduction, and the scheduled date may change depending on regulatory procedures.",
+  "company_short": "Duksan Techopia"
+ }
+}

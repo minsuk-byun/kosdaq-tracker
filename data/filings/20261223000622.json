@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000622",
+ "rcept_dt": "20261223",
+ "corp_code": "01423837",
+ "corp_name": "모아데이타",
+ "corp_name_eng": "Moadata Co., Ltd.",
+ "stock_code": "288980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000622",
+ "summary": {
+  "headline": "Moadata Co., Ltd. files corrected third-party rights offering; new issue price KRW 2,635 per share",
+  "what_happened": "Moadata Co., Ltd. filed a corrected disclosure (amended Dec 23, 2026) for a third-party rights offering of 759,013 new common shares, with payment scheduled for Feb 19, 2027 and the reference share price revised to KRW 521 after trading was suspended from Nov 13, 2026. The filing states the offering is allocated to Honors 2nd Investment Partnership, and that the company plans to use KRW 1,999,999,255 of proceeds for operating funds.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "759,013 shares"
+   },
+   {
+    "label": "New issue price per share",
+    "value": "KRW 2,635"
+   },
+   {
+    "label": "Reference share price (corrected)",
+    "value": "KRW 521"
+   },
+   {
+    "label": "Premium applied to reference price",
+    "value": "405.76%"
+   },
+   {
+    "label": "Funds raised for operating purposes",
+    "value": "KRW 1,999,999,255"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party rights offering allots new shares to selected investors rather than existing shareholders, which can dilute the ownership of existing shareholders in proportion to the new shares issued. Filings of this type also typically state the issue price, the basis for the reference price, and any lock-up period, which are relevant to assessing dilution and pricing.",
+  "company_short": "Moadata"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223800173",
+ "rcept_dt": "20261223",
+ "corp_code": "00131939",
+ "corp_name": "선도전기",
+ "corp_name_eng": "SEONDO ELECTRIC CO.,LTD",
+ "stock_code": "007610",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800173",
+ "summary": {
+  "headline": "Seondo Electric signs KRW 2.28bn supply contract with SK hynix for Cheongju P&T7 inverter panels",
+  "what_happened": "Seondo Electric disclosed on Dec 23, 2026 that it signed a supply contract for the \"Cheongju P&T7 WLP/WT Ph-1 Inverter Panel installation work\" with SK hynix Inc., covering Heungdeok-gu, Cheongju-si, Chungcheongbuk-do. The contract period runs from Dec 23, 2026 to Apr 30, 2028, and the contract value is KRW 2.28bn excluding VAT. The filing states the contract is not a large-company contract and that no down payment or advance payment is involved.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2.28bn"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 38.17bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.97%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Apr 30, 2028"
+   }
+  ],
+  "why_it_matters": "Supply and installation contracts of this kind are typically disclosed so shareholders can see the size of a company's new orders relative to its revenue. The filing notes that contract amounts and periods may change as the project progresses.",
+  "company_short": "Seondo Electric"
+ }
+}

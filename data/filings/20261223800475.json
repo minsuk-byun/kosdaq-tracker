@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800475",
+ "rcept_dt": "20261223",
+ "corp_code": "00105855",
+ "corp_name": "엘에스일렉트릭",
+ "corp_name_eng": "LS ELECTRIC CO., LTD",
+ "stock_code": "010120",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475",
+ "summary": {
+  "headline": "LS Electric amends US transformer supply contract value to KRW 115.6bn after importer-of-record change",
+  "what_happened": "LS Electric revised the contract value of its single-supply contract with its US subsidiary LS ELECTRIC AMERICA Inc. from KRW 138.19bn to KRW 115.59bn, citing a change in the importer of record for US customs duties; the company states this is not a reduction in supply volume or a contract cancellation. The contract covers extra-high-voltage transformer supply for a US renewable energy power project, with a contract period from Jul 7, 2025 to Feb 9, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract value",
+    "value": "KRW 115.59bn (previously KRW 138.19bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "2.54% (previously 3.04%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 7, 2025 to Feb 9, 2028"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 4,551.84bn (year-end 2024 consolidated)"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,348.57 per USD (Hana Bank, Jul 7, 2025)"
+   }
+  ],
+  "why_it_matters": "Corrections to disclosed supply contract values in Korea typically reflect changes in contract accounting, pricing, or scope, and investors usually look at whether the change affects expected revenue or reflects a volume cut or cancellation. Here the filing states the change stems from customs-duty responsibility shifting to a subsidiary and is not a volume reduction or cancellation.",
+  "company_short": "LS Electric"
+ }
+}

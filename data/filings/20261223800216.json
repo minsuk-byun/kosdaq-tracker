@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800216",
+ "rcept_dt": "20261223",
+ "corp_code": "01026157",
+ "corp_name": "쏘카",
+ "corp_name_eng": "SOCAR, Inc.",
+ "stock_code": "403550",
+ "corp_cls": "Y",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800216",
+ "summary": {
+  "headline": "SOCAR's subsidiary nine2one to issue 250m shares at KRW 100 in rights offering, KRW 25bn debt conversion",
+  "what_happened": "On Dec 23, 2026, SOCAR's wholly owned subsidiary nine2one Inc. resolved to issue 250,000,000 new common shares at a par value of KRW 100 per share through a rights offering to existing shareholders, with the parent company converting KRW 25bn of loan receivables from the subsidiary into equity. The filing states the purpose is to improve the subsidiary's financial structure.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "250,000,000 shares"
+   },
+   {
+    "label": "Issue price per share (par value)",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Debt converted into equity",
+    "value": "KRW 25bn"
+   },
+   {
+    "label": "Subsidiary's total assets (end of 2025)",
+    "value": "KRW 41.78bn"
+   },
+   {
+    "label": "Share allotment ratio",
+    "value": "1.3659074 new shares per share held"
+   }
+  ],
+  "why_it_matters": "Rights offerings by a subsidiary generally involve existing shareholders being offered new shares in proportion to their holdings, and debt-to-equity conversions typically change a subsidiary's capital structure without a cash inflow. For shareholders, such filings are usually relevant to how the group's capital is allocated across subsidiaries.",
+  "company_short": "SOCAR"
+ }
+}

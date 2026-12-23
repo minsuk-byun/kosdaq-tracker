@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223900893",
+ "rcept_dt": "20261223",
+ "corp_code": "00604426",
+ "corp_name": "인터로조",
+ "corp_name_eng": "INTEROJO CO. LTD.",
+ "stock_code": "119610",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900893",
+ "text": "인터로조/현금ㆍ현물배당 결정/(2026.12.23)현금ㆍ현물배당 결정\n현금ㆍ현물배당 결정\n1. 배당구분\n결산배당\n2. 배당종류\n현금배당\n- 현물자산의 상세내역\n-\n3. 1주당 배당금(원)\n보통주식\n700\n종류주식\n700\n- 차등배당 여부\n미해당\n4. 시가배당률(%)\n보통주식\n4.58\n종류주식\n-\n5. 배당금총액(원)\n8,908,810,400\n6. 배당기준일\n2026-12-31\n7. 배당금지급 예정일자\n-\n8. 승인기관\n주주총회\n9. 주주총회 예정일자\n-\n10. 이사회결의일(결정일)\n2026-12-23\n- 사외이사 참석여부\n참석(명)\n2\n불참(명)\n-\n- 감사(감사위원) 참석여부\n불참\n11. 기타 투자판단과 관련한 중요사항\n- 상기 '3. 1주당 배당금(원)' 종류주식은 상환전환우선주이며 주식수는 1,493,428주입니다. 　　 - 상기 '4. 시가배당률(%)'은 배당기준일 2매매거래일 전부터 과거 1주일간의 코스닥시장에서 형성된 최종가격의 산술평균가격에 대한 1주당 배당금의 백분율로 기재하여야 하나, 배당기준일이 미도래하여 결정일의 직전 매매거래일(2026.12.22)부터 과거 1주일간(2026.12.16~12.22) 최종가격의 산술평균가격(15,286원)으로 산정하였습니다. 　 - 상기 '4. 시가배당률(%)' 종류주식은 상환전환우선주이며, 비상장주식으로 시가배당률은 산정하지 않습니다. 　 - 상기 '5. 배당금 총액(원)'은 보통주 발행주식총수 11,413,747주에서 자사주 180,303주를 제외한 11,233,444주를 대상으로 산정되었으며 우선주는 1,493,428주를 대상으로 산정되었습니다. 　 - 상기 '7. 배당금지급 예정일자'는 상법 제464조의2의 규정에 의거, 주주총회일로부터 1개월 이내에 지급 예정입니다. 　 - 상기 '9. 주주총회 예정일자'는 미정입니다. 　 - 상기 내용 및 승인기관은 외부감사인의 감사의견 및 향후 승인절차에 따라 변경될 수 있습니다.\n※ 관련공시\n-\n【종류주식에 대한 배당 관련 사항】\n종류주식명\n종류주식구분\n1주당 배당금(원)\n시가배당률(%)\n배당금총액(원)\n무의결권 기명식 상환전환우선주 3회차\n우선주\n700\n-\n1,045,399,600",
+ "summary": {
+  "headline": "INTEROJO CO. LTD. Board Approves Year-End Cash Dividend of KRW 700 per Share, Total KRW 8.9bn",
+  "what_happened": "On Dec 23, 2026, the board of INTEROJO CO. LTD. resolved a year-end cash dividend (결산배당) of KRW 700 per share for both common and preferred shares, with a record date of Dec 31, 2026. The total dividend amount is KRW 8,908,810,400, with approval by the shareholders' meeting, the date of which has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per share (common and preferred)",
+    "value": "KRW 700"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 8,908,810,400 (approx. KRW 8.9bn)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "4.58%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Preferred shares (redeemable convertible, 3rd series)",
+    "value": "1,493,428 shares; total dividend KRW 1,045,399,600 (approx. KRW 1.0bn)"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision of this type means that shareholders registered on the record date may receive a cash payment once the dividend is approved, typically at a shareholders' meeting; in Korea, payment generally follows within one month of that meeting, and the figures can change if the external audit or approval process alters them.",
+  "company_short": "INTEROJO"
+ },
+ "held_reasons": [
+  "number not in source: 1.0bn"
+ ]
+}

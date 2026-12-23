@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000709",
+ "rcept_dt": "20261223",
+ "corp_code": "00602279",
+ "corp_name": "그린플러스",
+ "corp_name_eng": "GREEN PLUS Co., Ltd.",
+ "stock_code": "186230",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000709",
+ "summary": {
+  "headline": "GREEN PLUS to buy back 137,931 preferred shares for KRW 2.63bn via redeemable preferred redemption",
+  "what_happened": "GREEN PLUS Co., Ltd. decided on Dec 23, 2026 to acquire 137,931 non-voting/other-class shares (기타주식) for a planned total of KRW 2.63bn, by direct off-market purchase from the holders of its redeemable convertible preferred shares. The acquisition is linked to the company's redemption right under the preferred share subscription agreement, with the acquisition and redemption expected on Dec 29, 2026, and the shares are planned to be cancelled, with cancellation expected to complete on Jan 7, 2027.",
+  "key_numbers": [
+   {
+    "label": "Shares to be acquired",
+    "value": "137,931 (other class shares)"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 2.63bn (KRW 2,634,451,599)"
+   },
+   {
+    "label": "Principal portion",
+    "value": "KRW 2.00bn (KRW 1,999,999,500)"
+   },
+   {
+    "label": "Interest portion",
+    "value": "KRW 634m (KRW 634,452,099)"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Expected cancellation completion",
+    "value": "Jan 7, 2027"
+   }
+  ],
+  "why_it_matters": "Share buyback and cancellation filings in Korea generally indicate that a company is repurchasing its own shares, which can reduce the number of shares outstanding and affect per-share metrics for shareholders, with the effect depending on how the shares are funded and whether they are cancelled. In this case the filing states the shares relate to redeeming preferred shares and that the buyback is funded from distributable profits without a reduction in capital stock.",
+  "company_short": "GREEN PLUS"
+ }
+}

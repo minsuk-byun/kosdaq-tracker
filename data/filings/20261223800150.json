@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800150",
+ "rcept_dt": "20261223",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800150",
+ "summary": {
+  "headline": "HJ Shipbuilding wins KRW 57.9bn Seobusan administrative complex construction contract with Busan Urban Corp.",
+  "what_happened": "HJ Shipbuilding & Construction disclosed that it signed a construction contract for the Seobusan Administrative Complex Town project with Busan Urban Corporation (부산도시공사), with the contract dated June 5, 2026. The project involves building two office buildings in the Sasang Redevelopment District of Busan, and the company's share of the contract is 20% of the total contract value.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, excl. VAT)",
+    "value": "KRW 57.9bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.0tn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "2.90%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2026 to Jun 12, 2030"
+   },
+   {
+    "label": "Company's share of total contract",
+    "value": "20%"
+   }
+  ],
+  "why_it_matters": "Supply or construction contract disclosures of this kind report a new order's size relative to a company's recent revenue and its contract period, giving shareholders a sense of future work volume. Amounts and periods may change as construction progresses, as the filing itself notes.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

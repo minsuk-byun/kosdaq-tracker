@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900113",
+ "rcept_dt": "20261223",
+ "corp_code": "01293485",
+ "corp_name": "제닉스로보틱스",
+ "corp_name_eng": "ZENIX ROBOTICS CO.,LTD",
+ "stock_code": "381620",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900113",
+ "summary": {
+  "headline": "ZENIX ROBOTICS signs KRW 3bn AGV and STK supply contract with S&S SUZHOU Corp.",
+  "what_happened": "ZENIX ROBOTICS CO.,LTD disclosed a single supply contract for AGVs and STKs used in display MASK transfer, with counterparty S&S SUZHOU Corp. in China. The contract is unconditional, runs from Dec 23, 2026 to Mar 23, 2028, and was signed on Dec 23, 2026. The filing states the contract value as KRW 3bn, equal to 13.24% of the company's 2025 consolidated revenue.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3bn (excluding VAT)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "13.24% (vs. KRW 22.67bn 2025 consolidated revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Mar 23, 2028"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "Advance 20%, interim 1st 10%, interim 2nd 60%, balance 10%"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply contracts in Korea are required when a contract exceeds a set share of a company's recent revenue, so investors can gauge the size of new business relative to existing sales. The contract's scale, counterparty relationship and payment terms are typically what shareholders review to assess its significance.",
+  "company_short": "ZENIX Robotics"
+ }
+}

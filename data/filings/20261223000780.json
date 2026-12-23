@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000780",
+ "rcept_dt": "20261223",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000780",
+ "summary": {
+  "headline": "ITM Semiconductor issues KRW 45bn 4.6% convertible bonds, private placement, due 2056",
+  "what_happened": "On Dec 11, 2026, ITM Semiconductor Co., Ltd's board approved the issuance of its 7th series of unregistered, unsecured, private convertible bonds (structured as hybrid capital securities) with a total face value of KRW 45bn, payable in cash on Dec 23, 2026. The bonds are convertible into common shares at KRW 6,334 per share starting Dec 23, 2027, and the filing is an amended version (정정) correcting the early-redemption provisions.",
+  "key_numbers": [
+   {
+    "label": "Total face value (bond issue)",
+    "value": "KRW 45bn"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "4.6% per year"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 6,334 per share"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 23, 2056"
+   },
+   {
+    "label": "Planned use of funds",
+    "value": "KRW 30bn debt repayment; KRW 15bn operating funds"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to new shares being issued if bondholders convert, which may dilute existing shareholders' ownership, and the conversion price can be adjusted under certain events. Private placements of this kind are typically sold to selected investors rather than offered to the public, and terms such as interest deferral or early redemption rights, if present, affect the timing and nature of the obligation.",
+  "company_short": "ITM Semiconductor"
+ }
+}

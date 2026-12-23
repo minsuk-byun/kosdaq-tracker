@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900725",
+ "rcept_dt": "20261223",
+ "corp_code": "00857480",
+ "corp_name": "사람인",
+ "corp_name_eng": "Saramin Co., Ltd.",
+ "stock_code": "143240",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900725",
+ "summary": {
+  "headline": "Saramin to acquire stake in JoongAng Ilbo via rights issue for KRW 71.4bn, closing Dec 24, 2026",
+  "what_happened": "Saramin Co., Ltd. decided to acquire 14,287,991 common shares of JoongAng Ilbo Co., Ltd. through a third-party allotment rights issue, for a total acquisition amount of KRW 71.44bn in cash. The acquisition was approved by the board on Nov 4, 2026, and the expected completion date was corrected from Dec 23, 2026 to Dec 24, 2026, after the contract's conditions precedent were met. Completion remained subject to Fair Trade Commission merger filing approval, bondholder resolution, and court approval.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 71.44bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "14,287,991 common shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "12.92%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "26.76%"
+   },
+   {
+    "label": "Expected completion date (corrected)",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's acquisition of shares in another company, typically to diversify its business or create synergies, as the filing states here. For shareholders in Korea, such filings show how much cash is committed and how the company's ownership stake changes, and completion usually depends on regulatory and contractual conditions being satisfied.",
+  "company_short": "Saramin"
+ }
+}

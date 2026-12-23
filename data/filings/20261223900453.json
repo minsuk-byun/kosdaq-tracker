@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900453",
+ "rcept_dt": "20261223",
+ "corp_code": "00450931",
+ "corp_name": "우양에이치씨",
+ "corp_name_eng": "WOOYANG HC CO.,LTD.",
+ "stock_code": "101970",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900453",
+ "summary": {
+  "headline": "WOOYANG HC signs KRW 10.24bn US supply contract, 10.15% of 2025 sales",
+  "what_happened": "On Dec 22, 2026, WOOYANG HC disclosed a single supply contract with a counterparty not named in the filing (disclosure deferred under a confidentiality clause), for supply to the United States. The contract period runs from Dec 22, 2026 to May 18, 2028, and the filing states the contract amount may change as work progresses.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 10.24bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "10.15%"
+   },
+   {
+    "label": "Recent sales (FY2025, standalone)",
+    "value": "KRW 100.85bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 7,658,000"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to May 18, 2028"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures of this kind typically report new orders and their size relative to a company's recent sales, which investors often use to gauge the scale of upcoming business. Such filings also commonly note that amounts and timing may change during execution.",
+  "company_short": "WOOYANG HC"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000745",
+ "rcept_dt": "20261223",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000745",
+ "summary": {
+  "headline": "CMES Robotics issues KRW 5bn private convertible bond, 0.0% coupon, conversion price KRW 25,000",
+  "what_happened": "CMES Robotics Inc. resolved on Dec 23, 2026 to issue its 2nd unsecured, non-guaranteed private convertible bond with a total face value of KRW 5bn, maturing on Jan 8, 2032. The bond carries a 0.0% coupon, with a 3.0% maturity yield, and is convertible into 200,000 common shares at KRW 25,000 per share, with the conversion period running from Jan 8, 2028 to Dec 8, 2031. The subscription and payment date is Jan 8, 2027, and the proceeds are designated as operating funds.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (private placement)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 25,000"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "200,000 common shares (1.60% of total shares, as stated)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "0.0% coupon / 3.0% maturity yield"
+   },
+   {
+    "label": "Redemption at maturity",
+    "value": "116.1184% of face value"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 8, 2032"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can dilute existing shareholders if converted into new shares, and the conversion price and any adjustment terms determine how much dilution may occur. Private placements to specific investors are typically sold without a public securities registration and carry resale restrictions, so shareholders generally rely on the terms disclosed in the filing to assess potential impact.",
+  "company_short": "CMES Robotics"
+ }
+}

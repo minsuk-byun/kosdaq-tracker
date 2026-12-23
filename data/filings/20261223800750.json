@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800750",
+ "rcept_dt": "20261223",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800750",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends Busan Yeonsan 2-district housing contract to KRW 71.75bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure amending a supply contract for the Busan Yeonsan 2-district street-housing redevelopment construction work, with the contract counterparty being the Yeonsan 2-district street-housing redevelopment association. The amended contract amount is KRW 71,748,073,158 (up from KRW 71,110,219,493 in the original filing), and the disclosed reason for the correction is a change agreement; the project scope was revised to 155 households (from 166) and 31 floors above ground (from 29), with the construction period extended to 39 months from actual construction start (from 35 months).",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 71.75bn (71,748,073,158 won)"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 71.11bn (71,110,219,493 won)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "3.80% (previously 3.77%)"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated)",
+    "value": "KRW 1.89tn (1,885,962,407,584 won)"
+   },
+   {
+    "label": "Construction period",
+    "value": "39 months from actual construction start (previously 35 months)"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract disclosures generally indicate that previously reported contract terms, such as amount, scope, or duration, have been changed by a subsequent agreement, which investors may use to update their understanding of the contract's size and timing. Such contract filings are typically required disclosures under Korean exchange rules for large contracts relative to annual revenue.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

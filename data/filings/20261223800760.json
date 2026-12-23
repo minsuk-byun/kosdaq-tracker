@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800760",
+ "rcept_dt": "20261223",
+ "corp_code": "00145862",
+ "corp_name": "인천도시가스",
+ "corp_name_eng": "INCHON CITY GAS",
+ "stock_code": "034590",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800760",
+ "summary": {
+  "headline": "Incheon City Gas amends fuel-cell gas supply contract with KOMIPO: value up to KRW 96.8bn, term extended to 2027",
+  "what_happened": "Incheon City Gas filed a corrected disclosure for its single-supplier gas supply contract with Korea Midland Power (한국중부발전), a fuel-cell city gas supply agreement in Incheon. The correction follows the counterparty's request to extend the contract, which raised the contract amount from KRW 64.7bn to KRW 96.8bn and moved the end date from Dec 31, 2026 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (revised)",
+    "value": "KRW 96.8bn"
+   },
+   {
+    "label": "Contract amount (previously filed)",
+    "value": "KRW 64.7bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "13.29%"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Dec 31, 2027"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jul 26, 2023"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to single-supplier supply contracts are typically filed when a contract's value or term changes after the original disclosure, so shareholders can see updated revenue commitments. The counterparty generally retains the right to terminate all or part of such contracts on six months' written notice, and contract amounts are estimates that may vary with actual usage and government-approved gas rates.",
+  "company_short": "Incheon City Gas"
+ }
+}

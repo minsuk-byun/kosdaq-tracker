@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900435",
+ "rcept_dt": "20261223",
+ "corp_code": "00407814",
+ "corp_name": "CG인바이츠",
+ "corp_name_eng": "CG Invites Co., Ltd.",
+ "stock_code": "083790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900435",
+ "summary": {
+  "headline": "CG Invites: largest shareholder pledges shares; secured amount revised to KRW 12.19bn",
+  "what_happened": "CG Invites Co., Ltd. filed a corrected disclosure on Dec 23, 2026 about a share pledge agreement involving its largest shareholder, NewLake Invites Investment Co., Ltd. The correction reflects a change in the contract terms, which extended the end date of the pledge period for pledges 2 to 4 to Jan 31, 2027, and raised the total secured amount from KRW 11.66bn to KRW 12.19bn.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's shares held (ownership ratio)",
+    "value": "24,771,597 shares (26.95%)"
+   },
+   {
+    "label": "Total secured amount (corrected)",
+    "value": "KRW 12.19bn (previously KRW 11.66bn)"
+   },
+   {
+    "label": "Cumulative pledged shares",
+    "value": "24,570,378 shares across 4 contracts"
+   },
+   {
+    "label": "Total borrowing amount stated",
+    "value": "KRW 1.05bn"
+   },
+   {
+    "label": "Pledge period end date (pledges 2-4, as revised)",
+    "value": "Jan 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a largest shareholder pledging its shares as collateral is typically disclosed because, if the pledgor defaults or a期限 or other trigger event occurs, the pledgee may enforce the pledge and sell the pledged shares, which could affect the shareholding structure and control of the listed company. Changes to the amount or term of such pledges are usually filed so shareholders can track potential changes in the largest shareholder's position.",
+  "company_short": "CG Invites"
+ }
+}

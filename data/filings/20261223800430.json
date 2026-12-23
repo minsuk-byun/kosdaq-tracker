@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800430",
+ "rcept_dt": "20261223",
+ "corp_code": "00480455",
+ "corp_name": "STX엔진",
+ "corp_name_eng": "STX Engine Co,.Ltd",
+ "stock_code": "077970",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800430",
+ "summary": {
+  "headline": "STX Engine to cancel 9,298 treasury shares; scheduled for Jan 13, 2027, book value KRW 130m",
+  "what_happened": "On Dec 23, 2026, STX Engine's board resolved to cancel 9,297 common shares and 1 preferred share, all treasury shares acquired in the March 17, 2015 capital reduction through fractional share processing. The cancellation is scheduled for Jan 13, 2027, subject to change depending on consultations with relevant authorities. The filing states the cancellation reduces the total number of issued shares but does not reduce capital stock.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled",
+    "value": "9,297 common shares and 1 preferred share"
+   },
+   {
+    "label": "Issued shares before cancellation",
+    "value": "40,148,063 common shares and 48 preferred shares"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 130m (KRW 130,186,000)"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 13, 2027"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock reduce the total number of shares outstanding without changing capital stock, which can affect the per-share ownership proportion of existing shareholders. The specific effect depends on the number of shares cancelled relative to total shares issued, as stated in the filing.",
+  "company_short": "STX Engine"
+ }
+}

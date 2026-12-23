@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900206",
+ "rcept_dt": "20261223",
+ "corp_code": "01419205",
+ "corp_name": "피앤에스로보틱스",
+ "corp_name_eng": "P&S Robotics Co., Ltd.",
+ "stock_code": "460940",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900206",
+ "summary": {
+  "headline": "P&S Robotics signs KRW 1.13bn Walkbot_G supply deal with Turkish distributor ELSA",
+  "what_happened": "On Dec 23, 2026, P&S Robotics signed a single supply contract to provide Walkbot_G products and services to hospitals in Turkey through its distributor ELSA, a medical device distributor and existing Turkish agent. The contract period runs from Dec 23, 2026 to Feb 17, 2027, on EXW terms with 50% of each order paid when a hospital places it and the remaining 50% paid before shipment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.13bn (USD 846,000)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "14.81% of recent revenue of KRW 7.64bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Feb 17, 2027"
+   },
+   {
+    "label": "Product warranty period",
+    "value": "3 years from installation"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "USD/KRW 1,337.60 (Dec 23 base rate)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are reported when they reach a set share of a company's recent revenue, and they show the size and timing of specific orders. Investors typically read them as a view of near-term sales and of the company's dependence on particular customers or regions.",
+  "company_short": "P&S Robotics"
+ }
+}

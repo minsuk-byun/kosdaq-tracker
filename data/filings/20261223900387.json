@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900387",
+ "rcept_dt": "20261223",
+ "corp_code": "00668600",
+ "corp_name": "케이옥션",
+ "corp_name_eng": "K Auction Inc.",
+ "stock_code": "102370",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900387",
+ "summary": {
+  "headline": "K Auction declares KRW 50 per share year-end cash dividend, total KRW 1.27bn",
+  "what_happened": "On Dec 23, 2026, K Auction's board resolved a year-end cash dividend of KRW 50 per common share, with a total dividend amount of KRW 1,269,414,500 and a dividend record date of Dec 31, 2026. The filing states the dividend is subject to change following the external audit and approval at the regular shareholders' meeting for the 22nd fiscal year, and that payment is planned within one month after that meeting; the meeting date has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 50"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1,269,414,500 (approx. KRW 1.27bn)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "2.0%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares outstanding used for total",
+    "value": "25,388,290 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind typically means the board has proposed a payout to shareholders registered on the record date, but the amount and payment remain subject to shareholder meeting approval and may be adjusted. Shareholders generally receive the dividend only if approved at the meeting and held on the record date.",
+  "company_short": "K Auction"
+ }
+}

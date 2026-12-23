@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900894",
+ "rcept_dt": "20261223",
+ "corp_code": "01357446",
+ "corp_name": "퓨런티어",
+ "corp_name_eng": "Furonteer Inc.",
+ "stock_code": "370090",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900894",
+ "summary": {
+  "headline": "Furonteer signs KRW 1.93bn supply contract for automotive camera manufacturing equipment",
+  "what_happened": "On Dec 23, 2026, Furonteer Inc. disclosed a single supply contract for manufacturing process equipment for automotive cameras, with a fixed contract amount of KRW 1.93bn. The contract is scheduled to run from Dec 23, 2026 to Feb 10, 2027, with delivery to be made domestically or abroad as stated in the filing's delivery region (\"인도\"), and the filing notes the end date is the customer's requested delivery date and may change.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 1.93bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "15.9%"
+   },
+   {
+    "label": "Most recent revenue (end-2025 financials)",
+    "value": "KRW 12.14bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Feb 10, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "10% payable upon purchase order via T/T"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type indicate the value and timing of a company's order backlog and are typically disclosed when they are material relative to recent revenue. For shareholders in Korea, such filings give a general sense of the company's order flow, though the actual effect on earnings depends on delivery, payment terms and execution.",
+  "company_short": "Furonteer"
+ }
+}

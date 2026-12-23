@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000698",
+ "rcept_dt": "20261223",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000698",
+ "summary": {
+  "headline": "Taeyoung Engineering & Construction: third-party rights offering via debt-to-equity swap, KRW 30.0bn",
+  "what_happened": "On Dec 23, 2026, the board of Taeyoung Engineering & Construction resolved a third-party allotment rights offering of 12,992,747 new common shares at KRW 2,310 per share, to be paid in on Jan 7, 2027. The offering is a debt-to-equity conversion, in which financial creditors' unsecured claims are set off against the subscription amount, so no new cash comes in; it follows a resolution of the third creditors' council on Apr 30, 2024.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "12,992,747"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,310"
+   },
+   {
+    "label": "Total capital raised (debt-to-equity swap, no new cash)",
+    "value": "KRW 30.0bn"
+   },
+   {
+    "label": "Common shares outstanding before offering",
+    "value": "357,820,960"
+   },
+   {
+    "label": "Lock-up period for new shares",
+    "value": "1 year (Jan 21, 2027 to Jan 20, 2028)"
+   }
+  ],
+  "why_it_matters": "Debt-to-equity conversions issued to creditors typically add new shares, which can dilute existing shareholders' ownership and may come with lock-up restrictions on resale. Shareholders generally review the issue price, the number of shares relative to those outstanding, and the reason for the offering, which here is stated as improving the capital structure.",
+  "company_short": "Taeyoung Engineering & Construction"
+ }
+}

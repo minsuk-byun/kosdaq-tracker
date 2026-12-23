@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900622",
+ "rcept_dt": "20261223",
+ "corp_code": "01301252",
+ "corp_name": "티이엠씨",
+ "corp_name_eng": "TEMC Co., Ltd.",
+ "stock_code": "425040",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900622",
+ "summary": {
+  "headline": "TEMC to acquire 2,319,831 shares of Atek Solution via rights offering for KRW 8.39bn",
+  "what_happened": "TEMC Co., Ltd. decided on Dec 23, 2026 to acquire 2,319,831 common shares of (주)에이텍솔루션 (Atek Solution) for KRW 8,388,508,896 in cash, by subscribing to unsubscribed shares in the issuer's shareholder-allotted rights offering. The acquisition is scheduled for Dec 24, 2026, and after it TEMC would hold 6,923,039 shares, a 50.23% stake.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "2,319,831 common shares"
+   },
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 8.39bn"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "50.23% (6,923,039 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity capital",
+    "value": "2.78%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's acquisition of shares in another company, often through a rights offering, and usually indicate a change in the investor's ownership stake in the target. For shareholders, such acquisitions can affect the investor's control, capital commitments, and the target company's ownership structure.",
+  "company_short": "TEMC"
+ }
+}

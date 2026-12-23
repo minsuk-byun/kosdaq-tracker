@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261222000669",
+ "rcept_dt": "20261223",
+ "corp_code": "01429840",
+ "corp_name": "아이티아이즈",
+ "corp_name_eng": "ITEYES Inc.",
+ "stock_code": "372800",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000669",
+ "summary": {
+  "headline": "ITEYES to issue 469,483 new shares to a fund at KRW 2,130 each, raising KRW 1bn",
+  "what_happened": "On Dec 22, 2026, ITEYES Inc.'s board approved a third-party rights offering of 469,483 new common shares at KRW 2,130 per share, with payment due Dec 30, 2026. The shares are to be allocated to 상상콘텐츠 투자조합 (Sangsang Contents Investment Partnership), with proceeds of KRW 999,998,790 earmarked as operating funds for new business investment, including precision medicine and VPP solutions and STO. The new shares are scheduled for listing on Jan 20, 2027, and will be deposited with the Korea Securities Depository for a one-year lock-up.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "469,483 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,130"
+   },
+   {
+    "label": "Funds to be raised (operating funds)",
+    "value": "KRW 999,998,790 (approx. KRW 1bn)"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "7,182,389 common shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering allocates new shares to a selected investor rather than existing shareholders, which can dilute existing holders' ownership percentage and may change the company's capital structure. Lock-up requirements limit how soon the newly issued shares can be resold.",
+  "company_short": "ITEYES"
+ }
+}

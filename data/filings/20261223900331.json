@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900331",
+ "rcept_dt": "20261223",
+ "corp_code": "00356389",
+ "corp_name": "프럼파스트",
+ "corp_name_eng": "PLUMB FAST CO., LTD.",
+ "stock_code": "035200",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900331",
+ "summary": {
+  "headline": "PLUMB FAST declares KRW 100 per-share year-end cash dividend, total KRW 721.1m",
+  "what_happened": "On Dec 23, 2026, PLUMB FAST CO., LTD.'s board approved a year-end (결산) cash dividend of KRW 100 per common share, with a record date of Dec 31, 2026. The total dividend amount is KRW 721,100,700, and the plan will be put to the 35th regular shareholders' meeting, where it may change.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 721.1m"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "3.87%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type means the company has proposed paying a set amount per share to shareholders registered on the record date, subject to approval at the shareholders' meeting. Shareholders on the record date are generally entitled to the payment if the proposal is approved.",
+  "company_short": "PLUMB FAST"
+ }
+}

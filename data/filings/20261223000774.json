@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000774",
+ "rcept_dt": "20261223",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000774",
+ "summary": {
+  "headline": "Ryuk-il C&S issues KRW 15bn 3.0% convertible bonds in privately placed 4th tranche",
+  "what_happened": "Ryuk-il C&S., Ltd. has decided to issue its 4th tranche of unguaranteed, privately placed convertible bonds with a total face value of KRW 15bn, maturing on Feb 22, 2030. The filing is a corrected version of a report first submitted on Nov 27, 2026, with the amended filing dated Dec 23, 2026; the corrections mainly shift the payment date, maturity date, and put/call option schedules after the subscriber requested a deferral of payment pending a court matter.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Coupon (surface and maturity rate)",
+    "value": "3.0% per year"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,474 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "6,063,055 shares (25.55% of total shares)"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Feb 23, 2027"
+   },
+   {
+    "label": "Maturity date (as corrected)",
+    "value": "Feb 22, 2030"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances in Korea give bondholders the option to convert their bonds into common shares at a set price, which can dilute existing shareholders if conversion occurs. Filings of this type also often include put options (early redemption rights), call options (issuer or designated party buy-back rights), and payment-date changes that can affect the timing and terms of the financing.",
+  "company_short": "Ryuk-il C&S"
+ }
+}

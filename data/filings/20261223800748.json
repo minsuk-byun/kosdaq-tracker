@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223800748",
+ "rcept_dt": "20261223",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800748",
+ "summary": {
+  "headline": "Samho Development revises Honam High-Speed Rail Phase 2 Section 5 contract to KRW 84.96bn",
+  "what_happened": "Samho Development Co filed a corrected report on Dec 23, 2026 for its construction contract on the Honam High-Speed Rail Phase 2 Section 5 project, with the counterparty listed as Taeyoung Construction Co (주)태영건설. The contract amount was revised from KRW 83.38bn to KRW 84.96bn, which the company attributes to a design change. The contract period runs from Dec 30, 2021 to Nov 30, 2027, and payment is tied to construction progress.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 84.96bn (previously KRW 83.38bn)"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "23.38%"
+   },
+   {
+    "label": "Latest annual revenue (2020, K-IFRS consolidated)",
+    "value": "KRW 363.38bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2021 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply or construction contract filings in Korea disclose large orders relative to a company's revenue, which helps shareholders gauge the size of its order backlog and future revenue visibility. Corrections like this one usually reflect changes in contract terms, such as design modifications, and their amounts may change again as construction progresses.",
+  "company_short": "Samho Development"
+ }
+}

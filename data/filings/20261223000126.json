@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000126",
+ "rcept_dt": "20261223",
+ "corp_code": "01215618",
+ "corp_name": "와이엠텍",
+ "corp_name_eng": "YM Tech Co., Ltd.",
+ "stock_code": "273640",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000126",
+ "summary": {
+  "headline": "YM Tech to buy back up to KRW 1bn of common shares on KOSDAQ through Mar 23, 2027",
+  "what_happened": "YM Tech Co., Ltd. resolved on Dec 23, 2026 to acquire 222,717 common shares through direct on-market purchases on the KOSDAQ, with an expected acquisition period from Dec 24, 2026 to Mar 23, 2027. The company stated the purpose is to enhance shareholder value and stabilize the share price, with KB Securities as the entrusted brokerage.",
+  "key_numbers": [
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Planned shares to acquire",
+    "value": "222,717 common shares"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Dec 24, 2026 to Mar 23, 2027"
+   },
+   {
+    "label": "Treasury shares held before this decision",
+    "value": "757,180 common shares (6.9%)"
+   },
+   {
+    "label": "Daily buy order limit",
+    "value": "22,271 common shares"
+   }
+  ],
+  "why_it_matters": "Share buybacks of this type are generally undertaken by Korean listed companies to support shareholder value or stabilize the share price, and the acquired shares may later be held, used, or cancelled, which can affect the number of shares in circulation. The actual amount and number of shares acquired may change with the share price, and the filing states the expected holding period is at least six months from the final acquisition date.",
+  "company_short": "YM Tech"
+ }
+}

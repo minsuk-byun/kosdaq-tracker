@@ -7008,5 +7008,255 @@
   "est_dt": "19671230",
   "hm_url": "dhautonex.co.kr",
   "induty_code": "303"
+ },
+ "01357446": {
+  "corp_name": "주식회사 퓨런티어",
+  "corp_name_eng": "Furonteer Inc.",
+  "stock_code": "370090",
+  "corp_cls": "K",
+  "ceo_nm": "오상근",
+  "est_dt": "20090506",
+  "hm_url": "www.furonteer.com",
+  "induty_code": "27213"
+ },
+ "00604426": {
+  "corp_name": "(주)인터로조",
+  "corp_name_eng": "INTEROJO CO. LTD.",
+  "stock_code": "119610",
+  "corp_cls": "K",
+  "ceo_nm": "노시철",
+  "est_dt": "20001025",
+  "hm_url": "interojo.com",
+  "induty_code": "271"
+ },
+ "01293953": {
+  "corp_name": "주식회사 싸이버원",
+  "corp_name_eng": "CyberOne Co., Ltd.",
+  "stock_code": "356890",
+  "corp_cls": "K",
+  "ceo_nm": "육동현",
+  "est_dt": "20050112",
+  "hm_url": "www.cyberone.kr/",
+  "induty_code": "582"
+ },
+ "01360875": {
+  "corp_name": "주식회사 탑머티리얼",
+  "corp_name_eng": "TOP MATERIAL Co., Ltd",
+  "stock_code": "360070",
+  "corp_cls": "K",
+  "ceo_nm": "노환진",
+  "est_dt": "20120215",
+  "hm_url": "www.topmaterial.co.kr",
+  "induty_code": "28202"
+ },
+ "00857480": {
+  "corp_name": "(주)사람인",
+  "corp_name_eng": "Saramin Co., Ltd.",
+  "stock_code": "143240",
+  "corp_cls": "K",
+  "ceo_nm": "황현순",
+  "est_dt": "20051007",
+  "hm_url": "www.saramin.co.kr",
+  "induty_code": "63120"
+ },
+ "01301252": {
+  "corp_name": "티이엠씨 주식회사",
+  "corp_name_eng": "TEMC Co., Ltd.",
+  "stock_code": "425040",
+  "corp_cls": "K",
+  "ceo_nm": "유원양",
+  "est_dt": "20150126",
+  "hm_url": "temc.co.kr/",
+  "induty_code": "20121"
+ },
+ "00378220": {
+  "corp_name": "(주)버킷스튜디오",
+  "corp_name_eng": "BUCKET STUDIO Co.,Ltd.",
+  "stock_code": "066410",
+  "corp_cls": "K",
+  "ceo_nm": "강지연",
+  "est_dt": "19990205",
+  "hm_url": "www.towin-global.com",
+  "induty_code": "612"
+ },
+ "00153375": {
+  "corp_name": "(주)태광",
+  "corp_name_eng": "T. K. CORPORATION",
+  "stock_code": "023160",
+  "corp_cls": "K",
+  "ceo_nm": "윤원식, 윤준식",
+  "est_dt": "19820901",
+  "hm_url": "www.tkbend.co.kr",
+  "induty_code": "2413"
+ },
+ "00185356": {
+  "corp_name": "제룡전기(주)",
+  "corp_name_eng": "CHERYONG ELECTRIC CO.,LTD.",
+  "stock_code": "033100",
+  "corp_cls": "K",
+  "ceo_nm": "박종태",
+  "est_dt": "19861218",
+  "hm_url": "www.cheryong.co.kr",
+  "induty_code": "2811"
+ },
+ "00311216": {
+  "corp_name": "에이치엔에스하이텍(주)",
+  "corp_name_eng": "H&SHigh Tech Corp.",
+  "stock_code": "044990",
+  "corp_cls": "K",
+  "ceo_nm": "김정희",
+  "est_dt": "19951206",
+  "hm_url": "www.hnshightech.com/",
+  "induty_code": "262"
+ },
+ "00356389": {
+  "corp_name": "(주)프럼파스트",
+  "corp_name_eng": "PLUMB FAST CO., LTD.",
+  "stock_code": "035200",
+  "corp_cls": "K",
+  "ceo_nm": "원재희",
+  "est_dt": "19920624",
+  "hm_url": "www.plumbfast.co.kr",
+  "induty_code": "22211"
+ },
+ "00449254": {
+  "corp_name": "주식회사쎄트렉아이",
+  "corp_name_eng": "SatrecInitiativeCo.,Ltd.",
+  "stock_code": "099320",
+  "corp_cls": "K",
+  "ceo_nm": "김이을",
+  "est_dt": "19991229",
+  "hm_url": "www.satreci.com",
+  "induty_code": "3131"
+ },
+ "01792791": {
+  "corp_name": "아이비케이에스제24호기업인수목적 주식회사",
+  "corp_name_eng": "IBKS No.24 Special Purpose Acquisition Company",
+  "stock_code": "469480",
+  "corp_cls": "K",
+  "ceo_nm": "김강민",
+  "est_dt": "20230922",
+  "hm_url": "www.ibks.com",
+  "induty_code": "66199"
+ },
+ "01419205": {
+  "corp_name": "(주)피앤에스로보틱스",
+  "corp_name_eng": "P&S Robotics Co., Ltd.",
+  "stock_code": "460940",
+  "corp_cls": "K",
+  "ceo_nm": "박광훈, 이재용 (각자대표)",
+  "est_dt": "20031226",
+  "hm_url": "walkbot.co.kr",
+  "induty_code": "27199"
+ },
+ "00608440": {
+  "corp_name": "(주)티앤엘",
+  "corp_name_eng": "T&L Co., LTD.",
+  "stock_code": "340570",
+  "corp_cls": "K",
+  "ceo_nm": "최윤소",
+  "est_dt": "19980609",
+  "hm_url": "www.tnl.co.kr/",
+  "induty_code": "213"
+ },
+ "01215618": {
+  "corp_name": "(주)와이엠텍",
+  "corp_name_eng": "YM Tech Co., Ltd.",
+  "stock_code": "273640",
+  "corp_cls": "K",
+  "ceo_nm": "조현길",
+  "est_dt": "20040811",
+  "hm_url": "www.goodymt.com",
+  "induty_code": "2812"
+ },
+ "01021666": {
+  "corp_name": "(주)덕산테코피아",
+  "corp_name_eng": "Duksan Techopia Co., Ltd.",
+  "stock_code": "317330",
+  "corp_cls": "K",
+  "ceo_nm": "김병기",
+  "est_dt": "20060316",
+  "hm_url": "dstp.co.kr",
+  "induty_code": "2049"
+ },
+ "01293485": {
+  "corp_name": "제닉스로보틱스(주)",
+  "corp_name_eng": "ZENIX ROBOTICS CO.,LTD",
+  "stock_code": "381620",
+  "corp_cls": "K",
+  "ceo_nm": "배성관",
+  "est_dt": "20100423",
+  "hm_url": "www.zenixkorea.co.kr/",
+  "induty_code": "29299"
+ },
+ "00176914": {
+  "corp_name": "(주)다우기술",
+  "corp_name_eng": "DAOU TECHNOLOGY INC",
+  "stock_code": "023590",
+  "corp_cls": "Y",
+  "ceo_nm": "김윤덕",
+  "est_dt": "19860109",
+  "hm_url": "www.daou.co.kr",
+  "induty_code": "631"
+ },
+ "00145862": {
+  "corp_name": "인천도시가스(주)",
+  "corp_name_eng": "INCHON CITY GAS",
+  "stock_code": "034590",
+  "corp_cls": "Y",
+  "ceo_nm": "정진서",
+  "est_dt": "19830307",
+  "hm_url": "www.icgas.co.kr",
+  "induty_code": "35200"
+ },
+ "00166519": {
+  "corp_name": "화천기공(주)",
+  "corp_name_eng": "HWACHEON MACHINE TOOL CO.,LTD",
+  "stock_code": "000850",
+  "corp_cls": "Y",
+  "ceo_nm": "권형석, 권형도(공동대표이사)",
+  "est_dt": "19771011",
+  "hm_url": "www.hwacheon.com",
+  "induty_code": "29223"
+ },
+ "00442835": {
+  "corp_name": "(주)메타랩스",
+  "corp_name_eng": "METALABS CO., LTD.",
+  "stock_code": "090370",
+  "corp_cls": "Y",
+  "ceo_nm": "하지성",
+  "est_dt": "20001103",
+  "hm_url": "www.metalabs.co.kr ",
+  "induty_code": "141"
+ },
+ "01026157": {
+  "corp_name": "(주)쏘카",
+  "corp_name_eng": "SOCAR, Inc.",
+  "stock_code": "403550",
+  "corp_cls": "Y",
+  "ceo_nm": "박재욱",
+  "est_dt": "20111031",
+  "hm_url": "www.socarcorp.kr",
+  "induty_code": "76110"
+ },
+ "00670340": {
+  "corp_name": "씨에스윈드(주)",
+  "corp_name_eng": "CS Wind Corporation",
+  "stock_code": "112610",
+  "corp_cls": "Y",
+  "ceo_nm": "방성훈",
+  "est_dt": "20060816",
+  "hm_url": "www.cswind.com",
+  "induty_code": "2511"
+ },
+ "00131939": {
+  "corp_name": "선도전기(주)",
+  "corp_name_eng": "SEONDO ELECTRIC CO.,LTD",
+  "stock_code": "007610",
+  "corp_cls": "Y",
+  "ceo_nm": "권  혁",
+  "est_dt": "19720122",
+  "hm_url": "www.seondo.co.kr",
+  "induty_code": "28123"
  }
 }

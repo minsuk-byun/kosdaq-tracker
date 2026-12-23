@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900236",
+ "rcept_dt": "20261223",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900236",
+ "summary": {
+  "headline": "DongwonDevelopment wins KRW 277bn apartment construction contract in Ulsan",
+  "what_happened": "On Dec 23, 2026, DongwonDevelopment signed a single supply contract for the construction of an apartment complex in Jung-san-dong, Buk-gu, Ulsan Metropolitan City, with related company (Daehan Global Industry). The contract is unconditional, with a confirmed contract amount of KRW 277bn excluding VAT, and runs from Apr 15, 2027 to Jun 14, 2030.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 277bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 387bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "71.57%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 15, 2027 to Jun 14, 2030"
+   },
+   {
+    "label": "Defect warranty deposit rate",
+    "value": "5%"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts signal future order backlog and revenue for a company, and Korean disclosure rules require them to be reported so shareholders can assess their potential impact. Contract amounts and timing can still change under the terms of the construction agreement.",
+  "company_short": "DongwonDevelopment"
+ }
+}

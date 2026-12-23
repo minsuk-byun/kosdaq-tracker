@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000475",
+ "rcept_dt": "20261223",
+ "corp_code": "00156442",
+ "corp_name": "한국가구",
+ "corp_name_eng": "KoreaFurniture",
+ "stock_code": "004590",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000475",
+ "summary": {
+  "headline": "KoreaFurniture signs KRW 1bn share buyback trust deal with Samsung Securities",
+  "what_happened": "KoreaFurniture's board on Dec 23, 2026 approved a share buyback trust contract worth KRW 1bn, with Samsung Securities as the contracted institution, running from Dec 28, 2026 to Jun 28, 2027. The stated purpose is stabilizing the share price and enhancing shareholder value, with up to 200,200 common shares planned for acquisition at KRW 4,995 per share and an expected holding period of within one year after acquisition.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jun 28, 2027"
+   },
+   {
+    "label": "Planned shares to acquire (common)",
+    "value": "200,200"
+   },
+   {
+    "label": "Price per share (reference)",
+    "value": "KRW 4,995"
+   },
+   {
+    "label": "Prior buyback trust shares (cancelled)",
+    "value": "189,380 shares, fully cancelled on Dec 4, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts generally mean a company entrusts a securities firm to purchase its own shares on the market, which can be used to support the share price or return value to shareholders; the actual number of shares acquired may differ from the planned amount depending on market price movements. Cancellation of repurchased shares typically reduces the total number of shares outstanding.",
+  "company_short": "KoreaFurniture"
+ }
+}

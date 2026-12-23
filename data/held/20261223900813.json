@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223900813",
+ "rcept_dt": "20261223",
+ "corp_code": "01293953",
+ "corp_name": "싸이버원",
+ "corp_name_eng": "CyberOne Co., Ltd.",
+ "stock_code": "356890",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900813",
+ "text": "싸이버원/단일판매ㆍ공급계약체결/(2026.12.23)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-23\n1. 정정관련 공시서류\n단일판매ㆍ공급계약체결\n2. 정정관련 공시서류제출일\n2025-02-26\n3. 정정사유\n전문인력 충원에 따른 계약금액 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역 - 확정 계약금액\n3,550,138,302\n3,724,683,758\n2. 계약내역 - 계약금액 총액(원)\n3,550,138,302\n3,724,683,758\n2. 계약내역 - 매출액 대비(%)\n15.60\n16.37\n6. 주요 계약조건 - 대금지급 조건\n- 대금지급 조건 : 매월 검사완료일로부터 5일이내 - 본 계약은 장기계속계약입니다. ㆍ1차 : 1,046,720,120원 (2024년 2월 ~ 2024년 12월) ㆍ2차 : 1,338,981,818원 (2025년 1월 ~ 2025년 12월) ㆍ3차 : 1,164,436,364원 (2026년 1월 ~ 2026년 12월)\n- 대금지급 조건 : 매월 검사완료일로부터 5일이내 - 본 계약은 장기계속계약입니다. ㆍ1차 : 1,046,720,120원 (2024년 2월 ~ 2024년 12월) ㆍ2차 : 1,338,981,819원 (2025년 1월 ~ 2025년 12월) ㆍ3차 : 1,338,981,819원 (2026년 1월 ~ 2026년 12월)\n2025년 2월 26일 변경계약 체결 당시 공시에 미반영된 계약 변경사항을 반영하기 위한 정정입니다.\n단일판매ㆍ공급계약체결\n1. 판매ㆍ공급계약 내용\n국가고용전산망 사이버보안관제센터 구축 및 운영지원 사업\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n3,724,683,758\n조건부 계약금액\n-\n계약금액 총액(원)\n3,724,683,758\n최근 매출액(원)\n22,753,888,786\n매출액 대비(%)\n16.37\n3. 계약상대방\n조달청(수요기관:한국고용정보원)\n- 최근 매출액(원)\n142,431,007,805\n- 주요사업\n고용정책기본법 제18조에 의거 고용정보시스템 구축 및 운영 등에 관한 업무\n- 회사와의 관계\n-\n- 회사와 최근 3년간 동종계약 이행여부\n미해당\n4. 판매ㆍ공급지역\n대한민국\n5. 계약기간\n시작일\n2024-02-07\n종료일\n2026-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n- 대금지급 조건 : 매월 검사완료일로부터 5일이내 - 본 계약은 장기계속계약입니다.\nㆍ1차 : 1,046,720,120원 (2024년 2월 ~ 2024년 12월)\nㆍ2차 : 1,338,981,819원 (2025년 1월 ~ 2025년 12월)\nㆍ3차 : 1,338,981,819원 (2026년 1월 ~ 2026년 12월)\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n미해당\n기타\n-\n8. 계약(수주)일자\n2024-02-07\n9. 공시유보 관련내용\n유보기한\n-\n유보사유\n-\n10. 기타 투자판단에 참고할 사항\n- 상기 \"계약금액\"은 부가가치세를 제외한 금액입니다. - 상기 \"최근매출액\"은 2022년도말 기준입니다. - 상기 \"계약상대방\"은 수요기관 기준으로 작성하였습니다. - 상기 \"주요 계약조건\"의 1차 계약금액은 연단위 계약금액인 1,164,436,364원에서 1월분을 제외한 2월분부터 12월분에 해당하는 금액입니다.\n※ 관련공시\n2025-02-26 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "CyberOne amends KRW 3.72bn cybersecurity supply contract with Korea employment agency, raising value by KRW 174.5m",
+  "what_happened": "CyberOne Co., Ltd. filed a corrected report on Dec 23, 2026 for a single supply contract for building and operating the cybersecurity control center of the National Employment Information Network, with the contract amount revised from KRW 3,550,138,302 to KRW 3,724,683,758. The correction was made because the amendment, executed on Feb 26, 2025 due to additional specialist staffing, was not fully reflected in the earlier disclosure, and the third-year payment schedule was adjusted. The contract runs from Feb 7, 2024 to Dec 31, 2026, with the counterparty listed as the Public Procurement Service (demand institution: Korea Employment Information Service).",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 3,724,683,758 (previously KRW 3,550,138,302)"
+   },
+   {
+    "label": "Recent revenue cited in filing",
+    "value": "KRW 22,753,888,786"
+   },
+   {
+    "label": "Contract as % of revenue (revised)",
+    "value": "16.37% (previously 15.60%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 7, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Third-year payment",
+    "value": "KRW 1,338,981,819"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply-contract filings typically indicate that the contract value or terms were amended and that earlier disclosures need to be updated for accuracy. Shareholders often use such filings to gauge changes in a company's order backlog and the scale of its government or public-sector work.",
+  "company_short": "CyberOne"
+ },
+ "held_reasons": [
+  "number not in source: 174.5m"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800162",
+ "rcept_dt": "20261223",
+ "corp_code": "00111421",
+ "corp_name": "휴니드테크놀러지스",
+ "corp_name_eng": "HUNEED TECHNOLOGIES",
+ "stock_code": "005870",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800162",
+ "summary": {
+  "headline": "HUNEED Technologies signs KRW 7bn supply contract for ground-to-air large-capacity transmission tech",
+  "what_happened": "On Dec 22, 2026, HUNEED Technologies signed a supply contract worth KRW 7bn with the Defense Technology Promotion Institute for ground-to-air large-capacity transmission technology, a domestic deal with a contract period from Dec 21, 2026 to Dec 20, 2030. The contract includes an advance payment, and payment is made under defense project payment rules and the Act on Contracts to Which the State Is a Party. The contract amount excludes VAT and may change depending on progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.10%"
+   },
+   {
+    "label": "Recent revenue (2025)",
+    "value": "KRW 137.19bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 21, 2026 to Dec 20, 2030"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are generally reported so shareholders can gauge the scale of new business relative to a company's revenue, and the stated amounts and periods can change as projects progress. Contracts with government defense agencies are typically multi-year and subject to project-specific payment and amendment terms.",
+  "company_short": "HUNEED Technologies"
+ }
+}

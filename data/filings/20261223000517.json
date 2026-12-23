@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000517",
+ "rcept_dt": "20261223",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000517",
+ "summary": {
+  "headline": "Sambu Construction issues KRW 5bn convertible bond to Golden Key fund; due Jan 22, 2030",
+  "what_happened": "On Dec 23, 2026, Sambu Construction's board resolved to issue its 74th series of unguaranteed, private-placement convertible bonds with a total face value of KRW 5bn, all allocated to Golden Key Investment Fund. The bonds carry a 3.0% coupon and a 4.0% maturity yield, mature on Jan 22, 2030, and are convertible into common shares at an initial conversion price of KRW 1,000 per share, with conversion possible from Jan 23, 2028 to Dec 22, 2029. Proceeds are designated for operating funds for post-rehabilitation restructuring and operating costs.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 1,000 per share"
+   },
+   {
+    "label": "Shares issuable on full conversion",
+    "value": "5,000,000 shares (12.77% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "3.0% / 4.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 22, 2030"
+   },
+   {
+    "label": "Combined dilution with 72nd and 73rd bonds",
+    "value": "63.87% of issued shares outstanding"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances of this type can dilute existing shareholders if the bonds are converted into new shares, and their terms (conversion price adjustments, early redemption rights, and default provisions) determine how much dilution and repayment pressure may arise over time. Investors typically review the conversion price, adjustment mechanisms, and the issuer's ability to meet repayment obligations.",
+  "company_short": "Sambu Construction"
+ }
+}

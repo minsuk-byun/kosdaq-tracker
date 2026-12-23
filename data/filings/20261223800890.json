@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800890",
+ "rcept_dt": "20261223",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800890",
+ "summary": {
+  "headline": "DL Holdings subsidiary DL E&C amends road construction contract; value KRW 244.6bn (3.20% of sales)",
+  "what_happened": "DL Holdings CO.,LTD disclosed an amended supply contract for its subsidiary DL E&C Co., Ltd., a road construction project (Sejong–Anseong, Section 4) for Korea Expressway Corporation. The amendment changed the contract value from KRW 238.8bn to KRW 244.6bn and extended the contract end date from Dec 31, 2026 to Mar 31, 2027. The filing states that the subsidiary's share is 80% of the total contract value of KRW 305.7bn, including VAT.",
+  "key_numbers": [
+   {
+    "label": "Amended contract value (subsidiary's share)",
+    "value": "KRW 244.6bn"
+   },
+   {
+    "label": "Previous contract value (as filed)",
+    "value": "KRW 238.8bn"
+   },
+   {
+    "label": "Share of sales (as stated)",
+    "value": "3.20%"
+   },
+   {
+    "label": "Total contract value (including VAT)",
+    "value": "KRW 305.7bn"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Filings of this type generally report changes to large supply or construction contracts that a company or its subsidiary has entered into, which can affect the expected revenue and timing of projects for shareholders. Amendments to contract value or duration are typically disclosed so investors can track changes to contracted work.",
+  "company_short": "DL Holdings"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900491",
+ "rcept_dt": "20261223",
+ "corp_code": "01429840",
+ "corp_name": "아이티아이즈",
+ "corp_name_eng": "ITEYES Inc.",
+ "stock_code": "372800",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900491",
+ "summary": {
+  "headline": "ITEYES unit Cawave plans KRW 3.25bn rights offering at KRW 500 per share",
+  "what_happened": "ITEYES Inc.'s subsidiary Cawave Inc. (㈜씨에이웨이브), in which ITEYES holds a 58.48% stake, resolved on Nov 16, 2026 to conduct a shareholder-allotment rights offering of 6,497,772 new common shares at KRW 500 per share. The funds are to be used for operating capital, and the subscription period for existing shareholders runs from Dec 9 to Dec 23, 2026, with payment due Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "6,497,772 shares"
+   },
+   {
+    "label": "Issue price per share (par value)",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Operating capital to be raised",
+    "value": "KRW 3.25bn"
+   },
+   {
+    "label": "ITEYES ownership in Cawave",
+    "value": "58.48%"
+   },
+   {
+    "label": "Cawave total assets (2025 year-end)",
+    "value": "KRW 4.24bn"
+   }
+  ],
+  "why_it_matters": "A rights offering by a subsidiary typically gives existing shareholders the right to subscribe to new shares in proportion to their holdings, and if they do not subscribe, their proportional stake may be diluted. For a parent company, such an offering at a subsidiary level can affect its consolidated ownership and capital structure depending on how much of the offering it takes up.",
+  "company_short": "ITEYES"
+ }
+}

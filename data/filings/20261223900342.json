@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223900342",
+ "rcept_dt": "20261223",
+ "corp_code": "00484682",
+ "corp_name": "엘오티베큠",
+ "corp_name_eng": "LOTVacuum.Co.,Ltd.",
+ "stock_code": "083310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900342",
+ "summary": {
+  "headline": "LOTVacuum to acquire 76.63% of LOTCES via KRW 21bn cash deal for 100,000 shares",
+  "what_happened": "LOTVacuum Co., Ltd. decided on Dec 17, 2026 to acquire 100,000 convertible preferred shares of LOTCES Co., Ltd. for KRW 21bn in cash from A-IBK BNW Industrial Competitiveness Growth Private Equity Partnership, with the transaction scheduled to close on Dec 23, 2026. After acquisition, LOTVacuum would hold 260,000 shares, a 76.63% stake, and the filing states the purpose is to simplify the subsidiary's capital structure and expand business synergies.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 21bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "100,000 convertible preferred shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "76.63% (260,000 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "8.61%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "6.51%"
+   },
+   {
+    "label": "Target's total assets (FY2025)",
+    "value": "KRW 322,445.8m"
+   }
+  ],
+  "why_it_matters": "Acquisitions of subsidiary or other-company shares like this one typically signal a change in group ownership structure and may affect the acquiring company's balance sheet and future consolidation of the target's results. Shareholders often review such filings for the size of the cash outlay relative to the company's equity and assets.",
+  "company_short": "LOTVacuum"
+ }
+}

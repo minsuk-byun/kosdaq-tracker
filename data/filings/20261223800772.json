@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223800772",
+ "rcept_dt": "20261223",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800772",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction wins KRW 114.0bn railway works contract, a 6.72% share of revenue",
+  "what_happened": "HJ Shipbuilding & Construction filed a correction to its earlier supply contract disclosure, reporting a change to the contract for the Janghang Line Improvement Phase 2, Section 2 subgrade facilities works. The contract amount was revised from KRW 111.79bn to KRW 114.00bn, with the counterparty being the Korea Rail Network Authority and the work located in Chungcheongnam-do.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 114.00bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 111.79bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "6.72%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 31, 2022 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Contract amendments and revisions in Korean filings typically indicate changes to the scope or value of an existing project, and they are disclosed so shareholders can track updates to previously announced orders. The amount is reported as a percentage of recent revenue, which helps investors gauge the relative size of the order.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

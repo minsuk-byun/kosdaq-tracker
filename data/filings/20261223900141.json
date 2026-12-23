@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900141",
+ "rcept_dt": "20261223",
+ "corp_code": "00608440",
+ "corp_name": "티앤엘",
+ "corp_name_eng": "T&L Co., LTD.",
+ "stock_code": "340570",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900141",
+ "summary": {
+  "headline": "T&L Co., LTD. sets KRW 950 per-share year-end cash dividend, KRW 15.09bn total",
+  "what_happened": "On Dec 23, 2026, T&L Co., LTD.'s board of directors decided a year-end cash dividend of KRW 950 per common share, with a total dividend amount of KRW 15,090,028,000 (KRW 15.09bn). The dividend is subject to approval at the 29th regular shareholders' meeting, with a record date of Dec 31, 2026 and a scheduled payment date of Apr 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 950"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 15.09bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Apr 15, 2027"
+   },
+   {
+    "label": "Shares outstanding (excl. treasury) used in calculation",
+    "value": "15,884,240 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this type means the company has proposed paying a set amount per share to shareholders registered on the record date, but the payment depends on approval at the shareholders' meeting, which can change the terms. Shareholders on the record date generally receive the dividend if it is approved and paid as scheduled.",
+  "company_short": "T&L"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900319",
+ "rcept_dt": "20261223",
+ "corp_code": "00449254",
+ "corp_name": "쎄트렉아이",
+ "corp_name_eng": "SatrecInitiativeCo.,Ltd.",
+ "stock_code": "099320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900319",
+ "summary": {
+  "headline": "SatrecInitiative extends MNS transmitter prototype contract with Agency for Defense Development to Jun 30, 2030",
+  "what_happened": "SatrecInitiative Co., Ltd. filed a corrected disclosure amending the end date of its single supply contract for an MNS transmitter prototype with the Agency for Defense Development (ADD), a Korean government body. The contract period was extended from Oct 31, 2028 to Jun 30, 2030 at the counterparty's request, with the contract itself having started Dec 20, 2022.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 9.2bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.53%"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated)",
+    "value": "KRW 73.4bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jun 30, 2030 (previously Oct 31, 2028)"
+   }
+  ],
+  "why_it_matters": "Corrections extending the term of a major supply contract generally indicate changes to the schedule of already-disclosed business rather than new revenue, and shareholders typically look at whether the amended timeline affects expected revenue recognition. Contract amendments at a counterparty's request are a common feature of government and defense-related projects.",
+  "company_short": "SatrecInitiative"
+ }
+}

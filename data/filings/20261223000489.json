@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000489",
+ "rcept_dt": "20261223",
+ "corp_code": "00378220",
+ "corp_name": "버킷스튜디오",
+ "corp_name_eng": "BUCKET STUDIO Co.,Ltd.",
+ "stock_code": "066410",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000489",
+ "summary": {
+  "headline": "Bucket Studio to issue 2,266,546 shares to NMSI, Inc. via third-party rights offering, KRW 5bn raised",
+  "what_happened": "On Dec 23, 2026, the board of Bucket Studio Co., Ltd. resolved a third-party allotment rights offering of 2,266,546 common shares at KRW 2,206 per share, with a payment date of Jan 14, 2027. The shares are to be allotted to NMSI, Inc., and the company states the proceeds of KRW 5,000,000,476 will be used as operating funds. The company states the new shares will be listed on Jan 29, 2027, and held in custody for one year after listing.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "2,266,546"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,206"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "138,453,818"
+   },
+   {
+    "label": "External valuation per share (base share price)",
+    "value": "KRW 314"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea give new shares to a selected investor rather than to existing shareholders pro rata, which can dilute existing shareholders' ownership and per-share value depending on the issue price and share count. Listed companies must also disclose the valuation basis and any lock-up arrangements, which investors commonly review.",
+  "company_short": "Bucket Studio"
+ }
+}

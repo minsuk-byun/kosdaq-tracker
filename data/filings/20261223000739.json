@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000739",
+ "rcept_dt": "20261223",
+ "corp_code": "01588189",
+ "corp_name": "씨메스로보틱스",
+ "corp_name_eng": "CMES Robotics Inc.",
+ "stock_code": "475400",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000739",
+ "summary": {
+  "headline": "CMES Robotics: third-party rights offering of 203,119 convertible preferred shares, KRW 5bn",
+  "what_happened": "On Dec 23, 2026, CMES Robotics Inc. resolved by board decision to issue 203,119 new shares through a third-party allotment, in the form of registered convertible preferred shares (Series 1) at an issue price of KRW 24,616 per share. The purpose of the funds is listed as operating capital, with the total issue price stated as KRW 4,999,977,304, and the allottees are two funds managed by Atinum Investment Co., Ltd.",
+  "key_numbers": [
+   {
+    "label": "New shares issued (convertible preferred)",
+    "value": "203,119"
+   },
+   {
+    "label": "Issue / conversion price per share",
+    "value": "KRW 24,616"
+   },
+   {
+    "label": "Total issue price (funds raised)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "Conversion period",
+    "value": "Jan 9, 2028 to Dec 9, 2033"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment issues new shares to selected investors rather than existing shareholders, which can dilute existing shareholders' stake and per-share value. Convertible preferred shares may later convert into common shares, and the terms of any such conversion or related call options determine how much dilution may ultimately occur.",
+  "company_short": "CMES Robotics"
+ }
+}

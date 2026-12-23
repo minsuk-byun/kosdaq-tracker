@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900485",
+ "rcept_dt": "20261223",
+ "corp_code": "01429840",
+ "corp_name": "아이티아이즈",
+ "corp_name_eng": "ITEYES Inc.",
+ "stock_code": "372800",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900485",
+ "summary": {
+  "headline": "ITEYES to take KRW 1.9bn stake in subsidiary C.A. Wave via debt-to-equity swap",
+  "what_happened": "ITEYES Inc.'s board approved on Dec 23, 2026 the acquisition of 3,800,000 new shares in its subsidiary C.A. Wave (㈜씨에이웨이브) for KRW 1.9bn, via an in-kind contribution converting loans it had extended to the subsidiary into equity. The acquisition is scheduled for Dec 24, 2026, and will raise ITEYES' holding to 4,300,000 shares, or 92.37%.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 1.9bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "3,800,000"
+   },
+   {
+    "label": "Post-acquisition stake",
+    "value": "92.37% (4,300,000 shares)"
+   },
+   {
+    "label": "Share of ITEYES' equity",
+    "value": "14.44%"
+   },
+   {
+    "label": "Scheduled date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, equity acquisitions in subsidiaries, especially debt-to-equity conversions, are typically disclosed to show how a parent company is restructuring or strengthening a subsidiary's capital base. Such filings let shareholders see the funding flow within the group and the parent's changing ownership in its affiliates.",
+  "company_short": "ITEYES"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900339",
+ "rcept_dt": "20261223",
+ "corp_code": "00540447",
+ "corp_name": "유니테스트",
+ "corp_name_eng": "UniTestInc.",
+ "stock_code": "086390",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900339",
+ "summary": {
+  "headline": "UniTestInc. declares annual cash dividend of KRW 200 per share, total KRW 4.07bn",
+  "what_happened": "On Dec 23, 2026, UniTestInc.'s board resolved a year-end cash dividend of KRW 200 per common share, with a total dividend amount of KRW 4,066,563,400, based on a record date of Dec 31, 2026. The dividend is subject to approval at the 27th regular shareholders' meeting for fiscal 2026, and the meeting date has not yet been confirmed.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 200"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 4.07bn"
+   },
+   {
+    "label": "Dividend yield (market)",
+    "value": "1.83%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "A cash dividend decision of this kind means that eligible shareholders on the record date would be entitled to receive the stated per-share amount, provided the shareholders' meeting approves it, and in Korea such payments are typically made within one month after that meeting. Investors should note that the amount may change during the shareholders' meeting process.",
+  "company_short": "UniTestInc."
+ }
+}

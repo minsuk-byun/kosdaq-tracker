@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900780",
+ "rcept_dt": "20261223",
+ "corp_code": "01689266",
+ "corp_name": "케이쓰리아이",
+ "corp_name_eng": "K3I. Co., Ltd.",
+ "stock_code": "431190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900780",
+ "summary": {
+  "headline": "K3I signs KRW 3.95bn R&D platform supply contract, revised for final settlement (30.22% of sales)",
+  "what_happened": "K3I Co., Ltd. filed a corrected disclosure for its single supply contract with the Korea Institute of Industrial Technology Evaluation and Planning for building an industrial technology R&D platform, with the contract period running from Dec 1, 2024 to Nov 30, 2026. The correction reflects a final settlement for government-provided equipment at the end of the project, reducing the confirmed contract amount from KRW 3.96bn to KRW 3.95bn.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 3.95bn (KRW 3,946,374,967)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 3.96bn (KRW 3,960,000,000)"
+   },
+   {
+    "label": "Settlement deduction",
+    "value": "KRW 13.6m (KRW 13,625,033)"
+   },
+   {
+    "label": "Share of revenue (based on 2023 sales)",
+    "value": "30.22% (previously 30.32%)"
+   },
+   {
+    "label": "Total project amount (excl. VAT)",
+    "value": "KRW 4.95bn, of which K3I's 80% share is reflected"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the contract value, its share of recent revenue and payment terms so shareholders can gauge the scale of a company's order pipeline. Corrections such as final settlement adjustments usually reflect routine end-of-project accounting rather than a change in the underlying business relationship.",
+  "company_short": "K3I"
+ }
+}

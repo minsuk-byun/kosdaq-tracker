@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800231",
+ "rcept_dt": "20261223",
+ "corp_code": "00156150",
+ "corp_name": "엑시큐어하이트론",
+ "corp_name_eng": "EXICURE HITRON INC.",
+ "stock_code": "019490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800231",
+ "summary": {
+  "headline": "EXICURE HITRON amends and terminates KRW 1.77bn supply contract with EGISPARK",
+  "what_happened": "EXICURE HITRON INC. filed a corrected disclosure on Dec 23, 2026 amending a supply contract with Egispark Co., Ltd. for parking control devices. The contract amount was revised from KRW 3.42bn to KRW 1.77bn and the contract end date was moved up from Dec 31, 2026 to Dec 23, 2026, following the counterparty's discontinuation of its unmanned parking business and a mutual agreement to terminate.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 1.77bn"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 3.42bn"
+   },
+   {
+    "label": "Revised contract as % of recent revenue",
+    "value": "32.21%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Apr 29, 2024"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are typically filed when a company's contracts are large relative to its revenue, and corrections or terminations are reported so shareholders can track changes to expected sales. A reduction or early termination of a supply contract generally signals a change in the counterparty's business plans or the scope of expected revenue.",
+  "company_short": "EXICURE HITRON"
+ }
+}

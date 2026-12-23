@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900311",
+ "rcept_dt": "20261223",
+ "corp_code": "01028933",
+ "corp_name": "멜콘",
+ "corp_name_eng": "MELCON Co., Ltd.",
+ "stock_code": "179880",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900311",
+ "summary": {
+  "headline": "MELCON signs KRW 6.165bn supply contract with Samsung Electronics for purifier system",
+  "what_happened": "On Dec 23, 2026, MELCON Co., Ltd. disclosed a single supply contract with Samsung Electronics Co., Ltd. for an ultra-precision purification control system (XPS-Extreme Purifier System), to be supplied to the Pyeongtaek plant. The fixed contract amount is KRW 6.165bn, equal to 14.74% of the company's latest revenue, and the contract period runs from Dec 23, 2026 to May 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 6.165bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "14.74%"
+   },
+   {
+    "label": "Latest revenue (consolidated, FY2025 audited)",
+    "value": "KRW 41.83bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to May 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% after equipment delivery (cash within 30 days)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed in Korea show a company's order intake and its relationship with a customer, and the size relative to recent revenue gives investors a sense of its scale. Shareholders may also watch whether the contract's dates and terms change, since the filing notes the end date may be revised and any change would be disclosed.",
+  "company_short": "MELCON"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800179",
+ "rcept_dt": "20261223",
+ "corp_code": "00670340",
+ "corp_name": "씨에스윈드",
+ "corp_name_eng": "CS Wind Corporation",
+ "stock_code": "112610",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800179",
+ "summary": {
+  "headline": "CS Wind signs KRW 66.9bn wind tower supply deal with Vestas American Wind Technology",
+  "what_happened": "On Dec 23, 2026, CS Wind Corporation disclosed a supply contract to provide wind towers to Vestas American Wind Technology for delivery in the United States, with the contract running from Dec 22, 2026 to Aug 13, 2027. The contract amount is KRW 66,929,159,422, based on a USD 50,036,751.96 order converted at USD/KRW 1,337.60, and the company notes the amount and period may change depending on discussions with the customer and construction progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 66.9bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "2.3%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 2.93tn"
+   },
+   {
+    "label": "Order value",
+    "value": "USD 50,036,751.96"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Aug 13, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the size of a company's incoming orders relative to its recent sales, which investors in Korea often use to gauge near-term business volume. Disclosed amounts may be adjusted later as customer talks and project progress change the terms.",
+  "company_short": "CS Wind"
+ }
+}

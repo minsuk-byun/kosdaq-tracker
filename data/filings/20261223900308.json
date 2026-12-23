@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900308",
+ "rcept_dt": "20261223",
+ "corp_code": "00540447",
+ "corp_name": "유니테스트",
+ "corp_name_eng": "UniTestInc.",
+ "stock_code": "086390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주식소각결정",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900308",
+ "summary": {
+  "headline": "UniTestInc. cancels 801,309 treasury common shares worth KRW 4.05bn, effective Jan 4, 2027",
+  "what_happened": "UniTestInc. (유니테스트) amended its share cancellation filing, changing the scheduled cancellation date from Dec 24, 2026 to Jan 4, 2027. The board approved on Dec 21, 2026 the cancellation of 801,309 common shares that were already held as treasury stock, under the proviso of Article 343(1) of the Commercial Act, within the distributable profit limit. The filing states that only the total number of issued shares decreases and that share capital is not reduced.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "801,309"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "21,134,126"
+   },
+   {
+    "label": "Scheduled cancellation amount (book value)",
+    "value": "KRW 4.05bn (4,051,744,632 won)"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Revised cancellation date",
+    "value": "Jan 4, 2027 (previously Dec 24, 2026)"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of issued shares, which can change each remaining shareholder's proportional ownership, while share capital typically stays the same. The cancellation amount is usually based on the book value of the repurchased shares, and the scheduled date may change depending on coordination with relevant authorities.",
+  "company_short": "UniTestInc."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900393",
+ "rcept_dt": "20261223",
+ "corp_code": "01222113",
+ "corp_name": "인스웨이브",
+ "corp_name_eng": "Inswave Co., Ltd.",
+ "stock_code": "450520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900393",
+ "summary": {
+  "headline": "Inswave signs KRW 9.97bn core banking web-terminal contract with LG CNS (amended)",
+  "what_happened": "Inswave Co., Ltd. filed a corrected disclosure for a single supply contract, the 'Core Banking Modernization_Web Terminal Conversion' project, with counterparty LG CNS Co., Ltd. The amendment reflects a change to the contract amount and payment terms following a modification agreement. The contract period runs from Jun 1, 2026 to Dec 28, 2027, and the contract date is May 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected, excl. VAT)",
+    "value": "KRW 9.97bn (previously KRW 9.96bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "25.59% (previously 25.56%)"
+   },
+   {
+    "label": "Recent revenue used for comparison (2025, consolidated)",
+    "value": "KRW 38.96bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 1, 2026 to Dec 28, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a single contract relative to a company's revenue, along with payment and project terms, so shareholders can gauge the scale of new business. Corrections like this one usually reflect amended contract terms rather than a change in the underlying project.",
+  "company_short": "Inswave"
+ }
+}

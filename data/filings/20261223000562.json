@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000562",
+ "rcept_dt": "20261223",
+ "corp_code": "00442835",
+ "corp_name": "메타랩스",
+ "corp_name_eng": "METALABS CO., LTD.",
+ "stock_code": "090370",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000562",
+ "summary": {
+  "headline": "METALABS amends CB filing: KRW 18.1bn 14th-series convertible bond, 0% coupon, maturing Aug 2, 2027",
+  "what_happened": "METALABS CO., LTD. filed a corrected major-matters report (convertible bond issuance decision) dated Dec 23, 2026, amending the original filed on Jul 30, 2024. The amendment deletes two events of default (the Korea-exchange administrative-issue designation trigger and a reference to a cross-default clause) and revises the 'other investment-decision matters' section regarding the bond subscription agreement; the corrected filing states the bonds were issued as a private placement for KRW 18.1bn with a 0.0% coupon maturing Aug 2, 2027.",
+  "key_numbers": [
+   {
+    "label": "Aggregate face value of bonds (14th series)",
+    "value": "KRW 18.1bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Shares issuable on full conversion",
+    "value": "7,240,000 shares"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Aug 2, 2027"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.0%"
+   },
+   {
+    "label": "Purpose of funds",
+    "value": "KRW 18.1bn for acquiring securities of another company"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders convert into new shares, and the conversion price and any adjustment terms determine how many shares may be issued. Event-of-default and early-redemption terms affect how and when bondholders can recover principal, which is generally relevant for assessing the instrument's risk profile.",
+  "company_short": "METALABS"
+ }
+}

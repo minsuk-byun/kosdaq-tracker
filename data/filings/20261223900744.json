@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900744",
+ "rcept_dt": "20261223",
+ "corp_code": "01360875",
+ "corp_name": "탑머티리얼",
+ "corp_name_eng": "TOP MATERIAL Co., Ltd",
+ "stock_code": "360070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900744",
+ "summary": {
+  "headline": "TOP MATERIAL amends supply contract for battery assembly line rebuild, worth KRW 5.25bn",
+  "what_happened": "TOP MATERIAL Co., Ltd filed a corrected disclosure on Dec 23, 2026 for a single supply contract, amending the contract conditions. The contract covers the replacement and modification of battery assembly line structures in Korea, with a confirmed contract amount of KRW 5.25bn (previously KRW 5.29bn), and a contract period from Jul 10, 2026 to Apr 15, 2027 (previously ending Dec 31, 2026).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (amended)",
+    "value": "KRW 5.25bn (previously KRW 5.29bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "22.70% (previously 22.87%)"
+   },
+   {
+    "label": "Recent revenue (FY2025 year-end statements)",
+    "value": "KRW 23.13bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 10, 2026 to Apr 15, 2027"
+   },
+   {
+    "label": "Payment terms (amended)",
+    "value": "Down payment 20%, interim payment 60%, balance 20%"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's individual contracts relative to recent revenue, and amendments like this one typically reflect changes to scope, price, schedule or payment terms agreed between the parties. Shareholders generally use such filings to gauge the scale of contracted work relative to the company's revenue base.",
+  "company_short": "TOP MATERIAL"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900531",
+ "rcept_dt": "20261223",
+ "corp_code": "00159731",
+ "corp_name": "글로본",
+ "corp_name_eng": "GLOBON CO., LTD.",
+ "stock_code": "019660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900531",
+ "summary": {
+  "headline": "GLOBON CO., LTD. amends supply contract for Anhydrous Ammonia to Philippines, KRW 3.71bn, term extended to Feb 26, 2027",
+  "what_happened": "GLOBON CO., LTD. filed a corrected disclosure for its single supply contract for Anhydrous Ammonia with PHILPPINE PHOSPHATE FERTILIZER CORPORATION, with delivery to the Philippines. The correction followed a request from the counterparty to extend the contract end date from Dec 27, 2026 to Feb 26, 2027; the contract period runs from Aug 24, 2026 to Feb 26, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.71bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "28.66%"
+   },
+   {
+    "label": "Recent revenue (FY2025)",
+    "value": "KRW 12.95bn"
+   },
+   {
+    "label": "Confirmed contract value in USD",
+    "value": "USD 2,681,800"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Feb 26, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report the size of a specific sales agreement relative to the company's recent revenue, and corrections such as term extensions show changes to previously disclosed terms. Such filings give shareholders information on the scale and timing of individual contracts, which the company notes may be adjusted through agreement with the counterparty.",
+  "company_short": "GLOBON"
+ }
+}

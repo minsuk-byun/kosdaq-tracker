@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900808",
+ "rcept_dt": "20261223",
+ "corp_code": "00450931",
+ "corp_name": "우양에이치씨",
+ "corp_name_eng": "WOOYANG HC CO.,LTD.",
+ "stock_code": "101970",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900808",
+ "summary": {
+  "headline": "WOOYANG HC signs KRW 10.24bn supply contract for US market, 10.15% of recent sales",
+  "what_happened": "WOOYANG HC CO.,LTD. disclosed a single supply contract for COLUMNS supply in the United States, with a fixed contract amount of USD 7,658,000 (about KRW 10.24bn at the Dec 22, 2026 base rate of USD 1 = KRW 1,337.20). The contract was signed on Dec 22, 2026, with a contract period from Dec 22, 2026 to May 18, 2028, and payment terms of 10% advance, 80% interim and 10% balance. This filing is a correction that changed the foreign currency notation from USO to USD.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 10.24bn (USD 7,658,000)"
+   },
+   {
+    "label": "Share of recent sales (FY2025 non-consolidated)",
+    "value": "10.15%"
+   },
+   {
+    "label": "Recent sales (FY2025 non-consolidated)",
+    "value": "KRW 100.85bn"
+   },
+   {
+    "label": "Base exchange rate (Dec 22, 2026)",
+    "value": "USD 1 = KRW 1,337.20"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to May 18, 2028"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant new orders relative to a company's sales, which can indicate changes in future revenue. Such filings are typically reviewed alongside contract terms, timing, and any disclosure deferrals.",
+  "company_short": "WOOYANG HC"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223800564",
+ "rcept_dt": "20261223",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800564",
+ "summary": {
+  "headline": "Namkwang E&C wins KRW 116bn Hwaseong Dongtan public housing contract from KLH",
+  "what_happened": "On Dec 22, 2026, Namkwang Engineering & Construction signed a construction contract for the Hwaseong Dongtan A-1BL private-participation public housing project in Gyeonggi-do, with Korea Land & Housing Corporation as the counterparty. The contract runs from Dec 22, 2026 to Jun 30, 2030, and payment follows a progress-payment (기성불) structure with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 116bn"
+   },
+   {
+    "label": "Total contract amount (excl. VAT, 100% basis)",
+    "value": "KRW 165.8bn"
+   },
+   {
+    "label": "Company's share",
+    "value": "70%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 357bn"
+   },
+   {
+    "label": "Contract amount as % of revenue",
+    "value": "32.47%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Jun 30, 2030"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea typically show a company's new order backlog and the scale of projects it expects to execute over the contract period, and they are required when contract size is significant relative to recent revenue. The actual revenue recognized depends on construction progress and may change as project timing and contract amounts are adjusted.",
+  "company_short": "Namkwang E&C"
+ }
+}

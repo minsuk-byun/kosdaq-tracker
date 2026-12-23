@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800487",
+ "rcept_dt": "20261223",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800487",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical: subsidiary BTgen's pharma contract manufacturing deal amended to KRW 9.68bn (from KRW 7.07bn)",
+  "what_happened": "Dong-A Pharmaceutical's subsidiary BTgen Co., Ltd. signed a domestic pharmaceutical contract manufacturing (의약품 위탁생산) agreement with a client, dated Mar 10, 2026, and this correction amends the contract amount from KRW 7.07bn to KRW 9.68bn after an additional contract manufacturing request. The contract period end date was extended from Mar 31, 2027 to Sep 30, 2027, and the filing notes the end date may change by mutual agreement of the parties.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 9.68bn (previously KRW 7.07bn)"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "16.4% (previously 12.0%)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 860m"
+   },
+   {
+    "label": "Contract increase from additional request",
+    "value": "KRW 2.61bn"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Sep 30, 2027 (previously Mar 31, 2027)"
+   }
+  ],
+  "why_it_matters": "Supply and contract manufacturing agreements disclosed by Korean listed companies show the scale of their business and the revenue expected from specific contracts, and amendments indicate changes in the value or timing of those contracts. Such filings are generally disclosed so shareholders can assess changes in a subsidiary's order volume.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

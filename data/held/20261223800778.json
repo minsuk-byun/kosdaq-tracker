@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223800778",
+ "rcept_dt": "20261223",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800778",
+ "text": "HJ중공업/단일판매ㆍ공급계약체결/(2026.12.23)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-23\n1. 정정관련 공시서류\n단일판매ㆍ공급계약 체결\n2. 정정관련 공시서류제출일\n2025-12-24\n3. 정정사유\n변경합의서 체결\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역 - 계약금액(원)\n181,818,331,248\n197,715,418,848\n2. 계약내역 - 매출액대비(%)\n11.16\n12.14\n5. 계약기간 - 종료일\n2027-04-03\n2028-02-27\n9. 기타 투자판단과 관련한 중요사항\n1. 상기 2항의 '계약금액(원)'은 총 계약금액 214,624백만원 중 당사분(84.7%)에 해당하는 부가세 포함 금액입니다. 3. 상기 '5. 계약기간'은 착공일로부터 2,165일입니다.\n1. 상기 2항의 '계약금액(원)'은 총 계약금액 232,508백만원 중 당사분(85%)에 해당하는 부가세 포함 금액입니다. 3. 상기 '5. 계약기간'은 착공일로부터 2,495일입니다.\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n고속국도 제50호 영동선 안산-북수원간 확장(개량)공사(제2공구)\n2. 계약내역\n계약금액(원)\n197,715,418,848\n최근매출액(원)\n1,628,751,023,846\n매출액대비(%)\n12.14\n대규모법인여부\n해당\n3. 계약상대\n한국도로공사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n경기도 군포시 부곡동~수원시 장안구 파장동 일원\n5. 계약기간\n시작일\n2021-04-30\n종료일\n2028-02-27\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n-\n7. 계약(수주)일자\n2021-02-18\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n※ 사업개요 : 영동고속도로 안산-북수원 구간을 6차로에서 8차로로 확장(개량)공사임 1. 상기 2항의 '계약금액(원)'은 총 계약금액 232,508백만원 중 당사분(85%)에 해당하는 부가세 포함 금액입니다. 2. 상기 2항의 '최근매출액(원)'은 2019년말 연결재무제표 기준입니다. 3. 상기 '5. 계약기간'은 착공일로부터 2,495일입니다. 4. 공사계약서에서 규정하는 조건등에 따라 공사기간 및 공사금액등은 추후 변경될 수 있습니다.\n※ 관련공시\n2025-12-24 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction amends highway expansion contract; value raised to KRW 197.7bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a corrected disclosure on Dec 23, 2026 for its single supply contract (civil works) for the Yeongdong Expressway Ansan–Buksuwon section expansion (Phase 2) with the Korea Expressway Corporation. The filing states the reason for the correction as the execution of a change agreement, which changed the contract amount from KRW 181.8bn to KRW 197.7bn and the contract end date from Apr 3, 2027 to Feb 27, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected)",
+    "value": "KRW 197.7bn (previously KRW 181.8bn)"
+   },
+   {
+    "label": "Share of revenue (corrected)",
+    "value": "12.14% (previously 11.16%)"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Feb 27, 2028 (previously Apr 3, 2027)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 232.5bn (company share 85%)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Apr 30, 2021"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures, such as those made after a change agreement, generally update the amount and timeline of previously reported orders so that investors have current information. Shareholders in Korea typically use such filings to reassess the size and duration of a company's contracted backlog.",
+  "company_short": "HJ Shipbuilding & Construction"
+ },
+ "held_reasons": [
+  "number not in source: 232.5bn"
+ ]
+}

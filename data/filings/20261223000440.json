@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000440",
+ "rcept_dt": "20261223",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000440",
+ "summary": {
+  "headline": "DAVOLINK: rights-free third-party share issue of 9,346,200 shares at KRW 856, KRW 8bn for operations",
+  "what_happened": "DAVOLINK Inc.'s board on May 28, 2026 approved a third-party allotment rights offering of 9,346,200 common shares at KRW 856 per share, to Newmaterials New Technology Investment Partnership No. 1, with proceeds of KRW 8bn for new product development and raw material purchases. The filing is a corrected version (filed Dec 23, 2026) that moved the payment date to Jan 8, 2027 and the listing date to Jan 29, 2027, after more than five amendments due to changes in the allottee and payment schedule.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "9,346,200 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 856"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 8bn (KRW 8,000,347,200)"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "Expected listing date (corrected)",
+    "value": "Jan 29, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings typically add new shares to the market and can change the largest shareholder when the allottee takes a large stake, so shareholders may see dilution and an ownership change. Shares issued this way are often subject to lock-up periods, which limits near-term sales by the new holders.",
+  "company_short": "DAVOLINK"
+ }
+}

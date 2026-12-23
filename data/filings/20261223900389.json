@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900389",
+ "rcept_dt": "20261223",
+ "corp_code": "01366000",
+ "corp_name": "태성",
+ "corp_name_eng": "TAESUNG CO.,LTD.",
+ "stock_code": "323280",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900389",
+ "summary": {
+  "headline": "Taesung signs KRW 13.3bn SOCAMM HDI substrate WET equipment supply contract with Simtech",
+  "what_happened": "On Dec 22, 2026, Taesung Co., Ltd. entered into a single supply contract for SOCAMM HDI substrate WET equipment with Simtech Co., Ltd. (주식회사 심텍), a PCB manufacturer, with a confirmed contract amount of KRW 13.3bn and no conditional terms. The contract runs from Dec 22, 2026 to Dec 1, 2028, with delivery to South Korea and Malaysia.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 13.3bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "35.25%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Dec 1, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 50% interim, 20% upon inspection completion, paid via 60-day bills"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant new orders that may affect a company's future revenue and business scale. Such filings typically include the contract size relative to recent sales, counterparty details, and payment terms, which help investors gauge the contract's scope and timing.",
+  "company_short": "Taesung"
+ }
+}

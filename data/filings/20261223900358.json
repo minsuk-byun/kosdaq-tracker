@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900358",
+ "rcept_dt": "20261223",
+ "corp_code": "00311216",
+ "corp_name": "에이치엔에스하이텍",
+ "corp_name_eng": "H&SHigh Tech Corp.",
+ "stock_code": "044990",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900358",
+ "summary": {
+  "headline": "H&S High Tech declares KRW 250 per-share cash dividend, KRW 1.8bn total (Dec 23, 2026)",
+  "what_happened": "On Dec 23, 2026, the board of H&S High Tech Corp. resolved to pay a year-end cash dividend of KRW 250 per common share, with a record date of Dec 31, 2026. The dividend is subject to approval at the 32nd annual general meeting of shareholders and may change depending on the external audit results and the shareholder vote. The filing states the dividend is a capital-reserve-funded reduction dividend that is tax-exempt under the cited Korean tax provisions.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 1,796,356,250 (KRW 1.8bn)"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "2.5%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares excluding treasury shares",
+    "value": "7,185,425"
+   }
+  ],
+  "why_it_matters": "A cash dividend declaration like this typically means shareholders on the record date may receive a cash payment if the annual general meeting approves it, and the final amount can change before approval. Dividends funded from capital reserves transferred to retained earnings are described in the filing as tax-exempt under the cited rules, which can affect how shareholders net the payout.",
+  "company_short": "H&S High Tech"
+ }
+}

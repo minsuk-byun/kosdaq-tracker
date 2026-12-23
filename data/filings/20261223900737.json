@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900737",
+ "rcept_dt": "20261223",
+ "corp_code": "00287812",
+ "corp_name": "에코심플렉스",
+ "corp_name_eng": "EcoSimplex Co., Ltd",
+ "stock_code": "038870",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900737",
+ "summary": {
+  "headline": "EcoSimplex signs KRW 13.7bn supply contract with Seoul Metropolitan Area landfill operator",
+  "what_happened": "EcoSimplex Co., Ltd signed a single supply contract for power generation and auxiliary facility operation and management services (phase 2) with Sudokwon Landfill Site Management Corporation, a counterparty described as engaged in waste treatment and waste resource recycling. The contract was received on Dec 23, 2026, and covers a contract period from Jan 1, 2027 to Feb 2, 2028, with the total contract amount for the full project set at KRW 24.26bn (excluding VAT) through Dec 3, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (this phase, excl. VAT)",
+    "value": "KRW 13.66bn"
+   },
+   {
+    "label": "Total project amount (excl. VAT)",
+    "value": "KRW 24.26bn"
+   },
+   {
+    "label": "Company's latest revenue (2025, consolidated)",
+    "value": "KRW 17.24bn"
+   },
+   {
+    "label": "Contract amount as % of revenue",
+    "value": "79.23%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Feb 2, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report the value of a specific contract relative to the company's recent revenue, which helps shareholders gauge the scale of a new order. Such filings typically describe the counterparty, contract period, and whether amounts are firm or conditional, so investors can track the company's order pipeline.",
+  "company_short": "EcoSimplex"
+ }
+}

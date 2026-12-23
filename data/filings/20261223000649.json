@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000649",
+ "rcept_dt": "20261223",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000649",
+ "summary": {
+  "headline": "Xcell Therapeutics plans KRW 4bn rights offering to third parties at KRW 797 per share",
+  "what_happened": "On Nov 24, 2026, Xcell Therapeutics' board approved a third-party allotment of 5,018,818 common shares at KRW 797 per share, to raise funds for operating capital. The corrected filing dated Dec 23, 2026 moves the payment date to Mar 10, 2027, with listing expected on Mar 31, 2027. The largest allottees are two related or linked buyers, each set to receive 1,631,116 shares, backed by a put option arrangement that the largest shareholder has agreed to personally.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "5,018,818 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 797"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 4bn (KRW 3,999,997,946)"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Mar 10, 2027"
+   },
+   {
+    "label": "Expected listing date",
+    "value": "Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party allotment issues new shares to selected investors rather than existing shareholders, which can dilute the holdings of current shareholders and typically signals a company raising capital outside a public offering. Arrangements such as put options or buy-back guarantees between a major shareholder and an investor can affect future shareholding levels and should be reviewed carefully in the filing.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223800211",
+ "rcept_dt": "20261223",
+ "corp_code": "01026157",
+ "corp_name": "쏘카",
+ "corp_name_eng": "SOCAR, Inc.",
+ "stock_code": "403550",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800211",
+ "summary": {
+  "headline": "SOCAR to acquire 100% of e-bike unit Nine21 via KRW 25bn debt-to-equity conversion",
+  "what_happened": "SOCAR, Inc. decided to acquire 250,000,000 new common shares of Nine21 Inc., a wholly owned subsidiary engaged in electric bicycle sharing platform services, through a debt-to-equity conversion. The conversion offsets KRW 25bn of loans SOCAR holds against Nine21 with its subscription payment obligation for the new shares, with the transaction scheduled for Dec 23, 2026. After the acquisition, SOCAR will hold 433,028,502 shares, or 100.00% of Nine21, and the stated purpose is to improve the subsidiary's financial structure.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 25bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "250,000,000 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "100.00% (433,028,502 shares)"
+   },
+   {
+    "label": "Acquisition as % of SOCAR's equity",
+    "value": "15.16%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "4.25%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a parent company converting intra-group loans into equity at a subsidiary typically signals a restructuring of the subsidiary's balance sheet rather than a change in ownership, since the parent already controls the company. Shareholders generally watch such filings for how they affect the group's capital allocation and whether the converted debt was previously recorded as a receivable.",
+  "company_short": "SOCAR"
+ }
+}

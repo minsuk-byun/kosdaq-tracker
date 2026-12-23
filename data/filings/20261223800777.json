@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800777",
+ "rcept_dt": "20261223",
+ "corp_code": "00176914",
+ "corp_name": "다우기술",
+ "corp_name_eng": "DAOU TECHNOLOGY INC",
+ "stock_code": "023590",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800777",
+ "summary": {
+  "headline": "DAOU Technology to acquire 38m JoongAng Ilbo shares (34.36%) for KRW 190bn cash, closing Dec 24, 2026",
+  "what_happened": "DAOU Technology Inc. decided to acquire 38,000,000 common shares of JoongAng Ilbo Co., Ltd. for KRW 190bn in cash through a third-party rights offering, giving it a 34.36% stake after the new share issuance. The board approved the transaction on Nov 4, 2026, and the expected acquisition date was changed from Dec 23, 2026 to Dec 24, 2026, after the conditions precedent in the share subscription agreement were satisfied.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 190bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "38,000,000 common shares"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "34.36%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "2.54%"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Dec 24, 2026 (previously Dec 23, 2026)"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's acquisition of equity in another company, which can affect the acquirer's business scope, capital structure and future earnings, and may involve closing conditions that can delay or change the timing. Shareholders typically review the purpose stated, the funding method and the size of the deal relative to the acquirer's equity.",
+  "company_short": "DAOU Technology"
+ }
+}

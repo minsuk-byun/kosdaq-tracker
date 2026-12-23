@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900810",
+ "rcept_dt": "20261223",
+ "corp_code": "00488244",
+ "corp_name": "원일티엔아이",
+ "corp_name_eng": "WONILTNI CO., LTD.",
+ "stock_code": "136150",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900810",
+ "summary": {
+  "headline": "WONILTNI signs KRW 7.3bn hydrogen recovery equipment supply contract with Korea Gas Technology Corp.",
+  "what_happened": "WONILTNI CO., LTD. signed a single supply contract on Jun 9, 2026 to manufacture and install a hydrogen recovery supply facility for a clean hydrogen test and evaluation center in Pyeongtaek, Gyeonggi-do, with Korea Gas Technology Corporation. The contract runs from Jun 9, 2026 to Jun 30, 2027. This amended filing was submitted to add evidence of receipt of the advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 7.3bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "24.65%"
+   },
+   {
+    "label": "Company recent revenue (2025 year-end, separate statements)",
+    "value": "KRW 29,616,648,801"
+   },
+   {
+    "label": "First advance payment (received)",
+    "value": "30%"
+   },
+   {
+    "label": "Second advance payment (expected Dec 2026)",
+    "value": "40%"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the scale of a company's order backlog and the payment schedule agreed with customers. Advance payments and staged milestone payments are typical in equipment manufacturing and can affect a company's cash flow timing, while contract end dates and amounts may change with project progress under the agreement.",
+  "company_short": "WONILTNI"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800366",
+ "rcept_dt": "20261223",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800366",
+ "summary": {
+  "headline": "KOLON CORPORATION: subsidiary Kolon Global wins KRW 87.6bn power cable works contract from KEPCO",
+  "what_happened": "KOLON CORPORATION disclosed that its subsidiary Kolon Global Corporation signed a contract on Dec 22, 2026 with Korea Electric Power Corporation (KEPCO) for the Seopyeongtaek–Paengseong and Paengseong–Godeok #3 power cable construction project in Gyeonggi-do. The contract amount is KRW 87.6bn, excluding VAT, representing Kolon Global's 75% share.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, Kolon Global's 75% share)",
+    "value": "KRW 87.6bn"
+   },
+   {
+    "label": "Total project amount",
+    "value": "KRW 116.8bn"
+   },
+   {
+    "label": "Recent annual revenue (end-2025, consolidated)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.26%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 22, 2027 to Feb 9, 2031"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed by Korean listed companies show the scale of contracts won by a company or its subsidiaries. Filings like this often note that amounts and periods may change as construction progresses.",
+  "company_short": "Kolon"
+ }
+}

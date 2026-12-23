@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223900723",
+ "rcept_dt": "20261223",
+ "corp_code": "01286476",
+ "corp_name": "RF시스템즈",
+ "corp_name_eng": "RF Systems Co., Ltd.",
+ "stock_code": "474610",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900723",
+ "summary": {
+  "headline": "RF Systems wins amended KRW 18.3bn radar antenna supply contract with LIG Defense & Aerospace",
+  "what_happened": "RF Systems Co., Ltd. filed a corrected disclosure for its single supply contract for radar antenna assemblies for surveillance and reconnaissance use, with the contract counterparty LIG Defense & Aerospace (formerly LIG Nex1, renamed March 31, 2026). The corrected filing raised the confirmed contract amount from KRW 16.65bn to KRW 18.30bn and extended the contract end date from Apr 11, 2029 to Sep 25, 2029, with the contract period starting Mar 13, 2026; the reason given was a change in contract details.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 18.30bn (previously KRW 16.65bn)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "56.01% (previously 50.97%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 13, 2026 to Sep 25, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Mar 13, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of a company's significant revenue commitments and their size relative to recent sales, and corrections to such filings typically reflect changes to the scope, amount, or timing of an agreed contract, which can be subject to change as the project progresses.",
+  "company_short": "RF Systems"
+ }
+}

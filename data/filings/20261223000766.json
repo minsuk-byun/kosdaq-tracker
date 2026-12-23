@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000766",
+ "rcept_dt": "20261223",
+ "corp_code": "01118281",
+ "corp_name": "타임X AI",
+ "corp_name_eng": "TimeX AI, Inc.",
+ "stock_code": "304840",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000766",
+ "summary": {
+  "headline": "TimeX AI sets KRW 54.3bn private convertible bond issuance (9th series) at KRW 1,892 conversion price",
+  "what_happened": "On Dec 23, 2026, TimeX AI's board resolved to issue its 9th series of unregistered, non-guaranteed, perpetual convertible bonds via private placement, with a total face value of KRW 54.3bn and a 4.0% coupon. The bonds are to be subscribed by (유)휴먼데이타, described in the filing as the company's largest shareholder, and paid in by offsetting the subscriber's claims against the company rather than in cash. The filing states that the proceeds are to repay short-term borrowings.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 54.3bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,892 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "28,707,684 shares"
+   },
+   {
+    "label": "Coupon (surface interest rate)",
+    "value": "4.0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 31, 2056"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution for existing shareholders if the bonds are converted into new shares, and private placements with debt-offset payment may affect shareholder equity and capital structure. The impact depends on the terms and on whether and when conversion occurs.",
+  "company_short": "TimeX AI"
+ }
+}

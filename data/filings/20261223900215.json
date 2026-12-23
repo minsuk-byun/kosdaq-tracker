@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900215",
+ "rcept_dt": "20261223",
+ "corp_code": "01237434",
+ "corp_name": "플리토",
+ "corp_name_eng": "Flitto Inc.",
+ "stock_code": "300080",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900215",
+ "summary": {
+  "headline": "Flitto Inc. signs KRW 9.8bn AI training data supply contract with global IT firm",
+  "what_happened": "On Dec 22, 2026, Flitto Inc. signed a single supply contract to provide data for research and development of AI-based language models to a global IT company (counterparty name withheld at the counterparty's request). The contract runs from Dec 22, 2026 to May 11, 2027, and the company notes the contract amount may change depending on the quantity, type and timing of data requested.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 9.8bn"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "27.25% (latest revenue KRW 36.0bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to May 11, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 45 days after delivery completion; no advance payment"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "US$7.33m (at KRW 1,337.20 per US$)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed in Korea are typically reported when their value is large relative to a company's revenue, giving shareholders information on potential changes to near-term sales. Their actual effect depends on delivery, payment timing and whether the contract amount changes as stated in the filing.",
+  "company_short": "Flitto"
+ }
+}

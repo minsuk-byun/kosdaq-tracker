@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000665",
+ "rcept_dt": "20261223",
+ "corp_code": "01043853",
+ "corp_name": "아인스팩씨엔에스",
+ "corp_name_eng": "AinsFac CNS Co.,Ltd",
+ "stock_code": "206400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000665",
+ "summary": {
+  "headline": "Benoti&R announces KRW 10bn third-party rights offering, 5,868,544 new shares at KRW 1,704",
+  "what_happened": "Benoti&R (주식회사 베노티앤알) resolved at its board meeting on Jul 3, 2026 to issue 5,868,544 new common shares through a third-party allotment, with the payment date changed to Jun 21, 2027 in a corrected filing dated Dec 23, 2026. The shares will be allotted to Acro New Technology Investment Partnership No. 241 (아크로 신기술조합 제241호), and the filing states the offering is linked to a change of largest shareholder via a share transfer agreement.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "5,868,544 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,704"
+   },
+   {
+    "label": "Funds allocated to operating funds",
+    "value": "KRW 9,999,998,976"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Jun 21, 2027"
+   },
+   {
+    "label": "Planned listing date (corrected)",
+    "value": "Jul 6, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering allots new shares to selected investors rather than existing shareholders, which can dilute existing holdings and may be accompanied by changes in control; shareholders typically review the issue price against the reference share price and the stated use of funds. Corrections to payment and listing dates, as in this filing, usually mean the timetable has shifted and is subject to the regulatory and exchange processes noted in the filing.",
+  "company_short": "Benoti&R"
+ }
+}

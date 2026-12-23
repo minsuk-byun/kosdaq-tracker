@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223000409",
+ "rcept_dt": "20261223",
+ "corp_code": "00385415",
+ "corp_name": "일신바이오",
+ "corp_name_eng": "ilShinbiobase Co., Ltd.",
+ "stock_code": "068330",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000409",
+ "summary": {
+  "headline": "ilShinbiobase signs KRW 3bn share buyback trust contract to support share price",
+  "what_happened": "On Dec 23, 2026, the board of ilShinbiobase Co., Ltd. resolved to enter into a trust contract for acquiring its own shares, with Hana Securities as the contracting institution, running from Dec 24, 2026 to Dec 23, 2027. The company states the buyback aims to stabilize its share price and enhance shareholder value, and that it was not included in the treasury share plan in its semi-annual report filed in October 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Dec 23, 2027"
+   },
+   {
+    "label": "Planned shares to be acquired (ordinary)",
+    "value": "2,904,162 shares"
+   },
+   {
+    "label": "Reference price per share (ordinary)",
+    "value": "KRW 1,033"
+   },
+   {
+    "label": "Treasury shares held before contract (ordinary)",
+    "value": "2,539,382 shares (5.74%)"
+   }
+  ],
+  "why_it_matters": "A share buyback trust contract means a company entrusts a securities firm to repurchase its own shares over a set period; in Korea such buybacks can reduce shares outstanding and are often disclosed as a measure to support the share price or shareholder value, though the actual number of shares bought may differ from the planned figure depending on market prices.",
+  "company_short": "ilShinbiobase"
+ }
+}

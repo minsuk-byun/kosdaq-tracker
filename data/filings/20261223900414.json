@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900414",
+ "rcept_dt": "20261223",
+ "corp_code": "00185356",
+ "corp_name": "제룡전기",
+ "corp_name_eng": "CHERYONG ELECTRIC CO.,LTD.",
+ "stock_code": "033100",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900414",
+ "summary": {
+  "headline": "CHERYONG ELECTRIC signs KRW 61.4bn US distribution transformer supply contract with PSE&G",
+  "what_happened": "Cheryong Electric entered into a supply contract to provide distribution transformers to Public Service Electric and Gas Company (PSE&G) in the United States. The fixed contract amount is KRW 61,443,592,320 (about KRW 61.4bn), equal to USD 45,935,700 converted at KRW 1,337.60 per USD as of the order date. The contract period runs from Dec 23, 2026 to Dec 1, 2028, with the order date recorded as Dec 23, 2026.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 61.4bn (KRW 61,443,592,320)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 45,935,700"
+   },
+   {
+    "label": "Recent revenue (2025) and ratio",
+    "value": "KRW 224.0bn; 27.4% of revenue"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Dec 1, 2028"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,337.60 per USD"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed under Korean exchange rules are typically reported because they can represent a significant share of a company's sales, which is useful for shareholders assessing future revenue visibility. Such filings usually note that contract terms, amounts and periods may change as projects progress.",
+  "company_short": "Cheryong Electric"
+ }
+}

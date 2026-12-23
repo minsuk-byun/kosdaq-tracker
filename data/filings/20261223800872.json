@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800872",
+ "rcept_dt": "20261223",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800872",
+ "summary": {
+  "headline": "DL E&C amends Sejong–Ansung highway contract, contract value KRW 244.6bn (3.20% of revenue)",
+  "what_happened": "DL E&C filed a corrected disclosure for its existing public works contract for the Sejong–Ansung section (Lot 4) of the Expressway No. 29, customer Korea Expressway Corporation. The amendment raised the company's contract amount from KRW 238.8bn to KRW 244.6bn and extended the contract period end date from Dec 31, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 244.6bn (previously KRW 238.8bn)"
+   },
+   {
+    "label": "Share of revenue",
+    "value": "3.20% (previously 3.13%)"
+   },
+   {
+    "label": "Total contract value (100%)",
+    "value": "KRW 305.7bn; company share 80%"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 7,631.7bn (2021 year-end consolidated)"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea let shareholders see the size of a company's order backlog and how much of its revenue depends on individual projects. Amendments to contract value or period are typically disclosed because they change the expected timing and scale of that work.",
+  "company_short": "DL E&C"
+ }
+}

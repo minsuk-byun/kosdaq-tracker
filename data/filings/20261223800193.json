@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261223800193",
+ "rcept_dt": "20261223",
+ "corp_code": "00670340",
+ "corp_name": "씨에스윈드",
+ "corp_name_eng": "CS Wind Corporation",
+ "stock_code": "112610",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800193",
+ "summary": {
+  "headline": "CS Wind signs wind tower supply contract with German customer; recent revenue KRW 2.93tn",
+  "what_happened": "CS Wind Corporation disclosed on Dec 23, 2026 that it signed a supply contract for wind turbine structures with Waterekke Energy GmbH & Co. KG, a customer in Germany, with the contract dated Dec 22, 2026 and running to Jun 14, 2028. The contract amount is not disclosed, as the filing withholds it for business confidentiality, and the contract is conditional on the customer issuing a Notice to Proceed (NTP) and may change.",
+  "key_numbers": [
+   {
+    "label": "Recent annual revenue (2025 consolidated)",
+    "value": "KRW 2.93tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2026 to Jun 14, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "45 days after invoice issuance; no upfront or advance payment"
+   },
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed (withheld for business confidentiality)"
+   }
+  ],
+  "why_it_matters": "Supply contracts above a set share of a company's recent revenue are disclosed to the market under Korean rules, and such filings typically inform shareholders about the scale and timing of a company's future order flow. Conditional contracts, or those with undisclosed amounts, carry the risk that terms are revised or the contract is cancelled, so shareholders usually look to follow-up disclosures.",
+  "company_short": "CS Wind"
+ }
+}

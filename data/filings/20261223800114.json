@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800114",
+ "rcept_dt": "20261223",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800114",
+ "summary": {
+  "headline": "Kye-Ryong Construction wins KRW 395.8bn Giheung office building contract from Samsung Electronics",
+  "what_happened": "Kye-Ryong Construction Industrial signed a construction contract for the new construction of the Giheung Sawoo 2-dong office building, with Samsung Electronics Co., Ltd. as the counterparty. The contract was signed on Dec 22, 2026 and the contract period runs from Jan 25, 2027 to Apr 12, 2029, with payment on a progress-billing basis and no advance payment. The filing states the amount and period may change depending on construction progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 395.8bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.71%"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 2.89tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 25, 2027 to Apr 12, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 22, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply or construction contract disclosures report a new order and its size relative to recent revenue, which helps shareholders gauge the scale of upcoming work. Such filings usually reflect the contract as signed, and the actual amount and timing can change as the project progresses.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223800759",
+ "rcept_dt": "20261223",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800759",
+ "summary": {
+  "headline": "Taeyoung Engineering & Construction plans KRW 30.01bn debt-to-equity rights offering of 12,992,747 shares",
+  "what_happened": "On Dec 23, 2026, the board of Taeyoung Engineering & Construction (주)태영건설, a subsidiary of TY Holdings, approved a third-party allotment rights offering of 12,992,747 common shares at KRW 2,310 per share. The offering converts financial creditors' unsecured debt into equity under a creditor-agreed corporate restructuring, with payment due Jan 7, 2027 and listing expected Jan 21, 2027. The filing states no separate cash inflow, as the subscription is settled by offsetting the creditors' claims.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "12,992,747"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,310"
+   },
+   {
+    "label": "Funds raised (debt-to-equity offset)",
+    "value": "KRW 30.01bn"
+   },
+   {
+    "label": "Common shares outstanding before issue",
+    "value": "357,820,960"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 7, 2027"
+   },
+   {
+    "label": "Lock-up period for new shares",
+    "value": "Jan 21, 2027 to Jan 20, 2028 (1 year)"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings structured as debt-to-equity conversions usually increase the issuer's share count and can dilute existing shareholders' ownership and per-share value, while reducing the issuer's debt burden. Lock-up periods typically restrict when newly issued shares can be resold, which affects the timing of any supply of new shares to the market.",
+  "company_short": "Taeyoung Engineering & Construction"
+ }
+}

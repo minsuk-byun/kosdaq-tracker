@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223900770",
+ "rcept_dt": "20261223",
+ "corp_code": "00602279",
+ "corp_name": "그린플러스",
+ "corp_name_eng": "GREEN PLUS Co., Ltd.",
+ "stock_code": "186230",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정              (상환전환우선주)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900770",
+ "summary": {
+  "headline": "GREEN PLUS to cancel 137,931 redeemable preferred shares for KRW 2.63bn on Jan 7, 2027",
+  "what_happened": "GREEN PLUS Co., Ltd. board resolved on Dec 23, 2026 to cancel 137,931 redeemable convertible preferred shares, issued in December 2021, for an estimated KRW 2,634,451,599. The company plans to acquire the shares directly from the target shareholder off-exchange on Dec 29, 2026, with the cancellation scheduled for Jan 7, 2027, which may change depending on coordination with relevant authorities. The filing states there is no reduction in capital stock, and 206,896 redeemable preferred shares will remain after the cancellation.",
+  "key_numbers": [
+   {
+    "label": "Preferred shares to be cancelled",
+    "value": "137,931 shares"
+   },
+   {
+    "label": "Estimated cancellation amount",
+    "value": "KRW 2.63bn"
+   },
+   {
+    "label": "Principal portion",
+    "value": "KRW 2.0bn"
+   },
+   {
+    "label": "Interest portion",
+    "value": "KRW 634m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 7, 2027"
+   },
+   {
+    "label": "Remaining redeemable preferred shares after cancellation",
+    "value": "206,896 shares"
+   }
+  ],
+  "why_it_matters": "Share cancellations of this type typically reflect a company redeeming a specific class of shares under the terms set when they were issued, and they usually do not change the company's registered capital. For shareholders, such filings generally indicate how a particular share class is being retired and how much cash is paid out to the holder being redeemed.",
+  "company_short": "GREEN PLUS"
+ }
+}

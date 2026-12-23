@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223900471",
+ "rcept_dt": "20261223",
+ "corp_code": "00153375",
+ "corp_name": "태광",
+ "corp_name_eng": "T. K. CORPORATION",
+ "stock_code": "023160",
+ "corp_cls": "K",
+ "report_nm": "현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900471",
+ "summary": {
+  "headline": "T. K. Corporation sets KRW 250 per share cash dividend, total KRW 6.37bn, for FY2026",
+  "what_happened": "On Dec 23, 2026, T. K. Corporation's board approved a year-end cash dividend of KRW 250 per common share, with a record date of Dec 31, 2026. The dividend is subject to approval at the 45th regular shareholders' meeting and may change during that process; the meeting date has not yet been set.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 250"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 6.37bn (6,365,160,000 won)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "1.0%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a year-end cash dividend decision like this typically means the board has proposed a payout to shareholders registered as of the record date, but the payment only becomes final once the shareholders' meeting approves it. Shareholders should watch for the meeting notice, as the amount or timing can still change.",
+  "company_short": "T. K. Corporation"
+ }
+}

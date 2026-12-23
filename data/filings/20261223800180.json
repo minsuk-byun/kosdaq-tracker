@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800180",
+ "rcept_dt": "20261223",
+ "corp_code": "00174527",
+ "corp_name": "HS화성",
+ "corp_name_eng": "HS HWASUNG CO., LTD.",
+ "stock_code": "002460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800180",
+ "summary": {
+  "headline": "HS HWASUNG amends Samil Mansion redevelopment contract value to KRW 96.04bn",
+  "what_happened": "HS HWASUNG CO., LTD. filed a corrected report on Dec 23, 2026 for a construction contract for the Samil Mansion small-scale redevelopment project in Daegu's Suseong-gu, with the contracting party being the Samil Mansion small-scale redevelopment association. The correction changed the contract amount from KRW 60.97bn to KRW 96.04bn and the construction period from 40 months to 47 months, counted from the actual construction start date, with the stated reason being a change in contract amount and contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (as corrected)",
+    "value": "KRW 96.04bn (VAT included)"
+   },
+   {
+    "label": "Contract amount (as originally filed)",
+    "value": "KRW 60.97bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as corrected)",
+    "value": "22.9%"
+   },
+   {
+    "label": "Construction period (as corrected)",
+    "value": "47 months from actual construction start"
+   },
+   {
+    "label": "Original contract date",
+    "value": "Jul 2, 2021"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract disclosures in Korea typically reflect updated contract values or terms as projects progress, and they can affect how investors assess a company's order backlog and expected revenue. Changes in contract value or duration are usually material because they alter the scale and timing of future revenue recognition.",
+  "company_short": "HS Hwasung"
+ }
+}

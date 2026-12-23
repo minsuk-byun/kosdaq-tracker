@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261223800357",
+ "rcept_dt": "20261223",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800357",
+ "summary": {
+  "headline": "KolonGlobal wins KRW 87.6bn power cable construction contract from KEPCO, 3.26% of revenue",
+  "what_happened": "KolonGlobal Corporation signed a single supply contract, classified as a construction order, for the Seopyeongtaek-Paengseong and Paengseong-Godeok #3 power cable works with Korea Electric Power Corporation (KEPCO). The contract was signed on Dec 22, 2026, and the filing was submitted on Dec 23, 2026. The work covers Shield TBM tunneling, vertical shafts, NATM tunneling and open-cut cable sections in Pyeongtaek, Gyeonggi-do, with a contract period from Jan 22, 2027 to Feb 9, 2031.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT, 75% company share)",
+    "value": "KRW 87.6bn"
+   },
+   {
+    "label": "Total construction amount",
+    "value": "KRW 116.8bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.26%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "1,480 days from actual start"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically show a company's new order intake and can indicate future revenue from the project, though amounts and schedules may change as work progresses. Shareholders often review such filings to gauge order backlog relative to the company's revenue size.",
+  "company_short": "KolonGlobal"
+ }
+}
