@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224800637",
+ "rcept_dt": "20261224",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800637",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering amends Gyeongbu-line road contract value to KRW 31.7bn (8.8% of sales)",
+  "what_happened": "Dong-Ah Geological Engineering Company LTD. filed a corrected disclosure for a construction contract with the Korea Expressway Corporation for the Sejong-Anseong section (Lot 6) of National Highway No. 29, located in Cheonan, Chungcheongnam-do. The filing corrects the contract amount from KRW 31,524,172,900 to KRW 31,700,399,500 (VAT included), with the change made because the total project cost was revised from KRW 294,496,054,300 to KRW 296,663,355,000 (VAT included), and the company's share was stated as 10.69%. The contract period runs from Dec 27, 2019 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (VAT incl.)",
+    "value": "KRW 31.7bn"
+   },
+   {
+    "label": "Previous contract amount (VAT incl.)",
+    "value": "KRW 31.5bn"
+   },
+   {
+    "label": "Share of contract amount vs. recent sales",
+    "value": "8.8%"
+   },
+   {
+    "label": "Total project cost (VAT incl., corrected)",
+    "value": "KRW 296.7bn"
+   },
+   {
+    "label": "Company's stake in project",
+    "value": "10.69%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 27, 2019 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea report the value of individual awards and their size relative to recent revenue, and corrections like this one update the stated amounts as project terms change. Such filings generally give shareholders information about the scale and duration of a company's contracted work, though the amounts may be adjusted as construction progresses.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

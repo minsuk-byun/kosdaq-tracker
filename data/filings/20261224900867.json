@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900867",
+ "rcept_dt": "20261224",
+ "corp_code": "00866451",
+ "corp_name": "워트",
+ "corp_name_eng": "WOT.CO.,LTD.",
+ "stock_code": "396470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900867",
+ "summary": {
+  "headline": "WOT Co., Ltd. signs KRW 3.02bn semiconductor equipment supply contract with Samsung Electronics",
+  "what_happened": "WOT Co., Ltd. signed a single supply contract for semiconductor manufacturing equipment with Samsung Electronics on Mar 25, 2026, to be delivered in Korea. The company filed a correction to the original disclosure on Dec 24, 2026, because the final customer requested a change in its delivery schedule, moving the contract end date from Dec 31, 2026 to May 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 3.02bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "19.91%"
+   },
+   {
+    "label": "Recent revenue (consolidated, per 2024 audited report)",
+    "value": "KRW 15.18bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 25, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% after equipment delivery (cash within 30 days); no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the value, counterparty, and terms of a company's large orders, so shareholders can gauge the size of a contract relative to revenue. Corrections like this one, which change the contract end date, are typically filed when a delivery schedule shifts and show the revised timeline.",
+  "company_short": "WOT Co., Ltd."
+ }
+}

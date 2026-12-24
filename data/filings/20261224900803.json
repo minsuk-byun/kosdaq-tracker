@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900803",
+ "rcept_dt": "20261224",
+ "corp_code": "01211889",
+ "corp_name": "이지스",
+ "corp_name_eng": "EGIS Co., Ltd",
+ "stock_code": "261520",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900803",
+ "summary": {
+  "headline": "EGIS signs KRW 2.24bn supply contract for 2027 dam-river digital twin platform maintenance",
+  "what_happened": "EGIS Co., Ltd signed a single supply contract on Dec 23, 2026 with the Han River Flood Control Office under the Ministry of Climate, Energy and Environment for maintenance of a dam-river digital twin water management platform. The contract runs from Jan 1, 2027 to Dec 31, 2027, and the company's share is KRW 2,235,747,273, excluding VAT, reflecting its 89.3% business share in a consortium arrangement.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (company share, excl. VAT)",
+    "value": "KRW 2.24bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.52%"
+   },
+   {
+    "label": "Company's business share in consortium",
+    "value": "89.3%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Quarterly payments of 25% each, with a down payment/advance payment"
+   }
+  ],
+  "why_it_matters": "Supply and service contracts disclosed under Korean exchange rules are reported when they are large relative to a company's recent revenue, giving shareholders information on the scale and timing of its contracted work. Such filings typically indicate near-term revenue visibility, though the actual financial effect depends on execution and collection.",
+  "company_short": "EGIS"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224000394",
+ "rcept_dt": "20261224",
+ "corp_code": "00618410",
+ "corp_name": "KS인더스트리",
+ "corp_name_eng": "KS Industry Co., Ltd.",
+ "stock_code": "101000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000394",
+ "summary": {
+  "headline": "KS Industry issues KRW 7bn private convertible bond (19th series), conversion from Sep 22, 2028",
+  "what_happened": "KS Industry Co., Ltd. decided on Sep 11, 2026 to issue its 19th series unsecured private convertible bonds with a total face value of KRW 7bn, to be subscribed by (주)이메디슨 with the funds designated as operating capital. As per the amended correction filed Dec 24, 2026, the payment date was moved to Mar 22, 2027, the bond maturity to Mar 22, 2030, and the conversion period to Sep 22, 2028 through Feb 21, 2030.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 842"
+   },
+   {
+    "label": "Maturity date (as corrected)",
+    "value": "Mar 22, 2030"
+   },
+   {
+    "label": "Conversion shares as share of total issued shares",
+    "value": "82.37%"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Mar 22, 2027"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if bondholders later convert into new shares, and the conversion price may be adjusted under the terms set out in the filing. Private placements of this type are generally issued to selected investors rather than offered to all existing shareholders.",
+  "company_short": "KS Industry"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800942",
+ "rcept_dt": "20261224",
+ "corp_code": "01310269",
+ "corp_name": "IPARK현대산업개발",
+ "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+ "stock_code": "294870",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800942",
+ "summary": {
+  "headline": "IPARK Hyundai Development wins KRW 900.2bn redevelopment construction contract in Uijeongbu",
+  "what_happened": "On Dec 24, 2026, IPARK Hyundai Development Company signed a single supply contract for construction work on the Jangam 2-district redevelopment project with the Jangam 2-district redevelopment association, located in Sinkok-dong, Uijeongbu-si, Gyeonggi-do. The project covers 13 residential buildings with 2,344 households, ranging from 3 basement floors to 40 floors above ground, plus ancillary facilities. The contract period is 38 months from the actual construction start date, and payment is on a sale-based (분양불) basis with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 900.2bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "21.7%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 4.15tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "38 months from actual construction start"
+   },
+   {
+    "label": "Households",
+    "value": "2,344 households in 13 buildings"
+   }
+  ],
+  "why_it_matters": "Large construction contracts in Korea are typically disclosed because they can materially affect a construction company's future order backlog and revenue visibility. Shareholders generally watch the contract size relative to recent revenue, though the filing notes that scope, period and amount may change depending on permitting and project progress.",
+  "company_short": "IPARK Hyundai Development"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800800",
+ "rcept_dt": "20261224",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800800",
+ "summary": {
+  "headline": "Taeyoung E&C amends Nam-hae–Yeosu road contract value to KRW 200.2bn (7.68% of sales)",
+  "what_happened": "Taeyoung Engineering & Construction filed a correction to its earlier supply contract disclosure for the Namhae Seomyeon–Yeosu Sindeok national road construction project, which was amended to a contract amount of KRW 200,173,863,080 (up from KRW 187,968,611,750). The total project contract value was revised to KRW 761,349,000,000 from KRW 714,969,416,000; the company's stake is stated as approximately 26.29%. The contract, awarded by the Busan Regional Office of Land, Infrastructure and Transport, runs from Jul 10, 2023 to Oct 25, 2031.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 200.17bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 187.97bn"
+   },
+   {
+    "label": "Total project contract value (revised)",
+    "value": "KRW 761.35bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "7.68%"
+   },
+   {
+    "label": "Company stake in project",
+    "value": "approx. 26.29%"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contract disclosures in Korea typically indicate a change in the stated contract value or terms, which shareholders can use to update their understanding of the size of a company's pending construction backlog. Contract amounts for construction projects may also change as work progresses, as the filing itself notes.",
+  "company_short": "Taeyoung E&C"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900614",
+ "rcept_dt": "20261224",
+ "corp_code": "01540453",
+ "corp_name": "에이직랜드",
+ "corp_name_eng": "ASICLAND Co.,Ltd",
+ "stock_code": "445090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900614",
+ "summary": {
+  "headline": "ASICLAND amends supply contract end date to Jun 30, 2027; KRW 25.7bn ASIC mass-production deal",
+  "what_happened": "ASICLAND Co., Ltd filed a corrected disclosure extending the end date of its single supply contract for mass production of custom semiconductors (ASICs) from Dec 31, 2026 to Jun 30, 2027. The contract, dated Jan 8, 2026, has a confirmed value of KRW 25.7bn excluding VAT, and the company states the contract amount and period may change during the design process.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 25.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "27.3%"
+   },
+   {
+    "label": "Recent revenue (end-2024 consolidated basis)",
+    "value": "KRW 94.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 8, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Within 30 days after tax invoice issuance; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed in Korea show the size of a company's confirmed orders relative to its revenue, and corrections to end dates or values can signal changes in project timing or scope. Shareholders typically use such filings to track order visibility and how revenue may be spread over time.",
+  "company_short": "ASICLAND"
+ }
+}

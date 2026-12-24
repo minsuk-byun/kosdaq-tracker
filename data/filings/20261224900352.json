@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900352",
+ "rcept_dt": "20261224",
+ "corp_code": "00556615",
+ "corp_name": "모바일어플라이언스",
+ "corp_name_eng": "MOBILE APPLIANCE, INC.",
+ "stock_code": "087260",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900352",
+ "summary": {
+  "headline": "Mobile Appliance: Largest shareholder to change to (주)대광 under KRW 25bn share transfer agreement",
+  "what_happened": "On Jan 26, 2026, Lee Jae-shin, the current largest shareholder, agreed to transfer 5,810,350 shares of Mobile Appliance, Inc. to (주)대광 for a total of KRW 25bn, along with the company's management rights. The filing states that the largest shareholder change is expected on Feb 11, 2026, when the interim payment is made, and that the final payment date is still under negotiation as of Dec 24, 2026. This correction was filed because the final payment date changed from Dec 24, 2026 to undetermined.",
+  "key_numbers": [
+   {
+    "label": "Total transfer price",
+    "value": "KRW 25bn"
+   },
+   {
+    "label": "Shares transferred (total)",
+    "value": "5,810,350 shares"
+   },
+   {
+    "label": "Expected post-interim-payment stake of new largest shareholder",
+    "value": "10.71%"
+   },
+   {
+    "label": "Interim payment (due Feb 11, 2026)",
+    "value": "KRW 14bn"
+   },
+   {
+    "label": "Final payment",
+    "value": "KRW 10bn, date undetermined (under negotiation)"
+   }
+  ],
+  "why_it_matters": "Share transfer agreements that change the largest shareholder typically signal a transfer of control, and the timing of payments and share deliveries determines when that control actually changes hands. Shareholders in Korea usually watch for the completion notice, since the new holder's stake and any board changes are only final once the payments are made.",
+  "company_short": "Mobile Appliance"
+ }
+}

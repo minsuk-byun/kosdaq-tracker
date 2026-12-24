@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224900541",
+ "rcept_dt": "20261224",
+ "corp_code": "01705573",
+ "corp_name": "유캐스트",
+ "corp_name_eng": "EUCAST Co., LTD",
+ "stock_code": "0175C0",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900541",
+ "summary": {
+  "headline": "EUCAST signs KRW 300m supply contract with Hanwha Systems for RF/antenna parts",
+  "what_happened": "EUCAST Co., LTD signed a single supply contract on Dec 23, 2026 to supply next-generation communication terminal RF/antenna (ESA)-FR2 and one other item to Hanwha Systems, a domestic counterparty. The contract runs from Dec 23, 2026 to Jun 30, 2027, with a fixed contract amount of KRW 300m (excluding VAT), and payment due in cash within 10 days after delivery.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 300m"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.06%"
+   },
+   {
+    "label": "Recent revenue (EUCAST, 2025 consolidated)",
+    "value": "KRW 5.93bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea typically inform shareholders of a company's new business wins and the scale of those orders relative to its revenue. Such filings are usually voluntary disclosures that give investors a view of order flow, though the actual revenue impact depends on delivery and execution.",
+  "company_short": "EUCAST"
+ }
+}

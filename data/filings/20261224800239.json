@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800239",
+ "rcept_dt": "20261224",
+ "corp_code": "00137809",
+ "corp_name": "SHD",
+ "corp_name_eng": "SHIN HWA DYNAMICS CO.,LTD",
+ "stock_code": "001770",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800239",
+ "summary": {
+  "headline": "Shin Hwa Dynamics to cancel 96,249 treasury common shares, scheduled for Dec 28, 2026",
+  "what_happened": "Shin Hwa Dynamics Co., Ltd.'s board resolved on Dec 24, 2026 to cancel 96,249 common shares that the company had previously acquired as treasury stock, with the cancellation scheduled for Dec 28, 2026. The filing states that the cancellation reduces the number of issued common shares from 1,214,878 to 1,118,629 without reducing share capital, and the scheduled date may change depending on coordination with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "96,249 shares"
+   },
+   {
+    "label": "Issued common shares before cancellation",
+    "value": "1,214,878 shares"
+   },
+   {
+    "label": "Issued common shares after cancellation",
+    "value": "1,118,629 shares"
+   },
+   {
+    "label": "Scheduled cancellation expected amount",
+    "value": "KRW 768m"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation of previously acquired treasury stock reduces the total number of issued shares, so each remaining share represents a slightly larger proportion of the company, while share capital is unchanged. Such filings are typically a formal step that also stands in for a treasury stock disposal notice.",
+  "company_short": "Shin Hwa Dynamics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900070",
+ "rcept_dt": "20261224",
+ "corp_code": "01307593",
+ "corp_name": "에이아이코리아",
+ "corp_name_eng": "AI Korea Co., Ltd.",
+ "stock_code": "364950",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900070",
+ "summary": {
+  "headline": "AI Korea amends supply contract: CESS build for North America worth KRW 13.2bn, end date moved to Apr 30, 2027",
+  "what_happened": "AI Korea Co., Ltd. filed a corrected disclosure for its single supply contract for CESS manufacturing and installation in North America. The contract period end date was changed from Dec 31, 2026 to Apr 30, 2027 following agreement with the counterparty, and the disclosure deferral deadline was changed accordingly. The company states that the contract amount and payment terms are unchanged.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 13,158,965,318 (about KRW 13.2bn)"
+   },
+   {
+    "label": "Recent revenue ratio",
+    "value": "11.49% of recent revenue (KRW 114,555,344,263)"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Apr 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Feb 26, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance payment 14%, interim payment 76%, balance 10%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract filings in Korea typically indicate changes to timing or terms agreed with a counterparty, which can affect when revenue is recognized. Investors generally review the revised period, the payment schedule, and any stated conditions for changes or termination.",
+  "company_short": "AI Korea"
+ }
+}

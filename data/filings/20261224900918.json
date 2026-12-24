@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900918",
+ "rcept_dt": "20261224",
+ "corp_code": "00318662",
+ "corp_name": "CNT85",
+ "corp_name_eng": "CNT85 Inc.",
+ "stock_code": "056730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900918",
+ "summary": {
+  "headline": "CNT85 Inc. amends KRW 11.5bn apartment construction supply contract, adds counterparty",
+  "what_happened": "CNT85 Inc. filed a corrected disclosure for a major supply contract to build a residential apartment complex at 837-8 Anyang-dong. The contract amount was increased to KRW 11.5bn from KRW 9.37bn, and SW7 Co., Ltd. was added as a counterparty alongside Woori Asset Trust Co., Ltd. The contract period runs from Sep 24, 2025 to Jul 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 11.5bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 9.37bn"
+   },
+   {
+    "label": "Amount of increase (SW7 Co., Ltd. portion)",
+    "value": "KRW 2.13bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "17.15%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 24, 2025 to Jul 31, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report significant contracts relative to a company's recent revenue, and amendments like this one typically reflect changes in contract value or parties that shareholders may wish to review in the original and corrected filings. Such filings are routinely required under Korean exchange rules and do not by themselves indicate a company's overall financial condition.",
+  "company_short": "CNT85"
+ }
+}

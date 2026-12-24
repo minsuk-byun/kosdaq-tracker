@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000480",
+ "rcept_dt": "20261224",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000480",
+ "summary": {
+  "headline": "Xcell Therapeutics amends rights offering: 3,011,300 new shares at KRW 797, KRW 2.4bn raise",
+  "what_happened": "Xcell Therapeutics Inc. filed a corrected major-matters report on its rights offering decision, updating the number of new common shares, the premium rate, the amount to be raised, and the dividend start date after the reference price was fixed. The fixed issue price of KRW 797 per share and the subscription and payment schedule (subscription on Dec 29, 2026; payment on Dec 31, 2026) were not changed, according to the filing.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "3,011,300 shares (previously 3,764,115)"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 797"
+   },
+   {
+    "label": "Premium to reference price",
+    "value": "15.1% (previously 4.3%)"
+   },
+   {
+    "label": "Amount to be raised (corrected)",
+    "value": "KRW 2.4bn (previously KRW 3bn)"
+   },
+   {
+    "label": "Use of funds",
+    "value": "Operating funds"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "A rights offering or public share issuance generally adds new shares to the company's share count, which can dilute the holdings of existing shareholders, and the issue price and share count determine how much capital is raised. Corrections to these terms are common when the final reference price is set after a board decision.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

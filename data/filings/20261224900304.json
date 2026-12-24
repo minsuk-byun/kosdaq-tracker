@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900304",
+ "rcept_dt": "20261224",
+ "corp_code": "00583026",
+ "corp_name": "멤레이비티",
+ "corp_name_eng": "MemRAY BT Co., LTD.",
+ "stock_code": "072770",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900304",
+ "summary": {
+  "headline": "MemRAY BT: Largest shareholder to change via KRW 9.10bn share deal; closing now set for Jan 21, 2027",
+  "what_happened": "On Dec 15, 2026, Again Partners Co. (the current largest shareholder) signed a share purchase agreement to sell 1,212,938 shares (7.30%) of MemRAY BT to Sukuk No. 1 Fund at KRW 7,500 per share, for a total of KRW 9.10bn. The filing corrects the planned closing date for the balance payment from Dec 28, 2026 to Jan 21, 2027, by mutual agreement of the parties, and states that the extraordinary shareholders' meeting to approve the management change is planned for Jan 22, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total purchase price",
+    "value": "KRW 9.10bn"
+   },
+   {
+    "label": "Down payment (paid Dec 15, 2026)",
+    "value": "KRW 3.90bn"
+   },
+   {
+    "label": "Balance payment (scheduled)",
+    "value": "KRW 5.20bn, due Jan 21, 2027"
+   },
+   {
+    "label": "Shares transferred / ownership",
+    "value": "1,212,938 shares / 7.30%"
+   },
+   {
+    "label": "Price per share",
+    "value": "KRW 7,500"
+   }
+  ],
+  "why_it_matters": "Filings of this type indicate that control of a listed company may pass from one holder to another through a private share sale, typically accompanied by plans to replace management at a shareholders' meeting. Shareholders generally watch such filings for changes in governance direction and for whether the deal closes as scheduled.",
+  "company_short": "MemRAY"
+ }
+}

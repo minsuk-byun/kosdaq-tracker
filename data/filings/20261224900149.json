@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900149",
+ "rcept_dt": "20261224",
+ "corp_code": "00580199",
+ "corp_name": "메디톡스",
+ "corp_name_eng": "Medy-Tox Inc.",
+ "stock_code": "086900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주식소각결정              (상환전환우선주)",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900149",
+ "summary": {
+  "headline": "Medy-Tox cancels all 440,635 RCPS shares; KRW 76.7bn redemption paid, cancellation date moved to Mar 31, 2027",
+  "what_happened": "Medy-Tox amended its share cancellation filing to change the scheduled cancellation date from Dec 24, 2026 to Mar 31, 2027. The company had decided on Jan 23, 2026 to redeem all 440,635 redeemable convertible preference shares (RCPS), paid the redemption amount of KRW 76,719,400,485 on Feb 23, 2026, and completed the related change registration on Feb 24, 2026. The electronic registration cancellation is delayed because the account transfer for an existing shareholder holding the shares has not yet been completed.",
+  "key_numbers": [
+   {
+    "label": "RCPS shares to be cancelled",
+    "value": "440,635 shares"
+   },
+   {
+    "label": "Scheduled cancellation date (amended)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Redemption amount paid",
+    "value": "KRW 76.7bn"
+   },
+   {
+    "label": "Principal portion",
+    "value": "KRW 65.0bn"
+   },
+   {
+    "label": "Interest portion",
+    "value": "KRW 11.7bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a share cancellation filing like this generally means a class of shares is being retired, which can change the total number of shares outstanding and the claims attached to remaining shares. Redemption paid out of distributable earnings does not reduce registered capital, and delays in electronic registration cancellation are typically procedural matters that are updated through further amended filings.",
+  "company_short": "Medy-Tox"
+ }
+}

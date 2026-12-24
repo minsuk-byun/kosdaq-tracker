@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900187",
+ "rcept_dt": "20261224",
+ "corp_code": "00365457",
+ "corp_name": "제이티",
+ "corp_name_eng": "JT Corporation.",
+ "stock_code": "089790",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900187",
+ "summary": {
+  "headline": "JT Corporation signs KRW 4.68bn Sorter supply contract with SK hynix, ~12% of 2025 sales",
+  "what_happened": "JT Corporation disclosed a single supply contract for Sorter equipment with SK hynix, a memory semiconductor maker, with a fixed contract amount of KRW 4.68bn (excluding VAT). The contract was signed on Dec 23, 2026, with the supply period running from Dec 23, 2026 to Sep 30, 2027, and the supply location in Icheon, Gyeonggi-do.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 4.68bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "12.19%"
+   },
+   {
+    "label": "Recent sales (2025)",
+    "value": "KRW 38.38bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Sep 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after inspection; no advance payment"
+   }
+  ],
+  "why_it_matters": "Major supply contracts disclosed in Korea show a company's order intake relative to its recent revenue, and their size and counterparty can indicate the scale of near-term business. Contract end dates and payment terms can change, as the filing itself notes.",
+  "company_short": "JT Corporation"
+ }
+}

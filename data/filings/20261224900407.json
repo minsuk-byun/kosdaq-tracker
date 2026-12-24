@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224900407",
+ "rcept_dt": "20261224",
+ "corp_code": "01440153",
+ "corp_name": "넥사다이내믹스",
+ "corp_name_eng": "Nexa Dynamics Co., Ltd.",
+ "stock_code": "351320",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900407",
+ "summary": {
+  "headline": "Nexa Dynamics signs KRW 5.83bn display manufacturing equipment supply contract with China Star Optoelectronics",
+  "what_happened": "On Dec 24, 2026, Nexa Dynamics Co., Ltd. signed a single supply contract to supply display manufacturing equipment to Suzhou China Star Optoelectronics Display Co., Ltd., a existing customer, for delivery in China. The contract is unconditional, with a total value of KRW 5.83bn, equal to 44.84% of the company's latest revenue (based on year-end 2025 consolidated financial statements); payment is staged after shipment, inspection and warranty completion, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 5.83bn"
+   },
+   {
+    "label": "Ratio to latest revenue",
+    "value": "44.84%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to May 31, 2027"
+   },
+   {
+    "label": "USD equivalent",
+    "value": "USD 4.36m (at 1,338.20 KRW/USD)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when their value is significant relative to a company's revenue, giving shareholders information about order flow and customer relationships. Investors generally read such filings alongside the company's overall revenue base and payment terms.",
+  "company_short": "Nexa Dynamics"
+ }
+}

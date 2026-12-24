@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800453",
+ "rcept_dt": "20261224",
+ "corp_code": "00125150",
+ "corp_name": "SGC에너지",
+ "corp_name_eng": "SGC Energy Co.,Ltd.",
+ "stock_code": "005090",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800453",
+ "summary": {
+  "headline": "SGC Energy extends REC supply contract with Sinpyeongtaek Power to Dec 31, 2046; value raised to KRW 446bn",
+  "what_happened": "SGC Energy filed a corrected disclosure on Dec 24, 2026 for its single supply contract for renewable energy certificates (REC) with Sinpyeongtaek Power Co., Ltd. The amendment reflects an extension of the contract period and an increase in contracted supply volume, with the end date moved from Dec 29, 2041 to Dec 31, 2046. The contract amount was revised from KRW 194.5bn to KRW 446.0bn, equal to 107.6% of the most recent revenue of KRW 414.4bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 446bn (previously KRW 194.5bn)"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "107.6% (previously 46.9%)"
+   },
+   {
+    "label": "Most recent revenue",
+    "value": "KRW 414.4bn"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2046 (previously Dec 29, 2041)"
+   },
+   {
+    "label": "Contract date (amended)",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report the size and duration of a company's long-term sales commitments, which can affect expected future revenue visibility for shareholders. Amended contracts may reflect changes in government-published reference prices, so the stated total value can change in future filings.",
+  "company_short": "SGC Energy"
+ }
+}

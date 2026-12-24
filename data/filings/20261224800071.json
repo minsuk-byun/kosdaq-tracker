@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800071",
+ "rcept_dt": "20261224",
+ "corp_code": "00106119",
+ "corp_name": "금양",
+ "corp_name_eng": "KUMYANG CO.,LTD",
+ "stock_code": "001570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800071",
+ "summary": {
+  "headline": "Kumyang to acquire 60% of Charlize Ressources (DRC lithium mine) for USD 19m; third-stage payment deferred to Mar 30, 2027",
+  "what_happened": "KUMYANG CO.,LTD filed a corrected disclosure for its decision to acquire shares in CHARLIZE RESSOURCES SAS, a Democratic Republic of the Congo company engaged in mining, to pursue lithium mine exploration and development. The filing moves the expected acquisition date (third-stage capital payment deadline) from Dec 31, 2026 to Mar 30, 2027, because the remaining third-stage payment of USD 6,050,000 was rescheduled.",
+  "key_numbers": [
+   {
+    "label": "Shares to be acquired / ownership after acquisition",
+    "value": "1,500 shares; 60% stake"
+   },
+   {
+    "label": "Total acquisition amount (if all stages completed)",
+    "value": "KRW 26.72bn (USD 19m)"
+   },
+   {
+    "label": "Expected acquisition date (corrected)",
+    "value": "Mar 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Acquisition amount vs. total assets (latest fiscal year-end)",
+    "value": "8.5%"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures on share acquisitions typically reflect changes in the timing or schedule of payments under an investment agreement, which can affect when a company's cash outflows and ownership changes take effect. Shareholders generally look to such filings to understand the timing of planned investments and any conditions attached to staged payments.",
+  "company_short": "Kumyang"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800151",
+ "rcept_dt": "20261224",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800151",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical's subsidiary Bitgen signs KRW 30.5bn contingent manufacturing contract with global pharma firm",
+  "what_happened": "On Dec 24, 2026, Bitgen Co., a subsidiary of Dong-A Pharmaceutical, entered into a contract-manufacturing (위탁생산) supply agreement with a global pharmaceutical company, with a contract period from Dec 24, 2026 to Dec 24, 2029. The stated contract amount is KRW 30,534,784,347, which is the minimum amount based on binding committed volumes multiplied by unit prices and may increase at the customer's request.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (minimum)",
+    "value": "KRW 30.5bn"
+   },
+   {
+    "label": "Subsidiary's recent revenue (2025, standalone)",
+    "value": "KRW 103.7bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "29.44%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Dec 24, 2029"
+   }
+  ],
+  "why_it_matters": "Supply and manufacturing contracts disclosed by Korean listed companies show the size and duration of a subsidiary's committed business, and contracts of this kind are generally filed as material management matters so shareholders can gauge changes in future sales. Contract amounts are often stated as minimums and can be revised by renewal or amendment.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

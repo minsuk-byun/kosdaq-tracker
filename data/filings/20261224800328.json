@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800328",
+ "rcept_dt": "20261224",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800328",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction amends railway contract to KRW 156.9bn (10.30% of sales)",
+  "what_happened": "KUMHO Engineering & Construction Co., Ltd. filed a corrected disclosure for a supply contract with Korea Rail Network Authority for the Jungang Line Dodam-Yeongcheon double-track railway, Lot 10 subgrade construction. The amended contract amount is KRW 156.9bn, up from KRW 145.0bn, following a revised subcontract and the company's construction share changing from 75.43% to 75.61% of the total KRW 207.5bn contract value (including VAT).",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (company share)",
+    "value": "KRW 156.9bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 145.0bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.30%"
+   },
+   {
+    "label": "Total contract value (incl. VAT)",
+    "value": "KRW 207.5bn"
+   },
+   {
+    "label": "Company construction share",
+    "value": "75.61%"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically inform shareholders of a company's order backlog and the scale of projects it has won, and corrections to amounts can reflect design changes or revised subcontracting arrangements. Contract amounts and periods may change during construction as project conditions are adjusted.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

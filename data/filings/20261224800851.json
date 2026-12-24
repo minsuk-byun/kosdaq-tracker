@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800851",
+ "rcept_dt": "20261224",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800851",
+ "summary": {
+  "headline": "TY Holdings subsidiary Taeyoung E&C amends KRW 200.17bn road construction contract (7.68% of sales)",
+  "what_happened": "On Dec 24, 2026, TY Holdings amended a supply contract disclosed on Mar 26, 2026, for the Namhae Seomyeon–Yeosu Sindeok national road construction project, carried out by its subsidiary Taeyoung E&C with the Busan Regional Land Management Office of the Ministry of Land, Infrastructure and Transport. The contract amount was revised from KRW 187,968,611,750 to KRW 200,173,863,080, and the total project contract value was revised from KRW 714,969,416,000 to KRW 761,349,000,000. The contract period runs from Jul 10, 2023 to Oct 25, 2031.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (subsidiary share)",
+    "value": "KRW 200.17bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 187.97bn"
+   },
+   {
+    "label": "Share of sales (as stated)",
+    "value": "7.68%"
+   },
+   {
+    "label": "Total project contract value (revised)",
+    "value": "KRW 761.35bn"
+   },
+   {
+    "label": "TY Holdings' stake in project (as stated)",
+    "value": "approx. 26.29%"
+   }
+  ],
+  "why_it_matters": "Amendments to major supply contracts in Korean filings typically reflect changes in contract value, which can affect the expected revenue a company reports from a given project. Shareholders generally use such revisions to update their understanding of the scale and timing of a company's construction backlog.",
+  "company_short": "TY Holdings"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800055",
+ "rcept_dt": "20261224",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800055",
+ "summary": {
+  "headline": "LIG Defense&Aerospace signs KRW 217.9bn defense system development contract with DAPA",
+  "what_happened": "On Dec 23, 2026, LIG Defense&Aerospace signed a contract with the Defense Acquisition Program Administration (DAPA) for the development of three information-gathering systems for the Haeyanginfo-III ship. The contract period runs from Dec 23, 2026 to Nov 30, 2033, and the contract includes an advance payment with payment made under the defense industry down-payment and interim-payment rules. The filing notes that the contract amount and period may change as the project progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 217.9bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Nov 30, 2033"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "5.06% of recent revenue of KRW 4.31tn (2025 consolidated)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed in Korea are typically reported because they can meaningfully affect a company's future revenue visibility, and the filing's stated size relative to recent revenue gives shareholders a reference point. Multi-year government development contracts are generally subject to changes in scope, amount, or timing, as the filing itself notes.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

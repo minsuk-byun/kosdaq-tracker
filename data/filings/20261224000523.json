@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224000523",
+ "rcept_dt": "20261224",
+ "corp_code": "00128546",
+ "corp_name": "삼천당제약",
+ "corp_name_eng": "SAM CHUN DANG PHARM CO. LTD",
+ "stock_code": "000250",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(신주인수권부사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523",
+ "summary": {
+  "headline": "Sam Chun Dang Pharm sets KRW 23bn convertible rights bond (6th series), private placement, Jan 22, 2027",
+  "what_happened": "Sam Chun Dang Pharm's board on Dec 24, 2026 resolved to issue its 6th series unsecured, private, non-separable bond with warrants, totaling KRW 23bn, with a 0.0% coupon, a 1.0% guaranteed yield-to-maturity, and maturity on Jan 22, 2030. The proceeds are designated as operating funds for clinical costs of a high-dose biosimilar of Eylea (aflibercept), with payment due Jan 22, 2027, and the warrants exercisable at KRW 191,265 per share into 120,252 common shares from Jan 23, 2028 to Dec 22, 2029.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount (face value)",
+    "value": "KRW 23bn"
+   },
+   {
+    "label": "Warrant exercise price",
+    "value": "KRW 191,265 per share"
+   },
+   {
+    "label": "Shares issuable on full exercise",
+    "value": "120,252 shares (0.51% of total shares)"
+   },
+   {
+    "label": "Maturity redemption rate",
+    "value": "103.0301% of face value (1.0% yield, compounded annually)"
+   },
+   {
+    "label": "Remaining issuance limit after this and the 7th series",
+    "value": "KRW 2bn"
+   }
+  ],
+  "why_it_matters": "Convertible and warrant-linked bond issues in Korea can lead to future new share issuance if warrants are exercised, which may dilute existing shareholders' ownership; the filing also typically states the exercise price, share count and any restrictions on transfer or price adjustment that determine how much dilution could occur.",
+  "company_short": "Sam Chun Dang Pharm"
+ }
+}

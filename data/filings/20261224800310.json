@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800310",
+ "rcept_dt": "20261224",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800310",
+ "summary": {
+  "headline": "Namkwang E&C amends KRW 49.7bn KEPCO power cable construction contract (9.07% of revenue)",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for a single construction contract with Korea Electric Power Corporation (KEPCO) for an electric power cable facility project in the western Seoul metropolitan area, covering Incheon and Bucheon. The amendment, made due to a construction change agreement, raised the company's contract amount from KRW 48.4bn to KRW 49.7bn; the total contract value is KRW 66.2bn, of which the company holds a 75% share.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (company share, incl. VAT)",
+    "value": "KRW 49.67bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 48.44bn"
+   },
+   {
+    "label": "Total contract value (100%)",
+    "value": "KRW 66.22bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.07%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 12, 2024 to Mar 28, 2029"
+   }
+  ],
+  "why_it_matters": "Corrective filings for major supply contracts in Korea typically reflect changes in contract value or terms after a construction change agreement, which can affect the company's expected future revenue from the project. Shareholders generally use such filings to track changes in a company's order backlog and project scale.",
+  "company_short": "Namkwang E&C"
+ }
+}

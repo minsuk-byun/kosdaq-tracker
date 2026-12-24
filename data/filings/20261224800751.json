@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800751",
+ "rcept_dt": "20261224",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800751",
+ "summary": {
+  "headline": "DL Holdings: amended subsidiary DL E&C contract for Namhae–Yeosu road project, now KRW 416.9bn",
+  "what_happened": "DL Holdings filed a corrected disclosure on Dec 24, 2026 for a change contract at its subsidiary DL E&C, a civil works contract for the Namhae Seomyeon–Yeosu Sindeok national road construction, awarded by the Busan Regional Office of Korea Ministry of Land, Infrastructure and Transport. The contract amount was revised from KRW 391.4bn to KRW 416.9bn, and the total project value was stated as KRW 761.3bn, of which the company's share is 54.75%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 416.9bn (previously KRW 391.4bn)"
+   },
+   {
+    "label": "Share of revenue (as stated)",
+    "value": "5.56% (previously 5.22%)"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 761.3bn"
+   },
+   {
+    "label": "Company's share of total project",
+    "value": "54.75%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 10, 2023 to Oct 25, 2031"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea inform shareholders of changes to a company's order backlog and the scale of projects its subsidiaries are undertaking, and amendments can reflect changes in scope or contract value. Such filings are typically made so investors can assess contract size relative to revenue, though amounts and periods may change as work progresses.",
+  "company_short": "DL Holdings"
+ }
+}

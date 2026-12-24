@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000388",
+ "rcept_dt": "20261224",
+ "corp_code": "00168331",
+ "corp_name": "온타이드",
+ "corp_name_eng": "ONTIDE Corp.",
+ "stock_code": "005320",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000388",
+ "summary": {
+  "headline": "ONTIDE Corp. to acquire 2,087,682 preferred shares via redemption for KRW 4.28bn",
+  "what_happened": "ONTIDE Corp. decided on Nov 18, 2026 to acquire 2,087,682 treasury shares (other shares, i.e., redeemable convertible preferred shares) through a direct over-the-counter purchase from the holders, in connection with their redemption claim. The acquisition price is KRW 4,280,327,389, consisting of KRW 3,999,998,712 in principal and KRW 280,328,677 in interest, and the shares are to be cancelled after the acquisition. The holding period is stated as Nov 18, 2026 to Dec 24, 2026, and this filing is a corrected version of the report first submitted on Nov 18, 2026, amended to reflect completion of the cancellation.",
+  "key_numbers": [
+   {
+    "label": "Shares to be acquired (other shares)",
+    "value": "2,087,682"
+   },
+   {
+    "label": "Planned acquisition amount",
+    "value": "KRW 4.28bn"
+   },
+   {
+    "label": "Principal portion",
+    "value": "KRW 4.00bn"
+   },
+   {
+    "label": "Interest portion",
+    "value": "KRW 280m"
+   },
+   {
+    "label": "Treasury shares held before decision (common)",
+    "value": "557,865 shares (1.45%)"
+   },
+   {
+    "label": "Acquisition limit under Commercial Act",
+    "value": "KRW 4.78bn"
+   }
+  ],
+  "why_it_matters": "In Korea, treasury share acquisitions followed by cancellation generally reduce the total number of outstanding shares, and they are often carried out to honor contractual obligations such as the redemption of preferred shares. Shareholders may see changes in the share count and capital structure, and the filing's stated acquisition limit indicates the amount is subject to distributable-profit rules.",
+  "company_short": "ONTIDE"
+ }
+}

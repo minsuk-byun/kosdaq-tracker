@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800132",
+ "rcept_dt": "20261224",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+ "summary": {
+  "headline": "LIG Defense&Aerospace wins KRW 108.8bn Hyungung missile mass-production contract from DAPA",
+  "what_happened": "On Dec 24, 2026, LIG Defense&Aerospace Co., Ltd. signed a single supply contract for mass production of the Hyungung (anti-tank guided weapon) 4-2 phase with the Defense Acquisition Program Administration (DAPA) in South Korea. The contract period runs from Dec 24, 2026 to Dec 15, 2029, and payment follows the rules on advance and interim payments for defense projects. The filing states the contract amount and contract period may change as the project progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 108.8bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "2.53%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 4.31tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Dec 15, 2029"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed by Korean listed companies typically report a contract's value relative to recent revenue and its delivery period, which helps shareholders gauge the scale of new business. Contract amounts and periods are often subject to change during execution, so the initially disclosed figures may differ from final results.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

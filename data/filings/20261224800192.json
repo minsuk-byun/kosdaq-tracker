@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800192",
+ "rcept_dt": "20261224",
+ "corp_code": "00299002",
+ "corp_name": "HL홀딩스",
+ "corp_name_eng": "HL Holdings Corporation",
+ "stock_code": "060980",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800192",
+ "summary": {
+  "headline": "HL Holdings' subsidiary wins KRW 106.2bn redevelopment construction contract in Changdong, Seoul",
+  "what_happened": "HL Holdings' subsidiary HL D&I Hanla Co., Ltd. signed a construction contract worth KRW 106.2bn (excluding VAT) for the Changdong Sinkeonyoung Village street-home redevelopment project in Dobong-gu, Seoul. The contract was signed on Dec 23, 2026 with the Changdong Sinkeonyoung Village street-home redevelopment association, which is the project orderer. The filing states the contract amount equals 6.10% of the company's 2025 consolidated revenue, that payment is on a progress-billing basis with no advance payment, and that the work period is 36 months from construction start.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 106.2bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "6.10%"
+   },
+   {
+    "label": "2025 consolidated revenue (basis)",
+    "value": "KRW 1.74tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "36 months from construction start"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Dec 23, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea show a company's new order intake and can indicate changes in future revenue, and the amount relative to annual revenue helps shareholders gauge its scale. The filing also notes that the contract can be cancelled if detailed terms are not agreed within 18 months, and that terms may change under the construction contract.",
+  "company_short": "HL Holdings"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900598",
+ "rcept_dt": "20261224",
+ "corp_code": "01257872",
+ "corp_name": "에스프리즘",
+ "corp_name_eng": "S-Prism Co., Ltd.",
+ "stock_code": "288620",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900598",
+ "summary": {
+  "headline": "S-Prism amends supply contract: KRW 3.67bn PCS deal for Gunsan substation, end date moved to Jan 31, 2027",
+  "what_happened": "S-Prism Co., Ltd. filed a corrected disclosure for a single supply contract to supply PCS (Power Conversion System) units for a 56MW grid stabilization substation in Gunsan, Korea, for Korea Electric Power Corporation, with counterparty GTNG Co., Ltd. The contract's end date was changed from Dec 30, 2026 to Jan 31, 2027, to reflect the expected date for full receipt of contract payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT excluded)",
+    "value": "KRW 3.67bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "23.3%"
+   },
+   {
+    "label": "Recent revenue (2025, consolidated)",
+    "value": "KRW 15.79bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 15, 2026"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Dec 30, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures report the contract value relative to recent revenue and any changes to contract terms, such as the period or payment schedule, so shareholders can gauge the scale of an order and its timing. Corrections like a changed end date typically reflect updated payment or completion timelines rather than a change in the underlying deal.",
+  "company_short": "S-Prism"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900597",
+ "rcept_dt": "20261224",
+ "corp_code": "00405719",
+ "corp_name": "아이크래프트",
+ "corp_name_eng": "iCRAFTCo.,Ltd.",
+ "stock_code": "052460",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900597",
+ "summary": {
+  "headline": "iCRAFT signs KRW 209.1bn AI Factory switch supply deal, contract later transferred to Green Infra",
+  "what_happened": "iCRAFT Co., Ltd. disclosed a single supply contract for AI Factory Spectrum-X and Infiniband switches with a total contract value of KRW 209.1bn (excluding VAT), with the contract period running from Nov 13, 2026 to Dec 31, 2027. The original counterparty, Naver Cloud Corporation, transferred its position under the contract to Green Infra Co., Ltd. effective Dec 24, 2026, and Naver Cloud may continue to act on Green Infra's behalf for item receipt and inspection.",
+  "key_numbers": [
+   {
+    "label": "Contract value (excl. VAT)",
+    "value": "KRW 209.1bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "101.26%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 13, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Delivery structure",
+    "value": "5 staged deliveries; payment within 1 month after inspection"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 206.5bn"
+   }
+  ],
+  "why_it_matters": "Disclosures of large single supply contracts in Korea are required to inform shareholders about material changes in a company's order backlog and expected revenue. Changes in the contracting party, such as a transfer of contract rights, are typically disclosed so investors can understand who the counterparty is and how the contract is being performed.",
+  "company_short": "iCRAFT"
+ }
+}

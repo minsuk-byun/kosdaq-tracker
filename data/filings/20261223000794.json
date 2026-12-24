@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261223000794",
+ "rcept_dt": "20261224",
+ "corp_code": "00475718",
+ "corp_name": "이엠앤아이",
+ "corp_name_eng": "EMnI Co., Ltd.",
+ "stock_code": "083470",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794",
+ "summary": {
+  "headline": "EMnI Co., Ltd. announces KRW 3bn third-party rights offering of 3,671,970 common shares at KRW 817",
+  "what_happened": "EMnI Co., Ltd. resolved on Dec 23, 2026 to issue 3,671,970 new common shares through a third-party allotment at an expected issue price of KRW 817 per share, a 10% discount to the reference price of KRW 907. The offering is structured as a small public offering under the Financial Investment Services and Capital Markets Act without a securities registration statement, with the subscription date on Dec 30, 2026 and payment date on Dec 31, 2026. The funds are to be used for working capital, specifically raw material purchases and labor costs, and the allottee is YK Investment Fund, which is listed as the sole party.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "3,671,970 shares"
+   },
+   {
+    "label": "Expected issue price per share",
+    "value": "KRW 817"
+   },
+   {
+    "label": "Reference price (weighted average)",
+    "value": "KRW 907"
+   },
+   {
+    "label": "Funds allocated to working capital",
+    "value": "KRW 3bn (KRW 2,999,999,490)"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "21,340,329 common shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering issues new shares to a specific investor rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and may affect the share price depending on the issue price relative to the market. Small public offerings under this exemption are typically limited in size, and the final issue price is often set after the subscription period based on a formula, so the price may be revised by a later correction filing.",
+  "company_short": "EMnI"
+ }
+}

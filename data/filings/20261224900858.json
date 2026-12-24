@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900858",
+ "rcept_dt": "20261224",
+ "corp_code": "01364297",
+ "corp_name": "코퍼스코리아",
+ "corp_name_eng": "COPUS KOREA Co., Ltd.",
+ "stock_code": "322780",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900858",
+ "summary": {
+  "headline": "COPUS KOREA amends KRW 11.72bn drama production supply contract (12 episodes)",
+  "what_happened": "COPUS KOREA filed a corrected disclosure for its supply contract to produce the drama \"신입사원 강회장\" with SLL Central Co., Ltd. The correction discloses the previously withheld contract amount, which was revised from KRW 11.71bn to KRW 11.72bn after a supplementary agreement signed on Oct 28, 2026 added KRW 9.69m in net production costs. The contract runs from Nov 26, 2025 to Dec 31, 2026 and covers 12 episodes; the amounts exclude VAT.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (total)",
+    "value": "KRW 11.72bn"
+   },
+   {
+    "label": "Previous contract amount (before supplementary agreement)",
+    "value": "KRW 11.71bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "28.02%"
+   },
+   {
+    "label": "Net production cost increase under supplementary agreement",
+    "value": "KRW 9.69m"
+   },
+   {
+    "label": "Number of episodes",
+    "value": "12"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the size of a company's production or sales commitments relative to its revenue, and corrections to amounts or withheld disclosures are typically made to keep shareholders informed of contract terms as they change. Terms such as payment schedules and dates may be changed by the broadcaster, as the filing notes.",
+  "company_short": "COPUS KOREA"
+ }
+}

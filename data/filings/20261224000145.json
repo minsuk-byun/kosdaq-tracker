@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000145",
+ "rcept_dt": "20261224",
+ "corp_code": "00156150",
+ "corp_name": "엑시큐어하이트론",
+ "corp_name_eng": "EXICURE HITRON INC.",
+ "stock_code": "019490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000145",
+ "summary": {
+  "headline": "Exicure Hitron issues KRW 10bn convertible bond (27th series) to JS Investment Fund; maturity revised to Jun 30, 2030",
+  "what_happened": "EXICURE HITRON INC. filed a corrected disclosure (정정신고) for its 27th unsecured convertible bond issuance, under which a private placement of KRW 10bn was made to JS Investment Fund. The corrections move the payment date to Jun 30, 2027, the maturity to Jun 30, 2030, and the conversion request period to Jun 30, 2028 through May 30, 2030, along with revised put option and repayment schedules.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount (face value)",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 684"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "14,619,883 shares"
+   },
+   {
+    "label": "Maturity date (as corrected)",
+    "value": "Jun 30, 2030"
+   },
+   {
+    "label": "Payment date (as corrected)",
+    "value": "Jun 30, 2027"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "2.9%"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can dilute existing shareholders if converted into new shares, and corrections to schedules such as maturity and conversion periods change when that dilution could occur. Shareholders in Korea typically review such filings to understand potential share issuance and the timing of future cash repayments or conversion rights.",
+  "company_short": "Exicure Hitron"
+ }
+}

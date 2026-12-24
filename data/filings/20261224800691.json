@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800691",
+ "rcept_dt": "20261224",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800691",
+ "summary": {
+  "headline": "DL E&C amends Namhae–Yeosu road construction contract; contract value raised to KRW 416.85bn",
+  "what_happened": "DL E&C filed a corrected disclosure stating that a change contract was concluded, raising its share of the Namhae Seomyeon–Yeosu Sindeok national road construction project from KRW 391.44bn to KRW 416.85bn. The total project contract value is stated as KRW 761.3bn, of which DL E&C's share is 54.75%; the contract is with the Busan Regional Land Management Office of the Ministry of Land, Infrastructure and Transport, with a period from Jul 10, 2023 to Oct 25, 2031.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (DL E&C share)",
+    "value": "KRW 416.85bn (previously KRW 391.44bn)"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 761.3bn"
+   },
+   {
+    "label": "DL E&C share of total project",
+    "value": "54.75%"
+   },
+   {
+    "label": "Contract as % of 2022 revenue",
+    "value": "5.56% (previously 5.22%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 10, 2023 – Oct 25, 2031"
+   }
+  ],
+  "why_it_matters": "Corrections to large construction contract disclosures in Korea typically reflect changes to contract value or terms agreed after the original award, which can affect the size of a company's reported order backlog. Such amendments are generally disclosed so that investors can update their understanding of expected future revenue from the project.",
+  "company_short": "DL E&C"
+ }
+}

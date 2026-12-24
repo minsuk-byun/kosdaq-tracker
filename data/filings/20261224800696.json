@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800696",
+ "rcept_dt": "20261224",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800696",
+ "summary": {
+  "headline": "Sambu Construction amends Chuncheon–Sokcho rail contract value to KRW 106.13bn (18.45% of revenue)",
+  "what_happened": "Sambu Construction filed a corrected disclosure on Dec 31, 2026 for a construction contract (Chuncheon–Sokcho railway construction, Section 3 subgrade facilities) with the Korea National Railway as counterparty. The correction changed the contract amount from KRW 105.22bn to KRW 106.13bn, with the company's stake (40%) of the total construction cost, and the contract period runs from Jun 19, 2024 to Mar 19, 2029.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 106.13bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 105.22bn"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "18.45%"
+   },
+   {
+    "label": "Company's stake in total construction cost",
+    "value": "40%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 19, 2024 to Mar 19, 2029"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract filings in Korea report the contract value, its share of recent revenue, and the contract period, which help shareholders gauge the size and duration of a company's order backlog. Amendments to contract values are typically disclosed so that investors are working from the most current figures, and such values can change as construction progresses.",
+  "company_short": "Sambu Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900397",
+ "rcept_dt": "20261224",
+ "corp_code": "00389998",
+ "corp_name": "한성크린텍",
+ "corp_name_eng": "HANSUNG CLEANTECH CO., LTD.",
+ "stock_code": "066980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900397",
+ "summary": {
+  "headline": "Hansung Cleantech signs KRW 19.65bn supply contract with Samsung E&A for Pyeongtaek P4 Ph4 works",
+  "what_happened": "Hansung Cleantech disclosed a single supply contract, later amended to change the contract amount, for the Pyeongtaek P4 Ph4 ultrapure water complex facility works (설비공사A) with Samsung E&A Co., Ltd. The contract, signed on Nov 5, 2025, has a period from Nov 5, 2025 to Dec 31, 2026, and is domestic (South Korea). The filing states the contract amount was revised to KRW 19.65bn, excluding VAT, and the company noted the amount and period may change during construction.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (after amendment)",
+    "value": "KRW 19.65bn"
+   },
+   {
+    "label": "Previous contract amount (before amendment)",
+    "value": "KRW 17.77bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "12.66%"
+   },
+   {
+    "label": "Company's 2024 consolidated revenue",
+    "value": "KRW 155.22bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 5, 2025 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type report the size and duration of a company's major orders, which shareholders in Korea use to gauge the scale of expected business relative to the company's revenue. Such filings are informational and the stated amounts may change as construction progresses.",
+  "company_short": "Hansung Cleantech"
+ }
+}

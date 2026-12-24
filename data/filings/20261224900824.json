@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224900824",
+ "rcept_dt": "20261224",
+ "corp_code": "00963976",
+ "corp_name": "SG",
+ "corp_name_eng": "SG CO., LTD.",
+ "stock_code": "255220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900824",
+ "summary": {
+  "headline": "SG Co., Ltd. amends asphalt supply contract with PPS to KRW 114.48bn on raw-material price rise",
+  "what_happened": "SG Co., Ltd. filed a corrected disclosure on Dec 24, 2026, raising the confirmed contract amount for its asphalt (ascon) supply contract from KRW 104.82bn to KRW 114.48bn, citing raw-material price fluctuations. The contract, with Public Procurement Service as counterparty, runs from Aug 1, 2026 to Jul 31, 2028, and the filing notes the amount may change further as it is linked to raw-material prices.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 114.48bn (previously KRW 104.82bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "111.96% (previously 102.52%)"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 102.25bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 1, 2026 to Jul 31, 2028"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this size relative to revenue can indicate a material change in a company's expected sales volume over the contract period. Contracts linked to raw-material price indices may be adjusted as input costs change, so the stated amount can differ from final amounts.",
+  "company_short": "SG Co., Ltd."
+ }
+}

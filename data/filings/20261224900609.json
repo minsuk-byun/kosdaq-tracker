@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900609",
+ "rcept_dt": "20261224",
+ "corp_code": "00336817",
+ "corp_name": "HLB제약",
+ "corp_name_eng": "HLB PHARMACEUTICAL CO., LTD.",
+ "stock_code": "047920",
+ "corp_cls": "K",
+ "report_nm": "영업양수결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900609",
+ "summary": {
+  "headline": "HLB Pharmaceutical's subsidiary Shinhwa Advance to acquire Woojupharm's pharma wholesale business for KRW 500m",
+  "what_happened": "On Dec 23, 2026, the board of HLB Pharmaceutical's subsidiary Shinhwa Advance Co., Ltd. resolved to acquire the pharmaceutical wholesale business of Woojupharm Co., Ltd., including customer relationships, business know-how and transaction data, excluding inventory, pre-closing receivables, debts and employment relationships. The business transfer price is KRW 500m, paid in cash on Dec 23, 2026, and the transaction is subject to an extraordinary shareholders' meeting of the subsidiary scheduled for Dec 23, 2026.",
+  "key_numbers": [
+   {
+    "label": "Business transfer price",
+    "value": "KRW 500m (excl. VAT)"
+   },
+   {
+    "label": "Transferred business sales revenue",
+    "value": "KRW 50.26bn"
+   },
+   {
+    "label": "Transferred business sales as share of parent's consolidated revenue (per filing's comparison)",
+    "value": "24.45% of company total revenue of KRW 205.58bn"
+   },
+   {
+    "label": "Subsidiary's total assets (2025 year-end)",
+    "value": "KRW 22.79bn (13.35% of parent's consolidated assets of KRW 170.68bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 23, 2026 (in cash)"
+   }
+  ],
+  "why_it_matters": "Business transfer filings like this generally indicate a subsidiary acquiring a specific operating business, such as customer relationships and operating know-how, typically to expand revenue in that line of business. Such transactions are usually reported to shareholders because of their size relative to the group's financials.",
+  "company_short": "HLB Pharmaceutical"
+ }
+}

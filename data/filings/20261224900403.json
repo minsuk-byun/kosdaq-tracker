@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900403",
+ "rcept_dt": "20261224",
+ "corp_code": "01139035",
+ "corp_name": "티에스아이",
+ "corp_name_eng": "TSI Co., Ltd.",
+ "stock_code": "277880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900403",
+ "summary": {
+  "headline": "TSI Co., Ltd. discloses KRW 34.3bn supply contract for battery mixing systems with US firm HL-GA",
+  "what_happened": "TSI Co., Ltd. filed a corrected disclosure of a single supply contract for secondary battery mixing systems with HL-GA Battery Company LLC, a US-based automotive battery maker, to supply to the United States. The contract was signed on May 29, 2024, with a contract period ending December 31, 2026, and the correction was made because the disclosure deferral period expired.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 34.3bn (USD 25,231,090)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "13.1%"
+   },
+   {
+    "label": "Recent revenue (2023 consolidated)",
+    "value": "KRW 261.1bn"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 40% interim, 20% interim, 10% balance"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required when a contract is large relative to a company's revenue, giving shareholders information on potential changes to future sales. Such contracts can be subject to changes in schedule, payment timing, or cancellation, so the disclosed period and terms are typically worth reviewing against the filing's own caveats.",
+  "company_short": "TSI Co., Ltd."
+ }
+}

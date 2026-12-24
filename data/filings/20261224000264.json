@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224000264",
+ "rcept_dt": "20261224",
+ "corp_code": "01755259",
+ "corp_name": "피스피스스튜디오",
+ "corp_name_eng": "PIECE PEACE STUDIO Co., Ltd.",
+ "stock_code": "0117P0",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000264",
+ "summary": {
+  "headline": "PIECE PEACE STUDIO to absorb wholly owned unit WHORLS via small merger; effective date moved to Dec 31, 2026",
+  "what_happened": "PIECE PEACE STUDIO Co., Ltd. decided to absorb its 100%-owned subsidiary WHORLS Co., Ltd. through a small-scale merger in which PIECE PEACE STUDIO survives and WHORLS is dissolved, with no new shares issued. This 2nd amended filing (Dec 24, 2026) changes the scheduled merger registration date from Dec 29, 2026 to Dec 31, 2026, due to consultations with relevant authorities. The merger is scheduled to take effect on Dec 28, 2026, with the merger date unchanged.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (PIECE PEACE STUDIO : WHORLS)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "WHORLS total assets (FY2025)",
+    "value": "KRW 1,132,273,327"
+   },
+   {
+    "label": "WHORLS revenue (FY2025)",
+    "value": "KRW 3,014,030,991"
+   },
+   {
+    "label": "WHORLS net loss (FY2025)",
+    "value": "KRW -388,620,159"
+   },
+   {
+    "label": "Scheduled merger registration date (revised)",
+    "value": "Dec 31, 2026 (previously Dec 29, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a small-scale merger with a wholly owned subsidiary typically involves no new share issuance and no change in shareholding, so existing shareholders generally are not diluted and do not gain appraisal (share purchase) rights under this structure. Such filings also commonly indicate a reorganization of group entities, and schedule changes like this one are usually administrative adjustments tied to regulatory coordination.",
+  "company_short": "PIECE PEACE STUDIO"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900423",
+ "rcept_dt": "20261224",
+ "corp_code": "01638387",
+ "corp_name": "케이지에이",
+ "corp_name_eng": "KGA CO., LTD",
+ "stock_code": "455180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900423",
+ "summary": {
+  "headline": "KGA CO., LTD: Supply contract for battery electrode equipment with Top Material, KRW 4.89bn, term extended to Jan 31, 2028",
+  "what_happened": "KGA CO., LTD filed a corrected disclosure for a single supply contract for secondary battery electrode process equipment, with domestic counterparty Top Material Co., Ltd. The contract period was extended, with the end date changed from Dec 31, 2026 to Jan 31, 2028, and the correction reason given as the contract period extension. The filing states the contract start date as Feb 6, 2026, and the contract value as KRW 4.89bn excluding VAT, equal to 9.51% of the most recent revenue figure of KRW 51.43bn.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 4.89bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.51%"
+   },
+   {
+    "label": "Most recent revenue (2024 year-end)",
+    "value": "KRW 51.43bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 6, 2026 to Jan 31, 2028"
+   },
+   {
+    "label": "Previous end date (as corrected)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type generally show the size and duration of a company's contracted orders and can indicate changes in expected future sales. Corrections to contract terms, such as period extensions, are typically disclosed so shareholders can see updated timing and any changes to the original agreement.",
+  "company_short": "KGA Co., Ltd."
+ }
+}

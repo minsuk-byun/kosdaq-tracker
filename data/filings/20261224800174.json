@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800174",
+ "rcept_dt": "20261224",
+ "corp_code": "00161116",
+ "corp_name": "HL D&I",
+ "corp_name_eng": "HL D&I HALLA CORPORATION",
+ "stock_code": "014790",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800174",
+ "summary": {
+  "headline": "HL D&I wins KRW 106.2bn construction contract for Changdong redevelopment project in Seoul",
+  "what_happened": "HL D&I signed a construction contract, classified as a construction order, with the Changdong Sinkeonyoung Village Street-Home Redevelopment Project Association for the Changdong Sinkeonyoung Village area in Dobong-gu, Seoul. The contract was signed on Dec 23, 2026, and the company will build the project; construction runs 36 months from the start of work. The filing states the contract is payment-after-sale (분양불) with no advance payment, and that the parties must agree on detailed conditions within 18 months, failing which the company may terminate the contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 106.2bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.74tn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "6.10%"
+   },
+   {
+    "label": "Construction period",
+    "value": "36 months from start of work"
+   },
+   {
+    "label": "Deadline for detailed agreement",
+    "value": "18 months from contract date"
+   }
+  ],
+  "why_it_matters": "Large construction contracts disclosed by Korean listed companies typically indicate new order backlog for the builder, which can affect future revenue visibility, though the amount and timing of revenue depend on project execution and contract terms. Conditions allowing termination or later modification, as stated in such filings, mean the final outcome may differ from the initially disclosed amount.",
+  "company_short": "HL D&I"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224900429",
+ "rcept_dt": "20261224",
+ "corp_code": "01638387",
+ "corp_name": "케이지에이",
+ "corp_name_eng": "KGA CO., LTD",
+ "stock_code": "455180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900429",
+ "summary": {
+  "headline": "KGA CO., LTD extends KRW 2.66bn battery electrode equipment supply contract to Mar 31, 2027",
+  "what_happened": "KGA CO., LTD filed a corrected disclosure on Dec 24, 2026 for a single supply contract for secondary battery electrode and assembly process equipment with TopMaterial Co., Ltd. The correction extends the contract end date from Jan 31, 2027 to Mar 31, 2027, with the original contract signed on Jan 21, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 2.66bn (excluding VAT)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.16%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 21, 2026 to Mar 31, 2027"
+   },
+   {
+    "label": "Previous contract end date",
+    "value": "Jan 31, 2027"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically update the terms of a previously disclosed deal, such as its period or amount, so shareholders can see the current status of the agreement. Such corrections are generally informational and their significance depends on the size of the contract relative to the company's revenue.",
+  "company_short": "KGA"
+ }
+}

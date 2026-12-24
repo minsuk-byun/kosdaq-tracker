@@ -7258,5 +7258,205 @@
   "est_dt": "19720122",
   "hm_url": "www.seondo.co.kr",
   "induty_code": "28123"
+ },
+ "01364297": {
+  "corp_name": "(주)코퍼스코리아",
+  "corp_name_eng": "COPUS KOREA Co., Ltd.",
+  "stock_code": "322780",
+  "corp_cls": "K",
+  "ceo_nm": "안형조, 이태성",
+  "est_dt": "20190401",
+  "hm_url": "-",
+  "induty_code": "591"
+ },
+ "01211889": {
+  "corp_name": "주식회사 이지스",
+  "corp_name_eng": "EGIS Co., Ltd",
+  "stock_code": "261520",
+  "corp_cls": "K",
+  "ceo_nm": "박광목",
+  "est_dt": "20010226",
+  "hm_url": "www.egiskorea.com/",
+  "induty_code": "58221"
+ },
+ "01368637": {
+  "corp_name": "(주)성원에너텍",
+  "corp_name_eng": "SUNGWON ENER TECH CO., LTD.",
+  "stock_code": "340930",
+  "corp_cls": "K",
+  "ceo_nm": "오윤호",
+  "est_dt": "20120405",
+  "hm_url": "www.youilet.com",
+  "induty_code": "29299"
+ },
+ "00128546": {
+  "corp_name": "삼천당제약(주)",
+  "corp_name_eng": "SAM CHUN DANG PHARM CO. LTD",
+  "stock_code": "000250",
+  "corp_cls": "K",
+  "ceo_nm": "전인석",
+  "est_dt": "19431229",
+  "hm_url": "www.scd.co.kr",
+  "induty_code": "212"
+ },
+ "00612294": {
+  "corp_name": "(주)피엔티",
+  "corp_name_eng": "PEOPLE & TECHNOLOGY, INC.",
+  "stock_code": "137400",
+  "corp_cls": "K",
+  "ceo_nm": "김준섭",
+  "est_dt": "20031230",
+  "hm_url": "www.epnt.co.kr",
+  "induty_code": "292"
+ },
+ "01257872": {
+  "corp_name": "에스프리즘 (주)",
+  "corp_name_eng": "S-Prism Co., Ltd.",
+  "stock_code": "288620",
+  "corp_cls": "K",
+  "ceo_nm": "홍성민, 홍문교 각자대표이사",
+  "est_dt": "20140228",
+  "hm_url": "www.s-fuelcell.com/",
+  "induty_code": "281"
+ },
+ "00405719": {
+  "corp_name": "아이크래프트(주)",
+  "corp_name_eng": "iCRAFTCo.,Ltd.",
+  "stock_code": "052460",
+  "corp_cls": "K",
+  "ceo_nm": "박우진, 서익수(각자 대표이사)",
+  "est_dt": "20000121",
+  "hm_url": "www.icraft21.com",
+  "induty_code": "620"
+ },
+ "01705573": {
+  "corp_name": "주식회사 유캐스트",
+  "corp_name_eng": "EUCAST Co., LTD",
+  "stock_code": "0175C0",
+  "corp_cls": "K",
+  "ceo_nm": "김재형",
+  "est_dt": "20110419",
+  "hm_url": "www.eu-cast.com",
+  "induty_code": "26429"
+ },
+ "00336817": {
+  "corp_name": "에이치엘비제약(주)",
+  "corp_name_eng": "HLB PHARMACEUTICAL CO., LTD.",
+  "stock_code": "047920",
+  "corp_cls": "K",
+  "ceo_nm": "박재형",
+  "est_dt": "19980423",
+  "hm_url": "www.hlbpharma.co.kr",
+  "induty_code": "70111"
+ },
+ "00377018": {
+  "corp_name": "(주)기가레인",
+  "corp_name_eng": "GIGALANE Co., Ltd.",
+  "stock_code": "049080",
+  "corp_cls": "K",
+  "ceo_nm": "김현제",
+  "est_dt": "20000131",
+  "hm_url": "www.gigalane.com",
+  "induty_code": "262"
+ },
+ "01638387": {
+  "corp_name": "케이지에이(주)",
+  "corp_name_eng": "KGA CO., LTD",
+  "stock_code": "455180",
+  "corp_cls": "K",
+  "ceo_nm": "김옥태",
+  "est_dt": "20171031",
+  "hm_url": "www.kga-i.com",
+  "induty_code": "29271"
+ },
+ "00556615": {
+  "corp_name": "모바일어플라이언스 주식회사",
+  "corp_name_eng": "MOBILE APPLIANCE, INC.",
+  "stock_code": "087260",
+  "corp_cls": "K",
+  "ceo_nm": "신욱호",
+  "est_dt": "20040416",
+  "hm_url": "www.mobileappliance.co.kr",
+  "induty_code": "582"
+ },
+ "01488320": {
+  "corp_name": "주식회사 필에너지",
+  "corp_name_eng": "PHILENERGY CO., LTD.",
+  "stock_code": "378340",
+  "corp_cls": "K",
+  "ceo_nm": "김광일",
+  "est_dt": "20200402",
+  "hm_url": "philenergy.co.kr",
+  "induty_code": "29299"
+ },
+ "00580199": {
+  "corp_name": "(주)메디톡스",
+  "corp_name_eng": "Medy-Tox Inc.",
+  "stock_code": "086900",
+  "corp_cls": "K",
+  "ceo_nm": "정현호",
+  "est_dt": "20000502",
+  "hm_url": "www.medytox.com",
+  "induty_code": "211"
+ },
+ "01307593": {
+  "corp_name": "(주)에이아이코리아",
+  "corp_name_eng": "AI Korea Co., Ltd.",
+  "stock_code": "364950",
+  "corp_cls": "K",
+  "ceo_nm": "안진호",
+  "est_dt": "20140822",
+  "hm_url": "www.aik.co.kr/",
+  "induty_code": "29271"
+ },
+ "00146296": {
+  "corp_name": "(주)일신석재",
+  "corp_name_eng": "ILSHIN STONE CO.,LTD",
+  "stock_code": "007110",
+  "corp_cls": "Y",
+  "ceo_nm": "조용철",
+  "est_dt": "19710226",
+  "hm_url": "www.ilshinstone.co.kr",
+  "induty_code": "466"
+ },
+ "00108746": {
+  "corp_name": "디케이엠이(주)",
+  "corp_name_eng": "DKME Co., Ltd.",
+  "stock_code": "015590",
+  "corp_cls": "Y",
+  "ceo_nm": "백부기, 이문두",
+  "est_dt": "19810930",
+  "hm_url": "www.dkme.com",
+  "induty_code": "29176"
+ },
+ "00159500": {
+  "corp_name": "(주)한국종합기술",
+  "corp_name_eng": "Korea Engineering Consultants Corp.",
+  "stock_code": "023350",
+  "corp_cls": "Y",
+  "ceo_nm": "김한영",
+  "est_dt": "19630309",
+  "hm_url": "www.kecc.co.kr",
+  "induty_code": "72121"
+ },
+ "00137809": {
+  "corp_name": "(주)신화다이나믹스",
+  "corp_name_eng": "SHIN HWA DYNAMICS CO.,LTD",
+  "stock_code": "001770",
+  "corp_cls": "Y",
+  "ceo_nm": "신종호",
+  "est_dt": "19560601",
+  "hm_url": "www.shinhwatp.co.kr",
+  "induty_code": "24199"
+ },
+ "00165343": {
+  "corp_name": "(주)혜인",
+  "corp_name_eng": "HAEIN CORPORATION",
+  "stock_code": "003010",
+  "corp_cls": "Y",
+  "ceo_nm": "원경희",
+  "est_dt": "19601017",
+  "hm_url": "www.haein.com",
+  "induty_code": "465"
  }
 }

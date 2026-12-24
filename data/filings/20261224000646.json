@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000646",
+ "rcept_dt": "20261224",
+ "corp_code": "00615723",
+ "corp_name": "MSDI",
+ "corp_name_eng": "MSDI Co.,Ltd",
+ "stock_code": "123010",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000646",
+ "summary": {
+  "headline": "MSDI Co.,Ltd issues 7th convertible bond, KRW 10.0bn, due Jan 5, 2030",
+  "what_happened": "MSDI Co.,Ltd's board decided on May 12, 2026 to issue its 7th unregistered, unguaranteed private convertible bond, with a total electronically registered value of KRW 10,001,000,000. The filing is a corrected version (amendment), which changed the issue amount, coupon rates, maturity and payment dates from the original May 12, 2026 filing, and the funds are designated for operating capital.",
+  "key_numbers": [
+   {
+    "label": "Total bond amount (corrected)",
+    "value": "KRW 10,001,000,000 (KRW 10.0bn)"
+   },
+   {
+    "label": "Coupon rate / maturity yield",
+    "value": "4.0% / 8.0% (YTM, quarterly compounding)"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 5, 2030"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 2,954 per share"
+   },
+   {
+    "label": "Conversion period",
+    "value": "Jan 5, 2028 to Dec 5, 2029"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 5, 2027"
+   }
+  ],
+  "why_it_matters": "Convertible bonds give holders the option to convert debt into new common shares, which can dilute existing shareholders' ownership if conversion occurs, and fixed-coupon debt adds to a company's repayment obligations. Corrections to such filings typically reflect changes in issue size, rates or timing that shareholders may wish to review in the full disclosure.",
+  "company_short": "MSDI"
+ }
+}

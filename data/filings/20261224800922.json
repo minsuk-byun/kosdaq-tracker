@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800922",
+ "rcept_dt": "20261224",
+ "corp_code": "01310269",
+ "corp_name": "IPARK현대산업개발",
+ "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+ "stock_code": "294870",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800922",
+ "summary": {
+  "headline": "IPARK Hyundai Development: Amended KRW 152.2bn apartment construction contract in Iksan, Jeonbuk",
+  "what_happened": "IPARK Hyundai Development amended a previously disclosed single supply contract for the Iksan Busong 4-district IPARK apartment construction project, with the contract amount revised from KRW 149.7bn to KRW 152.2bn and the contract period now ending on Dec 24, 2026. The counterparty is Sungwon Construction Co., Ltd., and the project covers 511 households across five apartment buildings of B2 to 20 floors plus ancillary facilities; the company stated the amendment reflects the completion of construction work.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (VAT included)",
+    "value": "KRW 152.2bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 149.7bn"
+   },
+   {
+    "label": "Share of recent revenue (per filing)",
+    "value": "4.6%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 19, 2024 to Dec 24, 2026"
+   },
+   {
+    "label": "Households in project",
+    "value": "511"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of large single supply or construction contracts are required disclosures that show the scale of a company's order backlog relative to its revenue. Amendments to such contracts typically reflect changes in contract value or schedule as projects progress, and shareholders usually read them as updates to previously disclosed orders rather than new business.",
+  "company_short": "IPARK Hyundai Development"
+ }
+}

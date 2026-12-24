@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800111",
+ "rcept_dt": "20261224",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800111",
+ "summary": {
+  "headline": "Kyeryong Construction revises Dongseon 2nd district redevelopment contract to KRW 123.15bn",
+  "what_happened": "Kyeryong Construction Industrial amended a single supply contract filed on Jan 15, 2026, changing the contract amount for the Dongseon 2nd District Housing Redevelopment Project in Seongbuk-gu, Seoul, from KRW 114.32bn to KRW 123.15bn. The contract is with the Dongseon 2nd District housing redevelopment association, covers 334 apartment units across 8 buildings, and is a construction award with payment on a progress-payment basis. The contract amount as a percentage of recent revenue was revised from 3.88% to 4.18%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 123.15bn"
+   },
+   {
+    "label": "Previous contract amount (incl. VAT)",
+    "value": "KRW 114.32bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue (revised)",
+    "value": "4.18%"
+   },
+   {
+    "label": "Recent revenue (end-2022 consolidated)",
+    "value": "KRW 2.95tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "42 months from actual construction start (demolition period separate)"
+   }
+  ],
+  "why_it_matters": "Supply contract filings in Korea disclose large contracts that can affect a construction company's order backlog and future revenue, and amendments to contract amounts are typically disclosed so investors can update their understanding of the size of the deal. Under Korean disclosure rules, such changes are reported because they may be material to investment decisions.",
+  "company_short": "Kyeryong Construction"
+ }
+}

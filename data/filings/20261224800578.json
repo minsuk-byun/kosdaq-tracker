@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800578",
+ "rcept_dt": "20261224",
+ "corp_code": "00146296",
+ "corp_name": "일신석재",
+ "corp_name_eng": "ILSHIN STONE CO.,LTD",
+ "stock_code": "007110",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800578",
+ "summary": {
+  "headline": "ILSHIN STONE signs KRW 4.49bn marble supply contract with NexPlan for Seoul project",
+  "what_happened": "ILSHIN STONE CO.,LTD signed a marble material supply contract with NexPlan Co., Ltd. on Dec 24, 2026, for delivery to the Eterno construction site in Apgujeong, Gangnam-gu, Seoul. The contract amount is KRW 4.49bn, excluding VAT, and the contract period runs from Dec 24, 2026 to Oct 31, 2027. Payment terms require 30% of the total amount within 7 days after signing, and the end date is the customer's requested delivery date, which may change.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 4.49bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.2%"
+   },
+   {
+    "label": "Recent revenue (end-2025 financial statements)",
+    "value": "KRW 54.5bn"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% of total amount within 7 days of signing"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Oct 31, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically made when a contract reaches a set size relative to a company's recent sales, giving shareholders information on the scale of a specific order. Such filings describe the contract's counterparty, scope, and payment terms, but they do not by themselves indicate future earnings.",
+  "company_short": "ILSHIN STONE"
+ }
+}

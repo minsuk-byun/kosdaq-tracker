@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900559",
+ "rcept_dt": "20261224",
+ "corp_code": "00302582",
+ "corp_name": "캐스텍코리아",
+ "corp_name_eng": "CASTEC KOREA CO.,LTD",
+ "stock_code": "071850",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900559",
+ "summary": {
+  "headline": "CASTEC KOREA revises supply contract value to KRW 58.49bn from KRW 90.37bn after contract period ends",
+  "what_happened": "CASTEC KOREA filed a corrected disclosure for its single-sales/supply contract for core parts for heavy equipment drive modules, with counterparty Motrol Co., Ltd. The contract period ran from Jan 1, 2019 to Dec 31, 2026, and the final supplied amount was KRW 58.49bn, below the originally disclosed contract amount of KRW 90.37bn. The company attributed the shortfall to reduced supply volumes, mainly at its Chinese subsidiary, due to a downturn in China's property market, COVID-19 lockdowns, and rising raw material prices.",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 90.37bn"
+   },
+   {
+    "label": "Revised (final) contract amount",
+    "value": "KRW 58.49bn"
+   },
+   {
+    "label": "Revised amount as % of recent revenue",
+    "value": "27.9%"
+   },
+   {
+    "label": "Original amount as % of recent revenue",
+    "value": "43.1%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2019 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts generally indicate that the actual value of a previously disclosed agreement differs from the original estimate, which can affect investors' view of expected revenue from that customer relationship. Shareholders typically review such revisions alongside the company's periodic reports to understand the impact on future sales.",
+  "company_short": "CASTEC Korea"
+ }
+}

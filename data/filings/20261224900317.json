@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900317",
+ "rcept_dt": "20261224",
+ "corp_code": "01488320",
+ "corp_name": "필에너지",
+ "corp_name_eng": "PHILENERGY CO., LTD.",
+ "stock_code": "378340",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900317",
+ "summary": {
+  "headline": "PHILENERGY discloses KRW 99.8bn supply contract for battery assembly equipment with Samsung SDI",
+  "what_happened": "PHILENERGY CO., LTD. filed a corrected disclosure for a single supply contract for 2차전지 (secondary battery) assembly equipment, with Samsung SDI as the counterparty and the United States as the supply region. The contract period ran from Nov 17, 2023 to Dec 25, 2026, and the filing states that 100% of the contract amount had been paid as of the correction date, Dec 24, 2026. The correction was made because the contract term had expired and the earlier disclosure delay was lifted.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 99.8bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "52.61%"
+   },
+   {
+    "label": "Recent revenue (2022, consolidated)",
+    "value": "KRW 189.7bn"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 13.3tn"
+   },
+   {
+    "label": "Payment status as of Dec 24, 2026",
+    "value": "100% received"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a contract relative to a company's recent revenue and its counterparty, which helps shareholders gauge the scale of a company's order book. A correction like this one, which lifts an earlier disclosure delay, typically provides additional details that were previously withheld.",
+  "company_short": "PHILENERGY"
+ }
+}

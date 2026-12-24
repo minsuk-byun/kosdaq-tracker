@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800929",
+ "rcept_dt": "20261224",
+ "corp_code": "00146232",
+ "corp_name": "일성건설",
+ "corp_name_eng": "ILSUNG CONSTRUCTION CO.,LTD",
+ "stock_code": "013360",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800929",
+ "summary": {
+  "headline": "Ilsung Construction wins KRW 24.3bn share of Yeongdeungpo drainage pump station contract",
+  "what_happened": "Ilsung Construction disclosed a supply contract for civil works on the Yeongdeungpo Sinkil rainwater pump station expansion and drainage improvement project, awarded by the Public Procurement Service for Yeongdeungpo-gu, Seoul. The company's share is KRW 24.3bn (excluding VAT), held through a joint venture in which it holds 51% and Hyeokseong Gongyoung holds 49%; the total contract value is KRW 47.7bn. The contract period runs from Feb 19, 2025 to Nov 14, 2028, and the filing states the contract date as Feb 19, 2025, with the company noting this is its first disclosure of the deal because the amended contract value now exceeds the disclosure threshold.",
+  "key_numbers": [
+   {
+    "label": "Company's share of contract amount",
+    "value": "KRW 24.3bn"
+   },
+   {
+    "label": "Total joint venture contract amount",
+    "value": "KRW 47.7bn"
+   },
+   {
+    "label": "Share of company's recent revenue",
+    "value": "5.37%"
+   },
+   {
+    "label": "Company's stake in joint venture",
+    "value": "51%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 19, 2025 to Nov 14, 2028"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically indicate new order backlog that may contribute to future revenue over the contract period, and they are required when a contract exceeds a set share of recent revenue. Contract terms such as amounts and schedules can change under the contract, as the filing itself notes.",
+  "company_short": "Ilsung Construction"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800412",
+ "rcept_dt": "20261224",
+ "corp_code": "00108746",
+ "corp_name": "DKME",
+ "corp_name_eng": "DKME Co., Ltd.",
+ "stock_code": "015590",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800412",
+ "summary": {
+  "headline": "DKME wins overseas plant equipment contract worth KRW 7.5bn from Elessent Clean Technologies",
+  "what_happened": "DKME Co., Ltd. announced on Dec 24, 2026 that it signed a supply contract for chemical plant equipment (화공 플랜트 기자재) with Elessent Clean Technologies, classified as a construction contract win for an overseas market. The contract runs from Dec 24, 2026 to Mar 23, 2028, with payment made as construction progresses and an advance payment included.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 7.5bn (7,500,878,640 won)"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 133.4bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.62%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Mar 23, 2028"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea generally inform shareholders about a company's new order intake and its scale relative to recent revenue. Contract amounts are often subject to change during project execution, as the filing itself notes.",
+  "company_short": "DKME"
+ }
+}

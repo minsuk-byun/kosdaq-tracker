@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800396",
+ "rcept_dt": "20261224",
+ "corp_code": "00159500",
+ "corp_name": "한국종합기술",
+ "corp_name_eng": "Korea Engineering Consultants Corp.",
+ "stock_code": "023350",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800396",
+ "summary": {
+  "headline": "Korea Engineering Consultants wins KRW 35.7bn EPC contract for Yangju fuel cell power project",
+  "what_happened": "Korea Engineering Consultants Corp. disclosed on Dec 24, 2026 that it signed a construction contract (EPC) for the Yangju Yongam fuel cell power generation project in Yangju, Gyeonggi-do, with its wholly-owned subsidiary Yangju Yongam Energy Co., Ltd., which was established for this project. The contract period runs from Jan 1, 2027 to Mar 31, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 35.74bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 412.91bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "8.66%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Mar 31, 2028"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required when a contract exceeds a set share of a company's revenue, giving shareholders information on new orders. Contract amounts and periods can be revised as projects progress, so the disclosed figures are not necessarily final.",
+  "company_short": "Korea Engineering Consultants"
+ }
+}

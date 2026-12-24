@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800456",
+ "rcept_dt": "20261224",
+ "corp_code": "00125150",
+ "corp_name": "SGC에너지",
+ "corp_name_eng": "SGC Energy Co.,Ltd.",
+ "stock_code": "005090",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800456",
+ "summary": {
+  "headline": "SGC Energy extends REC supply contract with S-Power to 2046; value revised to KRW 467bn",
+  "what_happened": "SGC Energy filed a corrected disclosure for its single supply contract for renewable energy certificate (REC) sales with S-Power Co., Ltd. The contract period is extended from December 31, 2036 to December 31, 2046, and the contract amount is revised upward from KRW 199bn to KRW 467bn, reflecting the period extension and an increase in supply volume. The change agreement was signed on Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 467bn (previously KRW 199bn)"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "24.6% (previously 10.5%)"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Dec 31, 2046 (previously Dec 31, 2036)"
+   },
+   {
+    "label": "Original contract date",
+    "value": "May 24, 2022"
+   },
+   {
+    "label": "Change agreement date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts in Korea generally signal a change in previously disclosed contract value, term, or volume, which can affect shareholders' expectations about a company's future revenue visibility. Contract values in such filings may also change with government-published reference prices, so the stated totals are not necessarily fixed.",
+  "company_short": "SGC Energy"
+ }
+}

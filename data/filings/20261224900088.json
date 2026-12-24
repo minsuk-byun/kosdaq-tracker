@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900088",
+ "rcept_dt": "20261224",
+ "corp_code": "00351579",
+ "corp_name": "비트플래닛",
+ "corp_name_eng": "BITPLANET Co.,Ltd.",
+ "stock_code": "049470",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결              (자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900088",
+ "summary": {
+  "headline": "BITPLANET signs KRW 2.36bn IT equipment maintenance contract with National Election Commission",
+  "what_happened": "On Dec 23, 2026, BITPLANET Co.,Ltd. signed a long-term contract to provide IT equipment and office PC maintenance services for 2027 to 2028 with the National Election Commission (중앙선거관리위원회). The fixed contract amount is KRW 2.36bn (excluding VAT), and the contract period for this first-stage agreement runs from Jan 1, 2027 to Dec 31, 2027, with a second-stage contract expected to follow at the end of the first.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 2.36bn"
+   },
+   {
+    "label": "Recent revenue (2025, standalone) and ratio",
+    "value": "KRW 24.84bn; 9.49% of revenue"
+   },
+   {
+    "label": "Company's allocated share of total contract",
+    "value": "approx. 80.00%"
+   },
+   {
+    "label": "Total contract amount (incl. VAT)",
+    "value": "KRW 3.24bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Disclosures of supply contracts in Korea typically report the size of a new order relative to recent revenue, which helps shareholders gauge its potential impact on business scale. The filing notes that amounts and terms may change as the project progresses.",
+  "company_short": "BITPLANET"
+ }
+}

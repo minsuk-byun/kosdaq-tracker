@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900733",
+ "rcept_dt": "20261224",
+ "corp_code": "01368637",
+ "corp_name": "성원에너텍",
+ "corp_name_eng": "SUNGWON ENER TECH CO., LTD.",
+ "stock_code": "340930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900733",
+ "summary": {
+  "headline": "SUNGWON ENER TECH amends KRW 3.69bn battery equipment supply contract with VERKOR (France)",
+  "what_happened": "SUNGWON ENER TECH CO., LTD. filed a corrected report on its single supply contract for 2차전지 assembly-process manufacturing equipment, revising the confirmed contract amount from KRW 6.10bn to KRW 3.69bn to reflect the contract period ending. The counterparty is VERKOR, the contract runs from Jun 5, 2024 to Dec 31, 2026, and the company states that as of the correction date 60.5% of the contract price (EUR 2,470,215.00) had been received.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount (previously KRW 6.10bn)",
+    "value": "KRW 3.69bn"
+   },
+   {
+    "label": "Share of recent revenue (2023 consolidated) as stated",
+    "value": "9.58%"
+   },
+   {
+    "label": "Recent revenue (2023 consolidated)",
+    "value": "KRW 38.51bn"
+   },
+   {
+    "label": "Payments received as of correction date",
+    "value": "60.5% (EUR 2,470,215.00)"
+   },
+   {
+    "label": "Contract amount in EUR",
+    "value": "EUR 4,083,000.00"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update the reported contract value or performance status after the contract period or changes in execution, so investors usually compare the revised figures with the original filing to understand the current scope and progress of the deal. The counterparty's identity is withheld until the disclosure deferral period ends, which is a standard confidentiality arrangement for such contracts.",
+  "company_short": "SUNGWON ENER TECH"
+ }
+}

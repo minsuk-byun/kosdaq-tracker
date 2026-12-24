@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800171",
+ "rcept_dt": "20261224",
+ "corp_code": "00165343",
+ "corp_name": "혜인",
+ "corp_name_eng": "HAEIN CORPORATION",
+ "stock_code": "003010",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800171",
+ "summary": {
+  "headline": "HAEIN CORPORATION signs KRW 29.49bn supply contract for Kamsquare Ansan DC with Kakao Enterprise",
+  "what_happened": "On Dec 23, 2026, HAEIN CORPORATION entered into a supply contract for the Kamsquare Ansan DC delivery project with Kakao Enterprise Corporation, covering Seongok-dong, Danwon-gu, Ansan-si, Gyeonggi-do. The contract period runs from Dec 23, 2026 to Feb 28, 2029, and the contract amount is KRW 29.49bn (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 29.49bn"
+   },
+   {
+    "label": "Recent revenue (2025, K-IFRS)",
+    "value": "KRW 241.71bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "12.20%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 23, 2026 to Feb 28, 2029"
+   }
+  ],
+  "why_it_matters": "Single supply contracts of this kind in Korea are disclosed under exchange rules so shareholders can see significant new orders relative to a company's sales. Payment terms and amounts may change as the project progresses, so the filing's figures are subject to revision.",
+  "company_short": "HAEIN Corporation"
+ }
+}

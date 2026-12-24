@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900566",
+ "rcept_dt": "20261224",
+ "corp_code": "00105466",
+ "corp_name": "KCC건설",
+ "corp_name_eng": "KCC ENGINEERING & CONSTRUCTION CO., LTD.",
+ "stock_code": "021320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900566",
+ "summary": {
+  "headline": "KCC Engineering & Construction amends KRW 224.9bn railway works contract with National Rail Infrastructure Agency",
+  "what_happened": "KCC Engineering & Construction Co., Ltd. filed a corrected disclosure for a single supply contract, stating that a change agreement was concluded and the contract amount was revised from KRW 218.8bn to KRW 224.9bn. The contract is for the Gangneung–Jeonjin railway construction, Section 5 subgrade works, with the National Rail Infrastructure Agency as counterparty. The contract period runs from Sep 2, 2024 to Dec 4, 2029, and payments are made as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 224.9bn (previously KRW 218.8bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "11.78% (previously 11.46%)"
+   },
+   {
+    "label": "Recent revenue (2023, standalone)",
+    "value": "KRW 1.91tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 2, 2024 to Dec 4, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Sep 2, 2024"
+   }
+  ],
+  "why_it_matters": "Disclosures of large supply or construction contracts in Korea let shareholders see the size of a company's order backlog relative to its revenue. Amendments to contract values can reflect changes in scope or price under the contract terms, and the filing notes that amounts and periods may change under the construction agreement.",
+  "company_short": "KCC Engineering & Construction"
+ }
+}

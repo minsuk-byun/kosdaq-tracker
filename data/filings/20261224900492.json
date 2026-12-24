@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900492",
+ "rcept_dt": "20261224",
+ "corp_code": "00377018",
+ "corp_name": "기가레인",
+ "corp_name_eng": "GIGALANE Co., Ltd.",
+ "stock_code": "049080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900492",
+ "summary": {
+  "headline": "GIGALANE amends Papua New Guinea telecom equipment supply deal to KRW 1.93bn",
+  "what_happened": "GIGALANE Co., Ltd. filed a correction to its earlier single supply contract disclosure for telecom equipment delivery to Paralle Wireless, supplied to Papua New Guinea, citing a customer request to change delivery amounts and schedule. The contract amount was revised from KRW 3.62bn to KRW 1.93bn, and the contract period end date was moved from Dec 31, 2026 to Jan 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 1.93bn (previously KRW 3.62bn)"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "4.8% (previously 9.0%)"
+   },
+   {
+    "label": "Contract period end date (revised)",
+    "value": "Jan 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Original contract date",
+    "value": "Apr 17, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "60 days after delivery; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures and corrections of this kind generally show a company's order volume and revenue exposure to specific customers, and a downward revision typically indicates a reduced expected revenue contribution from that deal. Shareholders in Korea usually monitor such amendments for changes in the timing and size of expected sales.",
+  "company_short": "GIGALANE"
+ }
+}

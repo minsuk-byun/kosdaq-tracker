@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900715",
+ "rcept_dt": "20261224",
+ "corp_code": "00843900",
+ "corp_name": "육일씨엔에쓰",
+ "corp_name_eng": "RYUK-IL C&S., Ltd.",
+ "stock_code": "191410",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900715",
+ "summary": {
+  "headline": "RYUK-IL C&S. to take KRW 2.79bn stake in subsidiary Combus Tech via debt-to-equity swap",
+  "what_happened": "RYUK-IL C&S. Ltd.'s board approved on Dec 24, 2026 the acquisition of 278,776 new shares of its subsidiary Combus Tech Co., Ltd. through a debt-to-equity swap, offsetting a KRW 2.79bn loan principal against the subscription payment for a rights offering. The acquisition is intended to improve the subsidiary's financial structure, and the scheduled acquisition date is Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 2.79bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "278,776 shares"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "92.93%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "10.76%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "4.98%"
+   }
+  ],
+  "why_it_matters": "Debt-to-equity swaps between a parent company and its subsidiary are generally used to restructure the subsidiary's balance sheet by converting loans into equity, which can affect the parent's recorded investment and loan receivables. Such filings are typically disclosed for transparency about intra-group financing and capital changes; the final share count may change depending on the subsidiary's rights offering results.",
+  "company_short": "RYUK-IL C&S."
+ }
+}

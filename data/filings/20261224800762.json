@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800762",
+ "rcept_dt": "20261224",
+ "corp_code": "00106313",
+ "corp_name": "금호건설",
+ "corp_name_eng": "KUMHO Engineering & Construction Co., Ltd.",
+ "stock_code": "002990",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800762",
+ "summary": {
+  "headline": "KUMHO Engineering & Construction wins KRW 369bn Jamsil sports and MICE complex contract",
+  "what_happened": "KUMHO Engineering & Construction signed a supply contract on Dec 24, 2026, for public-private construction of the Jamsil Sports and MICE complex in the Seoul International Exchange Complex District, with counterparty Jamsil MICE Co., Ltd. The project covers a total of 99万㎡ gross floor area (about 99 hundred thousand square metres per the filing) including exhibition and convention facilities, a baseball stadium and a hotel, and the company's contract amount represents its 10% construction stake in the total project value of KRW 3.69tn (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share)",
+    "value": "KRW 369bn (excl. VAT)"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 3.69tn (excl. VAT)"
+   },
+   {
+    "label": "Company construction stake",
+    "value": "10%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "18.28%"
+   },
+   {
+    "label": "Construction period",
+    "value": "62 months from actual start of construction"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures like this generally indicate new order backlog for a construction company, which can affect future revenue. Amounts and periods may change during execution due to design changes or other project modifications, as the filing notes.",
+  "company_short": "KUMHO Engineering & Construction"
+ }
+}

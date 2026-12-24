@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000530",
+ "rcept_dt": "20261224",
+ "corp_code": "00128546",
+ "corp_name": "삼천당제약",
+ "corp_name_eng": "SAM CHUN DANG PHARM CO. LTD",
+ "stock_code": "000250",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(신주인수권부사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530",
+ "summary": {
+  "headline": "Sam Chun Dang Pharm issues KRW 7bn no-coupon stock-warrant bonds, due Jan 22, 2030",
+  "what_happened": "On Dec 24, 2026, Sam Chun Dang Pharm's board resolved to issue its 7th series of unsecured, private-placement, non-detachable bonds with stock purchase warrants, with a total face value of KRW 7bn. The bonds carry a 0.0% coupon and a 1.0% guaranteed maturity yield, mature on Jan 22, 2030, and the warrants can be exercised at KRW 191,265 per share from Jan 23, 2028 to Dec 22, 2029. The sole subscriber is Meridian Won Asset Management, and the proceeds are designated for operating funds for clinical costs of a high-dose Eylea biosimilar.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Warrant exercise price",
+    "value": "KRW 191,265 per share"
+   },
+   {
+    "label": "Number of shares issuable on exercise",
+    "value": "36,598 shares"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 22, 2030"
+   },
+   {
+    "label": "Guaranteed maturity yield",
+    "value": "1.0% per year"
+   },
+   {
+    "label": "Remaining articles-of-incorporation issuance limit after this and series 6 issuance",
+    "value": "KRW 2bn"
+   }
+  ],
+  "why_it_matters": "Stock-warrant bonds give bondholders the option to buy new shares at a preset price, so exercise can add new shares and dilute existing shareholders' stakes. Such filings also typically signal that a company is raising funds through a structure whose terms depend on future share prices and exercise decisions.",
+  "company_short": "Sam Chun Dang Pharm"
+ }
+}

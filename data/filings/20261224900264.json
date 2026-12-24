@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224900264",
+ "rcept_dt": "20261224",
+ "corp_code": "00133876",
+ "corp_name": "세보엠이씨",
+ "corp_name_eng": "SEBO MANUFACTURING ENGINEERING CORPORATION",
+ "stock_code": "011560",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900264",
+ "summary": {
+  "headline": "SEBO M&E wins KRW 87.6bn Yongin piping contract from SK Ecoplant, 12.2% of revenue",
+  "what_happened": "SEBO Manufacturing Engineering Corporation signed a single supply contract for the Yongin pipe construction project 2, with a fixed contract value of KRW 87.6bn excluding VAT. The counterparty is SK Ecoplant Co., Ltd., and the contract period runs from Dec 8, 2026 to Nov 30, 2027, with the contract dated Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 87.55bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "12.23%"
+   },
+   {
+    "label": "Company recent revenue (2025 consolidated)",
+    "value": "KRW 715.79bn"
+   },
+   {
+    "label": "Counterparty recent revenue (2025 consolidated)",
+    "value": "KRW 12.19tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 8, 2026 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically material orders that can indicate near-term revenue visibility for the supplier and may be reported when they exceed a set share of recent sales. Shareholders generally look at the contract size relative to revenue and the schedule over which it will be recognized.",
+  "company_short": "SEBO M&E"
+ }
+}

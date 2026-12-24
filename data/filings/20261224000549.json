@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224000549",
+ "rcept_dt": "20261224",
+ "corp_code": "00528791",
+ "corp_name": "제일엠앤에스",
+ "corp_name_eng": "JEIL M&S CO., LTD",
+ "stock_code": "412540",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000549",
+ "summary": {
+  "headline": "Jeil M&S to issue 145,287,528 new shares to creditors via debt-to-equity swap, KRW 500 per share",
+  "what_happened": "On Oct 8, 2026, Jeil M&S's board resolved a third-party allotment rights offering of 145,287,528 common shares at KRW 500 per share, with a par value of KRW 500. The shares are issued as part of the court-approved rehabilitation plan to convert secured and unsecured rehabilitation claims into equity, and the filing states no new cash payment is received. This December 24, 2026 amendment changes the expected listing date of the new shares from Dec 30, 2026 to Jan 7, 2027.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "145,287,528"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Shares outstanding before issue",
+    "value": "20,600,665"
+   },
+   {
+    "label": "Revised expected listing date",
+    "value": "Jan 7, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Largest allottee",
+    "value": "Industrial Bank of Korea: 22,298,787 shares"
+   }
+  ],
+  "why_it_matters": "Third-party allotments tied to debt-to-equity conversions in court-supervised rehabilitation typically increase the number of outstanding shares, which can dilute existing shareholders' stakes and reduce per-share metrics, while the creditors receive equity in place of repayment. Changes to the expected listing date, as in this amendment, usually reflect court or administrative procedures and mean the new shares are not yet tradable on the stated date.",
+  "company_short": "Jeil M&S"
+ }
+}

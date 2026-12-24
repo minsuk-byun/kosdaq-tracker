@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261224800881",
+ "rcept_dt": "20261224",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800881",
+ "summary": {
+  "headline": "Dongbu Corporation wins KRW 321bn SK hynix Yongin Y2 substation construction contract",
+  "what_happened": "On Dec 24, 2026, Dongbu Corporation signed a single supply contract for construction works on SK hynix's Yongin Y2 production support facilities and a 345kV substation, located in Wonsam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do. The contract period runs from Feb 1, 2027 to Jun 30, 2031, with payment on a progress-payment basis and an advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 321.3bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "18.27% (recent revenue KRW 1,758.6bn, 2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 1, 2027 to Jun 30, 2031"
+   },
+   {
+    "label": "Contract (award) date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed in Korea are typically reported so shareholders can gauge the size of a company's new order backlog relative to its revenue; the filing notes that project details may change as work proceeds.",
+  "company_short": "Dongbu Corporation"
+ }
+}

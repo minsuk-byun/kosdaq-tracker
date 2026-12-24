@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261224800137",
+ "rcept_dt": "20261224",
+ "corp_code": "00146232",
+ "corp_name": "일성건설",
+ "corp_name_eng": "ILSUNG CONSTRUCTION CO.,LTD",
+ "stock_code": "013360",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800137",
+ "summary": {
+  "headline": "Ilsung Construction amends school construction contract to KRW 85.6bn (18.5% of sales)",
+  "what_happened": "Ilsung Construction Co., Ltd. filed a corrected disclosure for a single construction supply contract, a public works contract for a new school facility (2 floors, total floor area 9,187㎡) in Pyeongtaek, Gyeonggi-do, with the Armed Forces Financial Management Corps as counterparty. The contract amount was revised from KRW 72,997,671,940 to KRW 85,605,946,380 (VAT included), and the disclosure cites a change contract as the reason for the correction. The contract period runs from Apr 11, 2023 to Mar 28, 2027, with payment made monthly based on construction progress.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (VAT incl.)",
+    "value": "KRW 85.6bn"
+   },
+   {
+    "label": "Previously reported contract amount",
+    "value": "KRW 73.0bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales (as corrected)",
+    "value": "18.50%"
+   },
+   {
+    "label": "Recent sales basis (contract table)",
+    "value": "KRW 462.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 11, 2023 to Mar 28, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a correction to a major supply contract typically reflects a revision to the contract value or terms after the original filing, and such changes can affect the reported size of a company's order backlog. Investors generally look at these filings to understand revisions to expected future construction revenue, though amounts can change with project progress and client budgets.",
+  "company_short": "Ilsung Construction"
+ }
+}

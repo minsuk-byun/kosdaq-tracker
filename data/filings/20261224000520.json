@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261224000520",
+ "rcept_dt": "20261224",
+ "corp_code": "00128546",
+ "corp_name": "삼천당제약",
+ "corp_name_eng": "SAM CHUN DANG PHARM CO. LTD",
+ "stock_code": "000250",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520",
+ "summary": {
+  "headline": "Sam Chun Dang Pharm issues KRW 10bn 5th convertible bond to Jane Street, funding Eylea biosimilar trial",
+  "what_happened": "On Dec 24, 2026, Sam Chun Dang Pharm's board resolved to issue its 5th series of unregistered, unsecured private convertible bonds with a total face value of KRW 10bn, placed with Jane Street Global Trading, LLC, a foreign institutional investor. The bonds carry a 0.0% coupon and a 1.0% maturity yield, mature on Jan 5, 2030, and are convertible into common shares at KRW 191,265 per share from Jan 6, 2028 to Dec 5, 2029. The proceeds are designated as operating funds for clinical costs of a high-dose Eylea biosimilar.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 191,265"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "52,283 shares (0.22% of total shares)"
+   },
+   {
+    "label": "Maturity redemption amount",
+    "value": "103.0301% of face value"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 5, 2027"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 5, 2030"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders if the bonds are converted into new shares, and the conversion price and timing determine how much dilution may occur. Investors typically review the conversion terms, transfer restrictions and any concurrent securities issuances disclosed in the filing.",
+  "company_short": "Sam Chun Dang Pharm"
+ }
+}
