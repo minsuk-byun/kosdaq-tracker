@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228000522",
+ "rcept_dt": "20261228",
+ "corp_code": "00475718",
+ "corp_name": "이엠앤아이",
+ "corp_name_eng": "EMnI Co., Ltd.",
+ "stock_code": "083470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000522",
+ "summary": {
+  "headline": "EMnI Co., Ltd. decides KRW 3bn third-party rights offering at KRW 818 per share",
+  "what_happened": "On Dec 23, 2026, EMnI Co., Ltd.'s board resolved a third-party allotment rights offering of 3,667,481 common shares, to be issued at a confirmed price of KRW 818 per share, which is a 10% discount to a reference price of KRW 908. The offering is a small public offering below KRW 3bn, conducted without a securities registration statement, and the proceeds are earmarked as operating funds for raw material purchases and labor costs. The filing is a correction of an earlier version dated Dec 23, 2026, which updated the share count, issue price, and reference price after the confirmed issue price was determined.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "3,667,481 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 818"
+   },
+   {
+    "label": "Reference price",
+    "value": "KRW 908"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "10%"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 2,999,999,458 (approx. KRW 3bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders, which can dilute existing shareholders' ownership percentage and may affect the share price relative to its prior level. Shareholders typically review the issue price discount, the stated use of funds, and whether pre-emptive rights were waived under the company's articles of incorporation.",
+  "company_short": "EMnI"
+ }
+}

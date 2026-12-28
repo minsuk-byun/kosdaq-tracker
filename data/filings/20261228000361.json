@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000361",
+ "rcept_dt": "20261228",
+ "corp_code": "01274310",
+ "corp_name": "이오플로우",
+ "corp_name_eng": "EOFlow Co., Ltd.",
+ "stock_code": "294090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000361",
+ "summary": {
+  "headline": "EOFlow issues KRW 3bn private convertible bond (7th series), convertible into 1,000,000 shares at KRW 3,000",
+  "what_happened": "EOFlow Co., Ltd. filed a corrected report on its decision to issue the 7th series of unsecured, private, bearer convertible bonds (bond-type hybrid securities), with a total registered amount of KRW 3bn, changed from KRW 10bn. The corrected filing moves the maturity date to Jan 7, 2057, the subscription and payment dates to Jan 8, 2027, and the conversion period start to Jan 8, 2028, all following the change in payment timing; the bonds are to be sold to (주)인문고전 and the proceeds are designated for operating funds.",
+  "key_numbers": [
+   {
+    "label": "Total bond amount (corrected)",
+    "value": "KRW 3bn (previously KRW 10bn)"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 3,000 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "1,000,000 common shares (1.98% of total shares)"
+   },
+   {
+    "label": "Coupon / guaranteed yield to maturity",
+    "value": "0.0% coupon; 5.00% compounded yield to maturity guaranteed"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 7, 2057"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can lead to dilution of existing shareholders' stakes if the bonds are later converted into new shares, and their terms (conversion price, coupon, maturity) determine how much potential dilution may occur. Corrections to such filings typically concern changes to payment or schedule details that affect when these terms take effect.",
+  "company_short": "EOFlow"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900459",
+ "rcept_dt": "20261228",
+ "corp_code": "01344363",
+ "corp_name": "다원넥스뷰",
+ "corp_name_eng": "DAWON NEXVIEW CO.,LTD.",
+ "stock_code": "323350",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900459",
+ "summary": {
+  "headline": "Dawon NexView signs KRW 3.87bn supply contract for pLSMB HSB-D Line Up equipment with WIN FAITH TRADING",
+  "what_happened": "Dawon NexView Co., Ltd. signed a single supply contract to supply pLSMB HSB-D Line Up equipment to WIN FAITH TRADING LIMITED, a trading company, for delivery in China. The contract was dated Dec 28, 2026, with a stated period from Dec 28, 2026 to Jul 30, 2027, and the payment terms call for a 30% advance, 60% interim payment and 10% balance.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.87bn (USD 2,899,000)"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "14.37%"
+   },
+   {
+    "label": "Recent revenue (2025 financial statements)",
+    "value": "KRW 26.94bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jul 30, 2027"
+   },
+   {
+    "label": "Exchange rate applied (USD/KRW)",
+    "value": "1,335.40"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a company's new sales commitments, typically shown against recent revenue to indicate their relative size. The stated period and delivery schedule may change during performance, as the filing notes.",
+  "company_short": "Dawon NexView"
+ }
+}

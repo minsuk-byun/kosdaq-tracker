@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900754",
+ "rcept_dt": "20261228",
+ "corp_code": "01182578",
+ "corp_name": "DH오토리드",
+ "corp_name_eng": "DH AUTOLEAD Co.,Ltd.",
+ "stock_code": "290120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900754",
+ "summary": {
+  "headline": "DH AUTOLEAD declares annual cash dividend of KRW 100 per share (KRW 1.58bn total)",
+  "what_happened": "DH AUTOLEAD's board approved a year-end cash dividend of KRW 100 per common share, with a total payout of KRW 1,582,517,700, for fiscal year 2026, with a record date of Dec 31, 2026. The filing is a correction that updated the market-value dividend yield to 5.7% for common shares, which was calculated from the average closing price over the prior week on KOSDAQ; the dividend remains subject to approval at the annual general meeting and possible changes from the external audit.",
+  "key_numbers": [
+   {
+    "label": "Cash dividend per common share",
+    "value": "KRW 100"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 1.58bn"
+   },
+   {
+    "label": "Market-value dividend yield (common shares)",
+    "value": "5.7%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares issued",
+    "value": "15,825,177 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend declaration generally means shareholders of record on the stated date are entitled to the per-share payment once it is approved at the shareholders' meeting, and the figures may still change before approval. A market-value dividend yield is typically disclosed to help investors compare the payout against recent share prices.",
+  "company_short": "DH AUTOLEAD"
+ }
+}

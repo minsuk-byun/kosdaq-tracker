@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900552",
+ "rcept_dt": "20261228",
+ "corp_code": "01137295",
+ "corp_name": "프리시젼바이오",
+ "corp_name_eng": "Precision Biosensor Inc.",
+ "stock_code": "335810",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900552",
+ "summary": {
+  "headline": "Precision Biosensor discloses amended KRW 1.17bn immunodiagnostic supply contract with US firm",
+  "what_happened": "Precision Biosensor filed a correction to its supply contract disclosure, stating the contract period ended and the amount changed due to contract performance. The contract covers immunodiagnostic test equipment supply to a US-based in-vitro diagnostics company, running from Feb 25, 2021 to Dec 31, 2026, with the confirmed contract amount now stated at KRW 1,171,273,860 (previously shown as KRW 3,160,885,946 confirmed plus KRW 319,591,054 conditional, totaling KRW 3,480,477,000).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 1,171,273,860 (approx. KRW 1.17bn)"
+   },
+   {
+    "label": "Total contract amount (previously filed)",
+    "value": "KRW 3,480,477,000 (approx. KRW 3.48bn)"
+   },
+   {
+    "label": "Share of recent revenue (as filed)",
+    "value": "18.88%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 25, 2021 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract amount in USD (total)",
+    "value": "USD 3,135,000"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract is large relative to revenue, and corrections like this typically reflect changes in contract amounts or terms after performance. Shareholders generally use these filings to understand a company's order flow and revenue visibility.",
+  "company_short": "Precision Biosensor"
+ }
+}

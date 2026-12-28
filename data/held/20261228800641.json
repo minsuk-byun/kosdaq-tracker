@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228800641",
+ "rcept_dt": "20261228",
+ "corp_code": "00161116",
+ "corp_name": "HL D&I",
+ "corp_name_eng": "HL D&I HALLA CORPORATION",
+ "stock_code": "014790",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800641",
+ "text": "HL D&I/단일판매ㆍ공급계약체결/(2026.12.28)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-28\n1. 정정관련 공시서류\n단일판매ㆍ공급계약 체결\n2. 정정관련 공시서류제출일\n2025-12-19\n3. 정정사유\n계약금액 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역\n계약금액(원): 92,089,710,584 매출액대비(%):4.79\n계약금액(원): 95,965,448,384 매출액대비(%):5.00\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 153,467백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n고속국도 제400호선 김포~파주간 건설공사(제4공구)\n2. 계약내역\n계약금액(원)\n95,965,448,384\n최근매출액(원)\n1,920,605,104,866\n매출액대비(%)\n5.00\n대규모법인여부\n해당\n3. 계약상대\n한국도로공사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n경기도 파주시 야동동~월롱면 위전리 일원\n5. 계약기간\n시작일\n2019-02-27\n종료일\n2027-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2019-02-27\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "HL D&I Halla: amended KRW 96bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "HL D&I Halla Corporation filed a corrected report on Dec 28, 2026 for a public works contract with Korea Expressway Corporation to build part 4 of the Gimpo–Paju section of Highway No. 400. The amendment changed the contract amount from KRW 92.09bn to KRW 95.97bn, which the filing states is 5.00% of recent revenue; the reason given is a change in contract amount. The contract period runs from Feb 27, 2019 to Dec 31, 2027, with no advance payment and payment on progress billing.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 95.97bn (previously KRW 92.09bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.00% (previously 4.79%)"
+   },
+   {
+    "label": "Total project amount (VAT included)",
+    "value": "KRW 159.93bn"
+   },
+   {
+    "label": "Company's share of total project",
+    "value": "60%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 27, 2019 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea are typically required when a contract is large relative to a company's revenue, and amendments to amounts or conditions are disclosed so shareholders can track changes in expected business volume. Contract amounts in public works may change under the terms of the construction agreement.",
+  "company_short": "HL D&I Halla"
+ },
+ "held_reasons": [
+  "number not in source: 159.93bn"
+ ]
+}

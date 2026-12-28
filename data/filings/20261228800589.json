@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228800589",
+ "rcept_dt": "20261228",
+ "corp_code": "00145437",
+ "corp_name": "아센디오",
+ "corp_name_eng": "Ascendio Co., Ltd.",
+ "stock_code": "012170",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800589",
+ "summary": {
+  "headline": "Ascendio signs KRW 520m cosmetics supply contract with global beauty distributor",
+  "what_happened": "Ascendio Co., Ltd. disclosed a single supply contract for cosmetics to a global beauty distributor, with sales to overseas regions. The contract period runs from Dec 24, 2026 to Jun 23, 2027, and the contract was signed on Dec 24, 2026. The counterparty and main contract terms are withheld at the counterparty's request for trade-secret protection.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 520m (KRW 519,731,721; USD 388,381.20)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "8.78% of recent sales (recent sales KRW 5.92bn, based on FY2025 consolidated statements)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Jun 23, 2027"
+   },
+   {
+    "label": "FX rate applied",
+    "value": "KRW 1,338.20 per USD"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules are typically reported when their size exceeds a set share of a company's recent sales, giving shareholders visibility into order flow. Contract amounts and timing can change as projects progress, so filings like this are usually read as a snapshot rather than a final figure.",
+  "company_short": "Ascendio"
+ }
+}

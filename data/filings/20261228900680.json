@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900680",
+ "rcept_dt": "20261228",
+ "corp_code": "01237540",
+ "corp_name": "이녹스첨단소재",
+ "corp_name_eng": "INNOX Advanced Materials Co., Ltd.",
+ "stock_code": "272290",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900680",
+ "summary": {
+  "headline": "INNOX Advanced Materials: subsidiary INNOX Lithium plans rights offering of 227,272 shares, KRW 50bn",
+  "what_happened": "INNOX Lithium, a subsidiary of INNOX Advanced Materials, issued a corrected filing on Dec 28, 2026 for a third-party allotment rights offering. The number of new shares was revised from 317,272 to 227,272 because an investor's payment of KRW 19.8bn was not made, and the proceeds were revised from KRW 69.8bn to KRW 50bn. The filing states the new shares are allotted to INNOX Advanced Materials Co., Ltd. through debt-to-equity conversion of a loan receivable.",
+  "key_numbers": [
+   {
+    "label": "New common shares (revised)",
+    "value": "227,272 shares (previously 317,272)"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 220,000"
+   },
+   {
+    "label": "Funds to be raised (revised)",
+    "value": "KRW 50bn (previously KRW 69.8bn)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Subsidiary total assets vs. consolidated assets",
+    "value": "KRW 592.5bn vs. KRW 1.09tn (54.46%)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering by a subsidiary typically changes the number of shares issued, the capital raised, and the ownership structure, and corrections like this one usually reflect changes in subscriber payments or structure. Shareholders generally look at how the parent's stake and the subsidiary's funding needs are affected.",
+  "company_short": "INNOX Advanced Materials"
+ }
+}

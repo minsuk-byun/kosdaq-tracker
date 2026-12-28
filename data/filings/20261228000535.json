@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000535",
+ "rcept_dt": "20261228",
+ "corp_code": "01453944",
+ "corp_name": "벡트로보틱스",
+ "corp_name_eng": "VECT Robotics Co., Ltd.",
+ "stock_code": "457600",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000535",
+ "summary": {
+  "headline": "VECT Robotics: KRW 7.29bn third-party rights offering, 4,360,795 new shares at KRW 1,671",
+  "what_happened": "On Dec 28, 2026, VECT Robotics filed a corrected report on its rights offering decided by the board on Jul 16, 2026. The offering is a third-party allotment of 4,360,795 common shares at KRW 1,671 per share, allotted to KB&N Holdings, the largest shareholder, with payment now scheduled for Feb 26, 2027 and listing on Mar 19, 2027. The correction changed the payment date at the request of the allottee, and the filing notes the report has been amended more than five times.",
+  "key_numbers": [
+   {
+    "label": "New common shares",
+    "value": "4,360,795"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,671"
+   },
+   {
+    "label": "Funds for operating capital",
+    "value": "KRW 7.29bn (7,286,888,445 won)"
+   },
+   {
+    "label": "Payment date",
+    "value": "Feb 26, 2027"
+   },
+   {
+    "label": "Expected listing date",
+    "value": "Mar 19, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment issues new shares to selected investors rather than to all existing shareholders, which can dilute existing holdings and change control when the allottee becomes a major holder. Repeated corrections to payment or allottee details are commonly read by investors as a signal to check the timing and completion of the offering against later filings.",
+  "company_short": "VECT Robotics"
+ }
+}

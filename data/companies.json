@@ -7458,5 +7458,125 @@
   "est_dt": "19601017",
   "hm_url": "www.haein.com",
   "induty_code": "465"
+ },
+ "00601988": {
+  "corp_name": "주식회사 코난테크놀로지",
+  "corp_name_eng": "KONAN TECHNOLOGY INCORPORATION",
+  "stock_code": "402030",
+  "corp_cls": "K",
+  "ceo_nm": "김영섬, 양승현 (각자 대표이사)",
+  "est_dt": "19990417",
+  "hm_url": "konantech.com",
+  "induty_code": "58221"
+ },
+ "00232007": {
+  "corp_name": "(주)상지건설",
+  "corp_name_eng": "Sangji Construction, Inc.",
+  "stock_code": "042940",
+  "corp_cls": "K",
+  "ceo_nm": "김영신",
+  "est_dt": "19790621",
+  "hm_url": "www.sangji.co.kr",
+  "induty_code": "411"
+ },
+ "01137295": {
+  "corp_name": "프리시젼바이오(주)",
+  "corp_name_eng": "Precision Biosensor Inc.",
+  "stock_code": "335810",
+  "corp_cls": "K",
+  "ceo_nm": "김한신",
+  "est_dt": "20090928",
+  "hm_url": "precision-bio.com/",
+  "induty_code": "27199"
+ },
+ "01014718": {
+  "corp_name": "주식회사 제노코",
+  "corp_name_eng": "Genohco, Inc",
+  "stock_code": "361390",
+  "corp_cls": "K",
+  "ceo_nm": "유태삼",
+  "est_dt": "20041103",
+  "hm_url": "www.genohco.com",
+  "induty_code": "26429"
+ },
+ "00361594": {
+  "corp_name": "(주)디엠에스",
+  "corp_name_eng": "DMS Co.,Ltd.",
+  "stock_code": "068790",
+  "corp_cls": "K",
+  "ceo_nm": "정수화,이상진",
+  "est_dt": "19990708",
+  "hm_url": "www.dms21.co.kr",
+  "induty_code": "292"
+ },
+ "01829819": {
+  "corp_name": "(주)아크릴",
+  "corp_name_eng": "Acryl Inc.",
+  "stock_code": "0007C0",
+  "corp_cls": "K",
+  "ceo_nm": "박외진",
+  "est_dt": "20110322",
+  "hm_url": "www.acryl.ai/",
+  "induty_code": "58222"
+ },
+ "00604815": {
+  "corp_name": "(주)에스디시스템",
+  "corp_name_eng": "SD system  Co., Ltd",
+  "stock_code": "121890",
+  "corp_cls": "K",
+  "ceo_nm": "박봉용",
+  "est_dt": "20010428",
+  "hm_url": "www.sdsystem.co.kr",
+  "induty_code": "2629"
+ },
+ "00544577": {
+  "corp_name": "브이엠(주)",
+  "corp_name_eng": "VM Inc.",
+  "stock_code": "089970",
+  "corp_cls": "K",
+  "ceo_nm": "최우형, 이상우(각자 대표이사)",
+  "est_dt": "20020222",
+  "hm_url": "www.vmsemi.com",
+  "induty_code": "29271"
+ },
+ "00115931": {
+  "corp_name": "(주)디오",
+  "corp_name_eng": "DIO Corporation",
+  "stock_code": "039840",
+  "corp_cls": "K",
+  "ceo_nm": "김종원",
+  "est_dt": "19880125",
+  "hm_url": "dio.co.kr",
+  "induty_code": "27192"
+ },
+ "00136776": {
+  "corp_name": "차AI헬스케어(주)",
+  "corp_name_eng": "CHA AI Healthkare Co.,Ltd.",
+  "stock_code": "025620",
+  "corp_cls": "Y",
+  "ceo_nm": "윤경욱",
+  "est_dt": "19720630",
+  "hm_url": "www.jayjun.kr",
+  "induty_code": "204"
+ },
+ "01210677": {
+  "corp_name": "(주)씨케이솔루션",
+  "corp_name_eng": "CK SOLUTION Co., Ltd.",
+  "stock_code": "480370",
+  "corp_cls": "Y",
+  "ceo_nm": "김유곤, 안근표 (공동 대표이사)",
+  "est_dt": "20040223",
+  "hm_url": "www.cksolution.co.kr/",
+  "induty_code": "29172"
+ },
+ "00118275": {
+  "corp_name": "(주)디아이",
+  "corp_name_eng": "DI CORPORATION",
+  "stock_code": "003160",
+  "corp_cls": "Y",
+  "ceo_nm": "박원호 조윤형",
+  "est_dt": "19610316",
+  "hm_url": "www.di.co.kr",
+  "induty_code": "27212"
  }
 }

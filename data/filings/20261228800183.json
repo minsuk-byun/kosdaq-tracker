@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800183",
+ "rcept_dt": "20261228",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183",
+ "summary": {
+  "headline": "DL E&C wins KRW 201.8bn rail civil works contract from Korea Rail Network Authority",
+  "what_happened": "DL E&C signed a supply contract for civil works on the Indeogwon–Dongtan double-track railway, Section 5 (non-building tunnel and station works), with the Korea Rail Network Authority (국가철도공단). The contract was signed on Dec 24, 2026, and runs from Dec 22, 2023 to Nov 24, 2028. The company disclosed that the original 2023 contract was below the disclosure threshold, and the filing was made because a change contract signed in December 2026 brought it above that threshold.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 201.75bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "2.73%"
+   },
+   {
+    "label": "Latest revenue (2025 year-end consolidated)",
+    "value": "KRW 7.40tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2023 to Nov 24, 2028"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically announced so that shareholders can track a company's order backlog and future revenue visibility. Amounts and periods may change as construction progresses, so the disclosed figures are not necessarily final.",
+  "company_short": "DL E&C"
+ }
+}

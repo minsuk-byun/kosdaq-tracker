@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800037",
+ "rcept_dt": "20261228",
+ "corp_code": "00648721",
+ "corp_name": "SNT에너지",
+ "corp_name_eng": "SNTEnergy Co.,Ltd.",
+ "stock_code": "100840",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037",
+ "summary": {
+  "headline": "SNTEnergy wins KRW 117.32bn LNG combined-cycle equipment supply deal from Hyundai Engineering",
+  "what_happened": "SNTEnergy disclosed that on Dec 24, 2026 it signed a supply contract to provide HRSG (heat recovery steam generator) and surface condenser equipment for Hyundai Engineering's Yongin cogeneration power plant project. The contract runs from Dec 24, 2026 to Sep 30, 2030, and the contract amount is stated excluding VAT. The filing notes the amount and contract period may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 117.32bn"
+   },
+   {
+    "label": "Contract amount as % of latest revenue",
+    "value": "19.36%"
+   },
+   {
+    "label": "Latest revenue (end-2025, consolidated)",
+    "value": "KRW 606.12bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Sep 30, 2030"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 24, 2026"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules show a company's order intake and the scale of contracts relative to its recent revenue. Filings like this typically indicate future revenue visibility, though amounts and timing can change as projects progress.",
+  "company_short": "SNTEnergy"
+ }
+}

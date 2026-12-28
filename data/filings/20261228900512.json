@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900512",
+ "rcept_dt": "20261228",
+ "corp_code": "00103547",
+ "corp_name": "우진비앤지",
+ "corp_name_eng": "WooGeneB&GCO.,Ltd",
+ "stock_code": "018620",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900512",
+ "summary": {
+  "headline": "WooGeneB&G cancels 4,351 treasury common shares, KRW 22.2m, effective Jan 12, 2027",
+  "what_happened": "On Dec 28, 2026, the board of WooGeneB&G Co., Ltd resolved to cancel 4,351 common shares held as treasury stock, acquired as fractional-share (odd-lot) handling under the Commercial Act and the articles of incorporation. The scheduled cancellation amount is KRW 22.2m, based on the book value of the treasury shares as of the board resolution date, and the scheduled cancellation date is Jan 12, 2027. After cancellation, total issued shares will fall from 9,132,982 to 9,128,631, while share capital remains unchanged at KRW 22.8bn.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "4,351 shares"
+   },
+   {
+    "label": "Scheduled cancellation amount",
+    "value": "KRW 22.2m (22,153,994 won)"
+   },
+   {
+    "label": "Total issued shares before cancellation",
+    "value": "9,132,982 shares"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 12, 2027"
+   },
+   {
+    "label": "Share capital (unchanged)",
+    "value": "KRW 22.8bn (22,832,455,000 won)"
+   }
+  ],
+  "why_it_matters": "Share cancellations reduce the total number of issued shares, which can change each shareholder's proportional ownership without any change to their holdings, and they typically reduce a company's treasury stock. The effect on shareholders depends on the size of the cancellation relative to total shares outstanding.",
+  "company_short": "WooGeneB&G"
+ }
+}

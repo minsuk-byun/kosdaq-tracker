@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800763",
+ "rcept_dt": "20261228",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800763",
+ "summary": {
+  "headline": "Sambu Construction amends rail contract: value raised to KRW 98.3bn, end date extended to Jun 30, 2027",
+  "what_happened": "Sambu Construction filed a corrected disclosure for its single supply contract for the Jungbu Naeryuk Line Icheon–Mungyeong railway construction, Section 7 subgrade work, with Korea Rail Network Authority. The filing states the contract amount was changed from KRW 96.59bn to KRW 98.30bn, and the contract period end date was changed from Dec 31, 2026 to Jun 30, 2027. The stated reason for the correction is a change in contract amount and contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected, VAT incl., company's 60% share)",
+    "value": "KRW 98.30bn (previously KRW 96.59bn)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "35.05% (previously 34.44%)"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Total construction contract value (company's 60% share basis)",
+    "value": "KRW 163.84bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "May 9, 2018"
+   }
+  ],
+  "why_it_matters": "Corrections to construction supply contracts generally indicate changes in the contract value or schedule as work progresses, which can affect a construction company's expected backlog and revenue timing. Shareholders typically use such updates to track changes in order value and project duration rather than as a standalone signal.",
+  "company_short": "Sambu Construction"
+ }
+}

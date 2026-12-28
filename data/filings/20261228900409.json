@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900409",
+ "rcept_dt": "20261228",
+ "corp_code": "00361594",
+ "corp_name": "DMS",
+ "corp_name_eng": "DMS Co.,Ltd.",
+ "stock_code": "068790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900409",
+ "summary": {
+  "headline": "DMS signs KRW 41.3bn display-panel equipment supply deal with HKC, China; delivery date extended to Feb 26, 2027",
+  "what_happened": "DMS Co., Ltd. has amended its earlier disclosure of a single supply contract for process equipment used to manufacture display panels. The counterparty is Mianyang HKC Optoelectronics Technology Co., Ltd. of China, and the contract was signed on Jul 3, 2026. The amendment changes the contract end date, which was Dec 31, 2026 and is now Feb 26, 2027, due to a change in the delivery date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 41.26bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "26.54%"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 155.47bn"
+   },
+   {
+    "label": "Contract period end (amended)",
+    "value": "Feb 26, 2027"
+   },
+   {
+    "label": "Contract signing / PO receipt date",
+    "value": "Jul 3, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a company's order relative to its recent revenue and any changes to contract terms, such as delivery dates, which can affect the timing of revenue recognition. Shareholders typically use these filings to gauge order flow and the timing of future sales.",
+  "company_short": "DMS"
+ }
+}

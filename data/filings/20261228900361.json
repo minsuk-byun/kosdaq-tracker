@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900361",
+ "rcept_dt": "20261228",
+ "corp_code": "01315042",
+ "corp_name": "시선AI",
+ "corp_name_eng": "SECERN AI Co., Ltd.",
+ "stock_code": "340810",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900361",
+ "summary": {
+  "headline": "SECERN AI signs KRW 1.24bn supply contract with Incheon Airport Corp. for passenger boarding-bridge ID devices",
+  "what_happened": "SECERN AI Co., Ltd. signed a single supply contract, dated Dec 24, 2026, with Incheon International Airport Corporation for installing passenger-verification devices on boarding bridges (탑승동 이동여객확인기기 설치사업). The contract runs from Dec 24, 2026 to Aug 24, 2027 and will be produced in-house, with payment made in two installments after inspection of each process stage.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 1.24bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.9%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 13.97bn"
+   },
+   {
+    "label": "Counterparty recent revenue (FY2025 consolidated)",
+    "value": "KRW 3,067.18bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Aug 24, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korea's voluntary disclosure rules let shareholders see the scale of a company's new orders relative to its revenue, and the stated contract period and payment terms indicate when revenue may be recognized. Contract periods and amounts can change as projects progress, so the figures in the filing are the company's stated terms at signing.",
+  "company_short": "SECERN AI"
+ }
+}

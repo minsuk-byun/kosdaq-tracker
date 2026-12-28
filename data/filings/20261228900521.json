@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900521",
+ "rcept_dt": "20261228",
+ "corp_code": "00366942",
+ "corp_name": "미코",
+ "corp_name_eng": "MiCo Ltd.",
+ "stock_code": "059090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900521",
+ "summary": {
+  "headline": "MiCo Ltd.: Largest shareholder Jeon Seon-gyu extends KRW 5.4bn share-pledge loan with Woori Investment & Securities",
+  "what_happened": "On Dec 28, 2026, MiCo Ltd. filed a corrected disclosure on a share-pledge agreement tied to its largest shareholder, Jeon Seon-gyu. The filing states that the existing share-pledge loan contract with Woori Investment & Securities (pledge amount KRW 5.4bn, 257,230 shares) was extended, with its end date moved from Dec 28, 2026 to Mar 29, 2027. The correction was made because the original filing (submitted Dec 21, 2026) described the extension of a different contract.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's shares held (at filing date)",
+    "value": "5,043,528 shares (15.09%)"
+   },
+   {
+    "label": "Total borrowing amount (all pledge contracts)",
+    "value": "KRW 26bn"
+   },
+   {
+    "label": "Total pledged amount (all pledge contracts)",
+    "value": "KRW 37.2bn"
+   },
+   {
+    "label": "Pledge amount, Woori Investment & Securities contract",
+    "value": "KRW 5.4bn"
+   },
+   {
+    "label": "Extended contract end date",
+    "value": "Mar 29, 2027 (previously Dec 28, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, a share-pledge filing by a largest shareholder generally discloses that the shareholder has used their own shares as collateral for loans. Such filings are typically made so investors can see the extent of pledged shares and the conditions under which lenders could enforce the pledge, which usually arises from default or breach of loan terms.",
+  "company_short": "MiCo"
+ }
+}

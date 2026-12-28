@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228800254",
+ "rcept_dt": "20261228",
+ "corp_code": "01524093",
+ "corp_name": "DL이앤씨",
+ "corp_name_eng": "DL E&C CO.,LTD.",
+ "stock_code": "375500",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254",
+ "summary": {
+  "headline": "DL E&C wins KRW 284.8bn Ulleung Airport construction contract amendment (3.26% of revenue)",
+  "what_happened": "DL E&C filed a corrected disclosure for a supply contract amendment on its Ulleung Airport construction project with the Busan Regional Aviation Administration under the Ministry of Land, Infrastructure and Transport. The contract amount was revised from KRW 280.3bn to KRW 284.8bn, with the total project value stated as KRW 641.3bn, of which DL E&C's share is 44.4%. The contract period runs from Jul 23, 2020 to Oct 31, 2027, and the amount and period may change depending on construction progress.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 284.8bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 280.3bn"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 641.3bn"
+   },
+   {
+    "label": "Company share of total project",
+    "value": "44.4%"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "3.26%"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Oct 31, 2027"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically inform shareholders about a company's order backlog and the scale of individual projects relative to revenue. Amendments such as this one usually reflect changes in contract value that may be adjusted as construction progresses.",
+  "company_short": "DL E&C"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800670",
+ "rcept_dt": "20261228",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800670",
+ "summary": {
+  "headline": "Dongbu Corp signs KRW 218.9bn public housing construction contract with Gyeonggi Housing & Urban Corp",
+  "what_happened": "Dongbu Corporation filed a corrected disclosure of a single supply contract for construction work on the Gwanggyo A17 block and Hanam Gyosan A1 block under a private-participation public housing project, with Gyeonggi Housing & Urban Corporation as the counterparty. The contract was signed on Feb 27, 2026, and the corrected filing updates the contract period end date to Sep 30, 2049 and the Gwanggyo A17 block construction start and completion schedule. The project covers 1,323 housing units, including integrated public rental housing, equity-accumulation sale housing and general sale housing.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 218.9bn"
+   },
+   {
+    "label": "Total project cost",
+    "value": "approx. KRW 429.3bn (Dongbu's 51% stake corresponds to the contract amount)"
+   },
+   {
+    "label": "Housing units",
+    "value": "1,323 units"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 27, 2026 to Sep 30, 2049"
+   },
+   {
+    "label": "Recent revenue (end-2024 consolidated)",
+    "value": "KRW 1,688.4bn (contract equals 12.97% of revenue)"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts in Korea are typically disclosed so shareholders can gauge the size of a company's order backlog relative to its revenue, and corrected filings usually reflect changes in project schedules or terms that investors should review in the original and amended documents. The timing and cash-flow effects of such contracts depend on the project schedule, which the filing notes may change.",
+  "company_short": "Dongbu Corporation"
+ }
+}

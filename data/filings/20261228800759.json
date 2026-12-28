@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228800759",
+ "rcept_dt": "20261228",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800759",
+ "summary": {
+  "headline": "Dongbu Corporation amends KRW 174.3bn railway construction contract (Pyeongtaek–Osong)",
+  "what_happened": "Dongbu Corporation filed a corrected disclosure for a supply contract for the Pyeongtaek–Osong 2nd double-track railway, Section 4 construction project, signed with the Korea Rail Network Authority. The correction reflects a change contract, raising the contract amount from KRW 158.5bn to KRW 174.3bn, with the contract period running from Jun 2, 2023 to Jun 1, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 174.28bn (previously KRW 158.52bn)"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "11.93%"
+   },
+   {
+    "label": "Total project construction cost",
+    "value": "KRW 435.69bn (Dongbu's 40% share)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 2, 2023 to Jun 1, 2028"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts in Korea typically reflect changes to contract value or terms, such as approved design or scope modifications, and are disclosed so shareholders can track revisions to expected revenue from awarded projects. Payment is structured as progress payments with no advance payment.",
+  "company_short": "Dongbu Corporation"
+ }
+}

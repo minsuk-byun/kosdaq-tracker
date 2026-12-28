@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900502",
+ "rcept_dt": "20261228",
+ "corp_code": "00389998",
+ "corp_name": "한성크린텍",
+ "corp_name_eng": "HANSUNG CLEANTECH CO., LTD.",
+ "stock_code": "066980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900502",
+ "summary": {
+  "headline": "Hansung Cleantech amends supply contract with Samsung E&A, raising value to KRW 29.96bn",
+  "what_happened": "Hansung Cleantech amended its previously announced contract for the Pyeongtaek P5 Ph1 green-dome piping works (2) with Samsung E&A Co., Ltd., increasing the contract amount from KRW 24.96bn to KRW 29.96bn. The original contract was first signed on Feb 20, 2026, and the amended figure is stated as 14.99% of the company's 2025 consolidated revenue of KRW 199.85bn. The contract period runs from Feb 20, 2026 to May 31, 2027, and the filing notes the amount and period may change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (excl. VAT)",
+    "value": "KRW 29.96bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 24.96bn"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "14.99%"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 199.85bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 20, 2026 to May 31, 2027"
+   }
+  ],
+  "why_it_matters": "Disclosures of supply contract amendments in Korea generally show changes to a company's previously announced order backlog and can indicate shifts in expected future revenue from a given project. Shareholders typically use such filings to track how contract values evolve relative to the company's overall sales.",
+  "company_short": "Hansung Cleantech"
+ }
+}

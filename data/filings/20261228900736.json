@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900736",
+ "rcept_dt": "20261228",
+ "corp_code": "00139719",
+ "corp_name": "와이지-원",
+ "corp_name_eng": "YG-1 CO.,LTD",
+ "stock_code": "019210",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900736",
+ "summary": {
+  "headline": "YG-1 largest shareholder Song Si-han amends share pledge: 1,719,840 shares, KRW 16.47bn secured",
+  "what_happened": "On Dec 28, 2026, YG-1 CO.,LTD disclosed an amendment to a share pledge agreement entered into by its largest shareholder, Song Si-han, which adds pledged shares and extends pledge periods. The filing lists six cumulative pledge contracts covering a total of 2,170,437 shares, with a total secured amount of KRW 16.47bn and total borrowings of KRW 8.20bn.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder (as of disclosure date)",
+    "value": "3,890,277 shares (10.46%)"
+   },
+   {
+    "label": "Shares held if pledgee enforces all pledges",
+    "value": "1,719,840 shares (4.62%), revised from 1,721,336 shares (4.63%)"
+   },
+   {
+    "label": "Cumulative pledged shares",
+    "value": "2,170,437 shares (revised from 2,168,941)"
+   },
+   {
+    "label": "Total secured amount",
+    "value": "KRW 16.47bn"
+   },
+   {
+    "label": "Total borrowings",
+    "value": "KRW 8.20bn"
+   }
+  ],
+  "why_it_matters": "Share pledges by major shareholders are generally disclosed so investors can see how much of a controlling stake is encumbered by loans. If pledged shares are enforced after a margin shortfall or missed repayment, a large block could be sold or transferred, which can change the shareholding structure.",
+  "company_short": "YG-1"
+ }
+}

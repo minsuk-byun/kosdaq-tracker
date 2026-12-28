@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228900346",
+ "rcept_dt": "20261228",
+ "corp_code": "01829819",
+ "corp_name": "아크릴",
+ "corp_name_eng": "Acryl Inc.",
+ "stock_code": "0007C0",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900346",
+ "summary": {
+  "headline": "Acryl signs KRW 850m AI infrastructure supply contract with National Cancer Center",
+  "what_happened": "Acryl Inc. signed a domestic supply contract with the National Cancer Center for building on-premises AI infrastructure and a data hub, plus a clinical AI service demonstration project. The contract was concluded on Dec 24, 2026, with a contract period from Dec 24 to Dec 31, 2026, and is a confirmed contract with no conditions attached.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 850m"
+   },
+   {
+    "label": "Contract as % of latest revenue",
+    "value": "6.39%"
+   },
+   {
+    "label": "Acryl latest revenue (FY2025 consolidated)",
+    "value": "KRW 13,312,020,352"
+   },
+   {
+    "label": "Counterparty latest revenue (FY2025)",
+    "value": "KRW 502,075,781,716"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply contracts in Korea are typically made so shareholders can gauge the size of a new order relative to the company's recent revenue. Contract size compared with annual sales is the main indicator investors usually look at.",
+  "company_short": "Acryl"
+ }
+}

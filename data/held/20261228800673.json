@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228800673",
+ "rcept_dt": "20261228",
+ "corp_code": "00299002",
+ "corp_name": "HL홀딩스",
+ "corp_name_eng": "HL Holdings Corporation",
+ "stock_code": "060980",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800673",
+ "text": "HL홀딩스/단일판매ㆍ공급계약체결/(2026.12.28)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-28\n1. 정정관련 공시서류\n단일판매ㆍ공급계약 체결\n2. 정정관련 공시서류제출일\n2025-12-19\n3. 정정사유\n계약금액 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역\n계약금액(원): 92,089,710,584 매출액대비(%):4.79\n계약금액(원): 95,965,448,384 매출액대비(%):5.00\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 153,467백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n단일판매ㆍ공급계약 체결\n자회사인\n에이치엘디앤아이한라(주)\n의 주요경영사항신고\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n고속국도 제400호선 김포~파주간 건설공사(제4공구)\n2. 계약내역\n계약금액(원)\n95,965,448,384\n최근매출액(원)\n1,920,605,104,866\n매출액대비(%)\n5.00\n대규모법인여부\n해당\n3. 계약상대\n한국도로공사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n경기도 파주시 야동동~월롱면 위전리 일원\n5. 계약기간\n시작일\n2019-02-27\n종료일\n2027-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2019-02-27\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세 포함 금액이며, 총 계약금액 159,926백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2017년말 연결재무제표 기준금액입니다. - 공사도급계약서에서 규정하는조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "HL Holdings' subsidiary wins KRW 96bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "HL Holdings Corporation disclosed a correction to a major supply contract filed by its subsidiary HL D&I Halla Co., Ltd. The contract is a construction project for the Gimpo–Paju section (Lot 4) of Expressway No. 400, awarded by the Korea Expressway Corporation, with a contract period from Feb 27, 2019 to Dec 31, 2027. The correction changed the contract amount from KRW 92.09bn to KRW 95.97bn, and the total project value stated in the filing is KRW 159.9bn, of which the company's share is 60%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 95.97bn"
+   },
+   {
+    "label": "Previous contract amount (incl. VAT)",
+    "value": "KRW 92.09bn"
+   },
+   {
+    "label": "Share of contract revenue (vs. recent revenue)",
+    "value": "5.00%"
+   },
+   {
+    "label": "Total project value",
+    "value": "KRW 159.9bn (company share: 60%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 27, 2019 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Major construction contract filings in Korea typically show the size of a company's order backlog and its share of revenue, and corrections to contract amounts can reflect changes in scope or price under the contract terms. Under the filing, contract amounts and periods may change according to the conditions of the construction agreement.",
+  "company_short": "HL Holdings"
+ },
+ "held_reasons": [
+  "number not in source: 159.9bn"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800212",
+ "rcept_dt": "20261228",
+ "corp_code": "00146232",
+ "corp_name": "일성건설",
+ "corp_name_eng": "ILSUNG CONSTRUCTION CO.,LTD",
+ "stock_code": "013360",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800212",
+ "summary": {
+  "headline": "Ilsung Construction wins KRW 25.9bn share of Chungcheong rail project contract",
+  "what_happened": "Ilsung Construction disclosed a supply contract for the 1st-phase roadbed construction of the Chungcheong Metropolitan Rail, with the Korea Rail Network Authority as counterparty, covering Gyeryong (Chungcheongnam-do) to Daedeok-gu, Daejeon. The company's share of the contract is KRW 25,929,770,588 (excluding VAT), with a contract period from Dec 19, 2023 to Jun 5, 2027, and it is being disclosed for the first time because the change in its share amount crossed the disclosure threshold.",
+  "key_numbers": [
+   {
+    "label": "Company's share of contract amount",
+    "value": "KRW 25.9bn"
+   },
+   {
+    "label": "Total contract amount (all joint venture members)",
+    "value": "KRW 32.2bn"
+   },
+   {
+    "label": "Company's share of recent revenue as a percentage of contract",
+    "value": "5.72%"
+   },
+   {
+    "label": "Company's equity stake in the joint venture after changes",
+    "value": "80.64%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 19, 2023 to Jun 5, 2027"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant new or changed construction orders that can affect a company's future revenue and backlog. Such filings also often disclose changes in joint-venture stakes and contract terms that may be subject to adjustment under the contract.",
+  "company_short": "Ilsung Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900282",
+ "rcept_dt": "20261228",
+ "corp_code": "00544577",
+ "corp_name": "브이엠",
+ "corp_name_eng": "VM Inc.",
+ "stock_code": "089970",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900282",
+ "summary": {
+  "headline": "VM Inc. signs KRW 45.35bn semiconductor equipment supply deal with SK hynix",
+  "what_happened": "VM Inc. disclosed a single supply contract for semiconductor manufacturing equipment with SK hynix, a domestic counterparty. The fixed contract amount is KRW 45.35bn, excluding VAT, and the contract period runs from Dec 28, 2026 to Jun 3, 2027. Payment is 90% upon delivery and 10% after setup is completed, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 45.35bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "31.40%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jun 3, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% on delivery, 10% after setup"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are made when a deal is large relative to a company's sales, giving shareholders a view of the order backlog and customer relationships. Such filings report contract size and terms but do not by themselves indicate how the contract will affect future profitability.",
+  "company_short": "VM Inc."
+ }
+}

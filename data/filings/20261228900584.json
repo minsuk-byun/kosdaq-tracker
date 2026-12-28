@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228900584",
+ "rcept_dt": "20261228",
+ "corp_code": "01573381",
+ "corp_name": "레이저쎌",
+ "corp_name_eng": "Laserssel Co. Ltd.",
+ "stock_code": "412350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900584",
+ "summary": {
+  "headline": "Laserssel extends KRW 3.14bn Taiwan equipment supply contract with Powertech to Mar 31, 2027",
+  "what_happened": "Laserssel Co. Ltd. filed a corrected disclosure for its single-sale supply contract with Powertech Technology Inc. of Taiwan, covering the LSR 300 with N2 equipment. The contract period end date was extended from Dec 31, 2026 to Mar 31, 2027, following agreement with the customer to change the equipment payment schedule; the 80% advance payment is stated as paid and the 20% balance is due by Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.14bn (USD 2,136,000 at KRW 1,467.70/USD)"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated) and ratio",
+    "value": "KRW 4.02bn; 78.1% of revenue"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract/order date",
+    "value": "Jan 21, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected filings of this type generally indicate a change to the timing of contract terms, such as payment schedules or delivery periods, rather than a change to the contract value. Shareholders typically look at whether such changes affect expected revenue recognition timing and counterparty payment arrangements.",
+  "company_short": "Laserssel"
+ }
+}

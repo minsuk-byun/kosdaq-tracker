@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900488",
+ "rcept_dt": "20261228",
+ "corp_code": "01014718",
+ "corp_name": "제노코",
+ "corp_name_eng": "Genohco, Inc",
+ "stock_code": "361390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900488",
+ "summary": {
+  "headline": "Genohco amends KRW 2.39bn supply contract with Korea Aerospace Industries; end date extended to Oct 31, 2027",
+  "what_happened": "Genohco, Inc filed a corrected report on its single supply contract for the Baekdu system capability enhancement second-phase project (IBU and cable assembly localization development) with Korea Aerospace Industries Co., Ltd. The correction changes the contract end date from Dec 31, 2026 to Oct 31, 2027, reflecting a change in the contract period. The filing notes that the contract period and amount may change as development proceeds.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 2.39bn (KRW 2,385,900,000, excluding VAT)"
+   },
+   {
+    "label": "Contract end date (before correction)",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Contract end date (after correction)",
+    "value": "Oct 31, 2027"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.23%"
+   },
+   {
+    "label": "Recent revenue (FY2021)",
+    "value": "KRW 45.6bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect changes to contract terms such as period or amount, which can affect the timing of expected revenue recognized from the contract. Investors often review such amendments alongside the company's overall order backlog and disclosed contract values.",
+  "company_short": "Genohco"
+ }
+}

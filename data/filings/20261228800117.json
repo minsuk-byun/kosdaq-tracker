@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800117",
+ "rcept_dt": "20261228",
+ "corp_code": "00136776",
+ "corp_name": "차AI헬스케어",
+ "corp_name_eng": "CHA AI Healthkare Co.,Ltd.",
+ "stock_code": "025620",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800117",
+ "summary": {
+  "headline": "CHA AI Healthkare amends Japan supply deal start date to Dec 25, 2026; contract worth KRW 52.6bn over 5 years",
+  "what_happened": "CHA AI Healthkare Co., Ltd. filed a correction to its earlier disclosure of a single supply contract with Nisshō Medical Co., Ltd. for the supply of products to Japan. The correction changes the contract period start date from Jun 22, 2026 to Dec 25, 2026, with the end date changed from Jun 22, 2031 to Dec 25, 2031, reflecting the start of first supply.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 52.6bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 7.31bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "720.05%"
+   },
+   {
+    "label": "Contract period (corrected)",
+    "value": "Dec 25, 2026 to Dec 25, 2031"
+   },
+   {
+    "label": "Advance payment",
+    "value": "20% within 3 business days of invoice; balance 80% within 3 business days of shipment notice"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are typically disclosed so shareholders can gauge the size and timing of expected product sales, and corrections to dates or terms can affect when revenue is recognised. Payment terms and contract duration are usually the key items to review in such filings.",
+  "company_short": "CHA AI Healthcare"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000517",
+ "rcept_dt": "20261228",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000517",
+ "summary": {
+  "headline": "KwangjinInd amends KRW 15bn convertible bond issue, shifting maturity to Jan 29, 2030",
+  "what_happened": "KwangjinInd filed a corrected major-matters report on its KRW 15bn private convertible bond issuance (3rd series), originally filed July 2, 2026. The correction moves the payment date from Dec 28, 2026 to Jan 29, 2027, and the maturity date to Jan 29, 2030, with the put option and conversion periods shifted accordingly. The bonds carry a 0% coupon and are convertible into 10,033,444 common shares at KRW 1,495 per share.",
+  "key_numbers": [
+   {
+    "label": "Bond issue amount",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,495 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "10,033,444"
+   },
+   {
+    "label": "Maturity date (corrected)",
+    "value": "Jan 29, 2030"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Jan 29, 2027"
+   }
+  ],
+  "why_it_matters": "Convertible bond filings like this typically mean that existing shareholders may face dilution if the bonds are converted into new shares, and that the terms (conversion price, put and call options, maturity) determine when and how that could happen. Corrections to dates usually shift when these rights become exercisable.",
+  "company_short": "KwangjinInd"
+ }
+}

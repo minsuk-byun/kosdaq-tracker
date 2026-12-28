@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900161",
+ "rcept_dt": "20261228",
+ "corp_code": "00115931",
+ "corp_name": "디오",
+ "corp_name_eng": "DIO Corporation",
+ "stock_code": "039840",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900161",
+ "summary": {
+  "headline": "DIO Corp. board resolves to cancel 635,000 treasury common shares worth KRW 9.23bn",
+  "what_happened": "On Dec 28, 2026, DIO Corporation's board of directors resolved to cancel 635,000 common shares that the company had previously acquired as treasury stock. The estimated cancellation amount is KRW 9.23bn, based on the book value of the treasury shares as of the board resolution date, and the scheduled cancellation date is Jan 12, 2027, subject to change depending on the procedural timeline with relevant authorities.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "635,000 shares"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "13,415,828 shares"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 9.23bn"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 12, 2027"
+   }
+  ],
+  "why_it_matters": "A treasury share cancellation of this type reduces the total number of issued shares, so each remaining share represents a proportionally larger stake in the company, while share capital itself is unchanged because the shares were previously repurchased rather than newly issued. Such cancellations are generally seen by shareholders as a formal step in the company's capital management and do not by themselves change the company's paid-in capital.",
+  "company_short": "DIO Corp."
+ }
+}

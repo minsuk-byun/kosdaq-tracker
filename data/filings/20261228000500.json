@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000500",
+ "rcept_dt": "20261228",
+ "corp_code": "00104120",
+ "corp_name": "광진실업",
+ "corp_name_eng": "KwangjinInd",
+ "stock_code": "026910",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000500",
+ "summary": {
+  "headline": "KwangjinInd amends rights offering: third-party allotment of 3,937,014 shares, payment date moved to Jan 29, 2027",
+  "what_happened": "KwangjinInd filed a corrected material-event report on its third-party allotment rights offering, which was decided by the board on Jul 2, 2026. The correction moves the payment date to Jan 29, 2027 (from Dec 28, 2026), the subscription date to Jan 22, 2027, and the new-share listing target to Feb 23, 2027, with the dividend start date set at Jan 1, 2027. The offering is planned to raise KRW 5bn for operating funds, with 3,937,014 new common shares issued at KRW 1,270 per share to Suringe S&O Partners, and the shares subject to a one-year custody lock-up.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "3,937,014"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,270"
+   },
+   {
+    "label": "Planned funds raised (operating funds)",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Jan 29, 2027"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "8,613,551"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a designated investor rather than to existing shareholders, which can increase the total share count and may affect existing shareholders' ownership percentage. Corrections to payment or listing dates are typically administrative changes but shift when the new shares are issued and become tradable.",
+  "company_short": "KwangjinInd"
+ }
+}

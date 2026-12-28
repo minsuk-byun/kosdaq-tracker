@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800116",
+ "rcept_dt": "20261228",
+ "corp_code": "00118275",
+ "corp_name": "디아이",
+ "corp_name_eng": "DI CORPORATION",
+ "stock_code": "003160",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116",
+ "summary": {
+  "headline": "DI Corp wins KRW 21bn semiconductor test equipment supply contract from Samsung China",
+  "what_happened": "DI Corporation disclosed on Dec 28, 2026 a supply contract for semiconductor inspection equipment with Samsung (China) Semiconductor Co. Ltd., with delivery in Xian, China. The contract runs from Dec 28, 2026 to Jun 30, 2027, and the company received the purchase order on the same date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 21bn"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "4.8%"
+   },
+   {
+    "label": "Latest annual revenue (2025 consolidated)",
+    "value": "KRW 432bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% within 1 month after delivery; 10% within 1 month after inspection; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type show the size of a company's reported orders relative to its revenue and indicate the payment structure and timing of expected revenue. In Korea, such voluntary filings are generally made so investors can gauge the scale of business wins, though contract value alone does not determine future results.",
+  "company_short": "DI Corp"
+ }
+}

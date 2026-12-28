@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800280",
+ "rcept_dt": "20261228",
+ "corp_code": "00163761",
+ "corp_name": "한창제지",
+ "corp_name_eng": "HANCHANG PAPER CO.,LTD",
+ "stock_code": "009460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800280",
+ "summary": {
+  "headline": "Hanchang Paper amends KRW 35.5bn supply contract with KT&G (raw materials, 2026)",
+  "what_happened": "Hanchang Paper Co., Ltd. filed a corrected disclosure for a supply contract for raw materials with KT&G (주식회사 케이티앤지) for the period from Jan 1, 2026 to Dec 31, 2026. The amendment was made because pulp price increases raised the unit selling price (linked to pulp prices) and sales volume changed, altering the contract amount from KRW 26.0bn (8.8% of revenue) to KRW 35.5bn (12.0% of revenue). The contract was signed on Dec 31, 2025 and is a basic contract whose amount is calculated from KT&G's forecast production volume and forecast unit prices over one year.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 35.5bn (previously KRW 26.0bn)"
+   },
+   {
+    "label": "Share of recent revenue (amended)",
+    "value": "12.0% (previously 8.8%)"
+   },
+   {
+    "label": "Recent annual revenue (FY2024)",
+    "value": "KRW 294.3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Receipt within 60 days after delivery; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type set out expected sales volumes and pricing with a customer over a defined period, so corrections to their amounts generally indicate changes in expected revenue from that customer. Shareholders in Korea typically use such disclosures to understand changes in a company's near-term sales outlook and customer concentration.",
+  "company_short": "Hanchang Paper"
+ }
+}

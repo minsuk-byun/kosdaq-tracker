@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228900746",
+ "rcept_dt": "20261228",
+ "corp_code": "00989619",
+ "corp_name": "알테오젠",
+ "corp_name_eng": "Alteogen Inc.",
+ "stock_code": "196170",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
+ "summary": {
+  "headline": "Alteogen to absorb subsidiary Alteogen Biologics via small merger; ratio 1:0.1679581, KRW 18.2tn",
+  "what_happened": "Alteogen Inc. (KOSDAQ-listed) decided to absorb-merge its subsidiary Alteogen Biologics Inc., an unlisted company, through a small merger with Alteogen as the surviving company. The merger ratio was set at 1:0.1679581, and the schedule was revised so the merger date is Mar 12, 2027, with new shares listed on Apr 7, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (Alteogen : Alteogen Biologics)",
+    "value": "1 : 0.1679581"
+   },
+   {
+    "label": "Merger price per share, surviving company",
+    "value": "KRW 261,345"
+   },
+   {
+    "label": "Merger price per share, absorbed company",
+    "value": "KRW 43,895"
+   },
+   {
+    "label": "Merger date",
+    "value": "Mar 12, 2027"
+   },
+   {
+    "label": "Share purchase claim price (absorbed company)",
+    "value": "KRW 43,895 per share"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 88.97bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger between a parent and its subsidiary typically changes the corporate structure and the share-exchange terms, and shareholders of the absorbed company may receive shares of the surviving company or have appraisal (share purchase) rights if they dissent. Such filings usually include valuation reports and schedules that determine when these rights can be exercised.",
+  "company_short": "Alteogen"
+ }
+}

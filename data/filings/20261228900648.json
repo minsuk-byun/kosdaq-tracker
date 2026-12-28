@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900648",
+ "rcept_dt": "20261228",
+ "corp_code": "00257732",
+ "corp_name": "한국정밀기계",
+ "corp_name_eng": "HNK MACHINE TOOL CO.,LTD.",
+ "stock_code": "101680",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900648",
+ "summary": {
+  "headline": "HNK Machine Tool wins KRW 7.08bn CNC crankshaft equipment supply deal with China buyer",
+  "what_happened": "HNK Machine Tool Co., Ltd. disclosed a single supply contract for CNC crankshaft equipment to a counterparty in China, with a fixed contract amount of KRW 7,077,620,000 (USD 5.3m at an exchange rate of KRW 1,335.40 per USD on Dec 28, 2026). The contract runs from Dec 28, 2026 to Dec 27, 2027, is not conditional, and is produced in-house; payment is 30% advance, 60% interim against shipping documents, and 10% after final inspection.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 7.08bn (KRW 7,077,620,000)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 5.3m"
+   },
+   {
+    "label": "Ratio to 2025 revenue (as stated)",
+    "value": "23.2%"
+   },
+   {
+    "label": "2025 revenue",
+    "value": "KRW 30.57bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Dec 27, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed because they can indicate changes in a company's order book and revenue outlook, and they are typically compared against recent sales to gauge their scale. Shareholders generally look at the contract's size relative to revenue, its payment terms, and whether the counterparty's identity has been withheld, since these affect how much of the value is certain.",
+  "company_short": "HNK Machine Tool"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800190",
+ "rcept_dt": "20261228",
+ "corp_code": "00109693",
+ "corp_name": "DL",
+ "corp_name_eng": "DL Holdings CO.,LTD",
+ "stock_code": "000210",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800190",
+ "summary": {
+  "headline": "DL Holdings' subsidiary DL E&C wins KRW 201.75bn railway works contract with Korea Rail Network Authority",
+  "what_happened": "DL E&C, a subsidiary of DL Holdings, signed a single supply contract for civil works on the Indeogwon–Dongtan double-track railway, Section 5 (track foundation construction and other works), with the Korea Rail Network Authority. The contract was signed on Dec 24, 2026 and runs from Dec 22, 2023 to Nov 24, 2028; the filing notes that the original 2023 contract was below disclosure thresholds and was disclosed only after a change contract was signed in Dec 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 201.75bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "2.73%"
+   },
+   {
+    "label": "Latest revenue (end-2025, consolidated)",
+    "value": "KRW 7.40tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 22, 2023 to Nov 24, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Advance payment; monthly billing and payment on work completed"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea typically show a company's new order intake and can indicate changes in its future revenue base. Contract amounts and periods may change as works progress, as the filing itself notes.",
+  "company_short": "DL Holdings"
+ }
+}

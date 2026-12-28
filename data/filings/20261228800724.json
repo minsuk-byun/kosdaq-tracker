@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800724",
+ "rcept_dt": "20261228",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800724",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction: amended contract for Gyo A17/Gyosan A1 public housing project, KRW 81.56bn",
+  "what_happened": "HJ Shipbuilding & Construction filed a correction to its single supply contract disclosed on Feb 27, 2026, for the private-participation public housing project at Gwanggyo A17 and Gyosan A1 blocks with Gyeonggi Housing & Urban Corporation. The amendment extended the contract end date from May 31, 2049 to Sep 30, 2049, and changed the Gwanggyo A17 block schedule to construction start in Oct 2026 and completion in Sep 2029. The Gyosan A1 block's 30-month construction period is unchanged.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 81.56bn"
+   },
+   {
+    "label": "Share of contract amount held by company",
+    "value": "19%"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Sep 30, 2049 (previously May 31, 2049)"
+   },
+   {
+    "label": "Total housing units",
+    "value": "1,323 units"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated) / ratio",
+    "value": "KRW 1,885.96bn / 4.32%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea typically update schedule or term details that were originally disclosed, which can affect the timing of expected revenue recognition for shareholders. Changes to project periods are often disclosed so investors can track revised completion timelines.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

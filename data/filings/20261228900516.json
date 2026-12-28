@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900516",
+ "rcept_dt": "20261228",
+ "corp_code": "01043853",
+ "corp_name": "아인스팩씨엔에스",
+ "corp_name_eng": "AinsFac CNS Co.,Ltd",
+ "stock_code": "206400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900516",
+ "summary": {
+  "headline": "AinsFac CNS signs KRW 487m supply contract for blinds, carpets and wallpaper; end date extended to Feb 28, 2027",
+  "what_happened": "AinsFac CNS filed a corrected disclosure for a single supply contract worth KRW 487m (excluding VAT) with counterparty Jain ID Co., covering supply of blinds, access items, carpets and wallpaper within Korea. The correction was made because the contract period end date was changed from Dec 31, 2026 to Feb 28, 2027; the contract was signed on Jul 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed, excl. VAT)",
+    "value": "KRW 487m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.20%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 29, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Previous contract end date (before correction)",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Counterparty recent revenue (as of end-2025)",
+    "value": "KRW 12.45bn"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of this kind typically indicate that a previously filed contract term, such as its duration or conditions, has been amended, which shareholders may use to update their understanding of the contract's timing. Supply contracts of this type are generally reported when their size relative to revenue meets the exchange's disclosure threshold.",
+  "company_short": "AinsFac CNS"
+ }
+}

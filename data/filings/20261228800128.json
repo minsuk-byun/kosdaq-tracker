@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800128",
+ "rcept_dt": "20261228",
+ "corp_code": "01210677",
+ "corp_name": "씨케이솔루션",
+ "corp_name_eng": "CK SOLUTION Co., Ltd.",
+ "stock_code": "480370",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800128",
+ "summary": {
+  "headline": "CK Solution amends Hungary plant supply contract; end date extended to Feb 28, 2027, value KRW 24.2bn",
+  "what_happened": "CK Solution Co., Ltd. filed a corrected disclosure on Dec 28, 2026 for its single supply contract to upgrade the Hungary 1st plant to a multi-4 stack conversion, with Samsung SDI Magyarorszag Zrt as the counterparty. The reason for the correction is a change in contract period: the end date moved from Dec 31, 2026 to Feb 28, 2027 at the client's request. The contract is executed by the subsidiary CK Solution Kft.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 24.2bn"
+   },
+   {
+    "label": "Firm contract amount",
+    "value": "EUR 13,931,000"
+   },
+   {
+    "label": "Recent revenue vs. contract amount (as stated)",
+    "value": "KRW 295.8bn revenue; contract equals 8.19% of revenue"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Feb 28, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jun 13, 2025"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of significant new or amended business agreements that may affect a company's future revenue. Amendments to contract periods or amounts are typically disclosed because such changes can affect the timing of expected revenue recognition, and the amounts are subject to change as project work progresses.",
+  "company_short": "CK Solution"
+ }
+}

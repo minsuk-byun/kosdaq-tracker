@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000452",
+ "rcept_dt": "20261228",
+ "corp_code": "00406037",
+ "corp_name": "CSA 코스믹",
+ "corp_name_eng": "CSA COSMIC CO., LTD.",
+ "stock_code": "083660",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000452",
+ "summary": {
+  "headline": "CSA Cosmic corrects rights offering: third-party allotment of 7,109,004 shares, KRW 15bn for operations",
+  "what_happened": "CSA Cosmic filed a corrected major-matters report on a third-party allotment rights offering decided by its board on Jun 9, 2026. The offering covers 7,109,004 common shares at KRW 2,110 per share, allotted to two investment partnerships, one of them the largest shareholder. The correction changes the payment date to Mar 30, 2027, the dividend start date to Jan 1, 2027, and the expected listing date to Apr 22, 2027.",
+  "key_numbers": [
+   {
+    "label": "New shares offered",
+    "value": "7,109,004 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,110"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 15bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Mar 30, 2027"
+   },
+   {
+    "label": "Expected listing date (corrected)",
+    "value": "Apr 22, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment rights offerings issue new shares to selected investors rather than existing shareholders pro rata, which can dilute existing holders' stakes if they do not participate. Corrections to such filings typically update schedule items such as payment and listing dates.",
+  "company_short": "CSA Cosmic"
+ }
+}

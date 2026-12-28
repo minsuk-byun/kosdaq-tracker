@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228800774",
+ "rcept_dt": "20261228",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800774",
+ "summary": {
+  "headline": "Dongbu Corporation amends KRW 108.9bn Korea Expressway road contract, end date extended to Feb 28, 2027",
+  "what_happened": "Dongbu Corporation filed a corrected disclosure on Dec 28, 2026 for a single supply contract, the Hamyang-Changnyeong section (Lot 2) construction project on Expressway No. 14, awarded by the Korea Expressway Corporation. The amended filing reports a contract amount of KRW 108,879,540,000 (up from KRW 108,555,650,363 in the original) and an extended contract period ending Feb 28, 2027 (previously Dec 31, 2026). The company states the amount is VAT-inclusive and reflects its 60% construction share.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 108.88bn"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 108.56bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "18.60%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Feb 28, 2027"
+   },
+   {
+    "label": "Company construction share",
+    "value": "60%"
+   }
+  ],
+  "why_it_matters": "Amendments to large public construction contracts typically reflect changes in contract amount or schedule during project execution, and such changes can affect a construction company's expected future revenue and project timing for shareholders. The company notes that further changes may be made during construction and that it will re-disclose if a change agreement is concluded with the counterparty.",
+  "company_short": "Dongbu Corporation"
+ }
+}

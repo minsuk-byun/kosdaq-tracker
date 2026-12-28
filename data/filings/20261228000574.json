@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228000574",
+ "rcept_dt": "20261228",
+ "corp_code": "01274310",
+ "corp_name": "이오플로우",
+ "corp_name_eng": "EOFlow Co., Ltd.",
+ "stock_code": "294090",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000574",
+ "summary": {
+  "headline": "EOFlow issues KRW 2bn 8th convertible bond, private placement, conversion at KRW 3,000",
+  "what_happened": "EOFlow Co., Ltd. decided on Dec 25, 2026 (board resolution date) to issue its 8th series of unregistered, unsecured private convertible bonds (convertible bonds, hybrid capital securities) with a total face value of KRW 2bn, to be subscribed by 주식회사 옵티마. The bonds have a 0.00% coupon, a 5.00% maturity guaranteed yield, a maturity date of Jan 7, 2057, and are convertible into common shares at KRW 3,000 per share from Jan 8, 2028 to Oct 7, 2056; the filing states the new shares would total 666,666, or 1.32% of total shares.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds issued",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 3,000"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "666,666 (1.32% of total shares)"
+   },
+   {
+    "label": "Coupon / maturity guaranteed yield",
+    "value": "0.00% / 5.00%"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 8, 2027"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 7, 2057"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can dilute existing shareholders if converted into new shares, and the conversion price and share count determine the scale of that dilution. Private placements are issued to selected investors without a public securities registration statement, and the filing's terms on interest deferral and early redemption can affect the company's future capital structure.",
+  "company_short": "EOFlow"
+ }
+}

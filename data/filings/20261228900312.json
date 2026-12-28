@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228900312",
+ "rcept_dt": "20261228",
+ "corp_code": "01063884",
+ "corp_name": "솔디펜스",
+ "corp_name_eng": "SolDefense Co., Ltd.",
+ "stock_code": "215090",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900312",
+ "summary": {
+  "headline": "SolDefense signs KRW 8.33bn supply contract with Hanwha Systems for small armed helicopter project",
+  "what_happened": "SolDefense Co., Ltd. filed a corrected disclosure of a single supply contract with Hanwha Systems Co., Ltd. for circuit card assemblies and control/graphics components for the second mass-production phase of a small armed helicopter project, among other items. The corrected filing changes the contract end date from Dec 31, 2026 to Mar 31, 2027, reflecting a revised delivery schedule; the contract was originally signed on Feb 28, 2024, and the contract period runs from Feb 26, 2024 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total contract value (excl. VAT)",
+    "value": "KRW 8.33bn"
+   },
+   {
+    "label": "Contract value as % of recent revenue",
+    "value": "53.20%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Cash payment within 10 days after delivery deadline; no advance payment"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of new orders and their size relative to revenue, and corrections to delivery schedules can affect the timing of expected revenue recognition. Such filings note that contract terms may change as the project progresses.",
+  "company_short": "SolDefense"
+ }
+}

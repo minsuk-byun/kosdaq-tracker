@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900327",
+ "rcept_dt": "20261228",
+ "corp_code": "00604815",
+ "corp_name": "에스디시스템",
+ "corp_name_eng": "SD system  Co., Ltd",
+ "stock_code": "121890",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900327",
+ "summary": {
+  "headline": "SD system signs KRW 1.99bn fire information system maintenance contract with Fire Agency",
+  "what_happened": "SD system Co., Ltd disclosed on Dec 28, 2026 a single supply contract for integrated maintenance of the fire information system for 2026–2027, with the National Fire Agency (소방청) as counterparty. The contract was signed on Jan 9, 2026, covers the domestic market, and is produced in-house with some outsourcing. The filing states the contract amount excludes VAT and may change depending on future project progress.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 1.99bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "11%"
+   },
+   {
+    "label": "Recent annual revenue (2024 year-end, separate statements)",
+    "value": "KRW 18.06bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jan 9, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of a company's new order wins relative to its revenue scale, and contracts with public agencies are often tied to multi-year budgets that can be adjusted. Investors typically read such filings alongside the company's overall revenue mix and the terms that may change during performance.",
+  "company_short": "SD system"
+ }
+}

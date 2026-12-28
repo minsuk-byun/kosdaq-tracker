@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900223",
+ "rcept_dt": "20261228",
+ "corp_code": "00569646",
+ "corp_name": "영우디에스피",
+ "corp_name_eng": "YoungWoo DSP Co.,Ltd.",
+ "stock_code": "143540",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900223",
+ "summary": {
+  "headline": "YoungWoo DSP to cancel 913,095 treasury shares, worth KRW 1.22bn, on Jan 5, 2027",
+  "what_happened": "YoungWoo DSP's board on Dec 28, 2026 resolved to cancel 913,095 common shares it already holds as treasury stock, all of which were returned to the company's account when a share buyback trust contract expired on Jun 21, 2023. The estimated cancellation amount is KRW 1.22bn, based on the book value of the treasury shares, and the scheduled cancellation date is Jan 5, 2027. The filing states that cancellation reduces total issued common shares but does not change share capital.",
+  "key_numbers": [
+   {
+    "label": "Shares to be cancelled (common)",
+    "value": "913,095"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "44,599,895"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 1.22bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 5, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, cancelling treasury shares reduces the number of shares outstanding, which can change each remaining shareholder's proportional stake, while capital stock typically stays the same. The scheduled date may change depending on coordination with authorities and administrative procedures.",
+  "company_short": "YoungWoo DSP"
+ }
+}

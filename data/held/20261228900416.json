@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228900416",
+ "rcept_dt": "20261228",
+ "corp_code": "00765569",
+ "corp_name": "기가비스",
+ "corp_name_eng": "GigaVis Co., Ltd.",
+ "stock_code": "420770",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900416",
+ "text": "기가비스/단일판매ㆍ공급계약체결/(2026.12.28)단일판매ㆍ공급계약체결\n단일판매ㆍ공급계약체결\n1. 판매ㆍ공급계약 내용\n반도체 기판 검사 및 수리장비 외\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n6,855,717,500\n조건부 계약금액\n-\n계약금액 총액(원)\n6,855,717,500\n최근 매출액(원)\n52,434,995,936\n매출액 대비(%)\n13.07\n3. 계약상대방\n일본 반도체 기판 제조회사\n- 최근 매출액(원)\n-\n- 주요사업\n-\n- 회사와의 관계\n관계 없음\n- 회사와 최근 3년간 동종계약 이행여부\n해당\n4. 판매ㆍ공급지역\n해외\n5. 계약기간\n시작일\n2026-12-28\n종료일\n2027-11-30\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n- 계약금: 30% - 중도금: 60% - 잔 금: 10%\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n미해당\n기타\n-\n8. 계약(수주)일자\n2026-12-28\n9. 공시유보 관련내용\n유보기한\n2027-11-30\n유보사유\n계약 상대방의 비밀유지 요청\n10. 기타 투자판단에 참고할 사항\n- 계약금액 : ￥ 831,500,000(계약 체결일 2026년 12월 28일 매매기준율 824.50원) - 상기 계약금액은 수출계약으로 부가가치세가 존재하지 않음. - 상기 5. 계약기간의 시작일은 발주서의 서명을 완료한 일자이며,\n계약기간 종료일은 발주서(PO)별 납품기한 중 가장 늦은 일자를 기준으로 함. - 상기 계약의 주요내용이 경영상 비밀유지 필요로 인해 비공개되었으며,\n계약금액 및 계약기간 등은 진행과정에서 변동될 수 있음.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "GigaVis signs KRW 6.86bn supply contract for chip substrate inspection and repair equipment",
+  "what_happened": "GigaVis Co., Ltd. disclosed a single supply contract for semiconductor substrate inspection and repair equipment, among other items, with a Japanese semiconductor substrate manufacturer, dated Dec 28, 2026. The contract is a fixed-amount overseas sales agreement with a total value of KRW 6,855,717,500, with a contract period from Dec 28, 2026 to Nov 30, 2027. Payment terms are 30% as a down payment, 60% as an interim payment, and 10% as the balance, and the filing states the contract amount is JPY 831,500,000 at an exchange rate of 824.50 KRW per 100 yen on the signing date.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (total)",
+    "value": "KRW 6.86bn"
+   },
+   {
+    "label": "Contract amount (JPY)",
+    "value": "JPY 831.5m"
+   },
+   {
+    "label": "Revenue ratio disclosed",
+    "value": "13.07% of recent revenue"
+   },
+   {
+    "label": "Recent annual revenue",
+    "value": "KRW 52.43bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Nov 30, 2027"
+   }
+  ],
+  "why_it_matters": "Single-contract disclosures in Korea are required when a supply contract exceeds a set share of a company's recent revenue, so they give investors a view of the size of a specific deal relative to the business. Such filings typically indicate the scale and timing of expected sales but do not by themselves reveal future profitability.",
+  "company_short": "GigaVis"
+ },
+ "held_reasons": [
+  "number not in source: 100"
+ ]
+}

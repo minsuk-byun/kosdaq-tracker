@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900490",
+ "rcept_dt": "20261228",
+ "corp_code": "00389998",
+ "corp_name": "한성크린텍",
+ "corp_name_eng": "HANSUNG CLEANTECH CO., LTD.",
+ "stock_code": "066980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900490",
+ "summary": {
+  "headline": "Hansung Cleantech signs KRW 19.7bn supply contract for Pyeongtaek P4 Ph4 ultrapure water facility",
+  "what_happened": "Hansung Cleantech disclosed a single supply contract for the 'Pyeongtaek P4 Ph4 ultrapure water complex facility construction A' with Samsung E&A Co., Ltd., a domestic counterparty, with a contract amount of KRW 19.65bn excluding VAT. The contract was signed on Nov 5, 2025, and the contract period, as corrected in this amended filing, runs to Jan 31, 2027 (previously Dec 31, 2026), a correction the company described as a clerical error where a period change had not been reflected.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 19.65bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.66%"
+   },
+   {
+    "label": "Recent revenue (2024, consolidated)",
+    "value": "KRW 155.2bn"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Nov 5, 2025"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Jan 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed by Korean listed companies are typically reported so shareholders can gauge the size of new work relative to annual revenue and the company's order pipeline. Amended filings like this one usually signal a correction to previously disclosed details, and investors often check the revised terms against the original disclosure.",
+  "company_short": "Hansung Cleantech"
+ }
+}

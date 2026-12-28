@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261228800041",
+ "rcept_dt": "20261228",
+ "corp_code": "00225159",
+ "corp_name": "SNT홀딩스",
+ "corp_name_eng": "SNT Holdings CO.,LTD",
+ "stock_code": "036530",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800041",
+ "summary": {
+  "headline": "SNT Holdings' subsidiary SNT Energy signs KRW 117.32bn LNG power plant supply deal",
+  "what_happened": "SNT Energy, a subsidiary of SNT Holdings, signed a supply contract on Dec 24, 2026 to provide HRSG (heat recovery steam generator) and surface condenser equipment for HYUNDAI ENGINEERING CO.,LTD.'s Yongin cogeneration power plant project in Korea. The contract runs from Dec 24, 2026 to Sep 30, 2030, and the contract amount is stated excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 117.32bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "19.36%"
+   },
+   {
+    "label": "Recent revenue (2025 year-end consolidated)",
+    "value": "KRW 606.12bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 24, 2026 to Sep 30, 2030"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed so shareholders can see the size of a subsidiary's new orders relative to recent revenue. The amount and period may change as the construction project progresses, so the figures in the filing are not necessarily final.",
+  "company_short": "SNT Holdings"
+ }
+}

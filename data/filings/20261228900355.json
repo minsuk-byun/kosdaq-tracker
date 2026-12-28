@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900355",
+ "rcept_dt": "20261228",
+ "corp_code": "01211232",
+ "corp_name": "코윈로보틱스",
+ "corp_name_eng": "COWIN ROBOTICS Co., Ltd",
+ "stock_code": "282880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900355",
+ "summary": {
+  "headline": "COWIN ROBOTICS sets KRW 150 per-share year-end cash dividend, total KRW 1.71bn",
+  "what_happened": "On Dec 21, 2026, COWIN ROBOTICS Co., Ltd's board approved a year-end cash dividend of KRW 150 per common share, with a record date of Dec 31, 2026. The company corrected the total dividend amount on Dec 28, 2026 to KRW 1,708,648,050 (from KRW 1,711,393,050) following the confirmed number of treasury shares acquired under a share trust arrangement.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 150"
+   },
+   {
+    "label": "Total cash dividend (corrected)",
+    "value": "KRW 1,708,648,050 (about KRW 1.71bn)"
+   },
+   {
+    "label": "Total cash dividend (original)",
+    "value": "KRW 1,711,393,050 (about KRW 1.71bn)"
+   },
+   {
+    "label": "Market dividend yield (common)",
+    "value": "1.4%"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision of this kind sets the amount paid per share and the record date that determines which shareholders receive it. Changes to the total amount in a correction usually reflect updates to the number of shares eligible for dividends, such as treasury shares that are excluded from payment.",
+  "company_short": "COWIN Robotics"
+ }
+}

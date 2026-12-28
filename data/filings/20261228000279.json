@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228000279",
+ "rcept_dt": "20261228",
+ "corp_code": "00306454",
+ "corp_name": "한국정보인증",
+ "corp_name_eng": "KOREA INFORMATION CERTIFICATE AUTHORITY, INCORPORATED",
+ "stock_code": "053300",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279",
+ "summary": {
+  "headline": "Korea Information Certificate Authority to absorb wholly-owned unit I&Tech in KRW-free merger (1:0 ratio)",
+  "what_happened": "Korea Information Certificate Authority (KOSDAQ-listed) resolved on Dec 28, 2026 to absorb its wholly-owned subsidiary I&Tech Co., Ltd. through a small-scale merger in which no new shares will be issued (merger ratio 1.0 : 0.0). The merger agreement is scheduled for Dec 29, 2026, with the merger effective date set for Mar 5, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (KICA : I&Tech)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "Shares of I&Tech held by KICA",
+    "value": "400,000 common shares (100%)"
+   },
+   {
+    "label": "I&Tech total assets (FY2025, unaudited)",
+    "value": "KRW 11.6bn"
+   },
+   {
+    "label": "I&Tech net income (FY2025, unaudited)",
+    "value": "KRW 693m"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Mar 5, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type, where a parent absorbs a wholly-owned subsidiary without issuing new shares, generally leave existing shareholders' ownership percentages unchanged, and the filing notes that the largest shareholder does not change. Small-scale mergers of this kind typically skip shareholder meeting approval in favor of a board resolution and allow shareholders holding at least 20% to object in writing.",
+  "company_short": "Korea Information Certificate Authority"
+ }
+}

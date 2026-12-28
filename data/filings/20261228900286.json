@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900286",
+ "rcept_dt": "20261228",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900286",
+ "summary": {
+  "headline": "Kumyang Green Power amends KRW 32.57bn Shin Hanul 3&4 main works contract with Hyundai E&C",
+  "what_happened": "Kumyang Green Power Co., Ltd. filed a corrected disclosure of a single supply contract, amending the contract amount for the Shin Hanul Units 3 and 4 main equipment works with Hyundai Engineering & Construction Co., Ltd. The confirmed contract amount was revised from KRW 32.29bn to KRW 32.57bn (excluding VAT), and the filing states the correction reason as a construction change agreement. The contract period runs from May 15, 2024 to Feb 28, 2031, and the project site is in Uljin-gun, Bukmyeon, Uljin-ro.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 32.57bn (previously KRW 32.29bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.64% (previously 13.52%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 15, 2024 to Feb 28, 2031"
+   },
+   {
+    "label": "Contract date",
+    "value": "May 14, 2024"
+   },
+   {
+    "label": "Counterparty recent revenue (FY2023 consolidated)",
+    "value": "KRW 29,651.36bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract exceeds a set share of a company's revenue, and amendments like this one update shareholders on changes to the amount or terms of previously disclosed contracts. Such filings are generally used by investors to track a company's order backlog and the scale of its contracts relative to revenue.",
+  "company_short": "Kumyang Green Power"
+ }
+}

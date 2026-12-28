@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261228900505",
+ "rcept_dt": "20261228",
+ "corp_code": "01022902",
+ "corp_name": "애드바이오텍",
+ "corp_name_eng": "ADBIOTECH Co.,Ltd.",
+ "stock_code": "179530",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900505",
+ "summary": {
+  "headline": "ADBIOTECH to acquire 50% stake in Prime Value Investment Fund for KRW 11bn",
+  "what_happened": "On Dec 28, 2026, ADBIOTECH's board resolved to acquire 10,000,000 units of equity in Prime Value Investment Fund, a newly established investment partnership, for a total acquisition amount of KRW 11bn, as a financial investor seeking investment returns. The acquisition is scheduled for Jan 7, 2027, with KRW 10bn paid in advance on Dec 28, 2026 and the KRW 1bn balance paid on Jan 7, 2027. After the acquisition, ADBIOTECH would hold 10,000,000 units, a 50.00% ownership stake.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 11bn"
+   },
+   {
+    "label": "Units acquired / post-acquisition stake",
+    "value": "10,000,000 units / 50.00%"
+   },
+   {
+    "label": "Equity capital of ADBIOTECH (as adjusted)",
+    "value": "KRW 39,938m"
+   },
+   {
+    "label": "Acquisition as % of equity capital",
+    "value": "27.54%"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "22.72%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Jan 7, 2027"
+   }
+  ],
+  "why_it_matters": "Under Korean disclosure practice, filings of this type report an investment in another entity's equity, which can affect a company's financial position and expose shareholders to the performance of the investee. Investors typically review the acquisition size relative to the company's equity and assets, and the stated purpose of the investment.",
+  "company_short": "ADBIOTECH"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261228900601",
+ "rcept_dt": "20261228",
+ "corp_code": "00232007",
+ "corp_name": "상지건설",
+ "corp_name_eng": "Sangji Construction, Inc.",
+ "stock_code": "042940",
+ "corp_cls": "K",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900601",
+ "summary": {
+  "headline": "Sangji Construction to cancel 6,666 treasury common shares worth KRW 48.7m on Dec 30, 2026",
+  "what_happened": "Sangji Construction's board approved on Dec 28, 2026 the cancellation of 6,666 common shares it already holds as treasury stock, which arose from the fractional shares generated during its free capital reduction and par value consolidation. The shares are scheduled to be cancelled on Dec 30, 2026, with an expected amount of KRW 48,714,777 based on book value as of the board date. The filing states that total issued shares will fall from 8,463,799 to 8,457,133 common shares, while capital stays at KRW 42,318,995,000.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "6,666"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 48.7m"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "8,463,799"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock reduce the total number of issued shares, which can change each remaining shareholder's proportional stake, while the company's capital typically remains unchanged. Such filings are generally made to comply with statutory obligations or to return value to shareholders, and the actual effect depends on the size of the cancellation relative to total shares.",
+  "company_short": "Sangji Construction"
+ }
+}
