@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229800311",
+ "rcept_dt": "20261229",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800311",
+ "summary": {
+  "headline": "Namkwang E&C corrects Cheongju Buk-i industrial complex contract to KRW 24.5bn (51% stake)",
+  "what_happened": "Namkwang Engineering & Construction filed a correction to its earlier disclosure of a public works contract for the Cheongju Buk-i Industrial Complex development project, ordered through Procurement Service with Chungbuk Development Corporation as the demand institution. The corrected contract amount for the company is KRW 24.49bn (VAT included), reflecting its 51% share, and the correction cites a contract change; the contract period end date is listed as Dec 31, 2026. The company states it is negotiating a construction deadline extension with the client and will file a further correction if a change contract is signed.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share, VAT incl.)",
+    "value": "KRW 24.49bn"
+   },
+   {
+    "label": "Previously reported contract amount (company share)",
+    "value": "KRW 23.53bn"
+   },
+   {
+    "label": "Share of revenue (corrected)",
+    "value": "6.86% (previously 6.60%)"
+   },
+   {
+    "label": "Company stake in project",
+    "value": "51%"
+   },
+   {
+    "label": "Total contract amount (project level)",
+    "value": "KRW 48.02bn (filing also cites KRW 46.15bn in the correction section)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or construction contract disclosures in Korea typically reflect changes in contract value or terms after the original award, which can affect the disclosed size of a company's order backlog and its share of revenue. Investors often look at whether a change is driven by scope, pricing, or schedule, and whether further amendments such as deadline extensions are pending.",
+  "company_short": "Namkwang E&C"
+ }
+}

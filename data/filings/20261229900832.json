@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900832",
+ "rcept_dt": "20261229",
+ "corp_code": "01042429",
+ "corp_name": "원",
+ "corp_name_eng": "ONE Corp.",
+ "stock_code": "205500",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900832",
+ "summary": {
+  "headline": "ONE Corp.: Largest shareholder (ONE Corp.) agrees to sell 5.41m shares to Jirou Infinity for KRW 15.37bn",
+  "what_happened": "On Dec 29, 2026, (주)링크드, ONE Corp.'s current largest shareholder, signed a share purchase agreement to transfer 5,410,590 common shares to (주)지로우인피니티, a company wholly owned by Jang Hyun-guk, who is the planned new largest shareholder. The total consideration is KRW 15.37bn, with KRW 2.0bn paid on Dec 29, 2026 and the balance of KRW 13.37bn due on May 31, 2027; ownership is expected to transfer on Dec 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Shares transferred",
+    "value": "5,410,590 common shares"
+   },
+   {
+    "label": "Total consideration",
+    "value": "KRW 15.37bn"
+   },
+   {
+    "label": "First payment (Dec 29, 2026)",
+    "value": "KRW 2.0bn"
+   },
+   {
+    "label": "Planned new largest shareholder's stake after transfer",
+    "value": "14,144,692 shares (16.26%)"
+   },
+   {
+    "label": "Previous largest shareholder's stake after transfer",
+    "value": "8,115,883 shares (9.33%)"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a shift in who controls a listed company, which can affect governance and management direction. Filings of this type also often include share pledges or staged payments, so follow-up disclosures on completion of the transfer or any change in control are typically relevant to shareholders.",
+  "company_short": "ONE Corp."
+ }
+}

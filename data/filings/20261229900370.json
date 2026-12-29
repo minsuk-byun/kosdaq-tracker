@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900370",
+ "rcept_dt": "20261229",
+ "corp_code": "00869272",
+ "corp_name": "서전기전",
+ "corp_name_eng": "SEOJEON ELECTRIC MACHINERY Co.,Ltd.",
+ "stock_code": "189860",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900370",
+ "summary": {
+  "headline": "SEOJEON ELECTRIC MACHINERY signs KRW 7.45bn switchgear supply deal for Haenam solar plant",
+  "what_happened": "On Dec 29, 2026, SEOJEON ELECTRIC MACHINERY disclosed a supply contract with JB Energy Service Co., Ltd. to supply switchgear (수배전반) for the Haenam Bukil solar power plant in Haenam-gun, Jeonnam Gwangju Integrated Special City. The fixed contract amount is KRW 7.45bn (excluding VAT), with the contract period running from Dec 29, 2026 to Jun 30, 2028. Payment terms are a 20% advance payment, 75% progress payments, and a 5% balance.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 7.45bn (excl. VAT)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 – Jun 30, 2028"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.93% (vs. recent revenue of KRW 68.11bn, 2025 standalone)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "20%"
+   },
+   {
+    "label": "Progress payment",
+    "value": "75%"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when their value is material relative to a company's recent sales, so they give investors a view of the order pipeline and expected revenue. Contract amounts, periods and payment terms can change depending on the conditions set out in the delivery agreement.",
+  "company_short": "SEOJEON ELECTRIC MACHINERY"
+ }
+}

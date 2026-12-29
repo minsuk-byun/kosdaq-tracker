@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900484",
+ "rcept_dt": "20261229",
+ "corp_code": "01593668",
+ "corp_name": "센서뷰",
+ "corp_name_eng": "SENSORVIEW CO., LTD.",
+ "stock_code": "321370",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900484",
+ "summary": {
+  "headline": "SensorView signs KRW 1.01bn FRONT RADIO DEVICE supply contract with LIG Defense & Aerospace",
+  "what_happened": "SensorView Co., Ltd. disclosed on Dec 29, 2026 that it signed a single supply contract for FRONT RADIO DEVICE and one other item with LIG Defense & Aerospace Co., Ltd. The confirmed contract amount is KRW 1,013,364,000 (VAT excluded), and the contract period runs from Dec 29, 2026 to Jan 17, 2028. The filing states the contract is produced in-house and that the company has performed similar contracts with this counterparty in the past three years.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1,013,364,000 (approx. KRW 1.01bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "5.33%"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 19,015,844,360 (approx. KRW 19.0bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Jan 17, 2028"
+   },
+   {
+    "label": "Advance payment",
+    "value": "Payable in cash within 15 days of contract signing (not yet received as of filing)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures like this generally indicate a company's new order intake and can give shareholders a sense of the scale of business relative to annual revenue. Payment terms, delivery schedules and contract values may change through option exercises, as noted in filings of this type.",
+  "company_short": "SensorView"
+ }
+}

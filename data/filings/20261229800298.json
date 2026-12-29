@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800298",
+ "rcept_dt": "20261229",
+ "corp_code": "00299002",
+ "corp_name": "HL홀딩스",
+ "corp_name_eng": "HL Holdings Corporation",
+ "stock_code": "060980",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800298",
+ "summary": {
+  "headline": "HL Holdings' subsidiary wins KRW 440.7bn Siheung station-area construction contract (25.3% of sales)",
+  "what_happened": "HL Holdings Corporation disclosed that its subsidiary HL D&I Halla Co., Ltd. signed a construction contract on Dec 29, 2026 for the new construction of the Siheung City Hall Station Area High-Density Complex Development project in Siheung, Gyeonggi-do. The counterparty is Siheung City Hall Station Area Complex Development Co., Ltd., an affiliated company in which HL Holdings holds a 100% stake, and the contract is paid on a progress-payment basis with no advance payment. The filing states the contract period is 50 months from the actual construction start date, and that the contract amount and construction period may change under the terms of the construction contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 440.72bn"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "25.30%"
+   },
+   {
+    "label": "Recent sales (2025 consolidated)",
+    "value": "KRW 1.74tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "50 months from actual construction start"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "Large construction contracts disclosed under Korean exchange rules are typically reported because they can affect a construction company's future order backlog and revenue visibility. Such filings usually note that contract amounts and schedules may be adjusted under the contract terms, so the figures disclosed at signing are not necessarily final.",
+  "company_short": "HL Holdings"
+ }
+}

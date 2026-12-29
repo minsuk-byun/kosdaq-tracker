@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900910",
+ "rcept_dt": "20261229",
+ "corp_code": "00131504",
+ "corp_name": "서한",
+ "corp_name_eng": "Seohan",
+ "stock_code": "011370",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900910",
+ "summary": {
+  "headline": "Seohan signs KRW 125.3bn construction contract in Daegu; end date extended to May 31, 2027",
+  "what_happened": "Seohan filed a corrected disclosure for its KRW 125.3bn construction contract for the Duryu-dong residential-commercial complex project (tentative name) in Daegu, which was signed on Apr 21, 2021. The correction was made because the contract end date changed from Dec 31, 2026 to May 31, 2027, and the filing states the contract period was set following issuance of the construction permit.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 125.3bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "25.83%"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "May 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Construction start date",
+    "value": "Jul 20, 2021"
+   },
+   {
+    "label": "Seohan's stake in the contract",
+    "value": "100%"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea typically show the size of a contract relative to a company's recent revenue and any changes to its timing, which helps shareholders gauge project scale and schedule. Corrections to contract end dates are generally filed to keep the disclosed schedule consistent with the actual contract terms.",
+  "company_short": "Seohan"
+ }
+}

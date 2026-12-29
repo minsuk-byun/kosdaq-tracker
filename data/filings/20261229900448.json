@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900448",
+ "rcept_dt": "20261229",
+ "corp_code": "00963976",
+ "corp_name": "SG",
+ "corp_name_eng": "SG CO., LTD.",
+ "stock_code": "255220",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900448",
+ "summary": {
+  "headline": "SG Co. to acquire 100% of LLC SG Ukraine for KRW 9.07bn; completion pushed to Dec 31, 2027",
+  "what_happened": "SG Co., Ltd. filed a corrected disclosure on Dec 29, 2026 for its decision to acquire a 100% stake in LLC SG Ukraine, a newly established Ukrainian subsidiary, via a cash capital contribution of KRW 9.07bn. The expected acquisition date was revised from Dec 31, 2026 to Dec 31, 2027, which the filing attributes to the continuing Russia-Ukraine war delaying the capital contribution.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 9.07bn (USD 7,000,000 per the filing's note)"
+   },
+   {
+    "label": "Share of company's equity capital",
+    "value": "12.09%"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Revised expected acquisition date",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Cumulative contributions as of Dec 29, 2026",
+    "value": "KRW 739.87m (USD 530,000)"
+   }
+  ],
+  "why_it_matters": "Overseas subsidiary investments of this kind generally show a company's intention to expand into foreign projects and can carry currency, approval and timing risks that may change the amount or timing of the investment. Corrected filings of this type typically update shareholders on revised schedules or terms.",
+  "company_short": "SG"
+ }
+}

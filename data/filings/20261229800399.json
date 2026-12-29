@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800399",
+ "rcept_dt": "20261229",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800399",
+ "summary": {
+  "headline": "Development Advance Solution raises Incheon noise-barrier contract to KRW 20.5bn (5.43% of sales)",
+  "what_happened": "Development Advance Solution Co., Ltd. filed a corrected disclosure (dated Dec 29, 2026) for a single supply contract, a construction order for the Incheon Yonghyeon-Hakik Block 1 upper noise-barrier installation works, with the contract amount increased from KRW 19.10bn to KRW 20.52bn. The contract was signed on Aug 28, 2024, with the work period running from Sep 1, 2024 to Apr 30, 2027, and the contract is a joint-venture order with DCR as the client.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (incl. VAT)",
+    "value": "KRW 20.52bn"
+   },
+   {
+    "label": "Previous contract amount (incl. VAT)",
+    "value": "KRW 19.10bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "5.43%"
+   },
+   {
+    "label": "Recent revenue (FY2023 consolidated)",
+    "value": "KRW 378.09bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 1, 2024 to Apr 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts in Korean filings are typically made to reflect revised contract values, and such disclosures give shareholders information on the size of a single order relative to the company's revenue. The filing also notes that the end date was extended by 10 months due to site conditions and that amounts may change as construction progresses.",
+  "company_short": "Development Advance Solution (DASCO)"
+ }
+}

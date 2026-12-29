@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229901065",
+ "rcept_dt": "20261229",
+ "corp_code": "01573381",
+ "corp_name": "레이저쎌",
+ "corp_name_eng": "Laserssel Co. Ltd.",
+ "stock_code": "412350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901065",
+ "summary": {
+  "headline": "Laserssel signs KRW 427m semiconductor equipment supply deal with Taiwan maker; term extended to Mar 31, 2027",
+  "what_happened": "Laserssel Co. Ltd. filed a corrected disclosure on a single supply contract to supply semiconductor equipment to a Taiwan-based semiconductor manufacturer, with a total contract value of KRW 427m (USD 288,600), dated Mar 13, 2026. The corrected filing states the contract period was extended from Dec 31, 2026 to Mar 31, 2027 at the customer's request, with the balance payment of 100% due by Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 427m (USD 288,600, excl. VAT)"
+   },
+   {
+    "label": "Recent revenue ratio",
+    "value": "10.63% of recent revenue (KRW 4.02bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 13, 2026 to Mar 31, 2027 (extended from Dec 31, 2026)"
+   },
+   {
+    "label": "Balance payment",
+    "value": "100% due by Mar 31, 2027; no advance payment"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 8.07bn"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies show the size of a single order relative to recent sales, and corrections to payment or contract terms can signal changes in the timing of expected revenue. Investors typically review such filings to understand the scale and timing of individual orders rather than as a standalone indicator of company performance.",
+  "company_short": "Laserssel"
+ }
+}

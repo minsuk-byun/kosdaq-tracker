@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900879",
+ "rcept_dt": "20261229",
+ "corp_code": "00176516",
+ "corp_name": "금화피에스시",
+ "corp_name_eng": "GEUMHWA PSC CO.,LTD.",
+ "stock_code": "036190",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900879",
+ "summary": {
+  "headline": "GEUMHWA PSC signs KRW 79.7bn mechanical piping subcontract with Hyundai E&C (23.61% of sales)",
+  "what_happened": "GEUMHWA PSC Co., Ltd. filed a corrected disclosure on Dec 29, 2026 for a single supply contract for mechanical piping installation work (subcon-8), with Hyundai Engineering & Construction Co., Ltd. as the counterparty. The filing states the correction was made due to a change agreement, which revised the contract amount from KRW 78.4bn to KRW 79.7bn. The work is located at Onsan-eup, Ulju-gun, Ulsan, with a contract period from Oct 7, 2024 to Feb 28, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised)",
+    "value": "KRW 79.7bn"
+   },
+   {
+    "label": "Previous contract amount (before correction)",
+    "value": "KRW 78.4bn"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "23.61%"
+   },
+   {
+    "label": "Recent sales (based on 2023 consolidated statements)",
+    "value": "KRW 337.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 7, 2024 to Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed in Korea are typically required because they can represent a significant share of a company's revenue, so shareholders may use them to gauge the company's order backlog and revenue visibility. Amendments to previously disclosed contracts are generally reported so investors can track changes to the contract value and terms.",
+  "company_short": "GEUMHWA PSC"
+ }
+}

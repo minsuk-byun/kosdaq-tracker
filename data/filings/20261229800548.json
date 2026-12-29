@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800548",
+ "rcept_dt": "20261229",
+ "corp_code": "00113508",
+ "corp_name": "노루홀딩스",
+ "corp_name_eng": "NOROO HOLDINGS CO., LTD",
+ "stock_code": "000320",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800548",
+ "summary": {
+  "headline": "NOROO HOLDINGS to cancel 2,961,228 common and 171 preferred treasury shares, KRW 8.47bn book value",
+  "what_happened": "On Dec 29, 2026, NOROO HOLDINGS' board resolved to cancel previously acquired treasury shares: 2,961,228 common shares and 171 preferred shares, with an expected cancellation date of Jan 13, 2027. The filing states the cancellation reduces the number of shares only and involves no reduction in capital, and that the stated purpose is to enhance shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "2,961,228"
+   },
+   {
+    "label": "Preferred shares to be cancelled",
+    "value": "171"
+   },
+   {
+    "label": "Expected cancellation amount (book value)",
+    "value": "KRW 8.47bn"
+   },
+   {
+    "label": "Total issued shares after cancellation (common and preferred)",
+    "value": "10,573,311"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 13, 2027"
+   }
+  ],
+  "why_it_matters": "Share cancellations of treasury stock generally reduce the total number of shares outstanding, which can change each remaining shareholder's proportional ownership, while a cancellation without a capital reduction leaves the company's share capital unchanged. Filings like this are typically made so shareholders and investors can track changes in the share count.",
+  "company_short": "NOROO Holdings"
+ }
+}

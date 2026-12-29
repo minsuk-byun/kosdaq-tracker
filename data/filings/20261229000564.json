@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229000564",
+ "rcept_dt": "20261229",
+ "corp_code": "01259311",
+ "corp_name": "푸드나무",
+ "corp_name_eng": "FOODNAMOO, INC.",
+ "stock_code": "290720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000564",
+ "summary": {
+  "headline": "FOODNAMOO, INC. amends rights offering: 27,548,209 new shares to private placement, KRW 20bn for operations",
+  "what_happened": "FOODNAMOO, INC. filed a corrected notice of its third-party allotment rights offering, which replaces the original July 6, 2026 filing. The corrected filing raises the number of new common shares from 19,627,085 to 27,548,209 and lowers the issue price from KRW 1,019 to KRW 726, with payment now scheduled for Feb 3, 2027. The shares are allotted to 뉴케이드림1호투자조합, and the proceeds are earmarked for operating funds.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "27,548,209 shares"
+   },
+   {
+    "label": "Issue price per share (corrected)",
+    "value": "KRW 726"
+   },
+   {
+    "label": "Funds raised for operating purposes",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Feb 3, 2027"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "38,149,273 shares"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute the ownership of current shareholders and changes in issue price and share count affect the scale of that dilution. Such filings typically also indicate the company's intended use of the raised capital and may carry lock-up restrictions on the new shares.",
+  "company_short": "FOODNAMOO"
+ }
+}

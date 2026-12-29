@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800127",
+ "rcept_dt": "20261229",
+ "corp_code": "00163673",
+ "corp_name": "한진중공업홀딩스",
+ "corp_name_eng": "HANJIN HEAVY IND. & CONST. HOLDINGS CO., LTD",
+ "stock_code": "003480",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800127",
+ "summary": {
+  "headline": "Hanjin Heavy Industries & Construction Holdings' unit signs KRW 67.0bn town gas supply deal with Doosan Fuel Cell",
+  "what_happened": "Subsidiary DAEYUN E&S Co., Ltd. signed a supply contract for town gas for fuel cell use with Doosan Fuel Cell Co., Ltd. on Dec 29, 2026, covering a site in Yangju, Gyeonggi-do. The contract amount of KRW 67.0bn is an estimate based on 240 months of supply at facility capacity and may change, since actual payments will be calculated from actual supply volumes and government-approved wholesale and supply rates.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 67,021,198,560 (about KRW 67.0bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.5% of recent revenue of KRW 784.0bn"
+   },
+   {
+    "label": "Supply start date",
+    "value": "Jan 1, 2028"
+   },
+   {
+    "label": "Contract period",
+    "value": "240 months from commercial operation start, expected April 2028"
+   },
+   {
+    "label": "Subsidiary's total assets ratio",
+    "value": "74.3%"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by a listed company's subsidiary typically indicate a new revenue commitment that may affect the group's future sales, and the estimated amounts are often subject to change based on actual volumes and approved prices. Shareholders usually watch the timing of commercial operation and any corrective disclosures that follow.",
+  "company_short": "Hanjin Heavy Industries & Construction Holdings"
+ }
+}

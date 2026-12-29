@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229900893",
+ "rcept_dt": "20261229",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900893",
+ "summary": {
+  "headline": "KUMYANG GREEN POWER amends Shahin ethylene plant contract to KRW 33.5bn, 12.66% of sales",
+  "what_happened": "KUMYANG GREEN POWER filed a corrected disclosure of a single supply contract for electrical installation work (Lot 1) on the Shahin Ethylene Facility construction project, with Hyundai E&C as the counterparty. The fixed contract amount was revised from KRW 33.0bn to KRW 33.5bn following the 11th change contract signed on Jul 2, 2026, and the company states the original contract had been below its disclosure threshold when signed in April 2024.",
+  "key_numbers": [
+   {
+    "label": "Revised fixed contract amount (excl. VAT)",
+    "value": "KRW 33.5bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 33.0bn"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "12.66%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 22, 2024 to Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this size relative to a company's sales are typically disclosed because they can materially affect expected revenue and project backlog. Shareholders generally look at such filings to understand changes in contracted work and the timing of related revenue recognition.",
+  "company_short": "KUMYANG GREEN POWER"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800682",
+ "rcept_dt": "20261229",
+ "corp_code": "00169048",
+ "corp_name": "HLB글로벌",
+ "corp_name_eng": "HLB GLOBAL Co., Ltd.",
+ "stock_code": "003580",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800682",
+ "summary": {
+  "headline": "HLB Global to acquire 51.00% of Original Archive for KRW 4.1bn via bond offset",
+  "what_happened": "HLB Global Co., Ltd. decided on Dec 29, 2026 to acquire 25,500 common shares, a 51.00% stake, in Original Archive Co., Ltd. from HLB Co., Ltd. under a share purchase agreement, at a total of KRW 4.1bn. The purchase price will be offset against the subscription price of HLB Global's 39th private convertible bond issued to HLB Co., Ltd., so no cash outflow is involved, and the acquisition is expected to close on Jan 6, 2027. Original Archive will become a subsidiary of HLB Global after the acquisition.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 4.1bn"
+   },
+   {
+    "label": "Shares acquired / stake",
+    "value": "25,500 shares / 51.00%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "5.43%"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Jan 6, 2027"
+   },
+   {
+    "label": "Original Archive equity (FY2025 company revenue)",
+    "value": "Revenue KRW 13.6bn"
+   }
+  ],
+  "why_it_matters": "Filings of this type generally indicate that a listed company is acquiring a controlling stake in another company, which can change its consolidated financial scope and business direction. For shareholders, such acquisitions are typically disclosed so that they can assess the purpose of the deal, the payment method, and any dilution or cash impact.",
+  "company_short": "HLB Global"
+ }
+}

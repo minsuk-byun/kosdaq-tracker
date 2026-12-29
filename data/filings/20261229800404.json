@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800404",
+ "rcept_dt": "20261229",
+ "corp_code": "00197759",
+ "corp_name": "미래산업",
+ "corp_name_eng": "MIRAE CORPORATION",
+ "stock_code": "025560",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800404",
+ "summary": {
+  "headline": "MIRAE CORPORATION signs KRW 9.59bn semiconductor test equipment supply contract with YILING TRADING",
+  "what_happened": "MIRAE CORPORATION filed a correction to its earlier supply contract disclosure, changing the contract end date from Dec 31, 2026 to Mar 15, 2027 due to a change in delivery date. The company supplies semiconductor inspection equipment to YILING TRADING in China, under a contract signed Aug 20, 2026, running until Mar 15, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 9.59bn (USD 6,840,000)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "18.89%"
+   },
+   {
+    "label": "Latest revenue (2025 consolidated)",
+    "value": "KRW 50.78bn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "70% before shipment, 30% after final approval"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 20, 2026 to Mar 15, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the size of a company's order backlog and its reliance on particular customers or regions, which can affect future revenue visibility for shareholders. Corrections to delivery or contract dates are typically administrative, but they can signal shifts in the timing of expected revenue recognition.",
+  "company_short": "Mirae Corporation"
+ }
+}

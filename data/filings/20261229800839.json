@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800839",
+ "rcept_dt": "20261229",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800839",
+ "summary": {
+  "headline": "Kolon Global amends KRW 125.6bn road construction contract with Korea Expressway Corp.",
+  "what_happened": "Kolon Global Corporation filed a corrected disclosure on Dec 29, 2026 for its supply contract (construction order) with Korea Expressway Corporation for the Gangjin–Gwangju section (Lot 4) of Highway No. 255. The correction was made because the construction price was increased, raising the contract amount from KRW 121.4bn to KRW 125.6bn. The contract period runs from Aug 30, 2017 to Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 125.6bn (previously KRW 121.4bn)"
+   },
+   {
+    "label": "Revenue ratio (revised)",
+    "value": "3.94% (previously 3.81%)"
+   },
+   {
+    "label": "Latest revenue (end-2016, consolidated)",
+    "value": "KRW 3.19tn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 30, 2017"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of this kind usually reflect changes to the value of an existing contract, such as a price increase from scope changes or revised costs, rather than a new order. Shareholders typically look at such revisions to understand how the size of previously disclosed contracts has changed.",
+  "company_short": "Kolon Global"
+ }
+}

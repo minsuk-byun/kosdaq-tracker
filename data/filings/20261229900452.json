@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900452",
+ "rcept_dt": "20261229",
+ "corp_code": "01435489",
+ "corp_name": "범한퓨얼셀",
+ "corp_name_eng": "Bumhan Fuel Cell Co.,Ltd.",
+ "stock_code": "382900",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900452",
+ "summary": {
+  "headline": "Bumhan Fuel Cell amends hydrogen refueling station supply contract to KRW 3.73bn",
+  "what_happened": "Bumhan Fuel Cell Co., Ltd. filed a corrected disclosure for a supply contract to build and install hydrogen refueling station equipment in Hanam, Gyeonggi Province, with the counterparty Hynet Hanam Deokpung. The fifth amendment to the contract raises the confirmed contract amount to KRW 3.727bn from KRW 3.603bn and extends the contract period to Feb 28, 2027, to reflect additional technical review items.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (after amendment)",
+    "value": "KRW 3.73bn"
+   },
+   {
+    "label": "Previous contract amount (before amendment)",
+    "value": "KRW 3.60bn"
+   },
+   {
+    "label": "Share of recent revenue (after amendment)",
+    "value": "10.30%"
+   },
+   {
+    "label": "Contract period end (after amendment)",
+    "value": "Feb 28, 2027"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 1.69bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report the size of a contract relative to a company's recent revenue and any changes to its value or timing, which helps shareholders gauge the scale of individual orders and the reliability of expected revenue. Amendments are usually filed when contract terms change after signing.",
+  "company_short": "Bumhan Fuel Cell"
+ }
+}

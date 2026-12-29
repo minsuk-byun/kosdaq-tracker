@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229801094",
+ "rcept_dt": "20261229",
+ "corp_code": "00255619",
+ "corp_name": "강원랜드",
+ "corp_name_eng": "Kangwon Land, Inc.",
+ "stock_code": "035250",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801094",
+ "summary": {
+  "headline": "Kangwon Land cancels 17,206,276 treasury common shares, worth KRW 274bn, on Jan 15, 2027",
+  "what_happened": "On Dec 29, 2026, Kangwon Land's board of directors resolved to cancel 17,206,276 common shares that the company already holds as treasury stock. The estimated cancellation amount is KRW 274,085,038,019, based on the book value of the treasury shares as of the board resolution date, and the scheduled cancellation date is Jan 15, 2027. The filing states that only the total number of issued shares decreases, with no reduction in capital stock, and that the total number of issued shares after cancellation is expected to be 196,734,224.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "17,206,276"
+   },
+   {
+    "label": "Total issued common shares before cancellation",
+    "value": "213,940,500"
+   },
+   {
+    "label": "Expected total issued shares after cancellation",
+    "value": "196,734,224"
+   },
+   {
+    "label": "Estimated cancellation amount (book value)",
+    "value": "KRW 274bn"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 500"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of treasury stock reduce the total number of issued shares outstanding, which can change each shareholder's proportional ownership. Cancellations made by board resolution under Article 343 of the Commercial Act reduce the share count without reducing capital stock, and the scheduled date may be changed through coordination with the relevant authorities.",
+  "company_short": "Kangwon Land"
+ }
+}

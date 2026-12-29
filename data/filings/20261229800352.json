@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800352",
+ "rcept_dt": "20261229",
+ "corp_code": "00116824",
+ "corp_name": "동아제약",
+ "corp_name_eng": "Dong-A Pharmaceutical Co.,Ltd.",
+ "stock_code": "000640",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800352",
+ "summary": {
+  "headline": "Dong-A Pharmaceutical's subsidiary S.T. Pharm extends European API supply deal, KRW 86.35bn total",
+  "what_happened": "Dong-A Pharmaceutical's subsidiary, S.T. Pharm Co., Ltd., disclosed a correction to its single-sales and supply contract, extending the contract period end date from Dec 18, 2026 to Mar 6, 2027. The contract covers supply of commercial-stage oligonucleotide therapeutic active pharmaceutical ingredients (APIs) to a European global pharmaceutical company, with a total contract amount of KRW 86.35bn. The filing states that deliveries under the original contract period were completed by Dec 18, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount",
+    "value": "KRW 86.35bn"
+   },
+   {
+    "label": "Recent revenue (2023 consolidated) and contract ratio",
+    "value": "KRW 284.99bn; 30.3%"
+   },
+   {
+    "label": "Contract period (as corrected)",
+    "value": "Aug 14, 2024 to Mar 6, 2027"
+   },
+   {
+    "label": "Original contract period end date",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Contract value in USD",
+    "value": "USD 63,263,300"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed by Korean listed companies, including those of their subsidiaries, show the scale of a business relationship and can indicate the contribution of a single deal relative to recent revenue. Correction filings like this one typically reflect changes to contract terms, such as the period, and shareholders often review them to understand whether the timing or scope of expected deliveries has changed.",
+  "company_short": "Dong-A Pharmaceutical"
+ }
+}

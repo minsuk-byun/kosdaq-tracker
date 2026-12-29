@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229000186",
+ "rcept_dt": "20261229",
+ "corp_code": "01283974",
+ "corp_name": "삐아",
+ "corp_name_eng": "BBIA.CO.,LTD.",
+ "stock_code": "451250",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000186",
+ "summary": {
+  "headline": "BBIA signs KRW 2bn share buyback trust contract for cancellation, through Jun 28, 2027",
+  "what_happened": "BBIA.CO.,LTD. board resolved on Dec 29, 2026 to enter into a share buyback trust contract worth KRW 2bn with Shinyoung Securities, running from Dec 29, 2026 to Jun 28, 2027. The stated purpose is to enhance shareholder value through cancellation, and the company plans to cancel the repurchased shares after the trust contract is terminated.",
+  "key_numbers": [
+   {
+    "label": "Trust contract amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Jun 28, 2027"
+   },
+   {
+    "label": "Planned shares to be acquired",
+    "value": "248,756 common shares"
+   },
+   {
+    "label": "Reference share price (prior-day close)",
+    "value": "KRW 8,040"
+   },
+   {
+    "label": "Treasury shares held before contract (common)",
+    "value": "196,540 shares (2.0%)"
+   }
+  ],
+  "why_it_matters": "In Korea, share buyback trust contracts with a stated cancellation purpose generally signal that the company intends to reduce its outstanding share count, which can affect per-share value for shareholders. The actual number of shares acquired may differ from the planned figure because it depends on future share price movements.",
+  "company_short": "BBIA"
+ }
+}

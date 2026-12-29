@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900112",
+ "rcept_dt": "20261229",
+ "corp_code": "00869272",
+ "corp_name": "서전기전",
+ "corp_name_eng": "SEOJEON ELECTRIC MACHINERY Co.,Ltd.",
+ "stock_code": "189860",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900112",
+ "summary": {
+  "headline": "SEOJEON ELECTRIC MACHINERY wins KRW 13.8bn supply contract for Jeju solar power substation project",
+  "what_happened": "On Dec 28, 2026, SEOJEON ELECTRIC MACHINERY signed a single supply contract to build a 154kV switchgear/substation for a solar power generation project in Jeju Special Self-Governing Province, with counterparties (주)번영에너지 and (주)덕천솔라에너지. The contract period runs from Dec 28, 2026 to Jan 30, 2029, and the company will produce the order in-house.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 13.8bn (excluding VAT)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "20.26%"
+   },
+   {
+    "label": "Recent revenue (2025, standalone)",
+    "value": "KRW 68.1bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jan 30, 2029"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance; 10% after drawing approval; 30% after factory acceptance test; 20% after on-site installation; 10% after commissioning"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report a specific order a company has won, which can indicate its near-term order backlog and the scale of the order relative to its revenue. Contract terms and periods can change depending on the conditions set out in the supply agreement.",
+  "company_short": "SEOJEON ELECTRIC MACHINERY"
+ }
+}

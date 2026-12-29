@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800904",
+ "rcept_dt": "20261229",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800904",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends KRW 93.5bn apartment contract in Namyangju, extends end date to Jun 14, 2028",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure on Dec 29, 2026 for a supply contract to build apartments in Namyangju (Namyangju Wangsuk A-2BL Apartment Construction, Lot 2), with the Korea Land and Housing Corporation (LH) as counterparty. The correction changed the contract amount from KRW 93.07bn to KRW 93.49bn and the contract end date from Oct 14, 2027 to Jun 14, 2028.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share)",
+    "value": "KRW 93.49bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 93.07bn"
+   },
+   {
+    "label": "Revenue ratio (corrected)",
+    "value": "3.14%"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "Jun 14, 2028"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 31, 2024"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts in Korea are typically disclosed because they can materially affect a construction company's order backlog and future revenue. Corrections to amount or period are usually filed to reflect revised project terms or updated figures.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

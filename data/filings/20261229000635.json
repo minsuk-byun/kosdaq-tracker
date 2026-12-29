@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229000635",
+ "rcept_dt": "20261229",
+ "corp_code": "00391197",
+ "corp_name": "하이퍼코퍼레이션",
+ "corp_name_eng": "Hyper Corporation Inc.",
+ "stock_code": "065650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000635",
+ "summary": {
+  "headline": "Hyper Corp. approves KRW 5bn third-party rights offering, 8,352,315 new shares at KRW 1,317",
+  "what_happened": "Hyper Corporation Inc.'s board approved a third-party allotment rights offering of 8,352,315 common shares at KRW 1,317 per share, to be subscribed by AI Value Creation New Technology Fund. The payment date was amended to Jan 14, 2027 and the listing date for the new shares to Feb 5, 2027, and the new shares will be locked up for one year, with the fund expected to become the largest shareholder upon payment.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "8,352,315 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 1,317"
+   },
+   {
+    "label": "Funds for operations",
+    "value": "KRW 6bn"
+   },
+   {
+    "label": "Other funds (new business development)",
+    "value": "KRW 5bn (KRW 4,999,998,855)"
+   },
+   {
+    "label": "Payment date (amended)",
+    "value": "Jan 14, 2027"
+   },
+   {
+    "label": "Expected listing of new shares",
+    "value": "Feb 5, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering issues new shares to selected investors rather than existing shareholders, which can dilute existing holders' stake and may change the controlling shareholder; in Korea, such filings also often include lock-up terms and amended schedules that investors should track.",
+  "company_short": "Hyper Corp."
+ }
+}

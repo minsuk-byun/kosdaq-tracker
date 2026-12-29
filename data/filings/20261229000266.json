@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229000266",
+ "rcept_dt": "20261229",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000266",
+ "summary": {
+  "headline": "DAVOLINK Inc. approves KRW 8bn third-party rights offering of 1,869,240 shares at KRW 4,280 (post-consolidation)",
+  "what_happened": "DAVOLINK's board approved on May 28, 2026 a third-party allotment rights offering of 1,869,240 common shares, with payment scheduled for Jan 8, 2027, and this amended filing (Dec 29, 2026) reflects the 5-to-1 share consolidation effective that day. The new shares will be allotted to 뉴머티리얼즈 신기술투자조합 1호 and held in custody for one year, with the company stating that the largest shareholder is expected to change from 테라사이언스 to this fund once payment is completed.",
+  "key_numbers": [
+   {
+    "label": "New shares to be issued",
+    "value": "1,869,240 common shares"
+   },
+   {
+    "label": "Issue price (post-consolidation)",
+    "value": "KRW 4,280 per share"
+   },
+   {
+    "label": "Reference share price (post-consolidation)",
+    "value": "KRW 3,900 per share"
+   },
+   {
+    "label": "Funds for operating purposes",
+    "value": "KRW 8bn (new product development and raw material purchases)"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Jan 8, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party rights offerings in Korea dilute existing shareholders' stakes when new shares are issued to parties other than current shareholders, and can change the controlling shareholder when the new holder acquires a large block. Investors typically review the issue price against the reference price and the lock-up terms disclosed in such filings.",
+  "company_short": "DAVOLINK"
+ }
+}

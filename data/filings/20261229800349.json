@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229800349",
+ "rcept_dt": "20261229",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800349",
+ "summary": {
+  "headline": "HANSHIN CONSTRUCTION amends rail crossing contract with National Rail Infrastructure Agency to KRW 34.2bn",
+  "what_happened": "HANSHIN CONSTRUCTION CO.,LTD filed a corrected disclosure for its previously reported construction contract for the Gyeongbu Line Cheonan–Sojeong-ri grade-separation project at Nundeul crossing, with the National Rail Infrastructure Agency as counterparty. The corrected filing raises the contract amount from KRW 33.12bn to KRW 34.21bn and extends the contract period end date from Mar 24, 2027 to Dec 31, 2027, with the reason stated as a change in contract amount and period. The project is located in Yongok-dong, Dongnam-gu, Cheonan, Chungcheongnam-do, and the contract was signed on Mar 13, 2024.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 34.21bn (previously KRW 33.12bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "2.8% (previously 2.7%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 25, 2024 to Dec 31, 2027 (end date previously Mar 24, 2027)"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 1.22tn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply or construction contracts in Korea typically reflect changes in contract value or duration as projects progress, and they are disclosed so shareholders can track updates to previously reported orders. Changes like these are usually adjustments to existing contracts rather than new business wins.",
+  "company_short": "HANSHIN CONSTRUCTION"
+ }
+}

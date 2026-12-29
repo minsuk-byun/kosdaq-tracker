@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900718",
+ "rcept_dt": "20261229",
+ "corp_code": "01336762",
+ "corp_name": "스피어",
+ "corp_name_eng": "Sphere Corp.",
+ "stock_code": "347700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900718",
+ "summary": {
+  "headline": "Sphere Corp. amends supply contract with US space launch firm; contract value KRW 1.77bn",
+  "what_happened": "Sphere Corp. filed a corrected disclosure for a single supply contract for special alloys with a US global aerospace launch company, citing changes to the order value and delivery schedule. The confirmed contract amount was revised from KRW 1,699,125,566 to KRW 1,770,921,176, and the contract end date was moved from Jan 11, 2027 to Feb 22, 2027. The filing states the contract start date is Feb 15, 2026, and the progress rate for delivery and payment is about 50.1%.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (confirmed)",
+    "value": "KRW 1.77bn (USD 1,227,164.56)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 1.70bn"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "69.23% (recent revenue KRW 2.56bn)"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Feb 22, 2027"
+   },
+   {
+    "label": "Delivery and payment progress",
+    "value": "about 50.1%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically reflect updated order values or schedules agreed with the counterparty, and they help investors track changes to previously reported contracts. Contract size relative to recent revenue is one of the figures Korean filings commonly report for assessing a contract's scale.",
+  "company_short": "Sphere Corp."
+ }
+}

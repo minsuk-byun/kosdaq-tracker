@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800203",
+ "rcept_dt": "20261229",
+ "corp_code": "00797364",
+ "corp_name": "KC코트렐",
+ "corp_name_eng": "KC Cottrell Co., Ltd.",
+ "stock_code": "119650",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800203",
+ "summary": {
+  "headline": "KC Cottrell amends Philippines Masinloc coal plant seawater desulfurization contract end date to Aug 31, 2027",
+  "what_happened": "KC Cottrell filed a corrected disclosure for its supply contract to provide two seawater desulfurization units for units #4 and #5 of the Masinloc coal-fired power plant in the Philippines. The correction changes the contract period end date from Dec 30, 2026 to Aug 31, 2027, and the company said it is still negotiating the end date with the client and will re-disclose once specifics are confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 48.5bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 1, 2022"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Aug 31, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Contract amount per unit (#4 and #5)",
+    "value": "KRW 24.3bn each"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated) and ratio disclosed",
+    "value": "KRW 355.0bn; 13.7%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms, such as changes to the contract period, can signal shifts in project timing or client negotiations, and the amounts and schedules in such filings may change as construction progresses. Shareholders typically look to these filings for updates on the timing of expected revenue recognition.",
+  "company_short": "KC Cottrell"
+ }
+}

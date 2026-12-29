@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900916",
+ "rcept_dt": "20261229",
+ "corp_code": "00122205",
+ "corp_name": "졸스",
+ "corp_name_eng": "JOLSE CO.,LTD.",
+ "stock_code": "018700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900916",
+ "summary": {
+  "headline": "JOLSE amends Netflix OTT content supply contract, cutting value to KRW 1.03bn",
+  "what_happened": "JOLSE Co., Ltd. filed a corrected disclosure for its OTT content production supply contract with Netflix Worldwide Entertainment, LLC, reducing the confirmed contract amount from KRW 11bn to KRW 1.03bn. The company also moved the contract end date from Dec 31, 2026 to Dec 29, 2026, citing the actual performance status of the contract and the absence of a confirmed schedule for additional production.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 1.03bn (previously KRW 11bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "17.92%"
+   },
+   {
+    "label": "Recent revenue (2019 consolidated)",
+    "value": "KRW 5.76bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 30, 2020 to Dec 29, 2026"
+   },
+   {
+    "label": "Number of titles to produce",
+    "value": "6"
+   }
+  ],
+  "why_it_matters": "Korean companies file corrections to major supply contracts when the contract amount or period changes from what was originally disclosed, so that investors receive updated information on expected revenue. Such filings generally indicate that the value or timing of previously reported business has been revised to reflect actual performance.",
+  "company_short": "JOLSE"
+ }
+}

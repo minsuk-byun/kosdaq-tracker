@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229900327",
+ "rcept_dt": "20261229",
+ "corp_code": "00871833",
+ "corp_name": "에스티팜",
+ "corp_name_eng": "ST PHARM CO., LTD.",
+ "stock_code": "237690",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900327",
+ "summary": {
+  "headline": "ST PHARM extends end date of KRW 86.35bn supply deal to Mar 6, 2027",
+  "what_happened": "ST PHARM CO., LTD. filed a corrected disclosure on Dec 29, 2026, changing the contract period end date of its supply agreement for commercial oligonucleotide therapeutic drug substances from Dec 18, 2026 to Mar 6, 2027. The filing states the company's counterparty is a Europe-based global pharmaceutical company, and that all deliveries under the previous contract period were completed by Dec 18, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 86.35bn"
+   },
+   {
+    "label": "Share of latest annual revenue",
+    "value": "30.3%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Mar 6, 2027"
+   },
+   {
+    "label": "Contract period end (previous)",
+    "value": "Dec 18, 2026"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 14, 2024"
+   },
+   {
+    "label": "USD contract value",
+    "value": "USD 63,263,300"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract filings usually reflect changes in contract terms such as duration or amounts, which shareholders may review to understand a company's revenue visibility from specific customers. Such amendments are often disclosed to keep the market accurately informed of material agreements.",
+  "company_short": "ST PHARM"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229000513",
+ "rcept_dt": "20261229",
+ "corp_code": "00169048",
+ "corp_name": "HLB글로벌",
+ "corp_name_eng": "HLB GLOBAL Co., Ltd.",
+ "stock_code": "003580",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000513",
+ "summary": {
+  "headline": "HLB Global issues KRW 4.1bn zero-coupon perpetual convertible bond to affiliate for share purchase",
+  "what_happened": "On Dec 29, 2026, HLB Global's board resolved to issue its 39th unsecured, private placement perpetual convertible bond with a total face value of KRW 4.1bn, to HLB Co., Ltd., an affiliate. The bond carries a 0% coupon and is settled by offsetting its subscription price against the purchase price of 25,500 common shares (51.00% stake) in Original Archive Co., Ltd.; the bond converts into 3,543,647 common shares at KRW 1,157 per share from Jan 6, 2028.",
+  "key_numbers": [
+   {
+    "label": "Bond face value (total issue)",
+    "value": "KRW 4.1bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,157 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "3,543,647 shares (6.54% of total shares)"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0.00%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 6, 2057"
+   },
+   {
+    "label": "Payment / subscription date",
+    "value": "Jan 6, 2027"
+   }
+  ],
+  "why_it_matters": "Convertible bond issues can lead to dilution of existing shareholders if holders later convert into new shares, and the conversion price and terms determine how many shares may be issued. Investors typically review the conversion terms, the use of proceeds, and any related acquisition or affiliate transaction disclosed in such filings.",
+  "company_short": "HLB Global"
+ }
+}

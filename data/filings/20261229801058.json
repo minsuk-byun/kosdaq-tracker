@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229801058",
+ "rcept_dt": "20261229",
+ "corp_code": "00117601",
+ "corp_name": "유안타증권",
+ "corp_name_eng": "Yuanta Securities Korea Co., Ltd.",
+ "stock_code": "003470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801058",
+ "summary": {
+  "headline": "Yuanta Securities Korea extends OTC stock swap, acquires Vornoi shares worth KRW 45.6bn for hedging",
+  "what_happened": "Yuanta Securities Korea Co., Ltd. disclosed on Dec 29, 2026 an amended filing reporting that its board-level approval for the extension of an OTC equity swap contract was dated Dec 29, 2026, with the contract period extended to 1 year and 9 months. The company acquired 203,401 shares of Vornoi Co., Ltd. (a Korean new-drug development company) by OTC trade for KRW 45,552,264,153, held as a hedge under the swap, with an expected acquisition date of Dec 30, 2025.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "203,401 shares"
+   },
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 45.55bn"
+   },
+   {
+    "label": "Post-acquisition ownership",
+    "value": "1.11%"
+   },
+   {
+    "label": "Swap contract period",
+    "value": "1 year 9 months"
+   },
+   {
+    "label": "Acquisition as % of total assets (latest fiscal year-end)",
+    "value": "0.27%"
+   }
+  ],
+  "why_it_matters": "Filings of this type generally indicate that a company is acquiring equity stakes in another company, which can affect the acquirer's balance sheet and, where material, may be relevant to its shareholders. Amendments to such filings typically correct or update previously disclosed details, such as dates or contract terms.",
+  "company_short": "Yuanta Securities Korea"
+ }
+}

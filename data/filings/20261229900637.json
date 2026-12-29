@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229900637",
+ "rcept_dt": "20261229",
+ "corp_code": "00611736",
+ "corp_name": "엑시콘",
+ "corp_name_eng": "Exicon Co., Ltd.",
+ "stock_code": "092870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900637",
+ "summary": {
+  "headline": "Exicon amends Samsung Electronics supply deal; end date moved to Feb 28, 2027 (KRW 49.85bn contract)",
+  "what_happened": "Exicon Co., Ltd. filed a corrected disclosure on its single supply contract with Samsung Electronics for CLT and SSD Tester equipment, with a contract value of KRW 49.85bn. The filing states the reason for the correction as a change to the final delivery date, with the contract period end moved from Dec 31, 2026 to Feb 28, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 49.85bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 7, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Feb 28, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 66.03bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "75.5%"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after equipment delivery, 10% after set-up; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind are disclosed so shareholders can see the size of a company's order against its recent revenue and any changes to delivery timing, which can affect when revenue is recognized. Amendments to delivery dates are typically routine adjustments, but they shift the expected timing of payments and sales.",
+  "company_short": "Exicon"
+ }
+}

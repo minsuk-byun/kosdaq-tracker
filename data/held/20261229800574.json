@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229800574",
+ "rcept_dt": "20261229",
+ "corp_code": "00136402",
+ "corp_name": "신송홀딩스",
+ "corp_name_eng": "SINGSONGHOLDINGS",
+ "stock_code": "006880",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800574",
+ "text": "신송홀딩스/현금ㆍ현물 배당 결정/(2026.12.29)현금ㆍ현물 배당 결정\n현금ㆍ현물배당 결정\n자회사인\n신송식품(주)\n의 주요경영사항신고\n1. 배당구분\n중간배당\n2. 배당종류\n현금배당\n- 현물자산의 상세내역\n-\n3. 1주당 배당금(원)\n보통주식\n1,500\n종류주식\n-\n- 차등배당 여부\n미해당\n4. 시가배당률(%)\n보통주식\n-\n종류주식\n-\n5. 배당금총액(원)\n1,200,000,000\n6. 배당기준일\n2026-12-28\n7. 배당금지급 예정일자\n2026-12-29\n8. 주주총회 개최여부\n미개최\n9. 주주총회 예정일자\n-\n10. 이사회결의일(결정일)\n2026-12-28\n- 독립(사외)이사* 참석여부\n참석(명)\n-\n불참(명)\n-\n- 감사(독립(사외)이사가 아닌 감사위원) 참석여부\n참석\n11. 기타 투자판단과 관련한 중요사항\n- 신송식품(주)는 비상장법인으로 상기 '4.시가배당율(%)'은 산출하지 않습니다. - 상기 '7. 배당금지급 예정일자'는 상법 제464조의2 제1항에 근거하여 이사회결의일로부터 1개월 이내에 지급 예정입니다. - 신송식품(주)는 신송홀딩스(주)에서 전액출자한 자회사로 배당금은 전액 신송홀딩스(주)에서 수령할 예정입니다. ※ 자회사의 주요경영사항에 관한 공시 - 자회사명 : 신송식품(주) - 자산총액 비중 : 50.37%(2025년 결산기준)\n※ 관련공시\n2026-12-29 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정(자회사의 주요경영사항)",
+ "summary": {
+  "headline": "SingSong Holdings' unlisted subsidiary Singsong Foods declares KRW 1.2bn interim cash dividend",
+  "what_happened": "On Dec 28, 2026, the board of directors of Singsong Foods Co., Ltd., a wholly owned subsidiary of SingSong Holdings, resolved to pay an interim cash dividend of KRW 1,500 per common share, totaling KRW 1.2bn. The dividend record date is Dec 28, 2026, with payment scheduled for Dec 29, 2026, and no shareholder meeting was held for this decision. SingSong Holdings will receive the full amount of the dividend, as it holds 100% of the subsidiary.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 1,500"
+   },
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1.2bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 28, 2026"
+   },
+   {
+    "label": "Scheduled payment date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Subsidiary's share of total assets",
+    "value": "50.37% (based on 2025 year-end results)"
+   }
+  ],
+  "why_it_matters": "Interim cash dividends declared by a subsidiary to its parent are an intra-group transfer of funds; in Korea, such filings typically indicate how a holding company receives cash from its operating subsidiaries. Shareholder-level impact depends on how the parent company uses or distributes the funds it receives.",
+  "company_short": "SingSong Holdings"
+ },
+ "held_reasons": [
+  "number not in source: 100"
+ ]
+}

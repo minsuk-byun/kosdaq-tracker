@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900508",
+ "rcept_dt": "20261229",
+ "corp_code": "01208751",
+ "corp_name": "아이에스티이",
+ "corp_name_eng": "ISTE Co.,Ltd.",
+ "stock_code": "212710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900508",
+ "summary": {
+  "headline": "ISTE Co.,Ltd. signs KRW 23.5bn supply contract for plastic thermal oil plant in Gyeongju",
+  "what_happened": "ISTE Co.,Ltd. signed a single supply contract, a construction contract for a plastic thermal-oil (열유화) facility in Gujeo-ri, Oewol-eup, Gyeongju-si, with (주)금강이엔티 on Apr 21, 2026. The fixed contract amount is KRW 23.5bn excluding VAT, and the contract period runs from Apr 21, 2026 to Oct 31, 2028; the filing was corrected on Dec 29, 2026 to move the end date and reflect a later construction start (advance payment) date at the customer's request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 23.5bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "72.93%"
+   },
+   {
+    "label": "Contract period end date (corrected)",
+    "value": "Oct 31, 2028 (previously Apr 30, 2028)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% of contract amount, upon receipt of performance guarantee"
+   },
+   {
+    "label": "Counterparty ownership by ISTE",
+    "value": "10.00% of counterparty's total issued shares"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts in Korea are disclosed because they can materially affect a company's revenue and order backlog over the contract period. Shareholders typically look at the contract size relative to recent sales, payment terms, and any changes to schedule, since these can affect the timing of revenue recognition.",
+  "company_short": "ISTE"
+ }
+}

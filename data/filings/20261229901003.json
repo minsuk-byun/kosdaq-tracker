@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229901003",
+ "rcept_dt": "20261229",
+ "corp_code": "01365825",
+ "corp_name": "피에스케이",
+ "corp_name_eng": "PSK INC.",
+ "stock_code": "319660",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901003",
+ "summary": {
+  "headline": "PSK Inc. signs KRW 57.7bn semiconductor equipment supply deal with SK Hynix",
+  "what_happened": "PSK Inc. disclosed a single supply contract for semiconductor manufacturing equipment with SK Hynix, with a fixed contract amount of KRW 57.7bn excluding VAT, equal to 12.62% of its recent revenue of KRW 457.2bn (2025 consolidated basis). The contract period runs from Dec 28, 2026 to Dec 31, 2027, with the end date being the final equipment delivery date, and the contract date is Dec 28, 2026, when the company received a PO from the customer.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 57.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.62%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 457.2bn"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% on delivery; 10% after final inspection"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically required when a contract exceeds a set share of a company's revenue, giving shareholders information on the size and timing of new orders. The filing alone does not indicate the contract's effect on future profitability.",
+  "company_short": "PSK Inc."
+ }
+}

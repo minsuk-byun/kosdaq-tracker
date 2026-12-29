@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900351",
+ "rcept_dt": "20261229",
+ "corp_code": "01787355",
+ "corp_name": "나라스페이스테크놀로지",
+ "corp_name_eng": "Nara Space Technology Inc.",
+ "stock_code": "478340",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900351",
+ "summary": {
+  "headline": "Nara Space Technology signs KRW 10bn supply contract with Hanwha Systems for space surveillance satellite system",
+  "what_happened": "Nara Space Technology Inc. signed a single supply contract on Dec 29, 2026 with Hanwha Systems Co., Ltd. for the development of a space-based satellite surveillance system and ground-linked space situational awareness system. The contract is a fixed amount of KRW 10bn (excluding VAT), with a contract period from Dec 29, 2026 to Nov 23, 2030, to be produced in-house within Korea.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "75.55%"
+   },
+   {
+    "label": "Recent revenue (end-2025, standalone)",
+    "value": "KRW 13,236,859,805"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 3,664,150,568,020"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Nov 23, 2030"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically significant relative to a company's revenue, and they indicate the scope and duration of contracted work, which shareholders may consider alongside the company's broader financial and operational outlook. The filing notes that contract terms may change as work progresses.",
+  "company_short": "Nara Space Technology"
+ }
+}

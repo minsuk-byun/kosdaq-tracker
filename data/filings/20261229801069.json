@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229801069",
+ "rcept_dt": "20261229",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801069",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends KRW 72.0bn Gimpo-Paju expressway contract; end date extended to Dec 31, 2029",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure on a single supply contract for construction work on Expressway No. 400 (Gimpo-Paju, Section 2), with the Korea Expressway Corporation as the counterparty. The amendment changed the company's contract amount from KRW 70.35bn to KRW 72.00bn and extended the contract period end date from Dec 31, 2027 to Dec 31, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, after amendment)",
+    "value": "KRW 72.00bn"
+   },
+   {
+    "label": "Contract amount (before amendment)",
+    "value": "KRW 70.35bn"
+   },
+   {
+    "label": "Share of revenue (after amendment)",
+    "value": "3.16%"
+   },
+   {
+    "label": "Total contract amount (project, including VAT)",
+    "value": "KRW 654.58bn"
+   },
+   {
+    "label": "Company stake in project",
+    "value": "11.00%"
+   },
+   {
+    "label": "Contract period end date (after amendment)",
+    "value": "Dec 31, 2029"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this kind report a company's contract value and schedule, and corrections typically reflect changes agreed with the client or revised project terms. For shareholders in Korea, such filings give an indication of the size and timing of a company's order backlog, subject to the terms of the underlying contract and possible future changes.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

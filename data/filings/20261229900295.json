@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900295",
+ "rcept_dt": "20261229",
+ "corp_code": "01405451",
+ "corp_name": "알체라",
+ "corp_name_eng": "Alchera Inc.",
+ "stock_code": "347860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900295",
+ "summary": {
+  "headline": "Alchera signs KRW 2.66bn data factory data collection supply contract with global IT firm",
+  "what_happened": "Alchera Inc. disclosed a single supply contract for data factory data collection with a global IT company, with a fixed contract amount of KRW 2.66bn (excluding VAT). The contract period runs from Jan 21, 2026 to Dec 30, 2026, and the filing states the end date may change depending on progress. This correction filing extends the disclosure deferral deadline for the counterparty's trade-secret confidentiality request to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 2.66bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 14.80bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "17.98%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 21, 2026 to Dec 30, 2026"
+   },
+   {
+    "label": "Disclosure deferral deadline (as corrected)",
+    "value": "Jun 30, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are typically reported when their value exceeds the company's disclosure threshold, giving shareholders information about the scale of new business. Filings that defer disclosure of counterparty details usually reflect confidentiality requests and do not by themselves indicate the contract's financial effect.",
+  "company_short": "Alchera"
+ }
+}

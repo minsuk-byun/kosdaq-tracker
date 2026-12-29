@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229901043",
+ "rcept_dt": "20261229",
+ "corp_code": "00318316",
+ "corp_name": "대아티아이",
+ "corp_name_eng": "DAEA TI CO., LTD.",
+ "stock_code": "045390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901043",
+ "summary": {
+  "headline": "DAEA TI signs KRW 21.26bn signal equipment contract for Wirye Line urban rail project; contract period extended to Jun 30, 2027",
+  "what_happened": "DAEA TI CO., LTD. filed a corrected disclosure for a single supply contract for signal equipment works on the Wirye Line urban railway in Seoul, with counterparty Hanshin Engineering & Construction Co., Ltd. The contract was signed on Dec 21, 2022, and the correction changes the contract period end date from Dec 31, 2026 to Jun 30, 2027.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 21.26bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated in filing)",
+    "value": "18.29%"
+   },
+   {
+    "label": "Revised contract period end",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 21, 2022"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type are typically disclosed because they can materially affect a listed company's revenue and order backlog. A change to the contract period, as in this correction, generally reflects a schedule adjustment that shareholders may review for its effect on expected timing of revenue.",
+  "company_short": "DAEA TI"
+ }
+}

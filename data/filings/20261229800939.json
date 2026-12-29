@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800939",
+ "rcept_dt": "20261229",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800939",
+ "summary": {
+  "headline": "FreeT to acquire KRW 5bn stake in Taurus No.1 Investment Partnership, 10.86% of units",
+  "what_happened": "FreeT, Inc. decided on Dec 29, 2026 to acquire 5,000 units of Taurus No.1 Investment Partnership for KRW 5bn, through new capital contribution as a limited partner. After the acquisition, FreeT will hold 5,000 units, a 10.86% stake, with the payment scheduled for Dec 29, 2026. The filing states the purpose is to generate returns through investment.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Units acquired / held after acquisition",
+    "value": "5,000 units"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "10.86%"
+   },
+   {
+    "label": "Acquisition as % of equity capital",
+    "value": "28.27%"
+   },
+   {
+    "label": "Partnership's total capital",
+    "value": "KRW 46bn"
+   }
+  ],
+  "why_it_matters": "Filings of this type report a company's investment in another entity, typically an external investment vehicle or subsidiary. For shareholders in Korea, such disclosures generally show how a company is deploying its capital and the scale of the commitment relative to its equity.",
+  "company_short": "FreeT"
+ }
+}

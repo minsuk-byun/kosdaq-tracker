@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900283",
+ "rcept_dt": "20261229",
+ "corp_code": "01686427",
+ "corp_name": "에스오에스랩",
+ "corp_name_eng": "SOS LAB Co., Ltd.",
+ "stock_code": "464080",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900283",
+ "summary": {
+  "headline": "SOS LAB signs KRW 891m supply contract for quantum-comm LiDAR with ADD",
+  "what_happened": "SOS LAB Co., Ltd. disclosed a single supply contract to supply LiDAR devices for quantum communication alignment to the Agency for Defense Development (국방과학연구소) in South Korea. The contract was signed on Dec 28, 2026, runs from Dec 28, 2026 to Jul 29, 2030, and is an unconditional contract with no advance payment, with payment due upon delivery completion at contract expiry.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 891m"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "14.64%"
+   },
+   {
+    "label": "Recent revenue (2025, standalone)",
+    "value": "KRW 6.09bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 28, 2026 to Jul 29, 2030"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 28, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules show the size of a company's individual order relative to its recent revenue, and the filing's terms (payment timing, conditionality, period) indicate how the revenue may be recognized over time. The company notes that amounts and dates may change as the project progresses and that corrective filings will follow any schedule changes.",
+  "company_short": "SOS LAB"
+ }
+}

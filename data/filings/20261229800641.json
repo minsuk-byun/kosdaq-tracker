@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800641",
+ "rcept_dt": "20261229",
+ "corp_code": "00878915",
+ "corp_name": "iM금융지주",
+ "corp_name_eng": "iM Financial Group Co., Ltd.",
+ "stock_code": "139130",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800641",
+ "summary": {
+  "headline": "iM Financial Group to cancel 622,277 common shares; KRW 10bn planned buyback",
+  "what_happened": "On Dec 29, 2026, iM Financial Group's board resolved to cancel 622,277 common shares, with a planned cancellation amount of KRW 10bn. The shares are to be acquired on the open market between Jan 4, 2027 and Jan 29, 2027 through Samsung Securities, with cancellation planned within one year of acquisition.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "622,277"
+   },
+   {
+    "label": "Planned cancellation amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "156,668,798"
+   },
+   {
+    "label": "Acquisition period",
+    "value": "Jan 4, 2027 to Jan 29, 2027"
+   },
+   {
+    "label": "Par value per share",
+    "value": "KRW 5,000"
+   }
+  ],
+  "why_it_matters": "In Korea, share cancellations of this type generally reduce the number of issued shares outstanding, while the company's paid-in capital is unchanged when shares are cancelled under the Commercial Act's distributable-earnings provision. Shareholders' proportional ownership can change as a result, and the final number of shares cancelled may differ from the estimate depending on the share price at the time of purchase.",
+  "company_short": "iM Financial Group"
+ }
+}

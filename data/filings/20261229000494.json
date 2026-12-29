@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229000494",
+ "rcept_dt": "20261229",
+ "corp_code": "00878915",
+ "corp_name": "iM금융지주",
+ "corp_name_eng": "iM Financial Group Co., Ltd.",
+ "stock_code": "139130",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(자기주식취득결정)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494",
+ "summary": {
+  "headline": "iM Financial Group to buy back KRW 10bn of common shares on the KOSPI market",
+  "what_happened": "On Dec 29, 2026, iM Financial Group's board resolved to acquire 622,277 common shares for an expected KRW 10bn, via on-exchange purchases on the Korea Exchange's main market through Samsung Securities. The purchase period is expected to run from Jan 4, 2027 to Jan 29, 2027, with the stated purpose of enhancing shareholder value.",
+  "key_numbers": [
+   {
+    "label": "Expected acquisition amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Expected number of common shares to acquire",
+    "value": "622,277 shares"
+   },
+   {
+    "label": "Expected acquisition period",
+    "value": "Jan 4, 2027 to Jan 29, 2027"
+   },
+   {
+    "label": "Reference closing price (Dec 28, 2026)",
+    "value": "KRW 16,070"
+   },
+   {
+    "label": "Daily buy order limit (common shares)",
+    "value": "95,108 shares"
+   }
+  ],
+  "why_it_matters": "Share buybacks in Korea generally signal that a company is returning capital to shareholders or adjusting its equity base, and the number of shares actually acquired can change with the share price. Purchased treasury shares are typically either cancelled, which reduces shares outstanding, or held for later use.",
+  "company_short": "iM Financial Group"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229900708",
+ "rcept_dt": "20261229",
+ "corp_code": "01336762",
+ "corp_name": "스피어",
+ "corp_name_eng": "Sphere Corp.",
+ "stock_code": "347700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900708",
+ "summary": {
+  "headline": "Sphere Corp. amends KRW 21.19bn special alloy supply contract; end date moved to Mar 2, 2027",
+  "what_happened": "Sphere Corp. filed a corrected disclosure of its single-sales/supply contract for special alloys with a U.S. global aerospace launch company, citing a change in delivery schedule. The contract period end date and the disclosure-reservation deadline were both revised from Jan 4, 2027 to Mar 2, 2027. The filing states that delivery and payment progress for this contract is about 95.6%.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 21.19bn"
+   },
+   {
+    "label": "Contract amount (USD)",
+    "value": "USD 14,392,787.71"
+   },
+   {
+    "label": "Recent revenue (FY2024, consolidated)",
+    "value": "KRW 2.56bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "828.31%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Mar 2, 2027 (previously Jan 4, 2027)"
+   },
+   {
+    "label": "Delivery and payment progress",
+    "value": "About 95.6%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply-contract filings typically signal that the timing of deliveries or payments has changed from what was originally disclosed, which can affect when the related revenue is recognized. Shareholders usually look at the revised schedule, the contract's size relative to the company's recent revenue, and whether the counterparty and terms remain as originally described.",
+  "company_short": "Sphere Corp."
+ }
+}

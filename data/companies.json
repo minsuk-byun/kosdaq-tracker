@@ -7578,5 +7578,185 @@
   "est_dt": "19610316",
   "hm_url": "www.di.co.kr",
   "induty_code": "27212"
+ },
+ "00319272": {
+  "corp_name": "(주)성우",
+  "corp_name_eng": "SUNGWOO CO., LTD",
+  "stock_code": "458650",
+  "corp_cls": "K",
+  "ceo_nm": "박종헌, 박채원(각자 대표)",
+  "est_dt": "19920901",
+  "hm_url": "www.e-sungwoo.co.kr",
+  "induty_code": "282"
+ },
+ "01514698": {
+  "corp_name": "(주)엑스플러스",
+  "corp_name_eng": "Xplus Inc.",
+  "stock_code": "373200",
+  "corp_cls": "K",
+  "ceo_nm": "윤상철",
+  "est_dt": "20201125",
+  "hm_url": "xplusinc.com",
+  "induty_code": "339"
+ },
+ "00203023": {
+  "corp_name": "(주)시노펙스",
+  "corp_name_eng": "Synopex Inc.",
+  "stock_code": "025320",
+  "corp_cls": "K",
+  "ceo_nm": "손경익",
+  "est_dt": "19850418",
+  "hm_url": "www.synopex.com",
+  "induty_code": "2629"
+ },
+ "01365825": {
+  "corp_name": "피에스케이 주식회사",
+  "corp_name_eng": "PSK INC.",
+  "stock_code": "319660",
+  "corp_cls": "K",
+  "ceo_nm": "이경일, 하형찬 각자대표",
+  "est_dt": "20190401",
+  "hm_url": "www.pskinc.com",
+  "induty_code": "29271"
+ },
+ "00122205": {
+  "corp_name": "(주)졸스",
+  "corp_name_eng": "JOLSE CO.,LTD.",
+  "stock_code": "018700",
+  "corp_cls": "K",
+  "ceo_nm": "배정현",
+  "est_dt": "19851227",
+  "hm_url": "corp.jolse.co.kr/kr",
+  "induty_code": "464"
+ },
+ "00765462": {
+  "corp_name": "씨에스베어링 주식회사",
+  "corp_name_eng": "CS BEARING Co., Ltd.",
+  "stock_code": "297090",
+  "corp_cls": "K",
+  "ceo_nm": "김창헌",
+  "est_dt": "20071109",
+  "hm_url": "www.csbrg.com",
+  "induty_code": "29141"
+ },
+ "01259311": {
+  "corp_name": "(주)푸드나무",
+  "corp_name_eng": "FOODNAMOO, INC.",
+  "stock_code": "290720",
+  "corp_cls": "K",
+  "ceo_nm": "김우주",
+  "est_dt": "20130114",
+  "hm_url": "www.foodnamoo.com",
+  "induty_code": "47912"
+ },
+ "01344202": {
+  "corp_name": "주식회사 뷰노",
+  "corp_name_eng": "VUNO, Inc.",
+  "stock_code": "338220",
+  "corp_cls": "K",
+  "ceo_nm": "이예하",
+  "est_dt": "20141210",
+  "hm_url": "www.vuno.co",
+  "induty_code": "582"
+ },
+ "00866062": {
+  "corp_name": "엘티씨(주)",
+  "corp_name_eng": "LTC CO.,LTD.",
+  "stock_code": "170920",
+  "corp_cls": "K",
+  "ceo_nm": "최호성",
+  "est_dt": "20071123",
+  "hm_url": "www.l-tech.co.kr",
+  "induty_code": "20119"
+ },
+ "01593668": {
+  "corp_name": "주식회사 센서뷰",
+  "corp_name_eng": "SENSORVIEW CO., LTD.",
+  "stock_code": "321370",
+  "corp_cls": "K",
+  "ceo_nm": "김병남",
+  "est_dt": "20150605",
+  "hm_url": "www.sensor-view.com",
+  "induty_code": "262"
+ },
+ "00965318": {
+  "corp_name": "(주)이노시뮬레이션",
+  "corp_name_eng": "INNOSIMULATION CO., LTD.",
+  "stock_code": "274400",
+  "corp_cls": "K",
+  "ceo_nm": "조준희",
+  "est_dt": "20000524",
+  "hm_url": "www.innosim.com",
+  "induty_code": "58221"
+ },
+ "00869272": {
+  "corp_name": "(주)서전기전",
+  "corp_name_eng": "SEOJEON ELECTRIC MACHINERY Co.,Ltd.",
+  "stock_code": "189860",
+  "corp_cls": "K",
+  "ceo_nm": "이상권",
+  "est_dt": "19911118",
+  "hm_url": "www.sjem.co.kr",
+  "induty_code": "28123"
+ },
+ "00571483": {
+  "corp_name": "(주)오이솔루션",
+  "corp_name_eng": "OE Solutions Co., Ltd.",
+  "stock_code": "138080",
+  "corp_cls": "K",
+  "ceo_nm": "박용관",
+  "est_dt": "20030807",
+  "hm_url": "www.oesolution.com",
+  "induty_code": "26410"
+ },
+ "00255619": {
+  "corp_name": "(주)강원랜드",
+  "corp_name_eng": "Kangwon Land, Inc.",
+  "stock_code": "035250",
+  "corp_cls": "Y",
+  "ceo_nm": "김도균",
+  "est_dt": "19980629",
+  "hm_url": "kangwonland.high1.com ",
+  "induty_code": "91249"
+ },
+ "00117601": {
+  "corp_name": "유안타증권(주)",
+  "corp_name_eng": "Yuanta Securities Korea Co., Ltd.",
+  "stock_code": "003470",
+  "corp_cls": "Y",
+  "ceo_nm": "뤄즈펑",
+  "est_dt": "19620604",
+  "hm_url": "www.yuantakorea.com",
+  "induty_code": "66121"
+ },
+ "00113508": {
+  "corp_name": "(주)노루홀딩스",
+  "corp_name_eng": "NOROO HOLDINGS CO., LTD",
+  "stock_code": "000320",
+  "corp_cls": "Y",
+  "ceo_nm": "한영재",
+  "est_dt": "19451101",
+  "hm_url": "www.norooholdings.co.kr",
+  "induty_code": "64992"
+ },
+ "00305668": {
+  "corp_name": "새론오토모티브(주)",
+  "corp_name_eng": "SAERONAUTOMOTIVE CORPORRATION",
+  "stock_code": "075180",
+  "corp_cls": "Y",
+  "ceo_nm": "정석태, 쿠마카와 테츠야",
+  "est_dt": "19990331",
+  "hm_url": "www.saeronauto.co.kr",
+  "induty_code": "303"
+ },
+ "00159971": {
+  "corp_name": "케이씨그린홀딩스(주)",
+  "corp_name_eng": "KC Green Holdings Co.,Ltd.",
+  "stock_code": "009440",
+  "corp_cls": "Y",
+  "ceo_nm": "이태영",
+  "est_dt": "19731127",
+  "hm_url": "www.kcgreenholdings.com",
+  "induty_code": "64992"
  }
 }

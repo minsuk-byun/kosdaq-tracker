@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229800231",
+ "rcept_dt": "20261229",
+ "corp_code": "00299002",
+ "corp_name": "HL홀딩스",
+ "corp_name_eng": "HL Holdings Corporation",
+ "stock_code": "060980",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800231",
+ "text": "HL홀딩스/단일판매ㆍ공급계약체결/(2026.12.29)단일판매ㆍ공급계약체결\n단일판매ㆍ공급계약 체결\n자회사인\n에이치엘디앤아이한라(주)\n의 주요경영사항신고\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n고양은평선 광역철도 1공구 건설공사\n2. 계약내역\n계약금액(원)\n238,911,000,000\n최근매출액(원)\n1,741,923,655,122\n매출액대비(%)\n13.72\n대규모법인여부\n미해당\n3. 계약상대\n경기도 북부청사\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n서울시 은평구 ~ 경기도 고양시 덕양구 일대\n5. 계약기간\n시작일\n2027-06-30\n종료일\n2033-05-28\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2026-12-28\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 2. 계약내역의 계약금액은 부가가치세를 제외한 금액이며, 총 계약금액 398,185백만원 중 당사지분은 60%입니다. - 상기 2. 계약내역의 최근매출액은 2025년 연결 재무제표 기준 금액입니다. - 공사도급계약서에 규정하는 조건 등에 의거 공사기간, 계약금액 등은 변경될 수 있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "HL Holdings' subsidiary wins KRW 239bn Goyang-Eunpyeong rail construction contract",
+  "what_happened": "On Dec 28, 2026, HL Holdings' subsidiary HL D&I Halla Co., Ltd. signed a construction contract for the Goyang-Eunpyeong Line Lot 1 wide-area rail project with the Gyeonggi-do Northern Government Office. The contract runs from Jun 30, 2027 to May 28, 2033, with payment on a progress-payment basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 239bn"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 398.2bn"
+   },
+   {
+    "label": "HL's stake in the project",
+    "value": "60%"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.72% of recent revenue (based on 2025 consolidated financials: KRW 1.74tn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 30, 2027 to May 28, 2033"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea typically show a subsidiary's new order backlog and its size relative to recent sales. Shareholders often read them as indicators of future revenue visibility, though contract amounts may change under the terms of the construction agreement.",
+  "company_short": "HL Holdings"
+ },
+ "held_reasons": [
+  "number not in source: 398.2bn"
+ ]
+}

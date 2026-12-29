@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800891",
+ "rcept_dt": "20261229",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800891",
+ "summary": {
+  "headline": "Kolon Global unit's KRW 125.6bn highway construction contract corrected upward, Dec 29, 2026",
+  "what_happened": "KOLON CORPORATION filed a corrected disclosure on Dec 29, 2026 for a supply contract signed by its subsidiary Kolon Global Corporation. The correction, which the filing attributes to an increase in the construction contract amount, raises the contract value from KRW 121.4bn to KRW 125.6bn. The contract is a construction project for the Gangjin–Gwangju section (Section 4) of the Expressway No. 255, awarded by Korea Expressway Corporation, with a contract period ending Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 125.6bn (previously KRW 121.4bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "3.94% (previously 3.81%)"
+   },
+   {
+    "label": "Recent revenue (end-2016, consolidated)",
+    "value": "KRW 3.19tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 30, 2017 to Dec 31, 2026"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 2,100 days from actual start date"
+   }
+  ],
+  "why_it_matters": "Disclosures of major construction contracts by Korean listed companies and their subsidiaries show the size of an order relative to recent revenue, and corrections typically reflect changes in contract value that shareholders may want to track. The filing notes that amounts and periods may change as construction progresses.",
+  "company_short": "Kolon"
+ }
+}

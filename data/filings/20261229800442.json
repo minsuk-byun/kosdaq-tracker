@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800442",
+ "rcept_dt": "20261229",
+ "corp_code": "00305668",
+ "corp_name": "새론오토모티브",
+ "corp_name_eng": "SAERONAUTOMOTIVE CORPORRATION",
+ "stock_code": "075180",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800442",
+ "summary": {
+  "headline": "SAERON AUTOMOTIVE: Yantai subsidiary to absorb Beijing unit; merger date moved to Apr 29, 2027",
+  "what_happened": "Saeron Automotive (Yantai) Corporation, a major subsidiary of Saeron Automotive Corporation, plans to absorb Saeron Automotive (Beijing) Corporation, a wholly owned affiliate, with the Yantai entity surviving. The filing was corrected to move the merger date and registration date from Dec 29, 2026 to Apr 29, 2027, citing schedule changes; the company states the merger will follow Chinese legal procedures and the timetable may change.",
+  "key_numbers": [
+   {
+    "label": "Merger effective date (revised)",
+    "value": "Apr 29, 2027"
+   },
+   {
+    "label": "Total assets of Yantai subsidiary",
+    "value": "KRW 75.99bn"
+   },
+   {
+    "label": "Yantai assets as % of parent consolidated assets",
+    "value": "28.3%"
+   },
+   {
+    "label": "Total assets of absorbed Beijing entity (FY2021)",
+    "value": "KRW 57.89bn"
+   },
+   {
+    "label": "Revenue of absorbed Beijing entity (FY2021)",
+    "value": "KRW 23.14bn"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings by subsidiaries generally signal internal restructuring intended to consolidate resources and operations, and such changes are often disclosed to inform shareholders of timing and structure. Corrected schedules usually reflect regulatory approvals or procedural delays, which can alter when any effects are realized.",
+  "company_short": "Saeron Automotive"
+ }
+}

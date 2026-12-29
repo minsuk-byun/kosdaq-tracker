@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229801048",
+ "rcept_dt": "20261229",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801048",
+ "summary": {
+  "headline": "Sambu Construction amends contract value for KRW 39.5bn Daejeon road project (11.07% of revenue)",
+  "what_happened": "Sambu Construction filed a corrected disclosure for its single supply contract for the Haengbok City connecting road (Gyeongbu Expressway Hoeduk IC new construction) in Daejeon, changing the contract amount from KRW 37.1bn to KRW 39.5bn. The client is Korea Expressway Corporation, the work runs from Apr 20, 2022 to Dec 18, 2027, and the company's stake is 60% of a total construction cost of KRW 65.9bn.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 39.54bn (previously KRW 37.14bn)"
+   },
+   {
+    "label": "Share of revenue (corrected)",
+    "value": "11.07% (previously 10.40%)"
+   },
+   {
+    "label": "Company stake in total construction cost",
+    "value": "60% of KRW 65.9bn total"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 20, 2022 to Dec 18, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts in Korean filings usually reflect changes in project scope or cost during construction, and the filing's stated amounts may be adjusted as work progresses. For shareholders, such disclosures are generally a routine update on the size and timing of a company's ongoing contracts.",
+  "company_short": "Sambu Construction"
+ }
+}

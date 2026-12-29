@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800377",
+ "rcept_dt": "20261229",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800377",
+ "summary": {
+  "headline": "SAMHO DEVELOPMENT: Amended KRW 60.0bn civil works contract for Gimhae Science Park industrial complex",
+  "what_happened": "SAMHO DEVELOPMENT CO filed a corrected disclosure (dated Dec 29, 2026) on a single supply contract for earthwork on the Gimhae Science Park general industrial complex development project, with HDC Hyundai Development Co-Engineering & Construction as counterparty. The contract amount was revised from KRW 56.53bn to KRW 60.01bn due to a design change, and the contract period runs from Oct 4, 2023 to Sep 7, 2028.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 60.01bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 56.53bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "19.51% (previously 18.38%)"
+   },
+   {
+    "label": "Recent revenue (FY2022, K-IFRS consolidated)",
+    "value": "KRW 307.52bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 4, 2023 to Sep 7, 2028"
+   }
+  ],
+  "why_it_matters": "Corrected supply contract filings in Korea typically signal a change in the value or scope of a previously disclosed contract, often due to design or specification changes, and they show investors the updated size of the contract relative to company revenue. Contract amounts and schedules may change as construction progresses.",
+  "company_short": "Samho Development"
+ }
+}

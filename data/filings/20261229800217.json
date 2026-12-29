@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800217",
+ "rcept_dt": "20261229",
+ "corp_code": "00159971",
+ "corp_name": "KC그린홀딩스",
+ "corp_name_eng": "KC Green Holdings Co.,Ltd.",
+ "stock_code": "009440",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800217",
+ "summary": {
+  "headline": "KC Green Holdings subsidiary amends Philippine flue-gas desulfurization contract end date, KRW 48.5bn value",
+  "what_happened": "KC Green Holdings disclosed a corrected filing for a supply contract signed on Aug 1, 2022 by its subsidiary KC Cottrell Co., Ltd. for two seawater flue-gas desulfurization units for Units 4 and 5 of the Masinloc coal-fired power plant in the Philippines. The correction changes the contract end date from Dec 30, 2026 to Aug 31, 2027, and the company said it is still negotiating the end date with the client and will re-disclose once specifics are confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 48.5bn"
+   },
+   {
+    "label": "Contract amount per unit (Units 4 and 5)",
+    "value": "KRW 24.3bn each"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Aug 31, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "13.7% (recent revenue KRW 355.0bn, 2021 consolidated)"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Aug 1, 2022"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract terms, such as changes to completion or end dates, usually indicate that project schedules have shifted, which can affect when a company recognizes related revenue and costs. Investors typically watch these filings to understand timing changes in large contracts rather than changes in the headline contract value.",
+  "company_short": "KC Green Holdings"
+ }
+}

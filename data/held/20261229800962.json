@@ -1,0 +1,49 @@
+{
+ "rcept_no": "20261229800962",
+ "rcept_dt": "20261229",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800962",
+ "text": "계룡건설산업/단일판매ㆍ공급계약체결/(2026.12.29)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-29\n1. 정정관련 공시서류\n단일판매·공급계약체결\n2. 정정관련 공시서류제출일\n2025-12-18\n3. 정정사유\n계약금액 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역 - 계약금액\n193,847,179,680\n206,563,457,200\n2. 계약내역 - 매출액대비(%)\n6.51\n6.94\n9. 기타 투자판단과 관련한 중요사항\n상기 계약금액은 총 계약금액 249,232,000,000원 중 당사지분(77.78%) 해당금액으로 부가가치세가 포함된 금액입니다.\n상기 계약금액은 총 계약금액 265,574,000,000원 중 당사지분(77.78%) 해당금액으로 부가가치세가 포함된 금액입니다.\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n강릉~제진 철도건설 제7공구 노반신설 기타공사\n2. 계약내역\n계약금액(원)\n206,563,457,200\n최근매출액(원)\n2,977,005,044,488\n매출액대비(%)\n6.94\n대규모법인여부\n해당\n3. 계약상대\n국가철도공단\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n강원특별자치도 속초시 장사동 ~ 고성군 죽왕면 인정리 일원\n5. 계약기간\n시작일\n2024-09-02\n종료일\n2029-12-04\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2024-09-02\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 상기 계약금액은 총 계약금액 265,574,000,000원 중 당사지분(77.78%) 해당금액으로 부가가치세가 포함된 금액입니다. - 최근 매출액은 2023년말 연결재무제표 기준입니다. - 상기 계약기간은 착공일로부터 총차 준공일까지입니다. - 상기 계약금액, 계약기간 등은 공사 진행상황에 따라 변동될 수 있습니다.\n※ 관련공시\n2024-09-02 단일판매ㆍ공급계약체결 2025-12-10 단일판매ㆍ공급계약체결 2025-12-18 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends KRW 206.6bn Gangneung-Jeajin rail contract value (6.94% of revenue)",
+  "what_happened": "Kye-Ryong Construction Industrial filed a corrected disclosure on Dec 29, 2026 to revise the contract amount for its share of the Gangneung-Jejin railway construction Section 7 subgrade project, awarded by the Korea Rail Network Authority. The revised contract amount is KRW 206,563,457,200, up from KRW 193,847,179,680 in the original filing, reflecting a change in the contract amount, and the company's share is 77.78% of a total contract amount of KRW 265,574bn including VAT. The contract period runs from Sep 2, 2024 to Dec 4, 2029, and payments are made on a progress-payment basis.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share, incl. VAT)",
+    "value": "KRW 206.56bn"
+   },
+   {
+    "label": "Previous contract amount (as originally filed)",
+    "value": "KRW 193.85bn"
+   },
+   {
+    "label": "Share of revenue (revised)",
+    "value": "6.94%"
+   },
+   {
+    "label": "Company's stake in project",
+    "value": "77.78%"
+   },
+   {
+    "label": "Total project contract amount",
+    "value": "KRW 265.57bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 2, 2024 to Dec 4, 2029"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea are required when a contract is significant relative to a company's revenue, and they give shareholders visibility into a company's order backlog and future revenue pipeline. Amendments to previously disclosed contract values are typically made to reflect changes in contract terms or scope, and contract amounts and periods may change as construction progresses.",
+  "company_short": "Kye-Ryong Construction"
+ },
+ "held_reasons": [
+  "number not in source: 265,574bn"
+ ]
+}

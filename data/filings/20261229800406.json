@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229800406",
+ "rcept_dt": "20261229",
+ "corp_code": "00197759",
+ "corp_name": "미래산업",
+ "corp_name_eng": "MIRAE CORPORATION",
+ "stock_code": "025560",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800406",
+ "summary": {
+  "headline": "Mirae Corp signs KRW 10.5bn semiconductor test equipment supply deal with Chinese buyer YILING TRADING",
+  "what_happened": "Mirae Corporation disclosed a corrected filing on Dec 29, 2026 for a supply contract to provide semiconductor inspection equipment to YILING TRADING in China, signed on Jul 29, 2026. The correction changes the contract end date from Feb 5, 2027 to Mar 29, 2027, due to a revised delivery date for Equipment 1.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 10.52bn (USD 7,177,500)"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "20.72% (2025 revenue: KRW 50.78bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 29, 2026 to Mar 29, 2027 (amended from Feb 5, 2027)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "70% before shipment, 30% after final approval; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean rules are usually reported when their size relative to annual revenue is significant, and corrections typically reflect changes in delivery schedules or contract terms that shareholders may want to track. Amendments to contract periods are generally disclosed so investors can update their understanding of expected timing of revenue recognition.",
+  "company_short": "Mirae Corp"
+ }
+}

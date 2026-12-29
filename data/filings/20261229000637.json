@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229000637",
+ "rcept_dt": "20261229",
+ "corp_code": "01755259",
+ "corp_name": "피스피스스튜디오",
+ "corp_name_eng": "PIECE PEACE STUDIO Co., Ltd.",
+ "stock_code": "0117P0",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000637",
+ "summary": {
+  "headline": "PIECE PEACE STUDIO to absorb wholly owned unit WHORLS via small-scale merger; KRW 0 new shares",
+  "what_happened": "PIECE PEACE STUDIO Co., Ltd. will absorb its 100%-owned subsidiary WHORLS Co., Ltd. through a small-scale merger, with PIECE PEACE STUDIO surviving and WHORLS dissolving. The merger ratio is 1.0000000 : 0.0000000, no new shares will be issued, and the merger registration is scheduled for Dec 31, 2026 following a correction filed on Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Ownership of WHORLS by PIECE PEACE STUDIO",
+    "value": "100%"
+   },
+   {
+    "label": "Merger ratio (PIECE PEACE STUDIO : WHORLS)",
+    "value": "1.0000000 : 0.0000000"
+   },
+   {
+    "label": "WHORLS total assets (FY2025)",
+    "value": "KRW 1,132,273,327"
+   },
+   {
+    "label": "WHORLS net loss (FY2025)",
+    "value": "KRW -388,620,159"
+   },
+   {
+    "label": "Scheduled merger registration date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, small-scale mergers in which the absorbing company issues no new shares to acquire a wholly owned subsidiary are generally approved by board resolution instead of a shareholder meeting, and shareholders holding 20% or more of the shares may block such a merger by written objection within the notice period. Such filings typically indicate internal consolidation of group entities rather than a change in shareholding or share count.",
+  "company_short": "PIECE PEACE STUDIO"
+ }
+}

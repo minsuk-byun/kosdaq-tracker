@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900996",
+ "rcept_dt": "20261229",
+ "corp_code": "01514698",
+ "corp_name": "엑스플러스",
+ "corp_name_eng": "Xplus Inc.",
+ "stock_code": "373200",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900996",
+ "summary": {
+  "headline": "Xplus: largest shareholder pledges 4.69m shares as collateral for KRW 4bn in loans (Dec 29, 2026)",
+  "what_happened": "On Dec 29, 2026, Xplus Inc. disclosed that its largest shareholder, Xperix Inc., signed two share-backed loan agreements with Sangsangin Savings Bank and Sangsangin Plus Savings Bank, pledging 4,687,035 Xplus shares (17.36% of issued shares) as collateral. The loans, used to repay bonds, total KRW 4bn, with secured amounts totaling KRW 5.2bn. The filing states that no change in the largest shareholder has actually occurred; a change could result only if the pledged shares are forcibly sold and ownership transfers.",
+  "key_numbers": [
+   {
+    "label": "Shares pledged by largest shareholder",
+    "value": "4,687,035 shares (17.36%)"
+   },
+   {
+    "label": "Total borrowing amount",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Total secured (collateral) amount",
+    "value": "KRW 5.2bn"
+   },
+   {
+    "label": "Loan agreement date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Collateral enforcement trigger",
+    "value": "Loan acceleration, or collateral value falling below 160% of loan principal"
+   }
+  ],
+  "why_it_matters": "In Korea, a share pledge by a major shareholder can lead to a change in the largest shareholder if the pledged shares are sold off after a default or margin shortfall, so shareholders typically watch such filings for possible changes in control. Filings of this type generally do not themselves mean that ownership has changed.",
+  "company_short": "Xplus"
+ }
+}

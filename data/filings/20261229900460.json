@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229900460",
+ "rcept_dt": "20261229",
+ "corp_code": "00866062",
+ "corp_name": "엘티씨",
+ "corp_name_eng": "LTC CO.,LTD.",
+ "stock_code": "170920",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식양수도계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900460",
+ "summary": {
+  "headline": "LTC: Largest shareholder Choi Ho-sung agrees to sell 26.07% stake to Changwon Electric for KRW 200bn",
+  "what_happened": "On Dec 29, 2026, LTC's largest shareholder, Choi Ho-sung (also CEO), agreed to sell 2,754,217 common shares, equal to 26.07% of issued shares, to Changwon Electric Co., Ltd. for a total of KRW 200bn. The filing states the deal includes transfer of management control, with the buyer's nominees to form a majority of the board and its CEO candidate to be appointed, and the transfer is scheduled to close on Feb 5, 2027.",
+  "key_numbers": [
+   {
+    "label": "Shares to be transferred",
+    "value": "2,754,217 shares (26.07%)"
+   },
+   {
+    "label": "Total consideration",
+    "value": "KRW 200bn"
+   },
+   {
+    "label": "Deposit paid on contract date (10%)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Balance payable at closing (90%)",
+    "value": "KRW 180bn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Expected closing and change of largest shareholder",
+    "value": "Feb 5, 2027"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder through a share sale usually signals that control of a Korean listed company may pass to a new party, which can lead to changes in board composition, management and future strategy. Such deals often include conditions that must be met before closing, and the terms can be amended or the deal can be cancelled if those conditions are not satisfied.",
+  "company_short": "LTC"
+ }
+}

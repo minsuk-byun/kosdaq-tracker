@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900994",
+ "rcept_dt": "20261229",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900994",
+ "summary": {
+  "headline": "YEST: Revised supply contract with Hanukulvac (Korean ULVAC) for sputtering equipment, KRW 11.17bn",
+  "what_happened": "YEST Co.,Ltd. filed a corrected disclosure for its single supply contract for sputtering equipment with Korean ULVAC, signed on Jul 20, 2026. The correction was made at the customer's request to change part of the delivery schedule, extending the contract end date from Dec 31, 2026 to Jan 31, 2027. The fixed contract amount is KRW 11.17bn, with a 30% advance payment and the 70% balance due 60 days after delivery.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 11.17bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "12.83%"
+   },
+   {
+    "label": "YEST recent revenue (FY2025 consolidated)",
+    "value": "KRW 87.06bn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Jan 31, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30%"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea typically report the size of a company's individual order relative to its recent revenue, and corrections like this usually reflect changes to delivery timing agreed with the customer. Such filings help shareholders gauge order flow and the timing of expected revenue.",
+  "company_short": "YEST"
+ }
+}

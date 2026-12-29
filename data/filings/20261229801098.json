@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229801098",
+ "rcept_dt": "20261229",
+ "corp_code": "01310269",
+ "corp_name": "IPARK현대산업개발",
+ "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+ "stock_code": "294870",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801098",
+ "summary": {
+  "headline": "IPARK Hyundai Development amends Gimhae Sinmun construction contract to KRW 436.8bn (10.3% of sales)",
+  "what_happened": "IPARK Hyundai Development Company filed a corrected disclosure amending its supply contract for the Gimhae Sinmun Central IPARK construction project, with counterparty Woorim D&C Co., Ltd. The contract value was revised from KRW 416.5bn to KRW 436.8bn, and the contract period is now June 26, 2026 to Feb 28, 2029, with the company noting the period is 32 months from construction start.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 436.8bn (previously KRW 416.5bn)"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "10.3% (previously 9.8%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 26, 2026 to Feb 28, 2029"
+   },
+   {
+    "label": "Project scale",
+    "value": "13 apartment buildings, 1,379 households, 25 floors above ground"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea generally inform shareholders about changes in a company's order backlog and expected future revenue, and contract amendments may reflect changes in project scope or terms. Amounts and periods can still change depending on project progress or contract conditions.",
+  "company_short": "IPARK Hyundai Development"
+ }
+}

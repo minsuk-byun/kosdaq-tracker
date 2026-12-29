@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229901062",
+ "rcept_dt": "20261229",
+ "corp_code": "00319272",
+ "corp_name": "성우",
+ "corp_name_eng": "SUNGWOO CO., LTD",
+ "stock_code": "458650",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901062",
+ "summary": {
+  "headline": "Sungwoo Co. changes largest shareholder to Park Jong-heon and Park Jong-rae via gift on Dec 29, 2026",
+  "what_happened": "On Dec 29, 2026, the largest shareholder of SUNGWOO CO., LTD changed following gifts of shares from Park Chae-won (4,030,000 shares) to Park Jong-heon (1,240,000 shares) and Park Jong-rae (2,790,000 shares). Park Jong-heon and Park Jong-rae are now jointly named as the largest shareholders, each holding the same ownership percentage, while the total number of shares held by the largest shareholder and related parties (11,163,899 shares, 74.20%) is unchanged.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder and related parties (before and after)",
+    "value": "11,163,899 shares (74.20%)"
+   },
+   {
+    "label": "Shares gifted by Park Chae-won",
+    "value": "4,030,000 shares"
+   },
+   {
+    "label": "Park Jong-heon ownership after change",
+    "value": "4,650,000 shares (30.91%)"
+   },
+   {
+    "label": "Park Jong-rae ownership after change",
+    "value": "4,650,000 shares (30.91%)"
+   },
+   {
+    "label": "Total issued shares used for calculation",
+    "value": "15,046,670 shares"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder through gifts or inheritance usually reflects a transfer of existing shares within a family or related group rather than a new outside investor taking control. Such filings typically inform investors about who holds the most influential stake and may signal changes in governance or management arrangements.",
+  "company_short": "Sungwoo"
+ }
+}

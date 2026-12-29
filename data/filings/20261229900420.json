@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900420",
+ "rcept_dt": "20261229",
+ "corp_code": "00965318",
+ "corp_name": "이노시뮬레이션",
+ "corp_name_eng": "INNOSIMULATION CO., LTD.",
+ "stock_code": "274400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900420",
+ "summary": {
+  "headline": "INNOSIMULATION amends supply contract with INNOSION, value revised to KRW 2.09bn",
+  "what_happened": "INNOSIMULATION Co., Ltd. filed a corrected disclosure for its single-sales/supply contract for a simulator global rollout, with counterparty INNOSION Co., Ltd. The filing states the reason for the correction as a change in contract amount, which was revised from KRW 1.375bn to KRW 2.09bn, and the payment terms were adjusted to a 13.2% advance and 86.8% balance. The contract period runs from Jul 31, 2026 to Dec 31, 2027, with the contract dated Jul 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 2.09bn (previously KRW 1.375bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "14.66%"
+   },
+   {
+    "label": "Recent revenue (2025, company)",
+    "value": "KRW 14.25bn"
+   },
+   {
+    "label": "Advance payment / balance payment",
+    "value": "13.2% advance / 86.8% balance (previously 20% / 80%)"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 2,146.04bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts usually reflect changes in contract value or payment terms agreed between the parties, and Korean filers are required to disclose them so shareholders can track revisions to previously reported deals. Contract amounts are typically stated excluding VAT and may be changed by mutual agreement between the parties.",
+  "company_short": "INNOSIMULATION"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229901012",
+ "rcept_dt": "20261229",
+ "corp_code": "01573381",
+ "corp_name": "레이저쎌",
+ "corp_name_eng": "Laserssel Co. Ltd.",
+ "stock_code": "412350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901012",
+ "summary": {
+  "headline": "Laserssel corrects Mar 2026 supply deal with Axend: KRW 962m semiconductor equipment, term extended to Mar 31, 2027",
+  "what_happened": "Laserssel Co. Ltd. filed a correction to its earlier single-sales/supply contract disclosure, extending the contract period end date from Dec 31, 2026 to Mar 31, 2027, and updating the balance payment deadline accordingly. The filing states the reason as the customer's circumstances delaying the final payment date. The contract, with Singapore-based Axend Pte Ltd for semiconductor equipment supply, has a confirmed contract value of KRW 962,017,980 (excluding VAT), signed on Mar 13, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 962,017,980 (about KRW 962m)"
+   },
+   {
+    "label": "Share of 2024 consolidated revenue",
+    "value": "23.96% (of KRW 4,015,870,540 revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 13, 2026 to Mar 31, 2027 (previously ending Dec 31, 2026)"
+   },
+   {
+    "label": "USD contract value",
+    "value": "USD 650,100.00 at 1,479.80 KRW/USD"
+   }
+  ],
+  "why_it_matters": "Corrections extending contract periods or payment deadlines are generally disclosed so shareholders can track changes in expected revenue timing; such filings usually indicate that delivery or payment schedules shifted rather than that the contract itself changed. The filing notes that schedules may change further depending on delivery and inspection progress.",
+  "company_short": "Laserssel"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229801006",
+ "rcept_dt": "20261229",
+ "corp_code": "00633835",
+ "corp_name": "HJ중공업",
+ "corp_name_eng": "HJ SHIPBUILDING & CONSTRUCTION CO.,LTD",
+ "stock_code": "097230",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801006",
+ "summary": {
+  "headline": "HJ Shipbuilding & Construction wins KRW 51.9bn housing project contract with LH (Ansan, Seongnam)",
+  "what_happened": "On Dec 29, 2026, HJ Shipbuilding & Construction signed a supply contract for the combined private-participation public housing construction project in Ansan Jangsang A-10BL and Seongnam Bokjeong 1 B-2BL, with the Korea Land and Housing Corporation (LH) as counterparty. The contract runs from Dec 29, 2026 to Sep 30, 2030, and the company's stake is 15% of the contract amount.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company's 15% share)",
+    "value": "KRW 51.9bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "2.60%"
+   },
+   {
+    "label": "Units (Ansan A-10BL / Seongnam B-2BL)",
+    "value": "320 / 735 households"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Sep 30, 2030"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Settled within sales proceeds limit; no down payment or advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this type typically represent new construction orders that can contribute to future revenue over the contract period, and their size relative to recent revenue is generally used by shareholders to gauge scale. Terms such as payment conditions and the company's share of the project are typically disclosed so investors can assess the contract's impact.",
+  "company_short": "HJ Shipbuilding & Construction"
+ }
+}

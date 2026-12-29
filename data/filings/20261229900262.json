@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900262",
+ "rcept_dt": "20261229",
+ "corp_code": "00612294",
+ "corp_name": "피엔티",
+ "corp_name_eng": "PEOPLE & TECHNOLOGY, INC.",
+ "stock_code": "137400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900262",
+ "summary": {
+  "headline": "PEOPLE & TECHNOLOGY amends supply contract for battery electrode equipment, worth KRW 47.4bn",
+  "what_happened": "PEOPLE & TECHNOLOGY, INC. filed a corrected disclosure for a single supply contract for secondary battery electrode process equipment, with a confirmed contract amount of KRW 47.4bn, signed on Dec 29, 2022. The correction changes the contract period end date from Dec 29, 2026 to Dec 29, 2028, which the company says was a clerical omission (the contract period change had not been reflected).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 47.4bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "12.55%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2022 to Dec 29, 2028"
+   },
+   {
+    "label": "Payment progress as of Dec 24, 2026",
+    "value": "80.2% of confirmed contract amount received"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated)",
+    "value": "KRW 377.7bn"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report the size of a company's large orders relative to its recent revenue and any changes to their terms, such as duration or payment schedules. Corrections like this one are usually filed to bring previously disclosed contract details up to date with later agreements.",
+  "company_short": "PEOPLE & TECHNOLOGY"
+ }
+}

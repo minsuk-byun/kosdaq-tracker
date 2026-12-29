@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800459",
+ "rcept_dt": "20261229",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800459",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial Dev. amends KRW 43.9bn coal handling facility contract with KOSPO",
+  "what_happened": "Korea Electronic Power Industrial Development Co., Ltd filed a corrected disclosure for its supply contract for the Taean Unit 9 and 10 coal handling facility routine maintenance works, with the counterparty Korea Western Power Co., Ltd. The corrected filing changes the contract amount from KRW 41.58bn to KRW 43.87bn and extends the contract end date from Dec 31, 2026 to Jun 30, 2027. The filing states the change was made under a contract amendment dated Dec 29, 2026, and that amounts and periods may change as work progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected, incl. VAT)",
+    "value": "KRW 43.87bn (previously KRW 41.58bn)"
+   },
+   {
+    "label": "Share of total contract attributable to company",
+    "value": "80% of total contract value of KRW 54.83bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated)",
+    "value": "11.1% (previously 10.5%)"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Jun 30, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated, as stated)",
+    "value": "KRW 394.55bn"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply contract disclosures typically indicate that the value or timing of a previously reported contract has been revised, which can affect how investors read the company's expected order flow. Changes in contract amount or duration are commonly explained in the filing as subject to change during project execution.",
+  "company_short": "Korea Electronic Power Industrial Development"
+ }
+}

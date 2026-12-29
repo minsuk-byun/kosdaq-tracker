@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900272",
+ "rcept_dt": "20261229",
+ "corp_code": "01605529",
+ "corp_name": "버넥트",
+ "corp_name_eng": "VIRNECT Co., Ltd.",
+ "stock_code": "438700",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900272",
+ "summary": {
+  "headline": "VIRNECT: amends KRW 549.45m drone experience-content supply contract in Taean County, extends end date to Jun 30, 2027",
+  "what_happened": "VIRNECT Co., Ltd. filed a corrected disclosure of its single supply contract, extending the contract period end date from Dec 31, 2026 to Jun 30, 2027 due to a change agreement. The contract covers development and installation of drone adventure content in a drone experience center as part of the Taean County smart city project, with counterparty (주)다온아이앤씨, and was signed on Aug 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount (VAT excluded)",
+    "value": "KRW 549.45m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "17.74%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 3,097,045,412"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 31, 2026 to Jun 30, 2027"
+   },
+   {
+    "label": "Counterparty recent revenue (2025)",
+    "value": "KRW 8,052,927,018"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract exceeds a set share of a company's revenue, and corrections like this typically reflect changes to contract terms such as schedule extensions. Such filings give shareholders visibility into the size and timing of a company's contracted business.",
+  "company_short": "VIRNECT"
+ }
+}

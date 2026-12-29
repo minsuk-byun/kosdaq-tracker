@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229901101",
+ "rcept_dt": "20261229",
+ "corp_code": "00977377",
+ "corp_name": "에이비온",
+ "corp_name_eng": "ABION Inc.",
+ "stock_code": "203400",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901101",
+ "summary": {
+  "headline": "ABION: Telcon RF Pharm releases pledge on 3.28m shares after KRW 12bn CB early redemption",
+  "what_happened": "On Dec 29, 2026, a share pledge contract covering 3,279,220 shares held by Telcon RF Pharmaceutical, the largest shareholder, was released after the company redeemed the 23rd convertible bonds early, which were held by Sangsangin Savings Bank and Sangsangin Plus Savings Bank. Following the release, a remaining pledge of 1,538,462 shares secures KRW 5.2bn tied to a separate ABION-held convertible bond.",
+  "key_numbers": [
+   {
+    "label": "Shares released from pledge",
+    "value": "3,279,220 shares"
+   },
+   {
+    "label": "Pledge amount released",
+    "value": "KRW 12bn"
+   },
+   {
+    "label": "Remaining pledged shares after release",
+    "value": "1,538,462 shares"
+   },
+   {
+    "label": "Remaining pledge amount",
+    "value": "KRW 5.2bn"
+   },
+   {
+    "label": "Largest shareholder's stake (as of filing)",
+    "value": "18.21%"
+   }
+  ],
+  "why_it_matters": "Share pledge releases typically occur when the underlying debt is repaid, reducing the portion of a major shareholder's stake encumbered as collateral. Changes in pledged share levels are generally monitored by shareholders because they can affect the likelihood of forced share sales if the debt is not repaid.",
+  "company_short": "ABION"
+ }
+}

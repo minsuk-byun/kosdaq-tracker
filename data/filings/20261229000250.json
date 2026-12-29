@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261229000250",
+ "rcept_dt": "20261229",
+ "corp_code": "01416642",
+ "corp_name": "다보링크",
+ "corp_name_eng": "DAVOLINK Inc.",
+ "stock_code": "340360",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000250",
+ "summary": {
+  "headline": "DAVOLINK Inc. issues KRW 13bn private convertible bond (5th series), conversion price KRW 331",
+  "what_happened": "DAVOLINK Inc. resolved on Dec 8, 2026 to issue its 5th series of unregistered, non-guaranteed private convertible bonds, with a total face value of KRW 13bn, to KCA-Investment Fund (케이투자조합). The bonds mature on Dec 28, 2029, carry a 0% coupon, and are convertible at KRW 331 per share. The filing was amended on Dec 29, 2026, correcting the early redemption (put option) schedule and the fund's investor count and ownership details.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 13bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 331 per share"
+   },
+   {
+    "label": "Coupon rate",
+    "value": "0%"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Dec 28, 2029"
+   },
+   {
+    "label": "Shares issuable on conversion (as stated)",
+    "value": "39,274,924 shares (73.24% of total shares outstanding)"
+   },
+   {
+    "label": "Ratio of outstanding bonds and convertibles to issued shares (as stated)",
+    "value": "98.81%"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances can give bondholders the right to convert debt into new shares, which may dilute existing shareholders' ownership if conversion occurs. Investors typically review the conversion price, conversion period, and any early redemption or price adjustment terms when assessing such filings.",
+  "company_short": "DAVOLINK"
+ }
+}

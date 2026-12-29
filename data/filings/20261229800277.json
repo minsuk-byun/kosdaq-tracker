@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800277",
+ "rcept_dt": "20261229",
+ "corp_code": "00161116",
+ "corp_name": "HL D&I",
+ "corp_name_eng": "HL D&I HALLA CORPORATION",
+ "stock_code": "014790",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800277",
+ "summary": {
+  "headline": "HL D&I Halla wins KRW 440.7bn construction contract for Siheung City Hall station complex",
+  "what_happened": "HL D&I HALLA CORPORATION disclosed on Dec 29, 2026 that it signed a construction contract for the new construction of the Siheung City Hall Station Area High-Density Complex Development project in Gwangseok-dong, Siheung-si, Gyeonggi-do. The counterparty is Siheung City Hall Station Complex Development Co., Ltd., which the company identifies as a subsidiary in which it holds a 100% stake. The contract period runs 50 months from the actual construction start date, and payment is on a progress-payment basis with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excluding VAT)",
+    "value": "KRW 440.7bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 1.74tn"
+   },
+   {
+    "label": "Revenue ratio disclosed",
+    "value": "25.30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "50 months from actual construction start"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "Large single construction contracts disclosed in Korea are typically reported so shareholders can gauge the size of a company's order backlog relative to its revenue. Contract amounts and durations may be adjusted under the terms of the construction agreement, as the filing itself notes.",
+  "company_short": "HL D&I (Halla)"
+ }
+}

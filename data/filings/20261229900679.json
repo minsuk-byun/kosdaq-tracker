@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900679",
+ "rcept_dt": "20261229",
+ "corp_code": "01409095",
+ "corp_name": "비트맥스",
+ "corp_name_eng": "BITMAX CO., LTD",
+ "stock_code": "377030",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900679",
+ "summary": {
+  "headline": "BITMAX CO., LTD: Taurus No.1 Investment Partnership becomes largest shareholder with 63.27% stake, KRW 46bn rights issue",
+  "what_happened": "On Dec 29, 2026, Taurus No.1 Investment Partnership became BITMAX CO., LTD's largest shareholder after completing payment for a third-party allotment rights issue and acquiring 48,677,248 new shares. The previous largest shareholder group, Meta Platform Investment Partnership and one other party, held 20.6% of the total issued shares before the change. The filing states the purpose as management normalization through improved financial structure, funded with the partnership's own capital and with plans to appoint new directors.",
+  "key_numbers": [
+   {
+    "label": "New largest shareholder's stake after change",
+    "value": "63.27%"
+   },
+   {
+    "label": "Previous largest shareholder group's stake",
+    "value": "20.6%"
+   },
+   {
+    "label": "New shares acquired by Taurus No.1",
+    "value": "48,677,248 shares"
+   },
+   {
+    "label": "Funding amount (own capital)",
+    "value": "KRW 46.0bn"
+   },
+   {
+    "label": "Date of change",
+    "value": "Dec 29, 2026"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder usually signals a shift in control or strategic direction, and in Korea it is often linked to new capital injections, board changes, or management reorganization. Shareholders may see changes in governance, dilution from new share issuance, and the possibility of revised business plans.",
+  "company_short": "BITMAX"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261229900980",
+ "rcept_dt": "20261229",
+ "corp_code": "00605124",
+ "corp_name": "알파칩스",
+ "corp_name_eng": "Alphachips, Inc.",
+ "stock_code": "117670",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900980",
+ "summary": {
+  "headline": "Alphachips signs KRW 23.3bn chip supply deal with GCT Semiconductor, amended end date to Dec 31, 2027",
+  "what_happened": "Alphachips, Inc. filed a corrected disclosure on its single-sale and supply contract, changing the contract end date from Dec 31, 2026 to Dec 31, 2027. The contract, dated Apr 2, 2026, is for mass production of custom semiconductors supplied to U.S.-based GCT Semiconductor, Inc., with a fixed contract amount of KRW 23.3bn, paid in cash and produced by a third-party manufacturer.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 23.3bn"
+   },
+   {
+    "label": "Total contract amount (USD)",
+    "value": "USD 15,468,125"
+   },
+   {
+    "label": "Recent revenue (2025) and ratio disclosed",
+    "value": "KRW 82.3bn; 28.35% of revenue"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 2, 2026 to Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and amendments to them are required filings that let shareholders see the size of a company's new orders relative to its revenue and any changes to contract terms. Corrections to contract end dates are typically administrative or timing adjustments that shareholders may review alongside the original contract terms.",
+  "company_short": "Alphachips"
+ }
+}

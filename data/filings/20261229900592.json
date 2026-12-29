@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229900592",
+ "rcept_dt": "20261229",
+ "corp_code": "00128546",
+ "corp_name": "삼천당제약",
+ "corp_name_eng": "SAM CHUN DANG PHARM CO. LTD",
+ "stock_code": "000250",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+ "summary": {
+  "headline": "Sam Chun Dang Pharm amends US supply deal with Breckenridge; contract value KRW 7.84bn",
+  "what_happened": "Sam Chun Dang Pharm Co. Ltd filed a corrected disclosure for its supply contract with US company Breckenridge Pharmaceutical Inc. covering seven generic products. The corrected end date of the contract period is Jun 30, 2027 (previously Dec 29, 2026), due to a switch from overseas CMO production to in-house production and a restructuring of the counterparty's business, which is leading to a renegotiation of the remaining milestone schedule. As of the corrective filing, the company had received USD 450,000 of the USD 6,725,000 total milestone amount.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 7.84bn (USD 6,725,000 milestone total)"
+   },
+   {
+    "label": "Relative to recent revenue",
+    "value": "5.94%"
+   },
+   {
+    "label": "Milestone received to date",
+    "value": "USD 450,000 (6.7%)"
+   },
+   {
+    "label": "Corrected contract end date",
+    "value": "Jun 30, 2027 (previously Dec 29, 2026)"
+   },
+   {
+    "label": "Original contract date",
+    "value": "Dec 14, 2016"
+   }
+  ],
+  "why_it_matters": "Supply contracts with milestone payments and profit-sharing terms are typically disclosed so shareholders can see the size of the agreement relative to company revenue and any changes to its timing or conditions. Corrections to milestone schedules or contract periods generally signal that the timing of expected payments or sales may differ from earlier disclosures.",
+  "company_short": "Sam Chun Dang Pharm"
+ }
+}

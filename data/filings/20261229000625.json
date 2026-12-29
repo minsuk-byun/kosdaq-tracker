@@ -1,0 +1,49 @@
+{
+ "rcept_no": "20261229000625",
+ "rcept_dt": "20261229",
+ "corp_code": "00100601",
+ "corp_name": "강원에너지",
+ "corp_name_eng": "KANGWON ENERGY Co., Ltd.",
+ "stock_code": "114190",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000625",
+ "summary": {
+  "headline": "KANGWON ENERGY to absorb subsidiary KANGWON E-Solution in merger; ratio 1 : 179.9767383",
+  "what_happened": "KANGWON ENERGY Co., Ltd. decided on Dec 29, 2026 to absorb its subsidiary KANGWON E-Solution Co., Ltd. through an absorption merger, with KANGWON ENERGY as the surviving company. The exchange ratio is 1 : 179.9767383, resulting in 7,199,069 new common shares issued to Pyeongsan Partners, the sole shareholder of the 40% stake in the subsidiary not held by KANGWON ENERGY. The merger is scheduled to take effect on Mar 12, 2027, with shares listed on Mar 29, 2027.",
+  "key_numbers": [
+   {
+    "label": "Exchange ratio",
+    "value": "1 : 179.9767383"
+   },
+   {
+    "label": "New common shares to be issued",
+    "value": "7,199,069 shares"
+   },
+   {
+    "label": "Shares outstanding after merger",
+    "value": "33,322,107 shares (up from 26,123,038)"
+   },
+   {
+    "label": "Share price basis (KANGWON ENERGY)",
+    "value": "KRW 7,729 (1-month volume-weighted average close)"
+   },
+   {
+    "label": "Valuation of KANGWON E-Solution",
+    "value": "KRW 139.1bn (per filing, discounted cash flow)"
+   },
+   {
+    "label": "Appraisal share purchase price",
+    "value": "KRW 7,729 per share"
+   },
+   {
+    "label": "Merger effective date",
+    "value": "Mar 12, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger like this typically dilutes existing shareholders' percentage stakes when new shares are issued to another party, while it may allow dissenting shareholders to request purchase of their shares at a set price during a defined window. Shareholders generally have the right to vote at the general meeting and to seek appraisal under the Commercial Act.",
+  "company_short": "KANGWON ENERGY"
+ }
+}

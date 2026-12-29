@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261229800189",
+ "rcept_dt": "20261229",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800189",
+ "summary": {
+  "headline": "Kye-Ryong Construction amends contract value for KRW 164.5bn Shin-Bundang Line rail project in Gyeonggi",
+  "what_happened": "Kye-Ryong Construction Industrial amended its previously disclosed supply contract, revising the contract amount from KRW 160.1bn to KRW 164.5bn for the Shin-Bundang Line Gwanggyo-Homaesil double-track railway construction project (Section 3). The company's share is 60% of a total contract amount of KRW 274.2bn, including VAT, with the Korea Rail Network Authority as the counterparty.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 164.5bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 160.1bn"
+   },
+   {
+    "label": "Total contract amount (revised)",
+    "value": "KRW 274.2bn"
+   },
+   {
+    "label": "Company share of project",
+    "value": "60%"
+   },
+   {
+    "label": "Contract ratio to recent revenue",
+    "value": "5.53%"
+   }
+  ],
+  "why_it_matters": "Amendments to major construction contract values generally indicate changes in the scope or cost of a project during execution, and can affect a construction firm's expected order backlog and revenue. Shareholders typically watch such revisions as updates to the size of the company's disclosed project pipeline.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}
