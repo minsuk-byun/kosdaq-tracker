@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900220",
+ "rcept_dt": "20261230",
+ "corp_code": "00276083",
+ "corp_name": "피노",
+ "corp_name_eng": "FINO INC.",
+ "stock_code": "033790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900220",
+ "summary": {
+  "headline": "FINO to acquire 51% of Singapore CNGR Zhongxin New Energy for KRW 35.0bn cash, Dec 2026",
+  "what_happened": "FINO INC.'s Singapore subsidiary FINO NEW ENERGY agreed to acquire a 51% stake in Singapore CNGR Zhongxin New Energy Pte. Ltd., a holding company, for a total of USD 26.09m (KRW 35.0bn at the board-resolution exchange rate), paid in cash in two equal installments. The first installment of USD 13.05m was paid on Nov 30, 2026, and the transaction completion date was revised to Dec 15, 2026, when the share transfer was registered with ACRA; the second installment is to be paid after a supplementary agreement with the seller is concluded.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "USD 26.09m (KRW 35.0bn)"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "51%"
+   },
+   {
+    "label": "Acquisition as % of consolidated total assets",
+    "value": "21.39%"
+   },
+   {
+    "label": "First installment (paid Nov 30, 2026)",
+    "value": "USD 13.05m"
+   },
+   {
+    "label": "Revised completion date",
+    "value": "Dec 15, 2026"
+   }
+  ],
+  "why_it_matters": "Filings of this type, which report a company's acquisition of equity in another company, generally indicate that the company is expanding its business or assets and committing significant cash to do so. For shareholders in Korea, such acquisitions are typically relevant because they can affect a company's financial position and may be subject to later revisions as deal conditions are met.",
+  "company_short": "FINO"
+ }
+}

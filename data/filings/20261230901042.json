@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901042",
+ "rcept_dt": "20261230",
+ "corp_code": "01605282",
+ "corp_name": "닷밀",
+ "corp_name_eng": "dotmill Inc.",
+ "stock_code": "464580",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901042",
+ "summary": {
+  "headline": "dotmill amends KRW 5.13bn night media art contract in Cheorwon, extends term to Sep 30, 2027",
+  "what_happened": "dotmill Inc. filed a corrected disclosure for its supply contract for night media art content production and installation in the Gosuk-jeong area, Cheorwon-gun, Gangwon Special Self-Governing Province. The filing revises the confirmed contract amount from KRW 3.89bn to KRW 5.13bn and extends the contract end date from Jun 30, 2027 to Sep 30, 2027; the stated reason is the change in contract amount and end date.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised, from KRW 3.89bn)",
+    "value": "KRW 5.13bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue (revised, from 16.48%)",
+    "value": "21.70%"
+   },
+   {
+    "label": "Recent revenue (FY2024)",
+    "value": "KRW 23.63bn"
+   },
+   {
+    "label": "Contract end date (revised, from Jun 30, 2027)",
+    "value": "Sep 30, 2027"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts typically reflect changes in contract value or schedule agreed during performance, and may affect the expected revenue timing for shareholders. The filing notes that amounts and construction periods may change as work progresses.",
+  "company_short": "dotmill"
+ }
+}

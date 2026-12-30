@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900726",
+ "rcept_dt": "20261230",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900726",
+ "summary": {
+  "headline": "YEST signs KRW 8.3bn semiconductor equipment supply deal with Samsung Electronics; delivery extended to Nov 2027",
+  "what_happened": "YEST Co.,Ltd. filed a corrected disclosure for its single supply contract for semiconductor manufacturing equipment (NEO-CON and pressure curing equipment) with Samsung Electronics Co., Ltd., with a confirmed contract amount of KRW 8.28bn. The correction, made at the customer's request, extends the contract period end date from Dec 31, 2026 to Nov 30, 2027; the contract started May 26, 2026, and the order was received on May 22, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 8.28bn (excluding VAT)"
+   },
+   {
+    "label": "Contract amount as stated in total",
+    "value": "KRW 8.28bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as stated in filing)",
+    "value": "9.51% of KRW 87.06bn recent revenue"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 26, 2026 to Nov 30, 2027 (corrected end date)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after setup completion; no advance payment"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures show a company's order intake and revenue visibility from a specific customer. Corrections that extend delivery schedules typically reflect changes in the customer's timing and may affect when revenue is recognized rather than the contract's stated value.",
+  "company_short": "YEST"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230800395",
+ "rcept_dt": "20261230",
+ "corp_code": "00503668",
+ "corp_name": "LIG디펜스앤에어로스페이스",
+ "corp_name_eng": "LIG Defense&Aerospace Co., Ltd.",
+ "stock_code": "079550",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800395",
+ "summary": {
+  "headline": "LIG Defense&Aerospace wins KRW 116bn long-range air-to-air missile contract from ADD",
+  "what_happened": "On Dec 30, 2026, LIG Defense&Aerospace Co., Ltd. signed a supply contract for long-range air-to-air guided missile system finished products with the Agency for Defense Development (국방과학연구소) in South Korea. The contract runs from Dec 30, 2026 to Nov 30, 2033, and the filing states that it is a system development project for the missile and that its amount and period may change as work progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 116.33bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2026 to Nov 30, 2033"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "2.70% of recent revenue of KRW 4.31tn (2025 consolidated basis)"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contracts disclosed under the exchange rules are reported when they are large relative to a company's revenue, and they give shareholders a view of new order intake and future revenue visibility. Defense supply contracts with government agencies typically involve staged payments under defense-industry payment rules, and their amounts and schedules can be adjusted during execution.",
+  "company_short": "LIG Defense & Aerospace"
+ }
+}

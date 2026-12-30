@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800072",
+ "rcept_dt": "20261230",
+ "corp_code": "01210677",
+ "corp_name": "씨케이솔루션",
+ "corp_name_eng": "CK SOLUTION Co., Ltd.",
+ "stock_code": "480370",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800072",
+ "summary": {
+  "headline": "CK Solution signs KRW 35.4bn equipment supply contract with LG Energy Solution Michigan",
+  "what_happened": "CK Solution Co., Ltd. disclosed a corrected filing for a single supply contract with LG Energy Solution Michigan, Inc. for installation of coater equipment and exhaust systems (ESMIL electrode lines 3 and 4), with the contract executed by its subsidiary CK America, Inc. The filing states the contract period was changed from an end date of Dec 31, 2026 to Apr 1, 2027 at the client's request, and that the contract amount is subject to change as construction progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 35.44bn (USD 24,554,671.00)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 18, 2026"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Apr 1, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "11.98%"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 295.77bn (FY2024 year-end consolidated statements)"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required to inform shareholders of significant new orders relative to a company's revenue, and corrections to contract terms such as schedule extensions can affect expected timing of revenue recognition. Such filings are typically reported as the contract's value and terms as of the disclosure date, and amounts may change as work progresses.",
+  "company_short": "CK Solution"
+ }
+}

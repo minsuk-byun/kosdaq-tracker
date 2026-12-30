@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900634",
+ "rcept_dt": "20261230",
+ "corp_code": "00541349",
+ "corp_name": "셀트리온제약",
+ "corp_name_eng": "Celltrion Pharm Inc.",
+ "stock_code": "068760",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900634",
+ "summary": {
+  "headline": "Celltrion Pharm declares KRW 300 cash dividend per share; total KRW 13.28bn",
+  "what_happened": "Celltrion Pharm Inc.'s board approved a year-end cash dividend of KRW 300 per common share, with a dividend yield of 0.7% and a total payout of KRW 13,277,589,600. The record date is Dec 31, 2026, and the dividend is subject to approval at the 27th regular shareholders' meeting, with the board resolution dated Dec 21, 2026. This filing is a corrected version that adds the finalized yield figure of 0.7%.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 300"
+   },
+   {
+    "label": "Dividend yield (common shares)",
+    "value": "0.7%"
+   },
+   {
+    "label": "Total dividend payout",
+    "value": "KRW 13.28bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Shares excluded (treasury shares)",
+    "value": "143,700 shares"
+   }
+  ],
+  "why_it_matters": "A year-end cash dividend decision of this type generally means that shareholders listed on the record date may be entitled to receive the stated per-share amount, provided the shareholders' meeting approves it and the amount is not changed by audit results or the meeting outcome. Shareholders should note that the per-share amount and payment timing remain subject to shareholder approval.",
+  "company_short": "Celltrion Pharm"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230901233",
+ "rcept_dt": "20261230",
+ "corp_code": "00453442",
+ "corp_name": "해성에어로보틱스",
+ "corp_name_eng": "Haisung Aero-Robotics Co., Ltd.",
+ "stock_code": "059270",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901233",
+ "summary": {
+  "headline": "Haisung Aero-Robotics: largest shareholder pledges 980,000 shares; secured amount KRW 2.6bn, maturity extended to Feb 28, 2027",
+  "what_happened": "Haisung Aero-Robotics filed a corrected disclosure on Dec 30, 2026 for a share pledge agreement involving its largest shareholder, (주)케이휴머스 (K-Humus Co., Ltd.), which holds 1,599,999 shares (14.33%). The correction extends the pledge period end date from Dec 30, 2026 to Feb 28, 2027, with the stated reason being the extension of the share-backed loan maturity. The pledge was originally agreed on Sep 30, 2026, is a registered pledge (등록질) over 980,000 shares, and was granted to (주)상상인저축은행 and (주)상상인플러스저축은행 jointly.",
+  "key_numbers": [
+   {
+    "label": "Shares held by largest shareholder (at filing date)",
+    "value": "1,599,999 shares (14.33%)"
+   },
+   {
+    "label": "Shares pledged",
+    "value": "980,000 shares"
+   },
+   {
+    "label": "Secured amount (pledge)",
+    "value": "KRW 2.6bn"
+   },
+   {
+    "label": "Borrowing amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Pledge period end (corrected)",
+    "value": "Feb 28, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Shares held if pledge fully enforced",
+    "value": "619,999 shares (5.55%)"
+   }
+  ],
+  "why_it_matters": "A share pledge by a major shareholder is a disclosed borrowing arrangement in which shares are used as collateral; under Korean disclosure rules, such filings let investors track whether a controlling or largest shareholder's stake could be affected if loan conditions are not met. The pledge's enforcement conditions depend on the loan terms as stated in the agreement.",
+  "company_short": "Haisung Aero-Robotics"
+ }
+}

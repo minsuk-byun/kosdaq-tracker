@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230900681",
+ "rcept_dt": "20261230",
+ "corp_code": "00117966",
+ "corp_name": "동원개발",
+ "corp_name_eng": "DongwonDevelopment",
+ "stock_code": "013120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900681",
+ "summary": {
+  "headline": "DongwonDevelopment amends supply contract: KRW 411bn Pyeongtaek Brain City construction, term extended to Nov 2028",
+  "what_happened": "DongwonDevelopment filed a corrected disclosure of its single supply contract for the Pyeongtaek Brain City Vista Dongwon new construction project, with the counterparty listed as World Cup (Co., Ltd.), a related company. The corrected filing lowers the contract amount from KRW 447bn to KRW 411bn and extends the contract end date from Aug 31, 2028 to Nov 30, 2028; the stated reason for the correction is the change in contract amount and period.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (previously KRW 447bn)",
+    "value": "KRW 411bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "55.79%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 1, 2024 to Nov 30, 2028"
+   },
+   {
+    "label": "Recent revenue (2023 consolidated)",
+    "value": "KRW 737bn"
+   }
+  ],
+  "why_it_matters": "Corrected supply or construction contract filings in Korea typically signal changes to the scale or timing of expected revenue from a contract, which shareholders often review alongside the company's overall order backlog. The filing notes that construction period and amounts may be further changed under the construction contract terms.",
+  "company_short": "DongwonDevelopment"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900136",
+ "rcept_dt": "20261230",
+ "corp_code": "01110182",
+ "corp_name": "SCL사이언스",
+ "corp_name_eng": "SCL Science Inc.",
+ "stock_code": "246960",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900136",
+ "summary": {
+  "headline": "SCL Science wins KRW 7bn IT development contract from Hanaro Medical Foundation",
+  "what_happened": "SCL Science Inc. amended its earlier filing to report that the contract period for its single supply contract with the medical corporation Hanaro Medical Foundation, a related party, has been extended. The contract covers next-generation IT system development services in South Korea, with the end date moved from Dec 31, 2026 to Jul 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 7bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 7, 2025"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Jul 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "20% of contract amount"
+   },
+   {
+    "label": "Company's recent revenue (2023 consolidated), as stated",
+    "value": "KRW 1.32bn (contract equals 529% of this)"
+   }
+  ],
+  "why_it_matters": "Large supply contracts disclosed under Korean exchange rules are typically reported because they can materially affect a company's revenue outlook and business scale. Amended filings such as this one usually indicate changes to previously disclosed contract terms, such as timing.",
+  "company_short": "SCL Science"
+ }
+}

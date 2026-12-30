@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900973",
+ "rcept_dt": "20261230",
+ "corp_code": "00660033",
+ "corp_name": "씨엔플러스",
+ "corp_name_eng": "CNPLUS Co., Ltd.",
+ "stock_code": "115530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900973",
+ "summary": {
+  "headline": "CNPLUS signs KRW 4.74bn Yeonggwang decommissioning and K-Wind installation contract with Doosan Enerbility",
+  "what_happened": "CNPLUS Co., Ltd. signed a domestic supply contract with Doosan Enerbility Co., Ltd. for decommissioning of the Yeonggwang 10MW demonstration site and K-Wind installation services, with a contract date of Aug 11, 2026. The filing corrects the contract period, which was changed from Dec 31, 2026 to Mar 31, 2027 due to revised construction plans and schedules.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 4.74bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "8.84%"
+   },
+   {
+    "label": "Latest revenue (2025 consolidated)",
+    "value": "KRW 53.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 11, 2026 to Mar 31, 2027"
+   },
+   {
+    "label": "Performance guarantee",
+    "value": "10% of contract amount"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korea's voluntary disclosure rules give shareholders a view of a company's order intake and the scale of individual deals relative to recent revenue. Amendments to contract periods or amounts typically reflect changes in project schedules and may be subject to change as work progresses.",
+  "company_short": "CNPLUS"
+ }
+}

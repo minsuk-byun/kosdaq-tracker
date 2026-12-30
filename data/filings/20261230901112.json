@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901112",
+ "rcept_dt": "20261230",
+ "corp_code": "00579980",
+ "corp_name": "아이티엠반도체",
+ "corp_name_eng": "ITM Semiconductor Co., Ltd",
+ "stock_code": "084850",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901112",
+ "summary": {
+  "headline": "ITM Semiconductor: subsidiary ITM Vietnam rights offering; payment date revised to Dec 17, 2026",
+  "what_happened": "ITM Semiconductor filed a correction to its disclosure on a rights offering (주주배정 유상증자) by its wholly owned Vietnamese subsidiary, ITM Semiconductor Vietnam Co., Ltd. The correction changed the payment date (납입일) from Jan 7, 2027 to Dec 17, 2026, and the filing states the offering proceeds are for working capital (운영자금). The board resolution date at the subsidiary level is Nov 30, 2026.",
+  "key_numbers": [
+   {
+    "label": "Working capital allocation",
+    "value": "KRW 33,527,500,000 (approx. KRW 33.5bn), equal to USD 25,000,000"
+   },
+   {
+    "label": "Exchange rate used (USD/KRW)",
+    "value": "1,341.10"
+   },
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 17, 2026 (previously Jan 7, 2027)"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 353,692,036,411 (approx. KRW 353.7bn), as of end-2025"
+   },
+   {
+    "label": "Subsidiary assets vs. consolidated total assets",
+    "value": "72.21%"
+   }
+  ],
+  "why_it_matters": "In Korea, a rights offering at a subsidiary is generally a capital injection by the parent company into a subsidiary, which can affect the parent's funding needs and consolidated finances. Corrections to payment dates are typically administrative and may change the timing of cash outflows rather than the amount.",
+  "company_short": "ITM Semiconductor"
+ }
+}

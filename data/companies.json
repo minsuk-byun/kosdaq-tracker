@@ -7758,5 +7758,245 @@
   "est_dt": "19731127",
   "hm_url": "www.kcgreenholdings.com",
   "induty_code": "64992"
+ },
+ "01494118": {
+  "corp_name": "노을 주식회사",
+  "corp_name_eng": "Noul Co., Ltd.",
+  "stock_code": "376930",
+  "corp_cls": "K",
+  "ceo_nm": "임찬양(단독 대표이사)",
+  "est_dt": "20151202",
+  "hm_url": "noul.com",
+  "induty_code": "27112"
+ },
+ "01436479": {
+  "corp_name": "(주)토마토시스템",
+  "corp_name_eng": "TOMATOSYSTEM Co., Ltd.",
+  "stock_code": "393210",
+  "corp_cls": "K",
+  "ceo_nm": "조길주, 이강찬(각자 대표이사)",
+  "est_dt": "20001027",
+  "hm_url": "tomatosystem.co.kr/",
+  "induty_code": "582"
+ },
+ "00540429": {
+  "corp_name": "휴림로봇(주)",
+  "corp_name_eng": "Hyulim ROBOT Co.,Ltd.",
+  "stock_code": "090710",
+  "corp_cls": "K",
+  "ceo_nm": "김봉관",
+  "est_dt": "19981129",
+  "hm_url": "www.dstrobot.com",
+  "induty_code": "29280"
+ },
+ "01428948": {
+  "corp_name": "오아투엑스 주식회사",
+  "corp_name_eng": "OATOX Co., Ltd.",
+  "stock_code": "342870",
+  "corp_cls": "K",
+  "ceo_nm": "김상무",
+  "est_dt": "20140129",
+  "hm_url": "www.oa-world.com",
+  "induty_code": "47320"
+ },
+ "01860700": {
+  "corp_name": "(주)인터엑스",
+  "corp_name_eng": "InterX Co.,Ltd.",
+  "stock_code": "480200",
+  "corp_cls": "K",
+  "ceo_nm": "박정윤",
+  "est_dt": "20200709",
+  "hm_url": "interxlab.com/",
+  "induty_code": "58222"
+ },
+ "01685251": {
+  "corp_name": "(주)컨텍",
+  "corp_name_eng": "CONTEC Co.,Ltd",
+  "stock_code": "451760",
+  "corp_cls": "K",
+  "ceo_nm": "이성희",
+  "est_dt": "20150105",
+  "hm_url": "kr.contec.kr/",
+  "induty_code": "620"
+ },
+ "00409681": {
+  "corp_name": "(주)아스트",
+  "corp_name_eng": "AeroSpace Technology of Korea, Inc.",
+  "stock_code": "067390",
+  "corp_cls": "K",
+  "ceo_nm": "김두일",
+  "est_dt": "20010420",
+  "hm_url": "www.astk.co.kr",
+  "induty_code": "31322"
+ },
+ "00487546": {
+  "corp_name": "(주)웰크론한텍",
+  "corp_name_eng": "WELCRON HANTEC CO.,LTD.",
+  "stock_code": "076080",
+  "corp_cls": "K",
+  "ceo_nm": "이영규, 이기창, 강영길 (각자대표)",
+  "est_dt": "19950112",
+  "hm_url": "www.welcronhantec.co.kr",
+  "induty_code": "411"
+ },
+ "00523936": {
+  "corp_name": "에이치비솔루션(주)",
+  "corp_name_eng": "HB SOLUTION CO.,LTD.",
+  "stock_code": "297890",
+  "corp_cls": "K",
+  "ceo_nm": "이재원",
+  "est_dt": "20010906",
+  "hm_url": " http://www.hb-solution.co.kr ",
+  "induty_code": "29272"
+ },
+ "00444329": {
+  "corp_name": "(주)위메이드",
+  "corp_name_eng": "Wemade Co., Ltd.",
+  "stock_code": "112040",
+  "corp_cls": "K",
+  "ceo_nm": "Park, Kwan Ho",
+  "est_dt": "20000210",
+  "hm_url": "wemade.com",
+  "induty_code": "5821"
+ },
+ "01208849": {
+  "corp_name": "(주)나인테크",
+  "corp_name_eng": "Naintech. CO.,LTD.",
+  "stock_code": "267320",
+  "corp_cls": "K",
+  "ceo_nm": "박근노",
+  "est_dt": "20170322",
+  "hm_url": "www.naintec.co.kr",
+  "induty_code": "292"
+ },
+ "00293886": {
+  "corp_name": "(주)위닉스",
+  "corp_name_eng": "WINIX INC.",
+  "stock_code": "044340",
+  "corp_cls": "K",
+  "ceo_nm": "윤철민",
+  "est_dt": "19860922",
+  "hm_url": "www.winix.com",
+  "induty_code": "28519"
+ },
+ "01806951": {
+  "corp_name": "폰드그룹(주)",
+  "corp_name_eng": "POND GROUP CO., LTD.",
+  "stock_code": "472850",
+  "corp_cls": "K",
+  "ceo_nm": "임종민 / 김유진",
+  "est_dt": "20231228",
+  "hm_url": "www.pond-group.co.kr",
+  "induty_code": "474"
+ },
+ "00239596": {
+  "corp_name": "(주)쎄니트",
+  "corp_name_eng": "CENIT CO., LTD",
+  "stock_code": "037760",
+  "corp_cls": "K",
+  "ceo_nm": "최재관, 박승배(각자대표)",
+  "est_dt": "19950502",
+  "hm_url": "www.cenit.kr",
+  "induty_code": "24122"
+ },
+ "00442561": {
+  "corp_name": "(주)에프알텍",
+  "corp_name_eng": "FRTEKCO.,LTD.",
+  "stock_code": "073540",
+  "corp_cls": "K",
+  "ceo_nm": "남재국",
+  "est_dt": "20001013",
+  "hm_url": "www.frtek.co.kr",
+  "induty_code": "2642"
+ },
+ "01101254": {
+  "corp_name": "케이피항공산업(주)",
+  "corp_name_eng": "KP Aero Industries Co., Ltd.",
+  "stock_code": "288180",
+  "corp_cls": "K",
+  "ceo_nm": "김종판, 윤승욱",
+  "est_dt": "19900604",
+  "hm_url": "www.airkpc.com",
+  "induty_code": "31322"
+ },
+ "01454341": {
+  "corp_name": "(주)플래티어",
+  "corp_name_eng": "Plateer Co., Ltd.",
+  "stock_code": "367000",
+  "corp_cls": "K",
+  "ceo_nm": "이상훈",
+  "est_dt": "20050224",
+  "hm_url": "www.plateer.com/",
+  "induty_code": "58222"
+ },
+ "00694942": {
+  "corp_name": "(주)이미지스테크놀로지",
+  "corp_name_eng": "IMAGIS Co., Ltd.",
+  "stock_code": "115610",
+  "corp_cls": "K",
+  "ceo_nm": "김정철",
+  "est_dt": "20040325",
+  "hm_url": "imagis.co.kr",
+  "induty_code": "2611"
+ },
+ "00356802": {
+  "corp_name": "큐렉소(주)",
+  "corp_name_eng": "CUREXO, INC.",
+  "stock_code": "060280",
+  "corp_cls": "K",
+  "ceo_nm": "이재준",
+  "est_dt": "19920229",
+  "hm_url": "www.curexo.com",
+  "induty_code": "47812"
+ },
+ "00432102": {
+  "corp_name": "한국투자금융지주(주)",
+  "corp_name_eng": "Korea Investment Holdings Co., Ltd",
+  "stock_code": "071050",
+  "corp_cls": "Y",
+  "ceo_nm": "김남구",
+  "est_dt": "20030111",
+  "hm_url": "www.koreaholdings.com",
+  "induty_code": "64992"
+ },
+ "00107987": {
+  "corp_name": "남해화학(주)",
+  "corp_name_eng": "NAMHAE CHEMICAL CORPORATION",
+  "stock_code": "025860",
+  "corp_cls": "Y",
+  "ceo_nm": "김창수",
+  "est_dt": "19740508",
+  "hm_url": "www.nhchem.co.kr",
+  "induty_code": "20312"
+ },
+ "00160302": {
+  "corp_name": "코스모화학(주)",
+  "corp_name_eng": "COSMOCHEMICALCO.,LTD",
+  "stock_code": "005420",
+  "corp_cls": "Y",
+  "ceo_nm": "김두영",
+  "est_dt": "19680212",
+  "hm_url": "www.cosmochem.co.kr",
+  "induty_code": "2049"
+ },
+ "00143262": {
+  "corp_name": "(주)우진아이엔에스",
+  "corp_name_eng": "WOOJIN I&S Co.,Ltd",
+  "stock_code": "010400",
+  "corp_cls": "Y",
+  "ceo_nm": "홍경모",
+  "est_dt": "19750127",
+  "hm_url": "www.woojini.com",
+  "induty_code": "422"
+ },
+ "00129509": {
+  "corp_name": "(주)한익스프레스",
+  "corp_name_eng": "HAN EXPRESS CO.,LTD",
+  "stock_code": "014130",
+  "corp_cls": "Y",
+  "ceo_nm": "유인철",
+  "est_dt": "19790515",
+  "hm_url": "www.hanex.co.kr",
+  "induty_code": "49301"
  }
 }

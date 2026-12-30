@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901108",
+ "rcept_dt": "20261230",
+ "corp_code": "00108001",
+ "corp_name": "남화토건",
+ "corp_name_eng": "Nam Hwa Construction Company, Limited",
+ "stock_code": "091590",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901108",
+ "summary": {
+  "headline": "Nam Hwa Construction signs KRW 7.7bn golf practice range construction contract with Daegwang Saemaeul Geumgo",
+  "what_happened": "Nam Hwa Construction Company, Limited disclosed a corrected filing for a single supply contract to build a golf practice range for Daegwang Saemaeul Geumgo in Gwangju Metropolitan City, Dong-gu. The corrected filing changes the contract end date from Dec 31, 2026 to Feb 1, 2027; the contract was signed on Oct 14, 2025. The filing states the reason for correction as a change in contract period.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 7.68bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.56%"
+   },
+   {
+    "label": "Recent revenue (2024, K-IFRS consolidated)",
+    "value": "KRW 56.67bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 14, 2025 to Feb 1, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "10% within 7 days of actual construction start approval"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract is large relative to a company's revenue, and they give shareholders information on the scale and timing of a company's order backlog. Contract period corrections like this one typically reflect schedule changes in the underlying project and are often disclosed so investors can update their understanding of expected timing.",
+  "company_short": "Nam Hwa Construction"
+ }
+}

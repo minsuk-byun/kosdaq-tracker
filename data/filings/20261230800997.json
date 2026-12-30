@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230800997",
+ "rcept_dt": "20261230",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800997",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary Kolon Global amends construction contract value to KRW 194bn for Samcheon redevelopment",
+  "what_happened": "Kolon Global, a subsidiary of KOLON CORPORATION, filed a corrected disclosure of a construction contract for the Samcheon Jugong 3 redevelopment project in Jeonju, Jeollabuk-do, with the contract value raised from KRW 180.80bn to KRW 194bn due to an increase in the construction contract amount. The counterparty is the Samcheon Jugong 3 redevelopment association, and the contract period now runs from Oct 8, 2026 to Oct 7, 2029, with about 36 months of construction from the actual start date.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 194bn (previously KRW 180.80bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "5.57% (previously 5.19%)"
+   },
+   {
+    "label": "Most recent revenue (end-2019, consolidated)",
+    "value": "KRW 3.48tn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Oct 8, 2026"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Oct 7, 2029"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 36 months from actual construction start"
+   }
+  ],
+  "why_it_matters": "Major supply or construction contract disclosures in Korea are required when a contract is large relative to a company's revenue, and they inform shareholders of changes in expected order backlog. Corrections such as amount increases are typically filed when contract terms change, and the final figures may still vary with construction progress.",
+  "company_short": "Kolon"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900572",
+ "rcept_dt": "20261230",
+ "corp_code": "01806951",
+ "corp_name": "폰드그룹",
+ "corp_name_eng": "POND GROUP CO., LTD.",
+ "stock_code": "472850",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900572",
+ "summary": {
+  "headline": "POND GROUP: Largest shareholder Daemyung Chemical pledges shares as collateral, KRW 72.76bn secured",
+  "what_happened": "On Dec 30, 2026, POND GROUP CO., LTD. disclosed a share pledge agreement entered into by its largest shareholder, Daemyung Chemical Co., Ltd., which holds 30,915,196 shares (53.7%). The filing covers 11 cumulative pledge contracts over 23,026,002 shares, with total secured amount of KRW 72.76bn against total borrowings of KRW 54.45bn; the most recent contract was signed on Dec 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's stake (as of filing date)",
+    "value": "30,915,196 shares, 53.7%"
+   },
+   {
+    "label": "Total secured amount under pledge contracts",
+    "value": "KRW 72.76bn"
+   },
+   {
+    "label": "Total borrowings",
+    "value": "KRW 54.45bn"
+   },
+   {
+    "label": "Cumulative pledged shares / number of contracts",
+    "value": "23,026,002 shares / 11 contracts"
+   },
+   {
+    "label": "Stake if all pledges were enforced",
+    "value": "7,889,194 shares, 13.7%"
+   }
+  ],
+  "why_it_matters": "Share pledges by a major shareholder are generally disclosed so investors can see how much of the controlling stake is encumbered by loans. If the borrower defaults, lenders may enforce the pledge, which can change the shareholding structure and control of the company.",
+  "company_short": "POND GROUP"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900141",
+ "rcept_dt": "20261230",
+ "corp_code": "00694942",
+ "corp_name": "이미지스",
+ "corp_name_eng": "IMAGIS Co., Ltd.",
+ "stock_code": "115610",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900141",
+ "summary": {
+  "headline": "IMAGIS amends supply contract with automotive chip distributor; confirmed amount revised to KRW 4.73bn",
+  "what_happened": "IMAGIS Co., Ltd. filed a corrected disclosure on Dec 30, 2026 for its automotive semiconductor supply contract with an overseas distributor, citing the contract period ending and a change in the contract amount. The confirmed contract amount was revised from KRW 5.78bn to KRW 4.73bn, and the contract period end date was changed from Dec 31, 2026 to Dec 30, 2026. The company also obtained continued disclosure deferral under a non-disclosure agreement.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (revised)",
+    "value": "KRW 4.73bn"
+   },
+   {
+    "label": "Confirmed contract amount (previous)",
+    "value": "KRW 5.78bn"
+   },
+   {
+    "label": "Ratio to recent revenue (revised)",
+    "value": "35.77%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2026 to Dec 30, 2026"
+   },
+   {
+    "label": "Confirmed amount in USD (as disclosed)",
+    "value": "$3,441,161.50"
+   }
+  ],
+  "why_it_matters": "Corrections to major supply contracts typically indicate that the final delivered value differed from the originally announced amount, which can affect the revenue outlook that shareholders relied on. Continued non-disclosure deferrals under NDAs are a common practice in Korea for protecting confidential customer relationships.",
+  "company_short": "IMAGIS"
+ }
+}

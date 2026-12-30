@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900744",
+ "rcept_dt": "20261230",
+ "corp_code": "01137295",
+ "corp_name": "프리시젼바이오",
+ "corp_name_eng": "Precision Biosensor Inc.",
+ "stock_code": "335810",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900744",
+ "summary": {
+  "headline": "Precision Biosensor signs KRW 1.17bn immunodiagnostic analyzer supply deal with US firm",
+  "what_happened": "Precision Biosensor Inc. filed a correction to its earlier disclosure of a single supply contract to supply immunodiagnostic test equipment to a US-based in vitro diagnostics company. The filing states the contract period runs from Feb 25, 2021 to Dec 31, 2026, and the correction changed the disclosure deferral deadline from Dec 31, 2026 to a blank entry, citing a request from the customer to keep counterparty details confidential.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.17bn (USD 2,847,132)"
+   },
+   {
+    "label": "Total contract amount incl. conditional portion",
+    "value": "KRW 1.17bn (USD 3,135,000 total, of which USD 287,868 conditional)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "18.88% of recent revenue of KRW 6.20bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 25, 2021 to Dec 31, 2026"
+   },
+   {
+    "label": "Applied exchange rate",
+    "value": "USD 1 = KRW 1,100.20 (contract-date rate)"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a contract exceeds a set percentage of a company's recent revenue, giving shareholders information on the size and duration of significant customer relationships. Corrections to such filings, including changes to confidentiality or disclosure-deferral terms, are typically made to keep the disclosed information accurate.",
+  "company_short": "Precision Biosensor"
+ }
+}

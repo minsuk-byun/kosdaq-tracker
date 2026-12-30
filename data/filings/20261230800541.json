@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800541",
+ "rcept_dt": "20261230",
+ "corp_code": "00980122",
+ "corp_name": "JB금융지주",
+ "corp_name_eng": "JB FINANCIAL GROUP CO.,LTD",
+ "stock_code": "175330",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800541",
+ "summary": {
+  "headline": "JB Financial Group subsidiary Kwangju Bank declares KRW 170.01bn interim cash dividend",
+  "what_happened": "On Dec 30, 2026, the board of directors of Kwangju Bank, a subsidiary of JB Financial Group, approved an interim cash dividend of KRW 3,313 per common share, totaling KRW 170.01bn. The dividend is paid to JB Financial Group as Kwangju Bank's holding company, and payment is scheduled within one month of the board resolution date.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 3,313"
+   },
+   {
+    "label": "Total cash dividend",
+    "value": "KRW 170.01bn"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Subsidiary share of group total assets",
+    "value": "19.3% (as of end-2025)"
+   }
+  ],
+  "why_it_matters": "In Korea, interim dividends declared by a subsidiary to its parent holding company are generally a transfer of cash within a group, and shareholders of the listed holding company typically see such flows reflected in the group's dividend capacity and future shareholder returns. The filing itself does not indicate how the holding company will distribute the funds to its own shareholders.",
+  "company_short": "JB Financial Group"
+ }
+}

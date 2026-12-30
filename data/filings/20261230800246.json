@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800246",
+ "rcept_dt": "20261230",
+ "corp_code": "00143262",
+ "corp_name": "우진아이엔에스",
+ "corp_name_eng": "WOOJIN I&S Co.,Ltd",
+ "stock_code": "010400",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800246",
+ "summary": {
+  "headline": "WOOJIN I&S revises supply contract value to KRW 48.7bn for Yongin Cluster 1 HVAC & fire works",
+  "what_happened": "WOOJIN I&S Co.,Ltd filed a corrected disclosure on Dec 30, 2026 for a single supply contract for the HVAC & fire-fighting construction work (part 1) within the Yongin Cluster 1 OBL project, with counterparty SK Ecoplant Co., Ltd. The filing states the correction was made because the contract amount changed, raising it from KRW 45.1bn to KRW 48.7bn.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (incl. VAT)",
+    "value": "KRW 48.7bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 45.1bn"
+   },
+   {
+    "label": "Ratio to recent revenue (as revised)",
+    "value": "48.65%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 13, 2025 to Jun 30, 2027"
+   },
+   {
+    "label": "Contract date",
+    "value": "Mar 19, 2025"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of major supply contracts disclose the value, counterparty and period of significant orders, and corrections to such filings typically reflect changes in contract value that the company must report. Investors generally use these disclosures to assess changes in a company's order backlog and revenue visibility.",
+  "company_short": "WOOJIN I&S"
+ }
+}

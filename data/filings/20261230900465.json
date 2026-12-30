@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900465",
+ "rcept_dt": "20261230",
+ "corp_code": "01049422",
+ "corp_name": "썸에이지",
+ "corp_name_eng": "Thumbage Co., Ltd.",
+ "stock_code": "208640",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900465",
+ "summary": {
+  "headline": "Thumbage: Largest shareholder changes to Yeju Industry Co., Ltd. et al. via KRW 9.0bn rights issue",
+  "what_happened": "On Dec 30, 2026, paid-in capital for a third-party allotment rights issue approved by the board on Nov 18, 2026 was fully received, changing Thumbage's largest shareholder from Netsamsipsambun Co., Ltd. to Yeju Industry Co., Ltd. and others. After the change, Yeju Industry and its related party JC Korea Fund together hold 41.20% of the company, against 34.16% previously held by Netsamsipsambun. Yeju Industry states its purpose for the stake as management participation, and the filing indicates a new executive appointment is planned.",
+  "key_numbers": [
+   {
+    "label": "Stake held by former largest shareholder (before change)",
+    "value": "34.16% (4,756,388 shares)"
+   },
+   {
+    "label": "Stake held by new largest shareholder group (after change)",
+    "value": "41.20% (12,113,055 shares)"
+   },
+   {
+    "label": "Yeju Industry share subscription payment",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "JC Korea Fund share subscription payment",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Total self-funded amount stated for the acquisition",
+    "value": "KRW 9.0bn"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder typically signals a shift in who controls the company and may be followed by changes to management or strategic direction, as the filing notes is planned here. For shareholders in Korea, such filings are generally disclosed so that holders can assess changes in control and any related obligations.",
+  "company_short": "Thumbage"
+ }
+}

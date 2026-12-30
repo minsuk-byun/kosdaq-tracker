@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900112",
+ "rcept_dt": "20261230",
+ "corp_code": "00356802",
+ "corp_name": "큐렉소",
+ "corp_name_eng": "CUREXO, INC.",
+ "stock_code": "060280",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900112",
+ "summary": {
+  "headline": "CUREXO signs KRW 8.46bn supply deal with Biorad Medisys for CUVIS-joint robots in India",
+  "what_happened": "CUREXO, INC. disclosed a single supply contract to supply its CUVIS-joint orthopedic surgical robot to Biorad Medisys Pvt. Ltd. in India, with the contract dated May 19, 2026 and running through May 31, 2027. The contract is unconditional and is listed at a total value of KRW 8.46bn, with the filing noting that the value is set by a purchase order (PO) received on May 19, 2026. This filing is a corrected version that amends the contract end date from Dec 31, 2026 to May 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 8.46bn (8,456,625,000 won)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "11.4%"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 19, 2026 to May 31, 2027"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 74.53bn"
+   },
+   {
+    "label": "Foreign-currency contract value",
+    "value": "USD 5,625,000.00"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of single supply contracts are disclosed when a contract exceeds a set threshold relative to a company's revenue, giving shareholders information about the size and timing of new business. Corrections like this one are typically made to fix errors in previously filed details, so shareholders should rely on the corrected figures.",
+  "company_short": "CUREXO"
+ }
+}

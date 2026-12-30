@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900185",
+ "rcept_dt": "20261230",
+ "corp_code": "01454341",
+ "corp_name": "플래티어",
+ "corp_name_eng": "Plateer Co., Ltd.",
+ "stock_code": "367000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900185",
+ "summary": {
+  "headline": "Plateer signs KRW 2.45bn annual operations contract with Hyundai AutoEver, a 6.3% of revenue deal",
+  "what_happened": "Plateer Co., Ltd. signed a single-supply contract for the 26 Hyundai/Genesis certified used car (CPO) DevOps project, the second annual operations contract with Hyundai AutoEver Corp., following one signed on May 29, 2026. The contract is for domestic supply, runs from Jan 1, 2026 to Jan 31, 2027, and was signed on Jun 9, 2026; this filing corrects the contract end date from Dec 31, 2026 to Jan 31, 2027 to reflect the balance payment schedule.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2.45bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.30%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Jan 31, 2027"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "50% in June, 25% in September, 25% in December (2026)"
+   },
+   {
+    "label": "Counterparty recent revenue (2025)",
+    "value": "KRW 4.25tn"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korea's voluntary disclosure rules let shareholders gauge the size and recurrence of a company's business relationships relative to its revenue. Contract amounts, periods and payment terms can change as work progresses, so the filed figures are not final.",
+  "company_short": "Plateer"
+ }
+}

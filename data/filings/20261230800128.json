@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230800128",
+ "rcept_dt": "20261230",
+ "corp_code": "00174527",
+ "corp_name": "HS화성",
+ "corp_name_eng": "HS HWASUNG CO., LTD.",
+ "stock_code": "002460",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800128",
+ "summary": {
+  "headline": "HS HWASUNG amends KRW 47.34bn rail civil works contract with National Railway of Korea",
+  "what_happened": "HS HWASUNG CO., LTD. filed a corrected disclosure (dated Dec 30, 2026) for a single supply contract for the Yeongcheon–Sinkyeongju double-track railway, Section 1 subgrade construction. The correction changed the company's contract amount from KRW 47,182,461,400 to KRW 47,340,699,000, and the sales ratio from 11.2% to 11.3%, with the amendment reason stated as a change in contract amount.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share)",
+    "value": "KRW 47.34bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 47.18bn"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "11.3%"
+   },
+   {
+    "label": "Total contract amount (corrected, incl. VAT)",
+    "value": "KRW 188.73bn"
+   },
+   {
+    "label": "Company's stake applied",
+    "value": "25.08%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 1, 2015 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Amendments to previously disclosed supply contracts in Korea typically reflect changes in contract value during project execution, such as scope or price adjustments, and are disclosed so shareholders can track revisions to reported contract figures. Contract amounts for construction projects are often stated as subject to change as work progresses.",
+  "company_short": "HS HWASUNG"
+ }
+}

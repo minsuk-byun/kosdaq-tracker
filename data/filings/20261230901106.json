@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901106",
+ "rcept_dt": "20261230",
+ "corp_code": "00838005",
+ "corp_name": "서진시스템",
+ "corp_name_eng": "SEOJIN SYSTEM CO.,LTD",
+ "stock_code": "178320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901106",
+ "summary": {
+  "headline": "Seojin System: largest shareholder Jeon Dong-gyu's share pledge totals KRW 246.88bn after Dec 30, 2026 amendment",
+  "what_happened": "On Dec 30, 2026, Seojin System filed a corrected report on a share pledge agreement involving its largest shareholder, Jeon Dong-gyu. The amendment reduced the total secured amount from KRW 247.78bn to KRW 246.88bn and raised the cumulative number of pledge contracts from 12 to 13, with 7,252,615 shares pledged in total. Following full enforcement of the pledges, the largest shareholder's holding would be 2,715,673 shares (4.26%), compared with 9,968,288 shares (15.64%) at the filing date.",
+  "key_numbers": [
+   {
+    "label": "Total secured amount (after correction)",
+    "value": "KRW 246.88bn"
+   },
+   {
+    "label": "Total secured amount (before correction)",
+    "value": "KRW 247.78bn"
+   },
+   {
+    "label": "Cumulative pledged shares",
+    "value": "7,252,615 shares"
+   },
+   {
+    "label": "Largest shareholder stake at filing date",
+    "value": "9,968,288 shares (15.64%)"
+   },
+   {
+    "label": "Stake if all pledges enforced",
+    "value": "2,715,673 shares (4.26%)"
+   }
+  ],
+  "why_it_matters": "In Korea, share pledges by major shareholders are generally disclosed because lenders may enforce them if loan-to-collateral maintenance ratios are breached or additional collateral is not provided, which can transfer shares and potentially change control. Shareholders typically watch these filings for changes in the scale of pledged shares and the conditions that could trigger enforcement.",
+  "company_short": "Seojin System"
+ }
+}

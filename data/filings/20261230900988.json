@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900988",
+ "rcept_dt": "20261230",
+ "corp_code": "01419205",
+ "corp_name": "피앤에스로보틱스",
+ "corp_name_eng": "P&S Robotics Co., Ltd.",
+ "stock_code": "460940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900988",
+ "summary": {
+  "headline": "P&S Robotics amends Mexico Teletón supply contract; Walkbot-G deal worth KRW 1.27bn",
+  "what_happened": "P&S Robotics amended its disclosure on a supply contract with the Teletón Foundation of Mexico for Walkbot-G products and services, signed July 30, 2026. The company said the Colima children's rehabilitation center installation and payment were completed within the contract period, while the Guanajuato center's delivery has been postponed and the contract end date is now undecided, with a further disclosure promised once the schedule is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.27bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 876,000"
+   },
+   {
+    "label": "Recent revenue as stated in filing",
+    "value": "KRW 7.69bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "16.63%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jul 30, 2026"
+   }
+  ],
+  "why_it_matters": "Amendments to single-sales or supply contract disclosures in Korea typically update delivery timing, contract periods, or conditions that were previously reported, so shareholders can track whether expected revenue is being realized as originally announced. Changes to end dates or delivery schedules are commonly disclosed to keep investors informed of execution timing.",
+  "company_short": "P&S Robotics"
+ }
+}

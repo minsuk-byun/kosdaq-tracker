@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900114",
+ "rcept_dt": "20261230",
+ "corp_code": "00626464",
+ "corp_name": "지엔씨에너지",
+ "corp_name_eng": "GnCenergy Co., Ltd.",
+ "stock_code": "119850",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900114",
+ "summary": {
+  "headline": "GnCenergy signs KRW 130.7bn supply contract for Gumi AI data center generators",
+  "what_happened": "GnCenergy Co., Ltd. disclosed a single supply contract to supply generators for an AI cluster data center in Gumi, Korea, with the counterparty Gumi Data Infrastructure Solution Co., Ltd. The contract was signed on Dec 29, 2026, with a contract period from Dec 29, 2026 to Jun 30, 2028, and the filing states that the contract amount may change depending on future progress.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 130.69bn"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 262.63bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "49.8%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Jun 30, 2028"
+   },
+   {
+    "label": "Advance payment (deposit)",
+    "value": "5% of contract amount"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed in Korea are typically material to a company's revenue outlook, and filings of this type usually show the contract's scale relative to recent sales. Such contracts' amounts and timing can change as projects progress, so the filing notes they may be revised.",
+  "company_short": "GnCenergy"
+ }
+}

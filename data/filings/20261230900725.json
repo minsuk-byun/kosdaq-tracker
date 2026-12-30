@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900725",
+ "rcept_dt": "20261230",
+ "corp_code": "01326279",
+ "corp_name": "아이엘",
+ "corp_name_eng": "IL CO.,LTD.",
+ "stock_code": "307180",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900725",
+ "summary": {
+  "headline": "IL Co. amends 2022–2026 LED supply contract with Woori Construction to KRW 3.04bn",
+  "what_happened": "IL Co., Ltd. filed a corrected disclosure for its single supply contract with Woomi Construction Co., Ltd. (우미건설 주식회사), amending the contract amount from KRW 3.66bn to KRW 3.04bn. The company said the change reflects the final order amount confirmed after the annual unit-price contract period for 2022 ended. The contract covers LED lighting and LED component supply in South Korea, with a period from Jan 1, 2022 to Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (previous: KRW 3.66bn)",
+    "value": "KRW 3.04bn"
+   },
+   {
+    "label": "Share of recent revenue (previous: 20.8%)",
+    "value": "17.3%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2022 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 24, 2021"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 821bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contracts in Korea usually indicate that the final amount differs from the originally disclosed estimate, often because purchase orders under a framework contract ended up different from the projection. Shareholders may look at such changes to understand the actual scale of a company's revenue from a given customer.",
+  "company_short": "IL Co., Ltd."
+ }
+}

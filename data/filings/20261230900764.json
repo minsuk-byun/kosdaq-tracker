@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900764",
+ "rcept_dt": "20261230",
+ "corp_code": "01566248",
+ "corp_name": "에코프로에이치엔",
+ "corp_name_eng": "ECOPRO HN CO., LTD",
+ "stock_code": "383310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900764",
+ "summary": {
+  "headline": "ECOPRO HN extends supply contract with Samsung E&C for RCS equipment; contract value KRW 24.6bn",
+  "what_happened": "ECOPRO HN CO., LTD filed a corrected disclosure on Dec 30, 2026 for a single supply contract for greenhouse gas reduction (RCS) equipment with Samsung E&C, a domestic counterparty. The correction changes only the contract end date, from Dec 31, 2026 to Jan 31, 2027, with the contract period running from Jan 26, 2024 to Jan 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 24.57bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "11.3%"
+   },
+   {
+    "label": "Recent revenue (company, FY2022)",
+    "value": "KRW 218.24bn"
+   },
+   {
+    "label": "Payment progress",
+    "value": "90%"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Jan 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Disclosures of major supply contracts in Korea typically inform shareholders of the size of a company's new orders relative to its revenue, and corrections to contract periods usually reflect changes in project schedules rather than changes in the contract value. Shareholders generally use such filings to track the scale and timing of a company's order pipeline.",
+  "company_short": "ECOPRO HN"
+ }
+}

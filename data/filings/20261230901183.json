@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901183",
+ "rcept_dt": "20261230",
+ "corp_code": "01494118",
+ "corp_name": "노을",
+ "corp_name_eng": "Noul Co., Ltd.",
+ "stock_code": "376930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901183",
+ "summary": {
+  "headline": "Noul extends DIALAB-CI miLab supply deal to Dec 31, 2028; contract value KRW 1.88bn",
+  "what_happened": "Noul Co., Ltd. amended a single-sales supply contract with DIALAB-CI for miLab devices and cartridges for delivery in Côte d'Ivoire. The contract period was extended from end-December 2026 to Dec 31, 2028, and the total sales amount is stated as USD 1,445,500, which the filing converts to KRW 1,880,306,400 at the Jul 6, 2023 rate.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 1.88bn (USD 1,445,500)"
+   },
+   {
+    "label": "Contract period end (amended)",
+    "value": "Dec 31, 2028 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start",
+    "value": "Jul 6, 2023"
+   },
+   {
+    "label": "Recent revenue cited in filing",
+    "value": "KRW 542m"
+   },
+   {
+    "label": "Contract value vs. recent revenue",
+    "value": "346.9%"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to supply contracts are disclosed so investors can track changes in a company's expected sales from specific customers and regions. Extensions and revised terms can indicate whether an existing commercial relationship is continuing, though the scale relative to total company revenue varies by filing.",
+  "company_short": "Noul"
+ }
+}

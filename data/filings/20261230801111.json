@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801111",
+ "rcept_dt": "20261230",
+ "corp_code": "00136402",
+ "corp_name": "신송홀딩스",
+ "corp_name_eng": "SINGSONGHOLDINGS",
+ "stock_code": "006880",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801111",
+ "summary": {
+  "headline": "Singsong Holdings' subsidiary Singsong Industrial to absorb Kwangseok Food in small merger; KRW 2.36bn assets",
+  "what_happened": "Singsong Industrial Co., Ltd., a 100%-owned subsidiary of Singsong Holdings, decided to absorb Kwangseok Food Co., Ltd. through a small-scale, no-new-shares merger, with Singsong Industrial as the surviving company. The filing corrects the planned merger registration date from Dec 30, 2026 to Dec 31, 2026, citing a delay in registration, and sets the merger date as Dec 29, 2026.",
+  "key_numbers": [
+   {
+    "label": "Merger registration date (revised)",
+    "value": "Dec 31, 2026 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Kwangseok Food total assets (FY2025)",
+    "value": "KRW 2.36bn"
+   },
+   {
+    "label": "Kwangseok Food total liabilities (FY2025)",
+    "value": "KRW 3.43bn"
+   },
+   {
+    "label": "Singsong Industrial total assets (FY2025, parent-only)",
+    "value": "KRW 63.17bn"
+   },
+   {
+    "label": "Singsong Industrial share of consolidated assets",
+    "value": "23.0%"
+   }
+  ],
+  "why_it_matters": "Intra-group mergers between a parent's wholly owned subsidiaries typically aim to simplify group structure and do not involve issuing new shares, so they generally do not change the ownership of the listed company's shareholders. Small-scale mergers under Korean Commercial Act Article 527-3 usually do not grant appraisal (share purchase) rights and substitute board approval for a shareholders' meeting.",
+  "company_short": "Singsong Holdings"
+ }
+}

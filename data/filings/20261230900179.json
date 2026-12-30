@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900179",
+ "rcept_dt": "20261230",
+ "corp_code": "01454341",
+ "corp_name": "플래티어",
+ "corp_name_eng": "Plateer Co., Ltd.",
+ "stock_code": "367000",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900179",
+ "summary": {
+  "headline": "Plateer signs KRW 2.17bn CPO operations contract with Hyundai Autoever (HMC)",
+  "what_happened": "Plateer Co., Ltd. disclosed a single supply contract for operating HMC (Hyundai Motor) certified pre-owned car (CPO) operations (Devops) in 2026, with counterparty Hyundai Autoever Co., Ltd. The contract period runs from Jan 1, 2026 to Jan 31, 2027, and the contract date was May 29, 2026; the filing is a corrected version that revised the contract end date from Dec 31, 2026 to Jan 31, 2027 to reflect the payment schedule.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 2.17bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.58%"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 38.9bn"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 4.25tn"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "4 installments in May, Jun, Sep and Dec"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply contracts in Korea typically inform shareholders of a company's new business wins and their size relative to recent revenue, which can indicate changes in future revenue visibility. Contract amounts and terms can change as projects progress, as noted in the filing.",
+  "company_short": "Plateer"
+ }
+}

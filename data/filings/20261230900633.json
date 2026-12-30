@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900633",
+ "rcept_dt": "20261230",
+ "corp_code": "01440153",
+ "corp_name": "넥사다이내믹스",
+ "corp_name_eng": "Nexa Dynamics Co., Ltd.",
+ "stock_code": "351320",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900633",
+ "summary": {
+  "headline": "Nexa Dynamics signs KRW 2.30bn AI GPU server supply contract with Japanese partner",
+  "what_happened": "On Dec 29, 2026, Nexa Dynamics Co., Ltd. signed a single supply contract for AI GPU servers with a Japanese AI components company, with a contract period from Dec 29, 2026 to Jan 30, 2027. The contract is not conditional, carries no advance payment, and payment is 30% after equipment production is completed and 70% after equipment inspection is completed. The counterparty's identity was withheld at its request, and the company stated it will file a correction when the disclosure hold is lifted or expires.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 2.30bn (KRW 2,299,102,612)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 1,719,984"
+   },
+   {
+    "label": "Recent revenue, as stated in filing",
+    "value": "KRW 13.01bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "17.67%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Jan 30, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's individual deals, which helps shareholders gauge the scale of new orders relative to revenue. Contracts with withheld counterparty details or deferred disclosure may be subject to change or termination, so investors typically watch for later correction filings.",
+  "company_short": "Nexa Dynamics"
+ }
+}

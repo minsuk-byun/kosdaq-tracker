@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800567",
+ "rcept_dt": "20261230",
+ "corp_code": "00161116",
+ "corp_name": "HL D&I",
+ "corp_name_eng": "HL D&I HALLA CORPORATION",
+ "stock_code": "014790",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800567",
+ "summary": {
+  "headline": "HL D&I Halla Corporation amends apartment construction contract with KRW 126.9bn value",
+  "what_happened": "HL D&I Halla Corporation filed a corrected disclosure for its single supply contract for the Ulsan Woojeong-dong apartment construction project, a construction contract with the Ulsan Woojeong-dong regional housing cooperative. The correction changes the contract amount from KRW 125.2bn to KRW 126.9bn and extends the contract period end date from Dec 31, 2026 to Mar 31, 2027, with the start date unchanged at Feb 29, 2024.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected)",
+    "value": "KRW 126.9bn (previously KRW 125.2bn)"
+   },
+   {
+    "label": "Share of recent revenue (corrected)",
+    "value": "9.73% (previously 9.60%)"
+   },
+   {
+    "label": "Contract period (corrected)",
+    "value": "Feb 29, 2024 to Mar 31, 2027 (previously end date Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue basis",
+    "value": "KRW 1.30tn (2019 consolidated financial statements)"
+   },
+   {
+    "label": "Contract date",
+    "value": "May 29, 2020"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the value and duration of a company's large single contracts, which can affect expectations about future revenue and order backlog. Corrections to amount or period are typically filed when the contract terms are revised, and the contract amounts may change depending on the conditions of the construction agreement.",
+  "company_short": "HL D&I Halla"
+ }
+}

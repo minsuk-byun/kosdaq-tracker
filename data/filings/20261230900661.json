@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900661",
+ "rcept_dt": "20261230",
+ "corp_code": "01208849",
+ "corp_name": "나인테크",
+ "corp_name_eng": "Naintech. CO.,LTD.",
+ "stock_code": "267320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900661",
+ "summary": {
+  "headline": "Naintech extends LG Electronics equipment supply contract end date to Jul 30, 2027 (KRW 12.7bn)",
+  "what_happened": "Naintech Co., Ltd. filed a correction to its single supply contract disclosure, changing the contract end date from Dec 30, 2026 to Jul 30, 2027. The contract, with LG Electronics Inc., covers secondary battery manufacturing equipment, with a fixed contract amount of KRW 12.7bn and a contract date of Nov 30, 2023. The filing notes the end date is the contractual installation completion date and may change by agreement between the parties.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 12.7bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "14.29%"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Jul 30, 2027"
+   },
+   {
+    "label": "Contract end date (previous)",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Counterparty recent revenue (FY2022, consolidated)",
+    "value": "KRW 83,467,318m"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract filings generally indicate a change in contract terms, such as a revised completion or end date, which can affect the timing of revenue recognition for the company. Shareholders typically look at such changes alongside the company's broader order book and financial disclosures.",
+  "company_short": "Naintech"
+ }
+}

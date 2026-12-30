@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230000874",
+ "rcept_dt": "20261230",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000874",
+ "summary": {
+  "headline": "FreeT, Inc. amends private rights offering: 960,000 new shares at KRW 2,500, KRW 2.4bn for operating funds",
+  "what_happened": "FreeT, Inc. filed a corrected notice of its decision on a third-party allotment rights offering. The corrections reduced the new common shares from 1,160,000 to 960,000 and the operating funds raised from KRW 2.9bn to KRW 2.4bn, with the subscription and payment date set for Dec 30, 2026, and the largest shareholder, PRE BS No.1 Fund, as the sole allottee.",
+  "key_numbers": [
+   {
+    "label": "New common shares (corrected)",
+    "value": "960,000 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Funds for operating purposes (corrected)",
+    "value": "KRW 2.4bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "7,074,853 shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, third-party allotment offerings to a specific investor typically add new shares to the company's capital, which can dilute existing shareholders' stakes, and the issue price relative to market prices affects how much value is transferred. Shares issued under private placement are generally subject to a one-year lock-up, as stated in this filing.",
+  "company_short": "FreeT"
+ }
+}

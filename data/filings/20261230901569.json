@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901569",
+ "rcept_dt": "20261230",
+ "corp_code": "01141599",
+ "corp_name": "아리바이오LAB",
+ "corp_name_eng": "ARIBIOLAB",
+ "stock_code": "261780",
+ "corp_cls": "K",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901569",
+ "summary": {
+  "headline": "ARIBIOLAB: Largest shareholder changes to Ari Bio Co. after KRW 18bn third-party rights offering",
+  "what_happened": "On Dec 30, 2026, the largest shareholder of ARIBIOLAB changed from Ari Bio Holdings Co., Ltd. to Ari Bio Co., Ltd. and one other party, following completion of payment for a third-party allotment rights offering. The filing states the change was due to the rights offering, with the strategic purpose of strengthening business cooperation, and that the new shares will be held in custody with the Korea Securities Depository for one year.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder ownership before change",
+    "value": "13.64%"
+   },
+   {
+    "label": "Largest shareholder ownership after change",
+    "value": "32.76%"
+   },
+   {
+    "label": "Self-funded acquisition amount",
+    "value": "KRW 18bn"
+   },
+   {
+    "label": "Shares held by new largest shareholder after change",
+    "value": "11,188,097 shares"
+   },
+   {
+    "label": "Shares outstanding after rights offering",
+    "value": "34,152,280 shares"
+   }
+  ],
+  "why_it_matters": "A change in largest shareholder generally signals a shift in control or influence over a listed company, which shareholders in Korea typically watch for changes in strategy, management appointments, and future share issuances. Third-party allotment rights offerings are a common way companies raise capital from a selected investor, and the resulting ownership change is usually disclosed so that investors can track who holds significant control.",
+  "company_short": "ARIBIOLAB"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900722",
+ "rcept_dt": "20261230",
+ "corp_code": "00523936",
+ "corp_name": "HB솔루션",
+ "corp_name_eng": "HB SOLUTION CO.,LTD.",
+ "stock_code": "297890",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900722",
+ "summary": {
+  "headline": "HB Solution amends supply contract with Chengdu BOE worth KRW 15.6bn, extends term to Jan 4, 2027",
+  "what_happened": "HB Solution filed a corrected disclosure for a single equipment supply contract with Chengdu BOE Display Technology Co., Ltd. of China, with a total contract value of KRW 15,646,439,200 (VAT excluded). The filing states the contract period was extended, with the end date changed from Dec 30, 2026 to Jan 4, 2027, and the contract was dated Nov 4, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract value",
+    "value": "KRW 15.65bn"
+   },
+   {
+    "label": "Ratio to 2025 consolidated revenue",
+    "value": "24.90%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 4, 2026 to Jan 4, 2027"
+   },
+   {
+    "label": "2025 consolidated revenue",
+    "value": "KRW 62.85bn"
+   },
+   {
+    "label": "USD equivalent",
+    "value": "USD 11,666,000 at KRW 1,341.20 per USD"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report the size of a company's new orders relative to recent revenue, and corrections to them, such as term extensions, are typically filed to keep the previously published terms accurate for investors.",
+  "company_short": "HB Solution"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900540",
+ "rcept_dt": "20261230",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900540",
+ "summary": {
+  "headline": "Xcell Therapeutics signs KRW 654m flow cytometer supply deal with POSTECH (33.56% of sales)",
+  "what_happened": "Xcell Therapeutics Inc. disclosed a single supply contract to supply a flow cytometer to Pohang University of Science and Technology (POSTECH) in South Korea, signed on Apr 30, 2026. The filing states the contract was delivered and inspected on Jun 17, 2026, and the full payment was received on Jun 26, 2026. The company said it was filing late, having not recognized that the contract was subject to disclosure before the deadline had passed.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 654m"
+   },
+   {
+    "label": "Contract amount incl. VAT (per contract)",
+    "value": "KRW 719.4m"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "33.56% (recent sales KRW 1,948,989,102)"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Apr 30, 2026"
+   },
+   {
+    "label": "Full payment received",
+    "value": "Jun 26, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed in Korea are reported when they are large relative to a company's sales, so shareholders can gauge their scale. A late filing of this kind may also be noted as a disclosure-compliance matter.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

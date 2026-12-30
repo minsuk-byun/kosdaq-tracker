@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900231",
+ "rcept_dt": "20261230",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900231",
+ "summary": {
+  "headline": "Kumyang Green Power amends KRW 63.6bn supply contract for Saeul 3/4 unit construction work",
+  "what_happened": "Kumyang Green Power Co., Ltd. filed a corrected disclosure on Dec 30, 2026 for a single supply contract with Samsung C&T Corporation for the main equipment construction of Saeul Units 3/4 (follow-on to the cable and conduit installation, section 2). The amendment, made under a construction change contract, raised the confirmed contract amount from KRW 62.81bn to KRW 63.59bn and extended the contract end date from Dec 31, 2026 to Mar 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount (excl. VAT)",
+    "value": "KRW 63.59bn (previously KRW 62.81bn)"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "27.57% (previously 27.24%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 25, 2023 to Mar 31, 2027"
+   },
+   {
+    "label": "Most recent revenue used as base",
+    "value": "KRW 230.6bn (2022 consolidated revenue)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Monthly, according to construction progress; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report significant contracts relative to a company's revenue, and amendments like this one typically reflect changes to the scope or price of ongoing work. Shareholders generally use such filings to gauge the size and timing of a company's order backlog.",
+  "company_short": "Kumyang Green Power"
+ }
+}

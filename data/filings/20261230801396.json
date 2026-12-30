@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801396",
+ "rcept_dt": "20261230",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801396",
+ "summary": {
+  "headline": "Development Advance Solution wins KRW 19.6bn noise-reduction facility works contract in Gimpo, Korea",
+  "what_happened": "Development Advance Solution Co., Ltd. filed a corrected disclosure for a single supply contract for noise-reduction facility construction within the Gimpo Hangang Cinepolis general industrial complex development project in Gyeonggi Province, with the counterparty listed as Mirae Urban Construction Co., Ltd. The correction concerns the contract end date, which was previously shown as Dec 31, 2026 and is now blank, with the company stating that it is negotiating changes to contract terms due to site conditions and overall construction schedule adjustments.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 19.57bn"
+   },
+   {
+    "label": "Recent revenue (end-2020 consolidated) used for ratio",
+    "value": "KRW 224.48bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "8.72%"
+   },
+   {
+    "label": "Contract start date (scheduled construction start)",
+    "value": "Dec 1, 2021"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 1, 2021"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea generally inform shareholders about the size and timing of a company's order backlog, which can bear on expected future revenue. Corrections to contract end dates or terms usually indicate that schedules or conditions may change, and the amounts may fluctuate as construction progresses.",
+  "company_short": "Development Advance Solution (DASCO)"
+ }
+}

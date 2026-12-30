@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230000615",
+ "rcept_dt": "20261230",
+ "corp_code": "00293886",
+ "corp_name": "위닉스",
+ "corp_name_eng": "WINIX INC.",
+ "stock_code": "044340",
+ "corp_cls": "K",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000615",
+ "summary": {
+  "headline": "WINIX to issue 1,369,863 new common shares at KRW 2,190 each, raising KRW 3.0bn",
+  "what_happened": "On Dec 30, 2026, WINIX's board approved a rights offering of 1,369,863 new common shares at a fixed issue price of KRW 2,190 per share, a 25% discount to the reference price. Public subscription runs from Jan 4 to Jan 5, 2027, with payment due Jan 7, 2027, and listing planned for Jan 20, 2027. The filing states the offering is a small public offering (under KRW 3bn), so no securities registration statement or prospectus was filed.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "1,369,863"
+   },
+   {
+    "label": "Fixed issue price per share",
+    "value": "KRW 2,190"
+   },
+   {
+    "label": "Discount to reference price",
+    "value": "25%"
+   },
+   {
+    "label": "Funds for operating expenses",
+    "value": "KRW 3.0bn (KRW 2,999,999,970)"
+   },
+   {
+    "label": "Common shares outstanding before offering",
+    "value": "17,873,425"
+   },
+   {
+    "label": "Subscription period",
+    "value": "Jan 4, 2027 to Jan 5, 2027"
+   }
+  ],
+  "why_it_matters": "A rights or public offering of new shares generally increases the number of shares outstanding, which can dilute the ownership percentage of existing shareholders, and an issue price set below market reference levels can add to that effect. Small public offerings are typically disclosed through a simplified filing rather than a full securities registration statement, so investors usually review the company's regular DART disclosures instead.",
+  "company_short": "WINIX"
+ }
+}

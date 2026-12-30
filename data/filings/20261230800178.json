@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800178",
+ "rcept_dt": "20261230",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800178",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial Development signs KRW 94bn fuel/environmental facility O&M contract with KOMIPO",
+  "what_happened": "Korea Electronic Power Industrial Development Co., Ltd disclosed a corrected filing for a single supply contract for operation and maintenance services of fuel and environmental facilities at a plant in Gangneung, Gangwon Province, with Korea Southeast Power Co., Ltd (한국남동발전). The contract amount is KRW 93,952,783,100 (VAT included), contracted on Jan 16, 2024, with a start date of Jul 1, 2021; the amended filing sets the end date of the contract period as Dec 31, 2026. The company states it is currently continuing to perform the services and is pursuing an extension of the contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 94bn"
+   },
+   {
+    "label": "Recent revenue (FY2025, consolidated)",
+    "value": "KRW 394.5bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "23.8%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jul 1, 2021"
+   },
+   {
+    "label": "Contract end date (as amended)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply and service contract disclosures in Korea are required when a contract is large relative to a company's revenue, and they show the company's ongoing project pipeline. Corrections to contract terms, such as a changed end date, are typically filed to keep disclosed information accurate, and the filing notes that amounts and periods may change as work progresses.",
+  "company_short": "Korea Electronic Power Industrial Development"
+ }
+}

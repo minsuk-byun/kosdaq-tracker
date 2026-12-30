@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230900480",
+ "rcept_dt": "20261230",
+ "corp_code": "01101254",
+ "corp_name": "케이피항공산업",
+ "corp_name_eng": "KP Aero Industries Co., Ltd.",
+ "stock_code": "288180",
+ "corp_cls": "K",
+ "report_nm": "유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900480",
+ "summary": {
+  "headline": "KP Aero Industries' Vietnamese unit to raise USD 8.5m via rights offering; key figure KRW 11.33bn",
+  "what_happened": "On Dec 30, 2026, the board of KP Aero Industries Co., Ltd. approved a rights offering at its wholly owned subsidiary, KP AEROSPACE VIETNAM COMPANY LIMITED, with total funding of USD 8,500,000. The funding comprises a debt-to-equity conversion of USD 4,800,000 in existing loans and new cash capital contributions of USD 3,700,000. The payment date is scheduled for Jan 15, 2027, subject to Vietnamese regulatory procedures.",
+  "key_numbers": [
+   {
+    "label": "Total funding (USD)",
+    "value": "USD 8.5m"
+   },
+   {
+    "label": "Debt-to-equity conversion of existing loans",
+    "value": "USD 4.8m"
+   },
+   {
+    "label": "New cash capital contribution",
+    "value": "USD 3.7m"
+   },
+   {
+    "label": "Operating funds allocated (KRW equivalent)",
+    "value": "KRW 11.33bn (at USD1 = KRW 1,332.80)"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 13.19bn (as of end-2025)"
+   },
+   {
+    "label": "Subsidiary share of consolidated assets",
+    "value": "16.1% (as of end-2025)"
+   }
+  ],
+  "why_it_matters": "Rights offerings at a subsidiary are typically capital injections by the parent to strengthen the subsidiary's equity or fund its operations; a debt-to-equity conversion reduces the subsidiary's liabilities without new cash. For shareholders, such filings generally indicate how the group allocates capital among its subsidiaries, and the parent's ownership percentage remains unchanged when it is the sole subscriber.",
+  "company_short": "KP Aero Industries"
+ }
+}

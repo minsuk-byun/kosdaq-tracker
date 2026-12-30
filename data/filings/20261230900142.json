@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900142",
+ "rcept_dt": "20261230",
+ "corp_code": "00536541",
+ "corp_name": "에코프로",
+ "corp_name_eng": "ECOPRO CO.,LTD",
+ "stock_code": "086520",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900142",
+ "summary": {
+  "headline": "EcoPro to acquire 43.84% of PT BNSI (Indonesia) for KRW 185.07bn cash, revised filing",
+  "what_happened": "EcoPro Co., Ltd. filed a corrected disclosure on acquiring equity in PT BNSI, an Indonesian non-ferrous metal smelting company, for a cash consideration of KRW 185.07bn. After the acquisition, EcoPro would hold 2,309,578 shares, a 43.84% stake, with the planned acquisition date given as Dec 31, 2026. The stated purpose is business diversification and expansion of the value chain.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 185.07bn"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "43.84%"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "2,309,578 shares"
+   },
+   {
+    "label": "Share of EcoPro's equity capital",
+    "value": "4.8%"
+   },
+   {
+    "label": "Planned acquisition date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Equity acquisitions of this kind are typically disclosed so shareholders can assess the cost, ownership stake, and strategic rationale of a investment in another company. Shareholders often watch the size of the investment relative to the company's equity and how the stake may affect its future business direction.",
+  "company_short": "EcoPro"
+ }
+}

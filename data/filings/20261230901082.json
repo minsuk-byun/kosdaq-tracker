@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901082",
+ "rcept_dt": "20261230",
+ "corp_code": "00360577",
+ "corp_name": "엑사이엔씨",
+ "corp_name_eng": "EXA E&C, Inc",
+ "stock_code": "054940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901082",
+ "summary": {
+  "headline": "EXA E&C signs KRW 51.9bn construction contract with Samsung C&T for Pyeongtaek P4 Ph4 work",
+  "what_happened": "EXA E&C, Inc disclosed a corrected filing on a single supply contract for the Pyeongtaek P4 Ph4 site (Ph4 finishing works, Lot 1) with Samsung C&T Corporation, valued at KRW 51,878,000,000 excluding VAT. The corrected filing reflects an agreed change to the contract period end date, moved from Dec 31, 2026 to Mar 31, 2027, with the contract dated Sep 23, 2025.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 51.88bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "25.54%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Advance payment",
+    "value": "KRW 3.48bn"
+   },
+   {
+    "label": "Performance guarantee rate",
+    "value": "10%"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures of this type typically indicate new order intake for the company and can be relevant to shareholders as an indicator of future work volume. Changes to contract terms such as the end date are usually disclosed because they can affect the timing of revenue recognition.",
+  "company_short": "EXA E&C"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230900444",
+ "rcept_dt": "20261230",
+ "corp_code": "01190124",
+ "corp_name": "미디어젠",
+ "corp_name_eng": "MediaZen, Inc.",
+ "stock_code": "279600",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900444",
+ "text": "미디어젠/단일판매ㆍ공급계약체결/(2026.12.30)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-30\n1. 정정관련 공시서류\n단일판매ㆍ공급계약체결\n2. 정정관련 공시서류제출일\n2025-07-02\n3. 정정사유\n유보기한 종료에 따른 유보사항 공시\n4. 정정사항\n정정항목\n정정전\n정정후\n3. 계약상대방\n국내 자동차 부품제조사\n현대모비스(주)\n3. 계약상대방 - 최근 매출액(원)\n-\n57,236,995,000,000\n3. 계약상대방 - 주요사업\n-\n자동차 신품 부품 제조업\n9. 공시유보 관련내용 유보기한\n2026-12-31\n-\n9. 공시유보 관련내용 유보사유\n계약상대방의 비밀유지 요청에 따라 계약의 명칭과 계약상대방의 최근매출액, 주요사업 등에 대하여 공시를 유보함\n-\n10. 기타 투자판단에 참고할 사항\n- 상기 2항 계약내역의 확정 계약금액 및 계약금액 총액은 부가가치세를 제외한 금액입니다. - 상기 2항 계약내역의 최근 매출액은 2024년말 개별재무제표 기준입니다. - 계약 상세내용은 계약상대방의 비밀유지 요청에 따라 기재를 생략합니다. - 계약기간 등은 진행과정에서 변경될 수 있으며, 주요사항에 대한 변경이 있을 경우 정정공시 하겠습니다.\n- 상기 2항 계약내역의 확정 계약금액 및 계약금액 총액은 부가가치세를 제외한 금액입니다. - 상기 2항 계약내역의 최근 매출액은 2024년말 개별재무제표 기준입니다. - 상기 3항 계약상대방의 최근매출액은 2024년말 연결재무제표 기준입니다. - 계약기간 등은 진행과정에서 변경될 수 있으며, 주요사항에 대한 변경이 있을 경우 정정공시 하겠습니다.\n-\n단일판매ㆍ공급계약체결\n1. 판매ㆍ공급계약 내용\n음성인식 S/W개발\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n1,914,000,000\n조건부 계약금액\n-\n계약금액 총액(원)\n1,914,000,000\n최근 매출액(원)\n12,016,631,514\n매출액 대비(%)\n15.93\n3. 계약상대방\n현대모비스(주)\n- 최근 매출액(원)\n57,236,995,000,000\n- 주요사업\n자동차 신품 부품 제조업\n- 회사와의 관계\n해당사항 없음\n- 회사와 최근 3년간 동종계약 이행여부\n해당\n4. 판매ㆍ공급지역\n국내\n5. 계약기간\n시작일\n2025-07-01\n종료일\n2026-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n가.선금:계약체결일로부터 60일 이내(30%) 나.중도금:중간보고서 수령일로부터60일 이내(30%) 다.잔금:용역완료보고서및개발결과물 수령일로부터 60일 이내(40%)\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n해당\n기타\n-\n8. 계약(수주)일자\n2025-07-02\n9. 공시유보 관련내용\n유보기한\n-\n유보사유\n-\n10. 기타 투자판단에 참고할 사항\n- 상기 2항 계약내역의 확정 계약금액 및 계약금액 총액은 부가가치세를 제외한 금액입니다. - 상기 2항 계약내역의 최근 매출액은 2024년말 개별재무제표 기준입니다. - 상기 3항 계약상대방의 최근매출액은 2024년말 연결재무제표 기준입니다. - 계약기간 등은 진행과정에서 변경될 수 있으며, 주요사항에 대한 변경이 있을 경우 정정공시 하겠습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "MediaZen discloses KRW 1.9bn voice recognition S/W supply deal with Hyundai Mobis",
+  "what_happened": "MediaZen, Inc. filed a corrected disclosure for a single supply contract for voice recognition S/W development worth KRW 1.914bn (excluding VAT) with Hyundai Mobis, a domestic automotive parts manufacturer. The correction discloses previously withheld counterparty details at the counterparty's request, including its recent revenue of KRW 57.24tn (2024 consolidated) and its main business of automotive new parts manufacturing. The contract period runs from Jul 1, 2025 to Dec 31, 2026, with the contract dated Jul 2, 2025.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 1.914bn"
+   },
+   {
+    "label": "Recent revenue of MediaZen (2024 separate financials)",
+    "value": "KRW 12.02bn"
+   },
+   {
+    "label": "Contract as % of MediaZen's recent revenue",
+    "value": "15.93%"
+   },
+   {
+    "label": "Counterparty recent revenue (2024 consolidated)",
+    "value": "KRW 57.24tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2025 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures show a listed company's new orders and their size relative to its revenue, which investors often use to gauge business activity. Corrections that add counterparty details typically reflect the expiry of a confidentiality hold and do not by themselves change the contract's terms.",
+  "company_short": "MediaZen"
+ },
+ "held_reasons": [
+  "number not in source: 1.9bn"
+ ]
+}

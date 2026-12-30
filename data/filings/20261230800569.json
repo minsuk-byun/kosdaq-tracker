@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800569",
+ "rcept_dt": "20261230",
+ "corp_code": "00107987",
+ "corp_name": "남해화학",
+ "corp_name_eng": "NAMHAE CHEMICAL CORPORATION",
+ "stock_code": "025860",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800569",
+ "summary": {
+  "headline": "Namhae Chemical revises 2026 fertilizer supply contract with Nonghyup to KRW 305.6bn (20.12% of sales)",
+  "what_happened": "Namhae Chemical Corporation filed a corrected disclosure on Dec 30, 2026 for its 2026 inorganic fertilizer supply contract with Nonghyup Agribusiness Group, its largest shareholder, lowering the contract amount from KRW 352.9bn to KRW 305.6bn. The company said the revision reflects the difference between the contracted and actually delivered amounts, with the delivered amount estimated on a preliminary closing basis for January to December 2026.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 305.6bn (previously KRW 352.9bn)"
+   },
+   {
+    "label": "Contract amount as % of recent sales",
+    "value": "20.12% (previously 23.23%)"
+   },
+   {
+    "label": "Recent sales (FY2024 consolidated)",
+    "value": "KRW 1.52tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Feb 6, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract disclosures in Korea typically update the stated value of a company's major contracts after actual delivery figures differ from initial estimates, giving shareholders a revised view of expected revenue from that agreement. Such filings also often indicate that the company will issue a further correction if final closing figures differ significantly.",
+  "company_short": "Namhae Chemical"
+ }
+}

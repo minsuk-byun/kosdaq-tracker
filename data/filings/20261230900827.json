@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900827",
+ "rcept_dt": "20261230",
+ "corp_code": "00232007",
+ "corp_name": "상지건설",
+ "corp_name_eng": "Sangji Construction, Inc.",
+ "stock_code": "042940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900827",
+ "summary": {
+  "headline": "Sangji Construction signs KRW 51bn conditional apartment construction contract in Seoul's Mapo-gu",
+  "what_happened": "Sangji Construction, Inc. filed a corrected disclosure for a conditional supply contract for an apartment construction project at Sinjeong-dong 66-2, Mapo-gu, Seoul, with counterparty Hiclass Develop Co., Ltd. The contract, with a total amount of KRW 51bn (excluding VAT), will be terminated if the real estate project financing (PF) review by financial and trust companies is not obtained by June 30, 2027, following an extension from December 31, 2026 due to delays in design change permits.",
+  "key_numbers": [
+   {
+    "label": "Conditional contract amount",
+    "value": "KRW 51bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 1, 2025 to June 30, 2028"
+   },
+   {
+    "label": "PF review deadline (revised)",
+    "value": "June 30, 2027 (extended from December 31, 2026)"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "29.33% of recent revenue of KRW 173.87bn"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jan 13, 2025"
+   }
+  ],
+  "why_it_matters": "Conditional construction contracts tied to project financing approval typically mean the contract may be cancelled and restored to its original state if the condition is not met, so the amount recognized depends on the condition being satisfied. Corrections to deadlines or terms are generally disclosed so shareholders can track whether the contract becomes firm.",
+  "company_short": "Sangji Construction"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800994",
+ "rcept_dt": "20261230",
+ "corp_code": "00398701",
+ "corp_name": "엘앤에프",
+ "corp_name_eng": "L&F CO.,LTD",
+ "stock_code": "066970",
+ "corp_cls": "Y",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800994",
+ "summary": {
+  "headline": "L&F to acquire 40% of Indonesia's PT. Huaneng New Material for KRW 79.7bn in cash",
+  "what_happened": "On Dec 30, 2026, L&F's board approved the acquisition of 52,000,000 shares, equal to a 40% stake, in PT. Huaneng New Material, an Indonesian base-metal manufacturer, for a total consideration of KRW 79.7bn paid in cash. The stated purpose is to diversify global precursor supply chains and strengthen raw-material procurement stability and cathode-materials competitiveness. The filing states the expected acquisition date as Dec 30, 2027, with capital to be contributed in instalments through that period, subject to regulatory approvals.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 79.7bn"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "40% (52,000,000 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "11.78%"
+   },
+   {
+    "label": "Expected acquisition date",
+    "value": "Dec 30, 2027"
+   },
+   {
+    "label": "Put option",
+    "value": "Yes (L&F may require the counterparty to buy back its stake under defined conditions)"
+   }
+  ],
+  "why_it_matters": "Acquisitions of equity stakes in foreign companies, especially those classified as large-scale transactions, are typically disclosed so shareholders can assess how the investment may affect the company's supply chain, capital allocation and financial position. Put options and staged capital contributions are common structures that can limit or defer exposure, and investors often look at the conditions and timing stated in the filing.",
+  "company_short": "L&F"
+ }
+}

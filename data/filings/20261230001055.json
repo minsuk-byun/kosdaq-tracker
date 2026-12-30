@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230001055",
+ "rcept_dt": "20261231",
+ "corp_code": "01381984",
+ "corp_name": "SKAI",
+ "corp_name_eng": "SKAI worldwide Co., Ltd.",
+ "stock_code": "357880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001055",
+ "summary": {
+  "headline": "SKAI worldwide issues KRW 30bn perpetual convertible bond (8th series) via private placement",
+  "what_happened": "On Dec 22, 2026, SKAI worldwide Co., Ltd.'s board resolved to issue its 8th series of unregistered, non-interest-bearing, unsecured private perpetual convertible bonds with a total face value of KRW 30bn, with the subscription and payment date amended from Dec 22 to Dec 30, 2026 in this corrected filing. The bonds have a 2.0% coupon and a maturity date of Dec 30, 2056, with a conversion price of KRW 1,213 per share and an initial conversion into 24,732,069 common shares. The filing states the proceeds are designated for facility funding and the subscriber is listed as (주)그린서광.",
+  "key_numbers": [
+   {
+    "label": "Bond issue size (face value)",
+    "value": "KRW 30bn"
+   },
+   {
+    "label": "Conversion price",
+    "value": "KRW 1,213 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "24,732,069 common shares"
+   },
+   {
+    "label": "Coupon / maturity yield",
+    "value": "2.00% / 2.00%"
+   },
+   {
+    "label": "Subscription and payment date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "Convertible bonds can give bondholders the right to convert debt into new shares, which may dilute existing shareholders' ownership if conversion occurs. Investors typically review the conversion price, conversion period, and call/put or early redemption terms described in such filings to understand potential dilution and cash obligations.",
+  "company_short": "SKAI worldwide"
+ }
+}

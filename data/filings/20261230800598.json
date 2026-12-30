@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800598",
+ "rcept_dt": "20261230",
+ "corp_code": "00760971",
+ "corp_name": "크래프톤",
+ "corp_name_eng": "KRAFTON, Inc.",
+ "stock_code": "259960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800598",
+ "summary": {
+  "headline": "KRAFTON acquires 100% of Japan's K.K. BCJ-31 for KRW 751.6bn in a correction filing",
+  "what_happened": "KRAFTON, Inc. filed a correction to its earlier decision to acquire 132,000,000 shares (100%) of K.K. BCJ-31, a Japan-based investment and finance company, for a corrected acquisition amount of KRW 751,552,516,800. The filing states the purchase is intended to secure control of ADK Holdings Inc., the parent of the ADK Group, which runs advertising agency and animation businesses in Japan, and that the acquisition is scheduled for Oct 1, 2025 on a closing-date basis. The correction was made to finalize the acquisition amount, which may still change under the share purchase agreement.",
+  "key_numbers": [
+   {
+    "label": "Corrected acquisition amount",
+    "value": "KRW 751.55bn (JPY 79,348,000,000 converted at 1JPY=9.4716 KRW)"
+   },
+   {
+    "label": "Previous acquisition amount (as originally filed)",
+    "value": "KRW 710.37bn"
+   },
+   {
+    "label": "Shares acquired / stake",
+    "value": "132,000,000 shares, 100%"
+   },
+   {
+    "label": "Equity ratio (corrected)",
+    "value": "11.01% of KRAFTON's equity"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Oct 1, 2025"
+   }
+  ],
+  "why_it_matters": "Corrections to acquisition filings typically finalize or update the purchase price, often reflecting exchange rates, net debt and transaction costs agreed in the purchase contract, which can change before closing. For shareholders, large share acquisitions like this generally signal a company's expansion strategy and may affect its financial position and funding needs.",
+  "company_short": "KRAFTON"
+ }
+}

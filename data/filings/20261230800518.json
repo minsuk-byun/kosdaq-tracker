@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230800518",
+ "rcept_dt": "20261230",
+ "corp_code": "00160302",
+ "corp_name": "코스모화학",
+ "corp_name_eng": "COSMOCHEMICALCO.,LTD",
+ "stock_code": "005420",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800518",
+ "summary": {
+  "headline": "Cosmochemical signs KRW 11.5bn cobalt sulfate supply contract with EcoPro BM (amended)",
+  "what_happened": "Cosmochemical amended a previously filed single supply contract with Ecopro EM, a domestic counterparty, for cobalt sulfate used as raw material for cathode materials in secondary batteries. The amendment revised the contract amount from KRW 14,065,975,248 to KRW 11,474,204,410, which the filing says reflects exchange rate and price fluctuations. The contract was signed on Jun 4, 2026, with a contract period of Jan 1, 2026 to Dec 31, 2026, applied retroactively from January 1.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 11.47bn (excl. VAT)"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 14.07bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 664.16bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "2.12%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Jun 4, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type typically inform shareholders about a company's customer relationships and the scale of specific sales agreements relative to revenue. Amendments to contract values are usually made to reflect currency movements or price changes, and the filing notes that amounts may change as projects proceed.",
+  "company_short": "Cosmochemical"
+ }
+}

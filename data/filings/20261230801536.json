@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801536",
+ "rcept_dt": "20261230",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801536",
+ "summary": {
+  "headline": "Namkwang E&C corrects Daegu Yeonho housing contract to KRW 37.9bn (15.93% of revenue)",
+  "what_happened": "Namkwang Engineering & Construction filed a correction to its disclosure of the Daegu Yeonho Public Housing District Development Works contract with Korea Land & Housing Corporation, reflecting a construction change contract. The company's contract amount was revised from KRW 34.67bn to KRW 37.90bn, and the contract end date is stated as Mar 31, 2028. The company said it is negotiating a construction deadline extension and will file another correction if a further change contract is signed.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company's 30% share, incl. VAT)",
+    "value": "KRW 37.9bn"
+   },
+   {
+    "label": "Previous contract amount (company's share)",
+    "value": "KRW 34.67bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "15.93% (previously 14.57%)"
+   },
+   {
+    "label": "Total project contract value",
+    "value": "KRW 126.33bn"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Mar 31, 2028"
+   }
+  ],
+  "why_it_matters": "A correction to a supply contract disclosure typically means that contract terms, such as the amount or schedule, changed after the original filing, so investors should check the latest figures. Changes to construction contracts are usually tied to scope or schedule adjustments that can affect the amount and timing of revenue recognized.",
+  "company_short": "Namkwang E&C"
+ }
+}

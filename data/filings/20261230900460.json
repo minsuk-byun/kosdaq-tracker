@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900460",
+ "rcept_dt": "20261230",
+ "corp_code": "01101254",
+ "corp_name": "케이피항공산업",
+ "corp_name_eng": "KP Aero Industries Co., Ltd.",
+ "stock_code": "288180",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900460",
+ "summary": {
+  "headline": "KP Aero Industries to inject KRW 11.3bn into Vietnamese subsidiary via debt conversion and cash",
+  "company_short": "KP Aero Industries",
+  "what_happened": "On Dec 30, 2026, KP Aero Industries' board approved acquiring equity in its wholly owned Vietnamese subsidiary, KP Aerospace Vietnam Company Limited, through conversion of an existing loan (USD 4.8m) and a new cash injection (USD 3.7m), totaling USD 8.5m. The acquisition is scheduled for Jan 15, 2027, subject to Vietnamese government approvals and may change depending on local procedures.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition amount",
+    "value": "KRW 11.3bn (USD 8.5m)"
+   },
+   {
+    "label": "Debt-to-equity conversion",
+    "value": "USD 4.8m"
+   },
+   {
+    "label": "New cash injection",
+    "value": "USD 3.7m"
+   },
+   {
+    "label": "Share of equity capital (self-capital)",
+    "value": "31.6%"
+   },
+   {
+    "label": "Scheduled acquisition date",
+    "value": "Jan 15, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, capital contributions to wholly owned overseas subsidiaries are generally disclosed to show how a company is deploying funds into its foreign operations, which can affect the financial position and funding needs of the parent. Shareholders typically look at the size of the investment relative to the company's equity and the stated purpose of the funding."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901038",
+ "rcept_dt": "20261230",
+ "corp_code": "00540429",
+ "corp_name": "휴림로봇",
+ "corp_name_eng": "Hyulim ROBOT Co.,Ltd.",
+ "stock_code": "090710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901038",
+ "summary": {
+  "headline": "Hyulim ROBOT amends contract term to Dec 31, 2027 for KRW 937m China service-robot deal",
+  "what_happened": "Hyulim ROBOT filed a correction to a previously disclosed single supply contract, extending the contract end date from Dec 31, 2026 to Dec 31, 2027, citing a contract period extension. The contract covers development and supply of cloud-service-based service robots for mobile phone retail stores in China, with counterparty Beijing Linkxun Technology (北京領訊永通科技有限公司), a company the filing describes as holding a 5% or greater stake in the company.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 937m"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "3.0%"
+   },
+   {
+    "label": "Contract period start",
+    "value": "Jun 1, 2016"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Amendments that extend the term of an existing supply contract generally indicate that the parties have agreed to continue the business relationship for a longer period, which shareholders may view as a change in the timing of expected revenue. The filing notes that the end date may be changed again by mutual agreement between the parties.",
+  "company_short": "Hyulim Robot"
+ }
+}

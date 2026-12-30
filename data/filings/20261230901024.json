@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901024",
+ "rcept_dt": "20261230",
+ "corp_code": "00236863",
+ "corp_name": "희림",
+ "corp_name_eng": "Heerim Architects & Planners",
+ "stock_code": "037440",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901024",
+ "summary": {
+  "headline": "Heerim Architects & Planners amends Vietnam MOFA HQ design contract, end date extended to Dec 31, 2027",
+  "what_happened": "Heerim Architects & Planners filed a corrected disclosure on Dec 30, 2026, amending the contract period for its design services contract for the Vietnam Ministry of Foreign Affairs headquarters construction investment project in Hanoi. The contract end date changed from Dec 31, 2026 to Dec 31, 2027, a one-year extension, with project settlement to proceed after the extension.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (confirmed)",
+    "value": "KRW 10,041,496,220 (approx. KRW 10.0bn)"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 7,224,098 (at 1,390.00 KRW/USD, Nov 13)"
+   },
+   {
+    "label": "Recent revenue referenced in filing",
+    "value": "KRW 120,134,983,534 (approx. KRW 120.1bn)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Nov 13, 2008"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "In Korea, amendments to previously disclosed supply or service contracts are typically filed to update shareholders on changes to contract terms such as duration, scope, or amounts. Such corrections generally indicate revisions to an existing agreement rather than a new business win.",
+  "company_short": "Heerim Architects & Planners"
+ }
+}

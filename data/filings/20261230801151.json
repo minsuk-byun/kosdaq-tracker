@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230801151",
+ "rcept_dt": "20261230",
+ "corp_code": "00136402",
+ "corp_name": "신송홀딩스",
+ "corp_name_eng": "SINGSONGHOLDINGS",
+ "stock_code": "006880",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801151",
+ "summary": {
+  "headline": "Singsong Holdings' subsidiary Singsong Industrial to absorb Nonsan Food in no-share-issue merger",
+  "what_happened": "Singsong Industrial Co., Ltd. (surviving company), a 100%-owned subsidiary of Singsong Holdings, will absorb Nonsan Food Co., Ltd. (dissolving company) through a small-scale merger with no new shares issued, with the merger ratio set at 1.0000000:0.0000000. The merger registration was rescheduled from Dec 30, 2026 to Dec 31, 2026 due to a registration delay.",
+  "key_numbers": [
+   {
+    "label": "Nonsan Food total assets (FY2025)",
+    "value": "KRW 217,084,066"
+   },
+   {
+    "label": "Nonsan Food net income",
+    "value": "KRW 6,169,910"
+   },
+   {
+    "label": "Singsong Industrial total assets (FY2025, standalone)",
+    "value": "KRW 63.2bn"
+   },
+   {
+    "label": "Singsong Industrial share of consolidated assets",
+    "value": "23.0%"
+   },
+   {
+    "label": "Scheduled merger date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Scheduled merger registration date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Intra-group mergers between a parent's wholly-owned subsidiaries typically aim to simplify group structure and do not change the ownership of the listed parent's shares. Under the small-scale merger procedure, shareholders of the surviving company generally do not receive appraisal (share purchase) rights, and board approval may replace a shareholder meeting resolution.",
+  "company_short": "Singsong Holdings"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230900829",
+ "rcept_dt": "20261230",
+ "corp_code": "00355089",
+ "corp_name": "토탈소프트",
+ "corp_name_eng": "TOTAL SOFT BANK LTD.",
+ "stock_code": "045340",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900829",
+ "text": "토탈소프트/단일판매ㆍ공급계약체결/(2026.12.30)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-30\n1. 정정관련 공시서류\n단일판매공급계약체결\n2. 정정관련 공시서류제출일\n2025-12-29\n3. 정정사유\n계약기간 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n계약기간 종료일\n2026-12-31\n2027-12-31\n-\n단일판매ㆍ공급계약체결\n1. 판매ㆍ공급계약 내용\n컨테이너 터미널 운영시스템 구축\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n2,215,920,280\n조건부 계약금액\n-\n계약금액 총액(원)\n2,215,920,280\n최근 매출액(원)\n16,054,188,977\n매출액 대비(%)\n13.80\n3. 계약상대방\nJohor Port Berhad\n- 최근 매출액(원)\n-\n- 주요사업\n터미널 운영\n- 회사와의 관계\n-\n- 회사와 최근 3년간 동종계약 이행여부\n미해당\n4. 판매ㆍ공급지역\n말레이시아\n5. 계약기간\n시작일\n2024-07-01\n종료일\n2027-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n-\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n미해당\n기타\n-\n8. 계약(수주)일자\n2024-07-08\n9. 공시유보 관련내용\n유보기한\n-\n유보사유\n-\n10. 기타 투자판단에 참고할 사항\n- 최근 매출액은 2023년 말 기준 금액입니다. - 상기 계약금액은 RM 7,567,000 이며, 2024년 7월 8일 최초고시 환율 매매기준율(1MYR=292.84원)을 적용하였습니다. - 상기 계약금액은 원천징수세(Withholding Tax)가 포함되어 있습니다. 따라서 세액이 결정되면 상기 계약금액에서 이를 차감 후 입금됩니다. - 상기 계약내용은 프로젝트 진행 상황 등에 따라 변경될 수도 있습니다.\n※ 관련공시\n2025-12-29 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "Total Soft Bank: amends KRW 2.2bn container terminal system supply contract with Johor Port Berhad, term extended to Dec 31, 2027",
+  "what_happened": "Total Soft Bank Ltd. amended a single supply contract for a container terminal operating system with Johor Port Berhad in Malaysia. The filing states the reason for the correction as a change to the contract period, with the end date moved from Dec 31, 2026 to Dec 31, 2027. The contract was originally reported on Dec 29, 2025, and the contract date is Jul 8, 2024.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 2.22bn (KRW 2,215,920,280)"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "13.80%"
+   },
+   {
+    "label": "Recent annual revenue (end of 2023)",
+    "value": "KRW 16.05bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2024 to Dec 31, 2027"
+   },
+   {
+    "label": "Contract amount in Malaysian ringgit",
+    "value": "RM 7,567,000 (converted at 1 MYR = KRW 292.84)"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are required when a contract exceeds a set percentage of a company's recent revenue, so they inform shareholders about the size of a specific order. Corrections to contract terms, such as a change in period, are typically filed to keep the public record accurate.",
+  "company_short": "Total Soft Bank"
+ },
+ "held_reasons": [
+  "number not in source: 2.2bn"
+ ]
+}

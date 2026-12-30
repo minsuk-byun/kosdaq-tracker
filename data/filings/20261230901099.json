@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901099",
+ "rcept_dt": "20261230",
+ "corp_code": "01090471",
+ "corp_name": "SFA넥셀",
+ "corp_name_eng": "SFA NEXEL Co., Ltd.",
+ "stock_code": "222080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901099",
+ "summary": {
+  "headline": "SFA NEXEL amends supply contract disclosure: Canada battery electrode equipment deal, deadline extended to Dec 31, 2027",
+  "what_happened": "SFA NEXEL Co., Ltd. filed a corrected disclosure of a single supply contract for secondary battery electrode process manufacturing equipment to be supplied to Canada, with a contract period from Dec 10, 2023 to Dec 31, 2027. The correction extends the non-disclosure period, now to Dec 31, 2027, at the customer's request, and the counterparty and contract amount remain undisclosed until then.",
+  "key_numbers": [
+   {
+    "label": "Contract period",
+    "value": "Dec 10, 2023 to Dec 31, 2027"
+   },
+   {
+    "label": "Non-disclosure deadline (corrected)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% of contract value"
+   },
+   {
+    "label": "Latest revenue (2022 consolidated, as stated)",
+    "value": "KRW 159,362,402,652 (approx. KRW 159bn)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea inform shareholders of significant orders and their timing, while non-disclosure extensions at a counterparty's request mean key contract terms such as amount and counterparty stay confidential for longer. Investors typically look to the terms and payment schedule in such filings to understand the scale and timing of expected revenue.",
+  "company_short": "SFA NEXEL"
+ }
+}

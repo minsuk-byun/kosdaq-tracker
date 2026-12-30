@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901178",
+ "rcept_dt": "20261230",
+ "corp_code": "01494118",
+ "corp_name": "노을",
+ "corp_name_eng": "Noul Co., Ltd.",
+ "stock_code": "376930",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901178",
+ "summary": {
+  "headline": "Noul extends miLab supply deal with DCL Laboratory to May 2030; contract value KRW 6.61bn",
+  "what_happened": "Noul Co., Ltd. filed a corrected disclosure of its single supply contract with DCL Laboratory Products Ltd, a Nigerian medical device wholesaler. The amended filing extends the contract end date from Dec 31, 2026 to May 31, 2030 and adds cervical cancer cartridges and devices to the covered products.",
+  "key_numbers": [
+   {
+    "label": "Total contract value",
+    "value": "KRW 6.61bn (USD 5,186,000)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 1, 2023 to May 31, 2030"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated) and ratio",
+    "value": "KRW 542m; 1,218.8% of recent revenue"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,273.80 per USD (Aug 1, 2023)"
+   }
+  ],
+  "why_it_matters": "Correction filings of this type generally indicate that the terms of an existing supply contract have changed, such as an extended duration or revised product scope. Shareholders typically review these to understand changes to expected future revenue from the contract.",
+  "company_short": "Noul"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900952",
+ "rcept_dt": "20261230",
+ "corp_code": "01428948",
+ "corp_name": "오아투엑스",
+ "corp_name_eng": "OATOX Co., Ltd.",
+ "stock_code": "342870",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900952",
+ "summary": {
+  "headline": "OATOX to invest KRW 4.39bn in new Hong Kong JV OA Global for overseas market entry",
+  "what_happened": "OATOX Co., Ltd. decided on Mar 6, 2026 to acquire equity in OA Global Co., Limited, a joint venture established in Hong Kong on Mar 20, 2026 to enter China, European and US distribution markets. The acquisition amount is KRW 4,392,900,000 (USD 3,000,000 at 1,464.3 won/USD), for a 60% stake, paid in cash. The expected acquisition date was amended from Dec 31, 2026 to Dec 31, 2027.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 4.39bn"
+   },
+   {
+    "label": "Stake acquired",
+    "value": "60%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "10.2%"
+   },
+   {
+    "label": "Expected acquisition date (amended)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Equity capital (basis)",
+    "value": "KRW 43.05bn"
+   }
+  ],
+  "why_it_matters": "Filings of this type typically report a company's investment in a new or existing entity, which can affect a company's capital allocation and exposure to new business ventures. Shareholders generally look at the size of the investment relative to company equity and the stated purpose, and changes to expected completion dates are commonly disclosed as projects progress.",
+  "company_short": "OATOX"
+ }
+}

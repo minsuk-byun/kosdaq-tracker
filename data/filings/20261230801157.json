@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801157",
+ "rcept_dt": "20261230",
+ "corp_code": "00159209",
+ "corp_name": "한전기술",
+ "corp_name_eng": "KEPCO Engineering & Construction Company, Inc",
+ "stock_code": "052690",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801157",
+ "summary": {
+  "headline": "KEPCO E&C amends Wando offshore wind contract: period extended, KRW 32.3bn value unchanged",
+  "what_happened": "KEPCO Engineering & Construction amended its earlier filing on a single supply contract with Wando Geumil Offshore Wind Co. for the Wando Geumil offshore wind EPC pre-commencement services. The correction extends the contract period, with the end date changed from Dec 31, 2026 to undetermined, and the company states it is still negotiating the contract period and amount with the client.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 32.3bn"
+   },
+   {
+    "label": "Share of contract performed by company",
+    "value": "27.07%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 27, 2026"
+   },
+   {
+    "label": "Contract end date (amended)",
+    "value": "Undetermined (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Recent revenue (FY2024) / contract as % of revenue",
+    "value": "KRW 553.36bn / 5.84%"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea usually reflect changes in contract terms such as duration or value as project negotiations progress, and they are typically followed by further updates once terms are finalized. Shareholders generally look to these filings to track how a contract's scope, timing and value may evolve.",
+  "company_short": "KEPCO E&C"
+ }
+}

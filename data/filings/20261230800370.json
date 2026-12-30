@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800370",
+ "rcept_dt": "20261230",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800370",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial Development: amended supply contract, end date changed to Dec 31, 2026; KRW 95.2bn contract value",
+  "what_happened": "Korea Electronic Power Industrial Development filed a corrected disclosure for a single supply contract (a service contract for operation of fuel and environmental facilities at the Yeosu thermal power plant) with Korea South-East Power Co., Ltd. The correction changes the contract period end date to Dec 31, 2026, with the amendment dated Jun 17, 2026. The company states it is continuing to perform the service and is pursuing an extension of the contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (this contract, VAT included)",
+    "value": "KRW 95.2bn"
+   },
+   {
+    "label": "Total cumulative contract amount (incl. extensions)",
+    "value": "KRW 106.7bn"
+   },
+   {
+    "label": "Contract period end date (as corrected)",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "24.1%"
+   },
+   {
+    "label": "Recent revenue (FY2025, K-IFRS consolidated)",
+    "value": "KRW 394.5bn"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of supply or service contracts in Korea generally indicate a change to previously published contract terms, such as the period or amount, and can affect how investors assess the timing of a company's future revenue from that contract. Contract amounts and periods are subject to change during project execution, as the filing itself notes.",
+  "company_short": "Korea Electronic Power Industrial Development"
+ }
+}

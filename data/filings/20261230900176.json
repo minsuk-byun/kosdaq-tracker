@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900176",
+ "rcept_dt": "20261230",
+ "corp_code": "01405451",
+ "corp_name": "알체라",
+ "corp_name_eng": "Alchera Inc.",
+ "stock_code": "347860",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900176",
+ "summary": {
+  "headline": "Alchera signs KRW 1.6bn data factory supply contract with global IT firm, Dec 30, 2026",
+  "what_happened": "On Dec 30, 2026, Alchera Inc. disclosed a single supply contract for data collection under its data factory business in the first half of 2027, with a fixed contract value of KRW 1.6bn (excluding VAT). The contract period runs from Jan 1, 2027 to Jun 30, 2027, and the counterparty, a global IT company, has requested that its name be withheld as a trade secret.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 1.6bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.81%"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 14.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Jun 30, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 30% interim, 40% final"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea are required when a contract is large relative to a company's recent revenue, and they give shareholders visibility into order flow and payment structure. The end date is described as the currently scheduled delivery date and may change depending on progress.",
+  "company_short": "Alchera"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230000473",
+ "rcept_dt": "20261230",
+ "corp_code": "00543204",
+ "corp_name": "아이오케이이엔엠",
+ "corp_name_eng": "IOKENM CO.,LTD.",
+ "stock_code": "078860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000473",
+ "summary": {
+  "headline": "IOKENM: Third-party rights offering of 5,813,953 new common shares, KRW 8.0bn operating funds, payment date moved to Jan 28, 2027",
+  "what_happened": "IOKENM CO.,LTD. filed a corrected report on its third-party rights offering, decided by the board on Jun 25, 2026, for 5,813,953 new common shares at KRW 2,580 per share. The corrected filing moves the payment date from Dec 30, 2026 to Jan 28, 2027, and the listing date for the new shares from Jan 21, 2027 to Feb 23, 2027. The sole allottee listed is 콘트라31조합 (Contra 31 partnership), whose shares will be subject to a 1-year lock-up.",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "5,813,953"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,580"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 7,999,998,740"
+   },
+   {
+    "label": "Funds raised (other funds)",
+    "value": "KRW 7.0bn"
+   },
+   {
+    "label": "Payment date (revised)",
+    "value": "Jan 28, 2027"
+   },
+   {
+    "label": "Listing date of new shares (revised)",
+    "value": "Feb 23, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party rights offering issues new shares to a selected investor rather than to existing shareholders in proportion to their holdings, which can dilute existing shareholders' ownership and may change the largest shareholder. Corrections to payment or listing dates are common when the schedule is revised with the allottee and regulators.",
+  "company_short": "IOKENM"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230901056",
+ "rcept_dt": "20261230",
+ "corp_code": "00141246",
+ "corp_name": "SGC E&C",
+ "corp_name_eng": "SGC E&C Co., Ltd.",
+ "stock_code": "016250",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901056",
+ "text": "SGC E&C/단일판매ㆍ공급계약체결(자율공시)/(2026.12.30)단일판매ㆍ공급계약체결(자율공시)\n단일판매ㆍ공급계약 체결(자율공시)\n1. 판매ㆍ공급계약 내용\nSCK+ 14K CR Expansion Project\n2. 계약내역\n조건부 계약여부\n미해당\n확정 계약금액\n95,295,200,000\n조건부 계약금액\n-\n계약금액 총액(원)\n95,295,200,000\n최근 매출액(원)\n1,342,032,374,780\n매출액 대비(%)\n7.10\n3. 계약상대방\n제이셋스태츠칩팩코리아(유)\n- 최근 매출액(원)\n2,716,829,457,228\n- 주요사업\n반도체소자 조립 및 테스트, Packaging\n- 회사와의 관계\n-\n- 회사와 최근 3년간 동종계약 이행여부\n해당\n4. 판매ㆍ공급지역\n발주처 지정장소\n5. 계약기간\n시작일\n2026-12-29\n종료일\n2027-12-31\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n무\n대금지급 조건 등\n- 기성금 : 90% - 준공금 : 10%\n7. 판매ㆍ공급방식\n자체생산\n해당\n외주생산\n해당\n기타\n-\n8. 계약(수주)일자\n2026-12-29\n9. 기타 투자판단에 참고할 사항\n1. 상기 2번의 계약금액은 부가세 제외 금액이며, 계약금액 총액은 USD 71,500,000으로, 2026년 12월 30일 최초고시 매매기준율 1,332.80원을 적용하였습니다. 2. 상기 2번의 최근 매출액은 K-IFRS(2025) 연결 재무제표 기준입니다. 3. 상기 5번의 계약기간(시작일)은 계약 서명일 기준입니다. 4. 상기 계약내용은 도급계약서에서 규정하는 조건 및 사업추진 일정에 따라 변경될 수 있습니다. 5. 상기 계약금액 및 기간 등 사항은 계약서에서 규정하는 조건 및 사업추진 일정에 따라 변경될 수 있습니다.\n※ 관련공시\n-",
+ "summary": {
+  "headline": "SGC E&C wins KRW 95.3bn supply contract for SCK+ 14K CR Expansion Project, 7.10% of revenue",
+  "what_happened": "SGC E&C Co., Ltd. disclosed on Dec 30, 2026 that it signed a single supply contract for the SCK+ 14K CR Expansion Project with counterparty JSC Statschippac Korea (유), a semiconductor device assembly, test and packaging business. The contract period runs from Dec 29, 2026 to Dec 31, 2027, and payment is structured as 90% progress payments and 10% upon completion, with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 95.3bn"
+   },
+   {
+    "label": "Total contract amount in USD",
+    "value": "USD 71.5m (at KRW 1,332.80 per USD)"
+   },
+   {
+    "label": "Contract amount vs. recent revenue",
+    "value": "7.10% of KRW 1,342.0bn (K-IFRS 2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% progress payments, 10% completion payment"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are voluntary filings that report a company's newly signed project orders, typically including the contract value relative to recent revenue and the payment schedule. Shareholders generally use such filings to gauge the size and timing of a company's order pipeline, though the actual effect depends on the contract's terms and execution.",
+  "company_short": "SGC E&C"
+ },
+ "held_reasons": [
+  "number not in source: 14K"
+ ]
+}

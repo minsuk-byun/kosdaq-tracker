@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230800876",
+ "rcept_dt": "20261230",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800876",
+ "summary": {
+  "headline": "Kolon Global raises Samcheon Jugong 3 redevelopment contract to KRW 194bn from KRW 180.8bn",
+  "what_happened": "Kolon Global filed a corrected disclosure of its construction contract for the Samcheon Jugong 3 redevelopment project in Jeonju, Jeollabuk-do, increasing the contract amount from KRW 180.8bn to KRW 194bn due to an increase in the construction contract price. The contract period now runs from Oct 8, 2026 to Oct 7, 2029, and the contract is on a sale-after-completion (분양불) payment basis with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 194bn (previously KRW 180.8bn)"
+   },
+   {
+    "label": "Share of recent revenue (as filed)",
+    "value": "5.57% (previously 5.19%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 8, 2026 to Oct 7, 2029"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 36 months from actual construction start"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts disclosed on the Korean exchange typically indicate the scale of a company's order backlog and can be relevant to shareholders' assessment of future revenue visibility. Corrections to contract amounts or periods are usually filed when project terms change, and the filing notes such figures may change with construction progress.",
+  "company_short": "Kolon Global"
+ }
+}

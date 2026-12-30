@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800014",
+ "rcept_dt": "20261230",
+ "corp_code": "00146232",
+ "corp_name": "일성건설",
+ "corp_name_eng": "ILSUNG CONSTRUCTION CO.,LTD",
+ "stock_code": "013360",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800014",
+ "summary": {
+  "headline": "Ilsung Construction amends Busan–Gimhae expressway contract; value rises to KRW 34.9bn",
+  "what_happened": "Ilsung Construction filed a corrected disclosure on Dec 30, 2026 for a change to its supply contract for the Busan New Port–Gimhae Expressway Construction (Section 1) project, ordered by the Korea Expressway Corporation. The company's share of the contract amount was revised from KRW 33,902,646,667 to KRW 34,910,667,467, and the contract period runs from Jun 18, 2025 to Mar 25, 2031.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 34.9bn (previously KRW 33.9bn)"
+   },
+   {
+    "label": "Total construction project amount",
+    "value": "KRW 349.1bn"
+   },
+   {
+    "label": "Company share of total project",
+    "value": "10%"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "6.97% (previously 6.77%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 18, 2025 to Mar 25, 2031"
+   }
+  ],
+  "why_it_matters": "In Korea, major supply or construction contract disclosures and amendments are filed so shareholders can see changes in a company's order backlog and the size of contracts relative to its revenue. Corrections and contract changes of this kind often reflect revised project scope, budgets or terms set by the client.",
+  "company_short": "Ilsung Construction"
+ }
+}

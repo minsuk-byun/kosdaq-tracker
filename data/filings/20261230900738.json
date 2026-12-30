@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900738",
+ "rcept_dt": "20261230",
+ "corp_code": "00487546",
+ "corp_name": "웰크론한텍",
+ "corp_name_eng": "WELCRON HANTEC CO.,LTD.",
+ "stock_code": "076080",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900738",
+ "summary": {
+  "headline": "Welcron Hantec to acquire 213,891 shares of Ari Well Energy via debt-to-equity conversion for KRW 2.14bn",
+  "what_happened": "Welcron Hantec's board resolved on Dec 30, 2026 to acquire 213,891 shares of Ari Well Energy Co., Ltd., an affiliate, for KRW 2.14bn through conversion of loans extended to the company into equity, with the acquisition scheduled for Dec 30, 2026. After the acquisition, the company will hold 697,247 shares, a 46.48% stake, with the stated purpose of strengthening the affiliate's business base by improving its financial structure.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 2.14bn"
+   },
+   {
+    "label": "Shares acquired",
+    "value": "213,891"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "46.48% (697,247 shares)"
+   },
+   {
+    "label": "Share of own equity",
+    "value": "15.65%"
+   },
+   {
+    "label": "Target's total assets (latest fiscal year)",
+    "value": "KRW 115bn"
+   }
+  ],
+  "why_it_matters": "Filings of this type report an acquisition of shares in another company, which can change the investing company's stake and the financial exposure tied to that affiliate. Shareholders typically look at the size of the transaction relative to the company's equity and the stated purpose.",
+  "company_short": "Welcron Hantec"
+ }
+}

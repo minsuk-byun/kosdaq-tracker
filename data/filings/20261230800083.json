@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800083",
+ "rcept_dt": "20261230",
+ "corp_code": "00129509",
+ "corp_name": "한익스프레스",
+ "corp_name_eng": "HAN EXPRESS CO.,LTD",
+ "stock_code": "014130",
+ "corp_cls": "Y",
+ "report_nm": "최대주주변경",
+ "event": "control",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800083",
+ "summary": {
+  "headline": "Han Express: largest shareholder changes to (주)산뜻 et al. via off-market share sale, 49.33% stake",
+  "what_happened": "On Dec 29, 2026, Han Express CO.,LTD reported a change in its largest shareholder, from Lee Seok-hwan and six related parties (49.32% stake) to (주)산뜻 and seven related parties (49.33% stake). The change resulted from an off-market share purchase that closed on Dec 29, 2026, and the filing lists the settlement date as the change date.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder stake before change",
+    "value": "49.32% (7,524,336 shares)"
+   },
+   {
+    "label": "Largest shareholder stake after change",
+    "value": "49.33% (7,525,557 shares)"
+   },
+   {
+    "label": "Change date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Stake held by (주)산뜻 after change, per the Dec 7, 2026 disclosure",
+    "value": "30.81% (4,700,000 shares)"
+   },
+   {
+    "label": "Stake held by Lee Seok-hwan before change, per the Dec 7, 2026 disclosure",
+    "value": "40.89% (6,237,580 shares)"
+   }
+  ],
+  "why_it_matters": "A change of largest shareholder in Korea generally signals a possible shift in control over the company, which can affect management decisions and board composition. Shareholders typically look to later filings for any changes in executive appointments or the acquirer's stated plans.",
+  "company_short": "Han Express"
+ }
+}

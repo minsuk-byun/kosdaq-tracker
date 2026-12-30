@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230900454",
+ "rcept_dt": "20261230",
+ "corp_code": "00530556",
+ "corp_name": "예스티",
+ "corp_name_eng": "YEST Co.,Ltd.",
+ "stock_code": "122640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900454",
+ "summary": {
+  "headline": "YEST Co.,Ltd. Signs KRW 8.4bn Semiconductor Equipment Supply Deal with Samsung Electronics",
+  "what_happened": "YEST Co.,Ltd. filed a corrected disclosure on Dec 30, 2026, adding proof of completion to its earlier report on a single supply contract for semiconductor manufacturing equipment (NEO-CON) with Samsung Electronics Co., Ltd. The contract is unconditional, with a fixed amount of KRW 8.42bn, a term from Mar 9, 2026 to Dec 31, 2026, and payment of 90% after shipment and 10% after setup.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 8.42bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.41%"
+   },
+   {
+    "label": "Recent revenue (2024 year-end, consolidated)",
+    "value": "KRW 100.10bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 9, 2026 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korea's voluntary disclosure rules are typically reported to show a company's sales pipeline and customer relationships, and they may indicate the scale of a deal relative to the company's revenue. Corrections like this one usually reflect administrative updates to earlier filings rather than changes in the underlying deal.",
+  "company_short": "YEST"
+ }
+}

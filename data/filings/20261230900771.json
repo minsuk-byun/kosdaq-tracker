@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230900771",
+ "rcept_dt": "20261230",
+ "corp_code": "01685251",
+ "corp_name": "컨텍",
+ "corp_name_eng": "CONTEC Co.,Ltd",
+ "stock_code": "451760",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900771",
+ "summary": {
+  "headline": "CONTEC signs KRW 4.9bn antenna procurement and installation supply contract with SatRec Initial",
+  "what_happened": "On Dec 30, 2026, CONTEC Co.,Ltd signed a single supply contract covering the purchase and installation of antennas, with counterparty 주식회사 쎄트렉아이 (SatRec Initial). The contract is a fixed-amount agreement with no conditional element, valued at KRW 4.9bn excluding VAT, and runs from Dec 30, 2026 to Dec 31, 2028, with delivery in South Korea.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 4.9bn"
+   },
+   {
+    "label": "Recent revenue (2025 consolidated)",
+    "value": "KRW 86,898,165,034 (about KRW 86.9bn)"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.64%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2026 to Dec 31, 2028"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are voluntary filings that report a company's newly won orders, typically so shareholders can gauge the size of a deal relative to recent revenue. Such disclosures give investors information on order flow, but final scope and payment terms may be revised later through further agreements, as the filing itself notes.",
+  "company_short": "CONTEC"
+ }
+}

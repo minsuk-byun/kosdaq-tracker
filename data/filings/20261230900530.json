@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900530",
+ "rcept_dt": "20261230",
+ "corp_code": "00239596",
+ "corp_name": "쎄니트",
+ "corp_name_eng": "CENIT CO., LTD",
+ "stock_code": "037760",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900530",
+ "summary": {
+  "headline": "CENIT CO., LTD to acquire KRW 8bn of convertible bonds in subsidiary Innogreen Metal via conversion",
+  "what_happened": "On Dec 30, 2026, CENIT CO., LTD's board approved acquiring common shares of its subsidiary Innogreen Metal Co., Ltd. through the exercise of conversion rights on the company's 1st and 2nd unregistered private convertible bonds, totaling KRW 8bn (KRW 4bn each), at a conversion price of KRW 7,500 per share. No additional cash payment is required, and the expected acquisition date is Dec 30, 2026. The company's ownership stake in Innogreen Metal is expected to rise from 59.46% before conversion to 69.59% after.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount (convertible bond face value)",
+    "value": "KRW 8bn"
+   },
+   {
+    "label": "Conversion price per share",
+    "value": "KRW 7,500"
+   },
+   {
+    "label": "Shares to be acquired",
+    "value": "1,066,666"
+   },
+   {
+    "label": "Ownership stake after acquisition",
+    "value": "69.59% (from 59.46% before conversion)"
+   },
+   {
+    "label": "Acquisition as % of equity capital",
+    "value": "8.18%"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of this type (acquisition of other companies' shares or equity securities) typically indicate a change in a listed company's holdings in a subsidiary or affiliate and may affect the consolidated financial position and the group's capital structure. Shareholders generally review the size of the transaction relative to equity and the purpose stated by the company.",
+  "company_short": "CENIT"
+ }
+}

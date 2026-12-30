@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900986",
+ "rcept_dt": "20261230",
+ "corp_code": "01237434",
+ "corp_name": "플리토",
+ "corp_name_eng": "Flitto Inc.",
+ "stock_code": "300080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900986",
+ "summary": {
+  "headline": "Flitto Inc. signs KRW 3.87bn AI real-time interpretation system supply contract with global chipmaker",
+  "what_happened": "Flitto Inc. disclosed a single supply contract for an AI-based real-time interpretation and translation system project with a global semiconductor company. The contract runs from Oct 8, 2026 to Dec 30, 2026, with a confirmed contract amount of KRW 3.87bn (excluding VAT). The company is withholding further details of the counterparty at the counterparty's request, and this filing is a correction to a previous disclosure made under a continuing disclosure deferral.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 3.87bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated basis)",
+    "value": "KRW 35,979,641,976"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.76%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 8, 2026 to Dec 30, 2026"
+   },
+   {
+    "label": "Contract / order date",
+    "value": "Oct 8, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures are required when a contract exceeds a set share of a company's revenue, and they give shareholders information about the scale and timing of a company's announced business. Where counterparty details are deferred for confidentiality, investors typically have less information to assess contract terms and the risk of changes or cancellation.",
+  "company_short": "Flitto"
+ }
+}

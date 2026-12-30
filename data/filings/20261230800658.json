@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800658",
+ "rcept_dt": "20261230",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800658",
+ "summary": {
+  "headline": "Hanshin Construction amends contract value for Asan-Cheongju expressway job to KRW 135.3bn",
+  "what_happened": "Hanshin Construction filed a corrected disclosure amending the contract value of its construction order for the Asan-Cheongju expressway (Section 2) project, awarded by Korea Expressway Corporation. The contract amount was revised from KRW 132.1bn to KRW 135.3bn, with the stated reason being a change in contract amount.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount (company share)",
+    "value": "KRW 135.3bn"
+   },
+   {
+    "label": "Previous contract amount (company share)",
+    "value": "KRW 132.1bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.7%"
+   },
+   {
+    "label": "Total contract value (all parties)",
+    "value": "KRW 161.9bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 27, 2021 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected disclosures of this kind usually mean a previously reported contract value has been revised, typically reflecting changes in the contract scope or amount. Such amendments are generally reported so that shareholders can update their understanding of the size of the company's order backlog.",
+  "company_short": "Hanshin Construction"
+ }
+}

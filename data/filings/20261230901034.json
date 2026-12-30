@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901034",
+ "rcept_dt": "20261230",
+ "corp_code": "01397903",
+ "corp_name": "엔젠바이오",
+ "corp_name_eng": "NGeneBio Co., Ltd.",
+ "stock_code": "354200",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901034",
+ "summary": {
+  "headline": "NGeneBio to acquire 100% of Sola AM Holdings for KRW 2bn; payment date moved to Mar 31, 2027",
+  "what_happened": "NGeneBio Co., Ltd. (엔젠바이오) filed a corrected disclosure stating that its share purchase agreement and the payment schedule for acquiring 100% of Sola AM Holdings Co., Ltd. (주식회사 솔라에이엠홀딩스), a solar power EPC and power plant operator, have changed. The expected acquisition date moved from Dec 30, 2026 to Mar 31, 2027, and the full consideration of KRW 2bn is to be paid on Mar 31, 2027 with no down payment, with the agreement signing expected on Mar 30, 2027. The filing states that the transaction amount and number of shares acquired are otherwise unchanged.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 2bn"
+   },
+   {
+    "label": "Shares acquired / stake after acquisition",
+    "value": "22,000 shares / 100%"
+   },
+   {
+    "label": "Revised acquisition date (previously Dec 30, 2026)",
+    "value": "Mar 31, 2027"
+   },
+   {
+    "label": "Acquisition amount as % of equity capital",
+    "value": "6.71%"
+   }
+  ],
+  "why_it_matters": "In Korea, a filing of this type generally indicates that a listed company plans to acquire another company's shares, and a change to the timing or payment terms is usually disclosed so shareholders can track when the transaction is expected to be completed and paid for. Investors typically look at the size of the consideration relative to the company's equity and the stated business purpose.",
+  "company_short": "NGeneBio"
+ }
+}

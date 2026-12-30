@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801130",
+ "rcept_dt": "20261230",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801130",
+ "summary": {
+  "headline": "KYE-RYONG CONSTRUCTION amends Songsan Green City South project contract; term extended, KRW 160.3bn contract value",
+  "what_happened": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD filed a corrected disclosure for its single supply contract (construction order) for the Songsan Green City South Development Project (Lot 1) with Korea Water Resources Corporation. The correction changes the contract period end date from Oct 29, 2027 to Nov 7, 2027, with the filing stating the reason as a change in contract period.",
+  "key_numbers": [
+   {
+    "label": "Contract value (company's share, incl. VAT)",
+    "value": "KRW 160.3bn"
+   },
+   {
+    "label": "Total contract value",
+    "value": "KRW 187.6bn"
+   },
+   {
+    "label": "Company's share of project",
+    "value": "85.44%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Nov 7, 2027 (previously Oct 29, 2027)"
+   },
+   {
+    "label": "Share of latest revenue (2019 year-end consolidated)",
+    "value": "7.04%"
+   }
+  ],
+  "why_it_matters": "Disclosures of this type generally inform shareholders about a construction company's large-scale contract awards and changes to their terms, such as extended completion timelines, which can affect the timing of revenue recognition. The filing notes that the stated terms may change depending on project progress or the construction contract conditions.",
+  "company_short": "Kyeryong Construction"
+ }
+}

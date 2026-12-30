@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900277",
+ "rcept_dt": "20261230",
+ "corp_code": "00925587",
+ "corp_name": "위드텍",
+ "corp_name_eng": "WITHTECH, Inc.",
+ "stock_code": "348350",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900277",
+ "summary": {
+  "headline": "WITHTECH signs KRW 3.36bn AMC equipment maintenance contract with Samsung Electronics",
+  "what_happened": "WITHTECH, Inc. disclosed on Dec 30, 2026 that it signed a supply contract for AMC equipment maintenance outsourcing with Samsung Electronics Co., Ltd., a domestic counterparty. The fixed contract amount is KRW 3.36bn excluding VAT, with the contract period running from Jan 1, 2027 to Feb 29, 2028.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed, excl. VAT)",
+    "value": "KRW 3.36bn"
+   },
+   {
+    "label": "Share of WITHTECH's recent revenue",
+    "value": "5.81%"
+   },
+   {
+    "label": "WITHTECH recent revenue (2025, consolidated)",
+    "value": "KRW 57.81bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Feb 29, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% monthly after settlement (cash within 60 days); no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under this category are typically reported by Korean listed companies so shareholders can gauge the size of new business relative to annual revenue. Contracts of this kind are usually reported for transparency and are often one of many routine business announcements.",
+  "company_short": "WITHTECH"
+ }
+}

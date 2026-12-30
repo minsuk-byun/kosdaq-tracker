@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800375",
+ "rcept_dt": "20261230",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800375",
+ "summary": {
+  "headline": "Kolon Global wins KRW 160.6bn road construction contract in Cheonan, Korea (5.98% of sales)",
+  "what_happened": "KolonGlobal Corporation signed a supply contract for a public works project, the Cheonan national road bypass (Seongeo–Mokcheon Section 1) construction, with the Daejeon Regional Construction Management Agency of the Ministry of Land, Infrastructure and Transport. The contract was concluded on Dec 29, 2026, and runs from Dec 31, 2026 to Dec 28, 2033. The project covers a 7.11km road, 13 bridges, 3 tunnels and 4 grade-separated interchanges, and the company's stake is 75%.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, incl. VAT)",
+    "value": "KRW 160.6bn"
+   },
+   {
+    "label": "Total project amount (incl. VAT)",
+    "value": "KRW 214.1bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.98%"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2026 to Dec 28, 2033"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures in Korea report a new order's size relative to recent revenue and its duration, so shareholders can gauge potential future revenue visibility. Amounts and periods can change as construction progresses.",
+  "company_short": "KolonGlobal"
+ }
+}

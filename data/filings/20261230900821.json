@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900821",
+ "rcept_dt": "20261230",
+ "corp_code": "00355089",
+ "corp_name": "토탈소프트",
+ "corp_name_eng": "TOTAL SOFT BANK LTD.",
+ "stock_code": "045340",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900821",
+ "summary": {
+  "headline": "Total Soft Bank amends KRW 3.53bn container terminal system contract with Penang Port, extends end date to Dec 31, 2027",
+  "what_happened": "Total Soft Bank Ltd. filed a corrected disclosure of its single-supply contract for a container terminal operating system in Malaysia with counterparty Penang Port Sdn. Bhd. The correction changes the contract end date from Dec 31, 2026 to Dec 31, 2027, with the contract period running from Jul 1, 2024 to Dec 31, 2027. The company states the contract was signed on Jul 1, 2024 and that contract amounts are subject to change depending on project progress.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 3.53bn"
+   },
+   {
+    "label": "Revenue as % of recent sales",
+    "value": "21.96%"
+   },
+   {
+    "label": "Recent annual revenue (2023 year-end)",
+    "value": "KRW 16.05bn"
+   },
+   {
+    "label": "Amended contract end date",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract amount in MYR",
+    "value": "RM 12,030,957"
+   }
+  ],
+  "why_it_matters": "Amendments to supply contracts in Korea typically indicate changes to delivery or payment timelines, which can affect the expected timing of revenue recognition for shareholders. Such corrections are generally disclosed to keep investors informed of updated contract terms.",
+  "company_short": "Total Soft Bank"
+ }
+}

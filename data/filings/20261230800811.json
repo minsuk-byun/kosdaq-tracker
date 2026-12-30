@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800811",
+ "rcept_dt": "20261230",
+ "corp_code": "00161383",
+ "corp_name": "한미반도체",
+ "corp_name_eng": "HANMI Semiconductor CO., LTD.",
+ "stock_code": "042700",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800811",
+ "summary": {
+  "headline": "HANMI Semiconductor wins KRW 7.87bn MSVP equipment supply contract from UTAC Thailand",
+  "what_happened": "HANMI Semiconductor disclosed a supply contract to provide 'micro SAW & VISION PLACEMENT (MSVP)' equipment for semiconductor manufacturing to UTAC Thai Limited, with the contract dated Sep 28, 2026. The contract amount is KRW 7.87bn (USD 5.824m), and the contract period was revised so that the end date (delivery date) moves from Dec 31, 2026 to Apr 30, 2027, a change the filing says may be adjusted through consultation with the customer.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 7.87bn (USD 5.824m)"
+   },
+   {
+    "label": "Share of 2025 consolidated revenue",
+    "value": "1.37%"
+   },
+   {
+    "label": "Consolidated revenue (2025)",
+    "value": "KRW 576.68bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 28, 2026 to Apr 30, 2027"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,352.0 per USD"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this kind typically show the size of an individual order relative to a company's revenue and can indicate the company's order flow from specific customers. Changes to contract end dates or delivery schedules are commonly disclosed so shareholders can track the timing of expected revenue recognition.",
+  "company_short": "HANMI Semiconductor"
+ }
+}

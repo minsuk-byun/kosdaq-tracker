@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230901498",
+ "rcept_dt": "20261230",
+ "corp_code": "01344336",
+ "corp_name": "신테카바이오",
+ "corp_name_eng": "SyntekaBio,Inc.",
+ "stock_code": "226330",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901498",
+ "summary": {
+  "headline": "SyntekaBio largest shareholder pledges 3.55m shares as collateral; KRW 5.04bn secured, pledge term extension pending",
+  "what_happened": "SyntekaBio's largest shareholder, 정종선 (Jeong Jong-seon), entered into a share pledge agreement on May 28, 2026, pledging 3,550,000 shares to (주)비에스씨트레이딩 to secure a loan used for repayment of borrowings. The pledge period ends on Dec 30, 2026, and as of the filing date the largest shareholder was still negotiating an extension of the contract period and its detailed terms, with no extension agreement yet completed; the company stated it will file a correction once the extension is determined.",
+  "key_numbers": [
+   {
+    "label": "Shares pledged (cumulative)",
+    "value": "3,550,000 shares"
+   },
+   {
+    "label": "Shareholding before pledge enforcement (as of filing)",
+    "value": "3,558,849 shares (14.67%)"
+   },
+   {
+    "label": "Shareholding if all pledged shares were enforced",
+    "value": "8,849 shares (0.04%)"
+   },
+   {
+    "label": "Borrowing amount",
+    "value": "KRW 2.75bn"
+   },
+   {
+    "label": "Collateral amount secured",
+    "value": "KRW 5.04bn"
+   },
+   {
+    "label": "Pledge period end date",
+    "value": "Dec 30, 2026"
+   }
+  ],
+  "why_it_matters": "When a largest shareholder pledges shares as loan collateral, shareholders in Korea typically watch for the risk that the lender could enforce the pledge and sell the shares if the borrower defaults or the collateral maintenance ratio is breached, which could affect ownership and share price. Pledge term extensions and changes in pledged share counts are generally disclosed so investors can track such developments.",
+  "company_short": "SyntekaBio"
+ }
+}

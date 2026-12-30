@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900196",
+ "rcept_dt": "20261230",
+ "corp_code": "01472930",
+ "corp_name": "오브젠",
+ "corp_name_eng": "OBZEN Inc.",
+ "stock_code": "417860",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900196",
+ "summary": {
+  "headline": "OBZEN signs KRW 1.2bn supply contract with LG CNS for Shinhan Card marketing platform",
+  "what_happened": "OBZEN Inc. entered into a single supply contract worth KRW 1.2bn with LG CNS for the construction of a marketing integration platform for Shinhan Card, covering the migration and development of an integrated marketing system and AI Agent. The contract period runs from Dec 29, 2026 to Jan 21, 2028, and the contract date is Dec 29, 2026. The contract is a supply contract for solutions (products) and is related to a contract previously disclosed on Nov 23, 2026 (corrected on Nov 30, 2026).",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 1.2bn (excluding VAT)"
+   },
+   {
+    "label": "Recent revenue of OBZEN",
+    "value": "KRW 23.4bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "5.13%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Jan 21, 2028"
+   },
+   {
+    "label": "Payment terms",
+    "value": "100% balance payable in cash within 60 days after inspection; no down payment"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contract disclosures report the value, counterparty, and duration of a company's new business deals, which helps shareholders gauge the scale of a contract relative to recent revenue. Such filings are typically voluntary disclosures and do not by themselves indicate future financial performance.",
+  "company_short": "OBZEN"
+ }
+}

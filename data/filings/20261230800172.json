@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800172",
+ "rcept_dt": "20261230",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800172",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial amends KRW 132.6bn Boryeong plant O&M contract; end date set to Dec 31, 2026",
+  "what_happened": "Korea Electronic Power Industrial Development filed a corrected disclosure on Dec 30, 2026 for its single supply contract for O&M services at the Shinboryeong thermal power plant's fuel and environmental facilities, with Korea Midland Power as the counterparty. The correction, made because of a change in the contract period, sets the contract end date at Dec 31, 2026 (the end-date field was previously shown as \"-\"). The company states that it is currently continuing to perform the services and is pursuing an extension of the contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 132.6bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 394.5bn"
+   },
+   {
+    "label": "Revenue ratio",
+    "value": "33.6%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jun 1, 2015"
+   },
+   {
+    "label": "Contract end date (as amended)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply and service contracts of this size disclosed in Korea are typically reported because they are large relative to the company's recent revenue, and corrections to contract periods or amounts can signal changes in the scope or timing of expected revenue. Shareholders generally use such filings to track how long a contract runs and whether it is expected to be renewed.",
+  "company_short": "Korea Electronic Power Industrial"
+ }
+}

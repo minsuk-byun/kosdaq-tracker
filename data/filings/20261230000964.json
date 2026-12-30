@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230000964",
+ "rcept_dt": "20261230",
+ "corp_code": "00139764",
+ "corp_name": "에넥스",
+ "corp_name_eng": "ENEX CO.,LTD",
+ "stock_code": "011090",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000964",
+ "summary": {
+  "headline": "ENEX Co. announces KRW 1bn third-party rights offering of 400,000 shares at KRW 2,500",
+  "what_happened": "ENEX Co., Ltd. resolved at its board meeting on Dec 30, 2026 to issue 400,000 new common shares through a third-party allotment to Sinior Investment Fund, at KRW 2,500 per share. The proceeds are designated for operating funds, specifically goods purchases, with payment scheduled for Jan 26, 2027 and listing expected on Feb 19, 2027.",
+  "key_numbers": [
+   {
+    "label": "Total new shares issued",
+    "value": "400,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Funds raised (operating funds)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "11,857,054 common shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 26, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotments are share issuances to selected investors rather than existing shareholders, which can dilute existing shareholders' ownership and may affect per-share value depending on the issue price relative to market price. Shareholders in Korea typically review the issue price, the designated use of proceeds, and the lock-up terms.",
+  "company_short": "ENEX"
+ }
+}

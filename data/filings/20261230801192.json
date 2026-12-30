@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801192",
+ "rcept_dt": "20261230",
+ "corp_code": "00432102",
+ "corp_name": "한국금융지주",
+ "corp_name_eng": "Korea Investment Holdings Co., Ltd",
+ "stock_code": "071050",
+ "corp_cls": "Y",
+ "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+ "event": "dividend",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801192",
+ "summary": {
+  "headline": "Korea Investment Holdings unit Korea Investment & Securities declares KRW 1.0tn interim cash dividend",
+  "what_happened": "On Dec 30, 2026, the board of Korea Investment & Securities Co., Ltd, a 100% subsidiary of Korea Investment Holdings Co., Ltd, resolved an interim cash dividend of KRW 28,374 per common share, totaling KRW 1,000,022,903,160. The record date is Dec 30, 2026, with payment scheduled for Dec 31, 2026, and no shareholder meeting was held, as the dividend was decided by board resolution under Commercial Act Article 462-3 and the company's articles of association, Article 47.",
+  "key_numbers": [
+   {
+    "label": "Total dividend amount",
+    "value": "KRW 1,000,022,903,160 (about KRW 1.0tn)"
+   },
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 28,374"
+   },
+   {
+    "label": "Record date",
+    "value": "Dec 30, 2026"
+   },
+   {
+    "label": "Payment date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Subsidiary's share of parent's total assets",
+    "value": "52.3% (as of Dec 2025)"
+   }
+  ],
+  "why_it_matters": "Dividend decisions by a subsidiary generally determine the cash distributed up to its parent and other shareholders, based on the record date and payment schedule stated in the filing. Because the company is unlisted, no market-based dividend yield was calculated.",
+  "company_short": "Korea Investment & Securities"
+ }
+}

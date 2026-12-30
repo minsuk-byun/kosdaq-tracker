@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230800807",
+ "rcept_dt": "20261230",
+ "corp_code": "00353878",
+ "corp_name": "다스코",
+ "corp_name_eng": "Development  Advance Solution Co., Ltd.",
+ "stock_code": "058730",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800807",
+ "summary": {
+  "headline": "Development Advance Solution signs KRW 16.7bn road safety facility contract with Daewoo E&C; period extended to Feb 28, 2027",
+  "what_happened": "Development Advance Solution Co., Ltd. filed a corrected disclosure for a single supply contract for construction work on road safety facilities for the Sejong–Anseong section (Lot 6) of National Highway No. 29, with Daewoo E&C as the counterparty. The contract was dated May 19, 2025, and the corrected filing extends the contract end date from Dec 31, 2026 to Feb 28, 2027, with the reason given as a contract period extension.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 16.7bn"
+   },
+   {
+    "label": "Contract amount as % of latest revenue",
+    "value": "5.36%"
+   },
+   {
+    "label": "Latest annual revenue (FY2024 consolidated)",
+    "value": "KRW 312.0bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 19, 2025 to Feb 28, 2027"
+   }
+  ],
+  "why_it_matters": "Single supply or construction contract disclosures in Korea are typically made so shareholders can gauge the size of a contract relative to a company's revenue. Corrections to contract periods or amounts are generally filed because the schedule or value changed, and the filing notes that amounts may change with construction progress.",
+  "company_short": "Development Advance Solution"
+ }
+}

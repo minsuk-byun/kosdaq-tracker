@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230000952",
+ "rcept_dt": "20261230",
+ "corp_code": "00139764",
+ "corp_name": "에넥스",
+ "corp_name_eng": "ENEX CO.,LTD",
+ "stock_code": "011090",
+ "corp_cls": "Y",
+ "report_nm": "주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000952",
+ "summary": {
+  "headline": "ENEX Co.,Ltd announces KRW 1bn third-party rights offering of 400,000 shares at KRW 2,500",
+  "what_happened": "On Dec 30, 2026, ENEX Co.,Ltd's board resolved a third-party allotment rights offering of 400,000 common shares at KRW 2,500 per share, with payment due Jan 8, 2027 and listing expected Jan 28, 2027. The proceeds are designated as operating funds, specifically for goods purchases, and the shares are allotted to Sinior Investment Fund, subject to a one-year custody lock-up.",
+  "key_numbers": [
+   {
+    "label": "New shares issued",
+    "value": "400,000 common shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500 (par value)"
+   },
+   {
+    "label": "Use of proceeds (operating funds)",
+    "value": "KRW 1bn"
+   },
+   {
+    "label": "Shares outstanding before offering",
+    "value": "11,857,054 common shares"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 8, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party allotment rights offering typically increases the number of shares outstanding and can dilute existing shareholders' ownership, while giving the company new capital; the allottee and pricing terms are usually disclosed so investors can assess the transaction. Shares subject to custody lock-ups are generally restricted from sale for a set period.",
+  "company_short": "ENEX"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800002",
+ "rcept_dt": "20261230",
+ "corp_code": "01310269",
+ "corp_name": "IPARK현대산업개발",
+ "corp_name_eng": "IPARK HYUNDAI DEVELOPMENT COMPANY",
+ "stock_code": "294870",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800002",
+ "summary": {
+  "headline": "IPARK Hyundai Development amends Gwangju Hwajeong IPARK contract period to end Dec 28, 2026 (KRW 273.5bn contract)",
+  "what_happened": "IPARK Hyundai Development filed a corrected disclosure for its supply contract for the Gwangju Hwajeong IPARK mixed-use construction project, with counterparty IPARK I&Construction Co., Ltd., a related company. The contract period, originally stated as starting May 17, 2019, is now shown as ending Dec 28, 2026, because the end date was fixed on completion of construction; the correction reason is the end of the works. The original contract, dated Apr 29, 2019, covers a construction contract worth KRW 273.5bn (VAT included) at Hwajeong-dong, Seo-gu, Gwangju.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT incl.)",
+    "value": "KRW 273.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 17, 2019 to Dec 28, 2026"
+   },
+   {
+    "label": "Ratio to latest revenue",
+    "value": "9.8%"
+   },
+   {
+    "label": "Latest revenue (2018 consolidated)",
+    "value": "KRW 2.79tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "42 months from start of works"
+   }
+  ],
+  "why_it_matters": "Supply or construction contract disclosures in Korea are required for large contracts relative to revenue and inform shareholders about the scale of a company's project backlog. Corrections to contract periods typically reflect updated schedules and do not by themselves change the contract amount.",
+  "company_short": "IPARK Hyundai Development"
+ }
+}

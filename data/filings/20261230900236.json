@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900236",
+ "rcept_dt": "20261230",
+ "corp_code": "00761952",
+ "corp_name": "아나패스",
+ "corp_name_eng": "Anapass, Inc.",
+ "stock_code": "123860",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+ "event": "control",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900236",
+ "summary": {
+  "headline": "Anapass largest shareholder Lee Kyung-ho extends share pledge; KRW 20bn loan secured, Dec 30, 2026",
+  "what_happened": "On Dec 30, 2026, Anapass, Inc. filed a corrected disclosure for a share pledge agreement involving its largest shareholder, Lee Kyung-ho, extending the term of an existing pledge contract (item 6, with Aipipe Co., Ltd. as creditor). The filing lists the pledge period as Dec 30, 2026 to Mar 30, 2027, and states the total debt amount and total pledged amount of KRW 27.6bn, with 7 cumulative pledge contracts covering 1,492,169 shares.",
+  "key_numbers": [
+   {
+    "label": "Largest shareholder's shares held (as of filing date)",
+    "value": "1,831,630 shares (15.11%)"
+   },
+   {
+    "label": "Shareholding if all pledged shares are foreclosed",
+    "value": "339,461 shares (2.80%)"
+   },
+   {
+    "label": "Total debt amount / total pledged amount",
+    "value": "KRW 27.6bn"
+   },
+   {
+    "label": "Amount of contract extended (item 6)",
+    "value": "KRW 20bn"
+   },
+   {
+    "label": "Cumulative pledge contracts / shares pledged",
+    "value": "7 contracts / 1,492,169 shares"
+   }
+  ],
+  "why_it_matters": "Share pledge filings by a largest shareholder generally indicate that shares are being used as collateral for loans; if the borrower defaults, the pledged shares may be enforced, which can change ownership levels and affect the shareholder base. Investors typically monitor these filings for changes in pledged share volumes and maturity dates.",
+  "company_short": "Anapass"
+ }
+}

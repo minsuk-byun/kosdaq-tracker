@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800182",
+ "rcept_dt": "20261230",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800182",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial extends 2017 Hadong plant service contract to Dec 31, 2026 (KRW 257.69bn)",
+  "what_happened": "Korea Electronic Power Industrial Development filed a correction to its earlier disclosure of a 2017 service contract for operating outsourcing of the fuel environmental facilities at the Hadong thermal power plant, with Korea Southern Power as the counterparty. The correction, filed Dec 30, 2026, reflects a change in the contract period, with the end date now stated as Dec 31, 2026. The filing notes the company is continuing to perform the service and is pursuing an extension of the contract.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 257.69bn"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 394.55bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "65.3%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 1, 2017"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract disclosures in Korea typically update terms such as contract period or amount, which can clarify how long a company's existing revenue stream is expected to continue. Changes in contract duration are generally disclosed so shareholders can assess the timing of future revenue from that contract.",
+  "company_short": "Korea Electronic Power Industrial"
+ }
+}

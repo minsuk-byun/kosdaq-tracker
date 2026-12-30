@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261230901110",
+ "rcept_dt": "20261230",
+ "corp_code": "01014055",
+ "corp_name": "에스트래픽",
+ "corp_name_eng": "STraffic Co.,Ltd.",
+ "stock_code": "234300",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901110",
+ "summary": {
+  "headline": "STraffic extends Shinbundang Line signalling contract to Dec 31, 2031; value KRW 12.86bn",
+  "what_happened": "STraffic Co.,Ltd. filed a corrected disclosure extending the end date of its supply contract for the train control system equipment (domestic materials) of the Shinbundang Line (Yongsan–Gangnam) private investment project, from Dec 31, 2026 to Dec 31, 2031. The counterparty is Doosan Construction Co., Ltd., and the contract's stated amount is KRW 12,860,445,200 (excluding VAT, pro-rata to the company's stake).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (stated)",
+    "value": "KRW 12.86bn"
+   },
+   {
+    "label": "Share of recent revenue (as stated)",
+    "value": "14.47%"
+   },
+   {
+    "label": "Contract period end (revised)",
+    "value": "Dec 31, 2031 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 28, 2017"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected supply-contract filings that extend a contract period typically signal that the existing project timeline has changed, and the stated amounts may be adjusted as construction progresses. Shareholders often read such filings to understand revenue visibility, though the filing itself notes the amounts and periods may change.",
+  "company_short": "STraffic"
+ }
+}

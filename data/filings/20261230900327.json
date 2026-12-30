@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900327",
+ "rcept_dt": "20261230",
+ "corp_code": "01492217",
+ "corp_name": "엑셀세라퓨틱스",
+ "corp_name_eng": "Xcell Therapeutics Inc.",
+ "stock_code": "373110",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900327",
+ "summary": {
+  "headline": "Xcell Therapeutics signs KRW 425m flow cytometer supply contract with Daejeon PPS",
+  "what_happened": "Xcell Therapeutics (엑셀세라퓨틱스) disclosed a supply contract for a flow cytometer with the Daejeon Regional Public Procurement Service, with the Korea Research Institute of Bioscience and Biotechnology as the end user. The contract was signed on Feb 4, 2026 and runs until Oct 30, 2026, with delivery, installation and trial operation required before payment. The company filed late, stating it had not recognized the disclosure obligation at signing, and reported that delivery and inspection were completed on Apr 9, 2026 and full payment was received on May 6, 2026.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 425m"
+   },
+   {
+    "label": "Contract amount incl. VAT (per contract)",
+    "value": "KRW 468m"
+   },
+   {
+    "label": "Recent revenue (2024 year-end consolidated) ",
+    "value": "KRW 1.93bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "21.99%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 4, 2026 to Oct 30, 2026"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea report individual sales deals that are large relative to a company's revenue, giving shareholders information on order flow and near-term sales. Late filings of this kind can also be relevant to how a company manages its disclosure compliance.",
+  "company_short": "Xcell Therapeutics"
+ }
+}

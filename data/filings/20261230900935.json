@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900935",
+ "rcept_dt": "20261230",
+ "corp_code": "01860700",
+ "corp_name": "인터엑스",
+ "corp_name_eng": "InterX Co.,Ltd.",
+ "stock_code": "480200",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900935",
+ "summary": {
+  "headline": "InterX signs KRW 2.19bn AX solution hardware supply contract, ~25% of recent revenue",
+  "what_happened": "On Dec 30, 2026, InterX Co., Ltd. disclosed a single supply contract for AX solution hardware products with Cwin Co., Ltd., a domestic company, with the contract signed on Dec 29, 2026. The fixed contract amount is KRW 2,194,620,000 (excluding VAT), and the contract period runs from Dec 29, 2026 to Dec 28, 2027, with payment scheduled as 10% deposit, 70% interim payment and 20% balance.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount (excl. VAT)",
+    "value": "KRW 2.19bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "25.38%"
+   },
+   {
+    "label": "Recent revenue (consolidated, FY2025)",
+    "value": "KRW 8.64bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Dec 28, 2027"
+   },
+   {
+    "label": "Payment schedule",
+    "value": "10% deposit, 70% interim, 20% balance"
+   }
+  ],
+  "why_it_matters": "Single-contract supply disclosures of this kind report a specific order's size relative to recent revenue, giving shareholders a sense of the scale of individual business wins. Such filings typically include the counterparty, payment terms and timing, which together indicate how and when the revenue is expected to be realized.",
+  "company_short": "InterX"
+ }
+}

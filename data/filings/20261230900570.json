@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261230900570",
+ "rcept_dt": "20261230",
+ "corp_code": "00872656",
+ "corp_name": "금양그린파워",
+ "corp_name_eng": "KUMYANG GREEN POWER CO., Ltd.",
+ "stock_code": "282720",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900570",
+ "summary": {
+  "headline": "Kumyang Green Power amends solar plant contract value to KRW 70.5bn after contract term ends",
+  "what_happened": "On Dec 30, 2026, Kumyang Green Power amended the contract value for its 108.83MW Haeoreum Energy solar power plant construction project in Jeju Special Self-Governing Province, reducing it from KRW 81.3bn to KRW 70.5bn. The company stated the revision reflects amounts invoiced and received as of Dec 30, 2026 following the end of the contract period, and that it does not represent contract termination or an agreed reduction. The plant began commercial operation on Nov 26, 2026, and final settlement with the client is ongoing.",
+  "key_numbers": [
+   {
+    "label": "Amended contract value (supply value, excl. VAT)",
+    "value": "KRW 70.5bn"
+   },
+   {
+    "label": "Previous contract value",
+    "value": "KRW 81.3bn"
+   },
+   {
+    "label": "Total project contract value before amendment (supply value)",
+    "value": "KRW 125.1bn"
+   },
+   {
+    "label": "Company's construction share under joint contracting",
+    "value": "65%"
+   },
+   {
+    "label": "Share of recent revenue (as stated by the company)",
+    "value": "29.51%"
+   },
+   {
+    "label": "Contract period end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract amendments like this typically indicate a change in the value recognized under an existing contract, which shareholders may consider when assessing expected revenue from that project. Filings noting final settlement or construction-claim adjustments generally signal that the reported contract value may still change once the client completes its review.",
+  "company_short": "Kumyang Green Power"
+ }
+}

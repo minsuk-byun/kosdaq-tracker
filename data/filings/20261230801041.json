@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230801041",
+ "rcept_dt": "20261230",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801041",
+ "summary": {
+  "headline": "Hanshin Construction amends KRW 87.5bn share of Dongbu Expressway underground project contract (Seoul)",
+  "what_happened": "Hanshin Construction filed a corrected disclosure for its supply contract for the Dongbu Expressway underground (Yeongdong-daero) construction project in Seoul, with the Seoul Metropolitan Government's urban infrastructure headquarters as counterparty. The correction changes the company's share of the contract amount from KRW 85.24bn to KRW 87.49bn, and the total construction amount from KRW 397.70bn to KRW 408.10bn. The contract period runs from Feb 16, 2023 to Sep 26, 2029, and the payment terms are progress-based payments with no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised company share of contract amount",
+    "value": "KRW 87.49bn (previously KRW 85.24bn)"
+   },
+   {
+    "label": "Revised total construction amount",
+    "value": "KRW 408.10bn (previously KRW 397.70bn)"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "6.7% (previously 6.5%)"
+   },
+   {
+    "label": "Recent revenue (2021 consolidated)",
+    "value": "KRW 1.31tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 16, 2023 to Sep 26, 2029"
+   }
+  ],
+  "why_it_matters": "Corrections to large supply contracts usually reflect changes in contract value during the project, such as adjustments to construction scope or pricing, and they may affect the revenue a company expects to recognize over the contract term. Shareholders generally look at such filings to understand updates to a company's order backlog.",
+  "company_short": "Hanshin Construction"
+ }
+}

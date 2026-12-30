@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800164",
+ "rcept_dt": "20261230",
+ "corp_code": "00194947",
+ "corp_name": "한전산업",
+ "corp_name_eng": "Korea Electronic Power Industrial Development Co., Ltd",
+ "stock_code": "130660",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800164",
+ "summary": {
+  "headline": "Korea Electronic Power Industrial Development amends KRW 134bn power plant operation contract, end date set to Dec 31, 2026",
+  "what_happened": "Korea Electronic Power Industrial Development Co., Ltd filed a corrected disclosure on Dec 30, 2026 for a single supply contract, the Goseong Hai thermal power plant fuel and environmental facilities operation outsourcing service, with counterparty Korea South-East Power Co., Ltd. The correction changes the contract period, with the end date now stated as Dec 31, 2026, and the company says it is continuing to perform the service and is pursuing an extension.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 134.09bn"
+   },
+   {
+    "label": "Recent annual revenue (2025, consolidated)",
+    "value": "KRW 394.55bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "34.0%"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Jan 21, 2020"
+   },
+   {
+    "label": "Contract end date (as corrected)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract filings in Korea typically update terms such as contract period or amount and may signal changes in the timing of expected revenue from a given contract. Shareholders generally look at such filings to understand the duration of existing service contracts and whether renewals or extensions are expected.",
+  "company_short": "Korea Electronic Power Industrial Development"
+ }
+}

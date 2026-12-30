@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800105",
+ "rcept_dt": "20261230",
+ "corp_code": "00162063",
+ "corp_name": "한신공영",
+ "corp_name_eng": "HANSHIN CONSTRUCTION CO.,LTD",
+ "stock_code": "004960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800105",
+ "summary": {
+  "headline": "Hanshin Construction wins KRW 176.6bn public housing project contract with KLH (15.4% of revenue)",
+  "what_happened": "Hanshin Construction (HANSHIN CONSTRUCTION CO.,LTD) disclosed a construction contract for the integrated private-participation public housing project in Ansan Jangsang A-10BL and Seongnam Bokjeong 1 B-2BL, with the Korea Land and Housing Corporation as counterparty. The contract was signed on Dec 29, 2026 and runs until Sep 30, 2030, with the company's share at 51% of the total private project cost of KRW 346.3bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 176.6bn"
+   },
+   {
+    "label": "Share of revenue (latest sales, 2025 consolidated)",
+    "value": "15.4%"
+   },
+   {
+    "label": "Company's share of total project cost",
+    "value": "51%"
+   },
+   {
+    "label": "Total private project cost",
+    "value": "KRW 346.3bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 29, 2026 to Sep 30, 2030"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contracts disclosed under Korean rules typically indicate a material order win that may affect a construction company's future revenue visibility, and amounts and periods can change as project work progresses. Shareholders generally watch the contract size relative to recent sales and whether payment terms are advance-based or settled against sales proceeds.",
+  "company_short": "Hanshin Construction"
+ }
+}

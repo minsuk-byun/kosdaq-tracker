@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900100",
+ "rcept_dt": "20261230",
+ "corp_code": "01810477",
+ "corp_name": "노타",
+ "corp_name_eng": "Nota Inc.",
+ "stock_code": "486990",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900100",
+ "summary": {
+  "headline": "Nota Inc. signs KRW-denominated AI software supply deal with Samsung Electronics; value undisclosed",
+  "what_happened": "On Dec 29, 2026, Nota Inc. signed a single supply contract for AI software development with Samsung Electronics, with a contract period from Jan 1, 2027 to Dec 31, 2027. The contract amount has been withheld at the counterparty's request until Dec 31, 2027, so the total value is not disclosed in this filing.",
+  "key_numbers": [
+   {
+    "label": "Contract signing date",
+    "value": "Dec 29, 2026"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2027"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 30% interim, 40% balance"
+   },
+   {
+    "label": "Nota recent revenue (FY2025 consolidated)",
+    "value": "KRW 13.1bn"
+   },
+   {
+    "label": "Disclosure deferral until",
+    "value": "Dec 31, 2027"
+   }
+  ],
+  "why_it_matters": "Supply contract filings in Korea give investors the counterparty, term and payment structure of a deal, and a deferred amount means the size relative to the company's revenue cannot be assessed from this filing. Investors generally treat such filings as information about contract terms and remain alert to possible changes or termination of the contract.",
+  "company_short": "Nota Inc."
+ }
+}

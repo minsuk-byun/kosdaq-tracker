@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901116",
+ "rcept_dt": "20261230",
+ "corp_code": "01091054",
+ "corp_name": "쎄노텍",
+ "corp_name_eng": "CENOTEC Co., Ltd",
+ "stock_code": "222420",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901116",
+ "summary": {
+  "headline": "CENOTEC amends supply contract: final value set at KRW 4.46bn (12.50% of sales)",
+  "what_happened": "CENOTEC Co., Ltd filed a corrected disclosure on Dec 30, 2026 for a single supply contract first disclosed on May 13, 2026, for the supply of battery additives within South Korea. The final contract amount was confirmed at USD 3,002,000 (VAT excluded) after variable unit pricing was applied, and the counterparty was described as a domestic cathode material company, with the company citing continued disclosure restriction at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 4.46bn (USD 3,002,000, VAT excluded)"
+   },
+   {
+    "label": "Contract amount as first disclosed (corrected)",
+    "value": "KRW 4.66bn"
+   },
+   {
+    "label": "Ratio to recent sales",
+    "value": "12.50% (corrected figure, based on KRW 35.64bn recent sales)"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 13, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Disclosure restriction deadline",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea typically report the size of a new order relative to a company's recent revenue, and corrections usually reflect changes in final contract value or counterparty details. Shareholders generally use such filings to understand the scale and timing of contracted business.",
+  "company_short": "CENOTEC"
+ }
+}

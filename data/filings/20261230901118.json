@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230901118",
+ "rcept_dt": "20261230",
+ "corp_code": "01436479",
+ "corp_name": "토마토시스템",
+ "corp_name_eng": "TOMATOSYSTEM Co., Ltd.",
+ "stock_code": "393210",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901118",
+ "summary": {
+  "headline": "TOMATOSYSTEM signs KRW 4.9bn Seoul National University IT maintenance contract (2025–2027)",
+  "what_happened": "TOMATOSYSTEM Co., Ltd. disclosed a single supply contract for IT service integrated operation and maintenance for Seoul National University, covering the period from Dec 30, 2024 to Feb 29, 2028. The filing states the contract was concluded on Dec 30, 2024, and that the disclosure was delayed due to an error by the responsible staff member regarding disclosure eligibility. The filing also notes that the company's share of the total project value, at a 20.00% stake, was used as the basis for the stated contract amount.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount (incl. VAT)",
+    "value": "KRW 4.91bn"
+   },
+   {
+    "label": "Share of recent revenue (per filing)",
+    "value": "18.47%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2024 to Feb 29, 2028"
+   },
+   {
+    "label": "Total project value",
+    "value": "KRW 24.53bn"
+   },
+   {
+    "label": "Company's equity stake used for calculation",
+    "value": "20.00%"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea inform shareholders of significant contracts relative to a company's revenue, which can help them gauge the scale of a company's business pipeline. Filings that are disclosed late or that revise the basis of revenue comparisons are often reviewed by investors for accuracy and timeliness of reporting.",
+  "company_short": "TOMATOSYSTEM"
+ }
+}

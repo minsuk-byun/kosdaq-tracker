@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230000982",
+ "rcept_dt": "20261230",
+ "corp_code": "00475718",
+ "corp_name": "이엠앤아이",
+ "corp_name_eng": "EMnI Co., Ltd.",
+ "stock_code": "083470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000982",
+ "summary": {
+  "headline": "EMnI Co., Ltd. approves KRW 3bn rights offering to Yk Investment Fund at KRW 818/share",
+  "what_happened": "EMnI Co., Ltd. announced a board resolution dated Dec 23, 2026 to issue 3,667,481 new common shares at KRW 818 per share through a third-party allotment, a small public offering conducted without a securities registration statement. The filing corrects the payment date to Jan 26, 2027, the subscription date to Jan 25, 2027, and the listing date for the new shares to Feb 16, 2027, and states the proceeds will be used for operating funds (raw material purchases and labor costs).",
+  "key_numbers": [
+   {
+    "label": "New common shares issued",
+    "value": "3,667,481 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 818 (10% discount to reference price of KRW 908)"
+   },
+   {
+    "label": "Operating funds raised",
+    "value": "KRW 2,999,999,458"
+   },
+   {
+    "label": "Subscription date",
+    "value": "Jan 25, 2027"
+   },
+   {
+    "label": "Payment date / new share listing date",
+    "value": "Jan 26, 2027 / Feb 16, 2027"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings typically add new shares to the existing share count, which can dilute the ownership percentage of existing shareholders who do not participate. Shareholders often watch the issue price relative to the market price and how the proceeds are used.",
+  "company_short": "EMnI"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230000990",
+ "rcept_dt": "20261230",
+ "corp_code": "00475718",
+ "corp_name": "이엠앤아이",
+ "corp_name_eng": "EMnI Co., Ltd.",
+ "stock_code": "083470",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000990",
+ "summary": {
+  "headline": "EMnI Co., Ltd. amends Jan 2027 third-party rights offering; payment date moved to Jan 22, 2027 (KRW 6bn)",
+  "what_happened": "EMnI Co., Ltd. filed a correction to its August 20, 2026 disclosure on a third-party allotment rights offering of 7,263,922 common shares at KRW 826 per share. The correction moves the payment date and subscription date to Jan 22, 2027 (from Dec 30, 2026), the new-share dividend start date to Jan 1, 2027, and the expected listing date to Feb 12, 2027 (from Jan 20, 2027). The company states the allottee, K-EDU New Technology Fund (신기술케이에듀조합), is expected to become the largest shareholder upon completion of a share transfer agreement signed on Aug 7, 2026.",
+  "key_numbers": [
+   {
+    "label": "New common shares offered",
+    "value": "7,263,922 shares"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 826"
+   },
+   {
+    "label": "Amount earmarked for operating funds",
+    "value": "KRW 6bn (KRW 5,999,999,572)"
+   },
+   {
+    "label": "Corrected payment date",
+    "value": "Jan 22, 2027 (previously Dec 30, 2026)"
+   },
+   {
+    "label": "Corrected expected listing date",
+    "value": "Feb 12, 2027 (previously Jan 20, 2027)"
+   }
+  ],
+  "why_it_matters": "In Korea, a third-party allotment rights offering issues new shares to a selected investor rather than to existing shareholders in proportion to their holdings, which can dilute existing stakeholders and may coincide with changes in control. Corrections to payment and listing dates typically shift when the funds are received and when new shares become tradable, and such schedules can change due to coordination with regulators and the parties involved.",
+  "company_short": "EMnI Co., Ltd."
+ }
+}

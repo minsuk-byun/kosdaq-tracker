@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230900677",
+ "rcept_dt": "20261230",
+ "corp_code": "00409681",
+ "corp_name": "아스트",
+ "corp_name_eng": "AeroSpace Technology of Korea, Inc.",
+ "stock_code": "067390",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900677",
+ "summary": {
+  "headline": "AeroSpace Technology of Korea amends Spirit AeroSystems parts supply deal to KRW 22.3bn",
+  "what_happened": "AeroSpace Technology of Korea, Inc. filed a corrected disclosure for its aircraft parts supply contract with Spirit Aerosystems in the United States, covering parts for the B737, B767, B777, B787, A350 and BR725. The revised confirmed contract amount is KRW 22.3bn, down from KRW 65.3bn in the original filing, due to the contract period expiring and the amount being updated to reflect contract performance.",
+  "key_numbers": [
+   {
+    "label": "Revised confirmed contract amount",
+    "value": "KRW 22.3bn"
+   },
+   {
+    "label": "Original contract amount (before correction)",
+    "value": "KRW 65.3bn"
+   },
+   {
+    "label": "Revised amount as % of recent revenue",
+    "value": "27.61%"
+   },
+   {
+    "label": "Recent revenue (2015 basis)",
+    "value": "KRW 80.8bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2018 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically update a previously disclosed contract amount or terms, often after the contract period ends or performance is confirmed, so that shareholders see the final figures rather than earlier estimates. Such filings are generally informational and reflect changes to already-disclosed agreements rather than new business.",
+  "company_short": "AeroSpace Technology of Korea"
+ }
+}

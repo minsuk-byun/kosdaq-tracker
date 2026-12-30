@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261230800411",
+ "rcept_dt": "20261230",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800411",
+ "summary": {
+  "headline": "Kolon Corporation's subsidiary wins KRW 160.6bn road construction contract in Cheonan, South Chungcheong",
+  "what_happened": "Kolon Global Co., Ltd., a subsidiary of Kolon Corporation, signed a supply contract for road construction work on the Cheonan City national road bypass (Seonggeo–Mokcheon section 1st lot), with the Daejeon Regional Construction and Management Administration under the Ministry of Land, Infrastructure and Transport. The contract was signed on Dec 29, 2026 and runs from Dec 31, 2026 to Dec 28, 2033.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT, Kolon's 75% share)",
+    "value": "KRW 160.6bn"
+   },
+   {
+    "label": "Total construction project amount",
+    "value": "KRW 214.1bn"
+   },
+   {
+    "label": "Contract amount as share of recent revenue",
+    "value": "5.98%"
+   },
+   {
+    "label": "Recent revenue (end-2025, consolidated)",
+    "value": "KRW 2.68tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "2,555 days from actual start"
+   }
+  ],
+  "why_it_matters": "Large construction contracts signed by subsidiaries are typically disclosed because they can materially affect a construction company's future order backlog and revenue. Shareholders generally look at the contract size relative to annual sales and the payment terms, while contract amounts and periods may change as work progresses.",
+  "company_short": "Kolon"
+ }
+}
