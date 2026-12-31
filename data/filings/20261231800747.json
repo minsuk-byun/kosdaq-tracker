@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800747",
+ "rcept_dt": "20261231",
+ "corp_code": "00159740",
+ "corp_name": "KISCO홀딩스",
+ "corp_name_eng": "KISCO Holdings Corp.",
+ "stock_code": "001940",
+ "corp_cls": "Y",
+ "report_nm": "주식소각결정(자회사의 주요경영사항)",
+ "event": "buyback",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800747",
+ "summary": {
+  "headline": "KISCO Holdings' unlisted unit Hwanyoung Steel to cancel 1,194,486 treasury shares, KRW 68.9bn",
+  "what_happened": "On Dec 31, 2026, the board of Hwanyoung Steel Industry Co., an unlisted subsidiary of KISCO Holdings, resolved to cancel 1,194,486 common shares held as treasury stock, with cancellation scheduled for Jan 21, 2027. The shares were acquired off-exchange at KRW 57,700 per share under a prior disclosure dated Nov 27, 2026, and the filing gives the acquisition cost as the expected cancellation amount.",
+  "key_numbers": [
+   {
+    "label": "Common shares to be cancelled",
+    "value": "1,194,486"
+   },
+   {
+    "label": "Total issued common shares",
+    "value": "7,665,071"
+   },
+   {
+    "label": "Expected cancellation amount",
+    "value": "KRW 68.9bn (68,921,842,200 won)"
+   },
+   {
+    "label": "Acquisition price per share",
+    "value": "KRW 57,700"
+   },
+   {
+    "label": "Scheduled cancellation date",
+    "value": "Jan 21, 2027"
+   }
+  ],
+  "why_it_matters": "Share cancellations by a company reduce its total number of outstanding shares, which can change the percentage ownership held by remaining shareholders. For a subsidiary, the effect on the parent depends on its shareholding and on how the cancellation is structured under Korean rules.",
+  "company_short": "KISCO Holdings"
+ }
+}

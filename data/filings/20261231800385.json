@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800385",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800385",
+ "summary": {
+  "headline": "Samho Development wins KRW 29.2bn highway construction contract (Hamyang-Changnyeong, Section 7)",
+  "what_happened": "Samho Development filed a corrected disclosure for a single supply contract for construction work on Section 7 of the Hamyang-Changnyeong highway, with Doosan Enerbility as the counterparty. The contract was signed on Jun 25, 2026 as a change contract, and the company states it had not disclosed the original contract, which began on May 1, 2025, because its value then (KRW 13.8bn) was below its disclosure threshold. The filing notes the contract amount and construction period may change as work progresses.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 29.2bn"
+   },
+   {
+    "label": "Contract amount in original 2025 agreement",
+    "value": "KRW 13.8bn"
+   },
+   {
+    "label": "Share of latest revenue (2024 consolidated)",
+    "value": "7.28%"
+   },
+   {
+    "label": "Latest revenue (2024 consolidated)",
+    "value": "KRW 401.8bn"
+   },
+   {
+    "label": "Contract / order date",
+    "value": "Jun 25, 2026"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures in Korea report the size of a new order relative to recent revenue and the counterparty, and corrections like this one indicate changes to previously reported terms. Such filings give shareholders information on the company's order pipeline, though actual revenue timing depends on construction progress.",
+  "company_short": "Samho Development"
+ }
+}

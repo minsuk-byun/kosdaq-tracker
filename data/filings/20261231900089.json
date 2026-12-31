@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900089",
+ "rcept_dt": "20261231",
+ "corp_code": "01810477",
+ "corp_name": "노타",
+ "corp_name_eng": "Nota Inc.",
+ "stock_code": "486990",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900089",
+ "summary": {
+  "headline": "Nota Inc. discloses KRW 3.01bn AI software supply contract with Samsung Electronics",
+  "what_happened": "Nota Inc. filed a corrected disclosure for its supply contract for AI software development with Samsung Electronics Co., Ltd., running from Jan 1, 2026 to Dec 31, 2026. The corrected filing revealed the contract amount, which was previously withheld at the customer's request, and reflected a supplementary agreement signed on Dec 21, 2026 that changed the contract amount from KRW 3bn to KRW 3,006,696,000 (excluding VAT).",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 3,006,696,000 (about KRW 3.01bn)"
+   },
+   {
+    "label": "Ratio to Nota's recent revenue",
+    "value": "35.64%"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 30% interim, 40% balance"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 26, 2025"
+   }
+  ],
+  "why_it_matters": "In Korea, major supply contract disclosures let shareholders see a company's new business commitments and their size relative to revenue. Corrections like this one typically reflect changes in contract terms or the lifting of confidentiality, and the filing notes that changes or termination of contracts are possible.",
+  "company_short": "Nota Inc."
+ }
+}

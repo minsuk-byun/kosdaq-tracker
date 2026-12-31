@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800466",
+ "rcept_dt": "20261231",
+ "corp_code": "00119007",
+ "corp_name": "무림P&P",
+ "corp_name_eng": "Moorim P&P CO.,LTD",
+ "stock_code": "009580",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800466",
+ "summary": {
+  "headline": "Moorim P&P amends supply contract to KRW 119.6bn after price and volume changes",
+  "what_happened": "Moorim P&P Co., Ltd. filed a corrected disclosure for its single supply contract for hardwood bleached chemical pulp (HW-BKP), with the contract amount revised from KRW 61.95bn to KRW 119.63bn, citing changes in sales price and volume. The contract covers Jan 1, 2026 to Dec 31, 2026, with counterparties Moorim Paper Co., Ltd. (largest shareholder) and Moorim SP Co., Ltd. (affiliate), and the filing states the amount may change with future price or supply volume fluctuations.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 119.63bn"
+   },
+   {
+    "label": "Previous contract amount",
+    "value": "KRW 61.95bn"
+   },
+   {
+    "label": "Share of recent revenue (revised)",
+    "value": "14.7%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Annual sales volume basis",
+    "value": "140,200 tonnes"
+   }
+  ],
+  "why_it_matters": "Supply contracts with related parties, such as affiliates and major shareholders, are disclosed so that investors can see the scale of transactions within the corporate group and how revenue is expected to be affected. Corrections to contract amounts typically reflect changes in pricing or volumes and may be updated again as those factors change.",
+  "company_short": "Moorim P&P"
+ }
+}

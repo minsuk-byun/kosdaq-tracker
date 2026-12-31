@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231000371",
+ "rcept_dt": "20261231",
+ "corp_code": "00122825",
+ "corp_name": "프리티",
+ "corp_name_eng": "FreeT, Inc.",
+ "stock_code": "006490",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000371",
+ "summary": {
+  "headline": "FreeT, Inc. approves KRW 4bn third-party rights offering of 1.6m shares at KRW 2,500",
+  "what_happened": "On Dec 14, 2026, FreeT's board approved a private third-party allotment of 1,600,000 common shares at KRW 2,500 per share, with the purpose recorded as other funds (investment funds). The shares will be allotted to Prism Growth Investment Fund No.1 and are subject to a one-year lock-up; the filing states that if the offering is paid in, the largest shareholder will change from PRI BS No.1 Fund to Prism Growth Investment Fund No.1. This amended filing (dated Dec 31, 2026) changes the subscription date to Dec 31, 2026, the payment date to Jan 27, 2027, the listing date to Feb 16, 2027, and the paying bank to Shinhan Bank Gangnam Central branch, and it reports the pre-offering share count as 8,034,853.",
+  "key_numbers": [
+   {
+    "label": "New common shares to be issued",
+    "value": "1,600,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 2,500"
+   },
+   {
+    "label": "Planned fund raising (other funds)",
+    "value": "KRW 4bn"
+   },
+   {
+    "label": "Common shares outstanding before offering",
+    "value": "8,034,853"
+   },
+   {
+    "label": "Payment date",
+    "value": "Jan 27, 2027"
+   },
+   {
+    "label": "Expected listing date of new shares",
+    "value": "Feb 16, 2027"
+   }
+  ],
+  "why_it_matters": "A third-party allotment is a private placement of new shares to selected investors rather than to existing shareholders, and it can dilute existing holdings and change control when the new investor becomes the largest shareholder. Shareholders in Korea typically review the allottee's identity, the discount to the reference price, the use of proceeds, and any lock-up period when assessing such filings.",
+  "company_short": "FreeT"
+ }
+}

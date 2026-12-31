@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900118",
+ "rcept_dt": "20261231",
+ "corp_code": "00657002",
+ "corp_name": "에이디테크놀로지",
+ "corp_name_eng": "ADTechnology Co., Ltd.",
+ "stock_code": "200710",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900118",
+ "summary": {
+  "headline": "ADTechnology amends supply contract with Canadian ETC Mining buyer to KRW 13.5bn (8.21% of sales)",
+  "what_happened": "ADTechnology Co., Ltd. filed a corrected disclosure for a single supply contract for custom semiconductor (ASIC) design and development, with a Canadian counterparty described as ETC Mining. The filing revises the total contract value from KRW 12.47bn to KRW 13.51bn, and the contract period runs from Nov 18, 2025 to Dec 31, 2026, with payment due within 30 days after payment conditions are met.",
+  "key_numbers": [
+   {
+    "label": "Revised contract value (previously KRW 12.47bn)",
+    "value": "KRW 13.51bn"
+   },
+   {
+    "label": "Contract value as % of recent sales",
+    "value": "8.21%"
+   },
+   {
+    "label": "Recent sales (2025 consolidated)",
+    "value": "KRW 164.51bn"
+   },
+   {
+    "label": "Contract period end",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "USD equivalent (at KRW 1,472.60/USD on Apr 17, 2026)",
+    "value": "USD 9.17m"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures in Korea report a company's new or amended orders and their size relative to sales, which helps shareholders gauge the scale of business pipeline changes. Corrections typically reflect revised values or disclosure details rather than new business events.",
+  "company_short": "ADTechnology"
+ }
+}

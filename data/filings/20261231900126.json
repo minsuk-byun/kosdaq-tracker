@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231900126",
+ "rcept_dt": "20261231",
+ "corp_code": "00365457",
+ "corp_name": "제이티",
+ "corp_name_eng": "JT Corporation.",
+ "stock_code": "089790",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900126",
+ "summary": {
+  "headline": "JT Corporation signs KRW 16.5bn supply contract with Samsung Electronics",
+  "what_happened": "JT Corporation filed a corrected disclosure on Dec 31, 2026 for a single supply contract with Samsung Electronics Co., Ltd., with a contract amount of KRW 16.5bn (excluding VAT). The contract runs from Jul 1, 2026 to Feb 28, 2027, with the end date revised from Dec 31, 2026 to reflect the payment collection schedule.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 16.5bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jul 1, 2026 to Feb 28, 2027"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "43.04% of recent sales (based on 2025 revenue of KRW 38.4bn)"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% after delivery, 10% after inspection"
+   }
+  ],
+  "why_it_matters": "Supply contracts disclosed under Korean exchange rules are reported when they exceed set thresholds relative to a company's revenue, so they give investors a view of the scale of individual orders. Corrections to end dates or payment schedules are typically made to reflect changes in customer inspection or payment timing.",
+  "company_short": "JT Corporation"
+ }
+}

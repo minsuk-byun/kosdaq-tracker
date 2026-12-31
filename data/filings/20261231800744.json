@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800744",
+ "rcept_dt": "20261231",
+ "corp_code": "00102432",
+ "corp_name": "계룡건설산업",
+ "corp_name_eng": "KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",
+ "stock_code": "013580",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800744",
+ "summary": {
+  "headline": "Kye-Ryong Construction wins KRW 84.6bn Seoul redevelopment contract, 2.93% of recent sales",
+  "what_happened": "Kye-Ryong Construction Industrial Co., Ltd. disclosed on Dec 31, 2026 that it signed a construction contract for the small-scale redevelopment project at 92-1 Jayang-dong, Gwangjin-gu, Seoul, with the Jayang-dong 92-1 redevelopment association. The project comprises a building of 3 basement levels and 20 above-ground levels with 2 residential blocks totaling 112 households plus ancillary facilities, with a construction period of 36 months from actual commencement.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 84.59bn"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "2.93%"
+   },
+   {
+    "label": "Recent sales (2025 consolidated)",
+    "value": "KRW 2.89tn"
+   },
+   {
+    "label": "Construction period",
+    "value": "36 months"
+   },
+   {
+    "label": "Residential units",
+    "value": "112 households"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea are required when a contract's value exceeds a set share of a company's revenue, and they inform shareholders of changes to the company's order backlog. Contract amounts can still change under the final construction agreement.",
+  "company_short": "Kye-Ryong Construction"
+ }
+}

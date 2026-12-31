@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800574",
+ "rcept_dt": "20261231",
+ "corp_code": "01236897",
+ "corp_name": "제일약품",
+ "corp_name_eng": "JEIL PHARMACEUTICAL CO.,LTD",
+ "stock_code": "271980",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800574",
+ "summary": {
+  "headline": "JEIL PHARMACEUTICAL amends Novartis Korea exclusive supply contract; end date extended to Jun 30, 2027 (KRW 75.21bn)",
+  "what_happened": "JEIL PHARMACEUTICAL CO.,LTD filed a correction to its exclusive supply contract with Novartis Korea, changing the contract end date from Dec 31, 2026 to Jun 30, 2027. The original contract, signed on Dec 8, 2023, covers the exclusive domestic sale of nine products supplied by Novartis Korea, including six glaucoma products and three conjunctivitis products. The company states the contract amount is its target sales estimate, with a minimum sales amount of 80% of that estimate.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 75.21bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2024 to Jun 30, 2027 (amended from Dec 31, 2026)"
+   },
+   {
+    "label": "Minimum sales amount",
+    "value": "80% of the target sales estimate"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.41%"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 8, 2023"
+   }
+  ],
+  "why_it_matters": "Exclusive distribution agreements for licensed pharmaceutical products typically set the scope of a company's sales rights and expected revenue over a fixed period, so changes to their term can affect shareholders' expectations about future sales. The company has also said it is negotiating a further extension and will disclose any confirmed extension.",
+  "company_short": "JEIL Pharmaceutical"
+ }
+}

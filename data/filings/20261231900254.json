@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900254",
+ "rcept_dt": "20261231",
+ "corp_code": "00925587",
+ "corp_name": "위드텍",
+ "corp_name_eng": "WITHTECH, Inc.",
+ "stock_code": "348350",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900254",
+ "summary": {
+  "headline": "WITHTECH signs KRW 3.27bn AMC equipment maintenance contract with Samsung Electronics for 2026",
+  "what_happened": "WITHTECH, Inc. filed a corrected disclosure on Dec 31, 2026 for its single supply contract with Samsung Electronics for annual AMC equipment maintenance, covering Jan 1, 2026 to Dec 31, 2026. The correction reflects completion of the contract and lowers the confirmed contract amount from KRW 3,475,899,880 to KRW 3,270,090,550, with the stated ratio to recent revenue changing from 7.97% to 7.50%.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (corrected)",
+    "value": "KRW 3.27bn"
+   },
+   {
+    "label": "Previously stated contract amount",
+    "value": "KRW 3.48bn"
+   },
+   {
+    "label": "Ratio to recent revenue (corrected)",
+    "value": "7.50%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Dec 22, 2025"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of the size and duration of a company's major customer agreements relative to its revenue. Corrections like this one typically update the figures after contract performance or final pricing is settled.",
+  "company_short": "WITHTECH"
+ }
+}

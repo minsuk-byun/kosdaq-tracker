@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231800793",
+ "rcept_dt": "20261231",
+ "corp_code": "00153861",
+ "corp_name": "태영건설",
+ "corp_name_eng": "TAEYOUNG ENGINEERING & CONSTRUCTION",
+ "stock_code": "009410",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800793",
+ "text": "태영건설/단일판매ㆍ공급계약체결/(2026.12.31)단일판매ㆍ공급계약체결\n정정신고(보고)\n정정일자\n2026-12-31\n1. 정정관련 공시서류\n단일판매ㆍ공급계약 체결(평택~오송 2복선화 제3공구 건설공사)\n2. 정정관련 공시서류제출일\n2023-06-08\n3. 정정사유\n계약금액 및 기간 변경\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역 - 계약금액(원) - 매출액대비(%)\n158,318,063,774 6.08\n189,485,423,708 7.27\n9. 기타 투자판단과 관련한 중요사항\n- 상기 '2. 계약내역' 중 '계약금액'은 총공사금액 347,020,000,000원중 총지분율 45.62%에 해당되는 금액임. (각 공사별 토건 45%, 소방 75%, 전기 75%임.)\n- 상기 '2. 계약내역' 중 '계약금액'은 총공사금액 387,487,000,000원중 총지분율 48.90%에 해당되는 금액임. (각 공사별 토건 48.12%, 소방 85%, 전기 85%임.)\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n공사수주\n- 체결계약명\n평택~오송 2복선화 제3공구 건설공사\n2. 계약내역\n계약금액(원)\n189,485,423,708\n최근매출액(원)\n2,605,096,732,189\n매출액대비(%)\n7.27\n대규모법인여부\n해당\n3. 계약상대\n국가철도공단\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n충청남도 아산시 배방읍 ,천안시 동남구, 세종특별자치시 소정면 일원\n5. 계약기간\n시작일\n2023-06-05\n종료일\n2029-06-04\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n기성불\n7. 계약(수주)일자\n2023-06-07\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n- 공사개요 : 충청남도 아산시 배방읍, 천안시 동남구, 세종특별자치시 소정면 일원에 총연장 9,275M 규모의 철도 복선 노반을 공사하는 계약임. - 상기 '2. 계약내역' 중 '계약금액'은 총공사금액 387,487,000,000원중 총지분율 48.90%에 해당되는 금액임. (각 공사별 토건 48.12%, 소방 85%, 전기 85%임.) - 상기 '2. 계약내역' 중 '최근매출액'은 2022년말 연결재무제표 기준임. - 상기 '7. 계약(수주)일자'은 도급계약서 당사 확인일임. - 상기 공사의 계약금액은 부가가치세를 포함한 금액이며, 계약금액 및 계약기간은 공사진행 상황에 따라 변동될 수 있음.\n※ 관련공시\n2023-06-08 단일판매ㆍ공급계약체결",
+ "summary": {
+  "headline": "TAEYOUNG E&C amends Pyeongtaek–Osong rail contract value to KRW 189.5bn (7.27% of sales)",
+  "what_happened": "TAEYOUNG Engineering & Construction filed a correction to its supply contract disclosure, changing the contract value and period for the Pyeongtaek–Osong 2nd double-track rail project (Section 3) awarded by Korea National Railway. The corrected contract amount is KRW 189.5bn, up from KRW 158.3bn, and the contract period runs from Jun 5, 2023 to Jun 4, 2029.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 189.5bn (previously KRW 158.3bn)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "7.27% (previously 6.08%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 5, 2023 – Jun 4, 2029"
+   },
+   {
+    "label": "Total project cost",
+    "value": "KRW 387.5bn (company's total share: 48.90%)"
+   },
+   {
+    "label": "Track length",
+    "value": "9,275m double-track subgrade"
+   }
+  ],
+  "why_it_matters": "Contract amendments of this kind typically reflect changes in contract value or duration as the project progresses, and they can alter the expected revenue a construction company recognizes from a given order. For shareholders in Korea, such corrections are usually disclosed so that the market has accurate information about the size and timing of the company's backlog.",
+  "company_short": "TAEYOUNG E&C"
+ },
+ "held_reasons": [
+  "number not in source: 9,275m"
+ ]
+}

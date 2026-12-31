@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800801",
+ "rcept_dt": "20261231",
+ "corp_code": "01497869",
+ "corp_name": "티와이홀딩스",
+ "corp_name_eng": "TY Holdings Co., Ltd.",
+ "stock_code": "363280",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800801",
+ "summary": {
+  "headline": "TY Holdings: subsidiary Taeyoung E&C wins KRW 189.5bn rail construction contract, amended from KRW 158.3bn",
+  "what_happened": "TY Holdings disclosed a correction to a single supply contract filed on Jun 8, 2023, in which its subsidiary Taeyoung Construction (태영건설) won the Pyeongtaek–Osong 2nd double-track Section 3 railway construction project from the Korea Rail Network Authority (국가철도공단). The amended contract amount is KRW 189,485,423,708, up from KRW 158,318,063,774 in the original filing, and the contract period runs from Jun 5, 2023 to Jun 4, 2029.",
+  "key_numbers": [
+   {
+    "label": "Amended contract amount",
+    "value": "KRW 189.5bn (189,485,423,708 won), previously KRW 158.3bn"
+   },
+   {
+    "label": "Share of revenue (as stated)",
+    "value": "7.27% of recent revenue (previously 6.08%)"
+   },
+   {
+    "label": "Total project cost / holding share",
+    "value": "Total construction cost KRW 387.5bn; holding share 48.90%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 5, 2023 to Jun 4, 2029"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jun 7, 2023"
+   }
+  ],
+  "why_it_matters": "A correction to a major supply contract typically reflects a change in the contract amount or period as stated by the company, and such filings are generally used by shareholders to update their view of the disclosed order size relative to company revenue. Large construction contracts of this kind are usually subject to progress-based payment and may change as work proceeds.",
+  "company_short": "TY Holdings"
+ }
+}

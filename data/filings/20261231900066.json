@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900066",
+ "rcept_dt": "20261231",
+ "corp_code": "01258428",
+ "corp_name": "프레스티지바이오로직스",
+ "corp_name_eng": "Prestige Biologics Co., Ltd.",
+ "stock_code": "334970",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
+ "summary": {
+  "headline": "Prestige Biologics signs KRW 2.1bn pharmaceutical contract manufacturing deal with Korean biotech firm",
+  "what_happened": "Prestige Biologics Co., Ltd. filed a corrected disclosure on a single supply contract for pharmaceutical contract manufacturing, signed on Nov 21, 2025, with a Korean biotech company as counterparty. The contract runs from Nov 21, 2025 to Dec 31, 2026, with payment of 100% due after manufacturing completion and quality conformity confirmation; the correction was made to add the counterparty description and the disclosure-deferral details following the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 2.1bn (2,097,400,000 won)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "16.73%"
+   },
+   {
+    "label": "Recent revenue (basis: June 30, 2025 standalone statements)",
+    "value": "KRW 12.5bn (12,533,271,503 won)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Nov 21, 2025 to Dec 31, 2026 (end date subject to mutual agreement)"
+   },
+   {
+    "label": "Advance payment",
+    "value": "None; 100% payment after manufacturing and quality confirmation"
+   }
+  ],
+  "why_it_matters": "In Korea, filings of single supply contracts are disclosed so shareholders can gauge the size of a contract relative to a company's revenue and any changes in its business. Where counterparty details are deferred at the other party's request, investors are generally advised to weigh the possibility of contract changes or termination.",
+  "company_short": "Prestige Biologics"
+ }
+}

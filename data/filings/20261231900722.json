@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231900722",
+ "rcept_dt": "20261231",
+ "corp_code": "00660033",
+ "corp_name": "씨엔플러스",
+ "corp_name_eng": "CNPLUS Co., Ltd.",
+ "stock_code": "115530",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900722",
+ "summary": {
+  "headline": "CNPLUS amends solar plant supply contract; end date moved to Mar 31, 2027 (KRW 2.94bn deal)",
+  "what_happened": "CNPLUS Co., Ltd. filed a corrected disclosure for its domestic solar power plant module and structure installation contract with DS Energy 2 Co., Ltd., changing the contract period end date from Dec 31, 2026 to Mar 31, 2027. The company states the change reflects postponed pre-use inspection schedules. The total contract amount is KRW 2.94bn, excluding VAT.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2.94bn"
+   },
+   {
+    "label": "Revised contract end date",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 9, 2022"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.30% (recent revenue KRW 31.62bn, 2021 consolidated basis)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract periods or amounts are typically made to reflect schedule changes in project execution and do not by themselves indicate a change in the contracted scope. For shareholders in Korea, such filings help show the timing and size of a company's contracted order backlog.",
+  "company_short": "CNPLUS"
+ }
+}

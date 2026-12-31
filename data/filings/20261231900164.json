@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231900164",
+ "rcept_dt": "20261231",
+ "corp_code": "01207716",
+ "corp_name": "앱코",
+ "corp_name_eng": "ABKO CO., LTD.",
+ "stock_code": "129890",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]현금ㆍ현물배당결정",
+ "event": "dividend",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900164",
+ "summary": {
+  "headline": "ABKO CO., LTD. amends cash dividend decision; total dividend corrected to KRW 3.12bn (KRW 71 per share)",
+  "what_happened": "ABKO CO., LTD. filed a corrected cash dividend decision, revising the total dividend amount from KRW 3,128,526,392 to KRW 3,123,458,767 after the number of treasury shares acquired was finalized. The board approved an annual cash dividend of KRW 71 per common share, with a dividend record date of Dec 31, 2026, subject to shareholder meeting approval.",
+  "key_numbers": [
+   {
+    "label": "Dividend per common share",
+    "value": "KRW 71"
+   },
+   {
+    "label": "Total dividend (corrected)",
+    "value": "KRW 3.12bn (KRW 3,123,458,767)"
+   },
+   {
+    "label": "Total dividend (previously filed)",
+    "value": "KRW 3.13bn (KRW 3,128,526,392)"
+   },
+   {
+    "label": "Market dividend yield (common shares)",
+    "value": "7.31%"
+   },
+   {
+    "label": "Dividend record date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Board resolution date",
+    "value": "Dec 14, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, a cash dividend decision sets the per-share payout and record date that determine which shareholders receive dividends, and such decisions generally take effect only after shareholder meeting approval. Corrections to the total dividend amount typically reflect changes in outstanding shares, such as treasury share transactions, before the record date.",
+  "company_short": "ABKO"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900085",
+ "rcept_dt": "20261231",
+ "corp_code": "00363246",
+ "corp_name": "우원개발",
+ "corp_name_eng": "Woowon Development Co., Ltd.",
+ "stock_code": "046940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900085",
+ "summary": {
+  "headline": "Woowon Development amends KRW 67.9bn Yeongdong-daero underground complex supply contract, extending period to Mar 31, 2027",
+  "what_happened": "Woowon Development Co., Ltd. filed a corrected report on a single supply contract for the Yeongdong-daero underground complex development (Section 3) in Gangnam-gu, Seoul, with Hyundai E&C Co., Ltd. as counterparty. The correction changes the contract period end date from Dec 31, 2026 to Mar 31, 2027, and the reason stated is a change in contract period. The contract, which was signed on Aug 31, 2023, has a confirmed amount of KRW 67.9bn excluding VAT, equal to 26.88% of the company's recent revenue as stated in the filing.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 67.9bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "26.88%"
+   },
+   {
+    "label": "Recent revenue (Dec 31, 2023 consolidated)",
+    "value": "KRW 252.5bn"
+   },
+   {
+    "label": "Original contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Amended contract end date",
+    "value": "Mar 31, 2027"
+   }
+  ],
+  "why_it_matters": "In Korea, supply contract disclosures and corrections generally inform shareholders of changes to a company's significant contracts, including amounts, counterparties and timing, which can be relevant to understanding the company's order backlog and revenue visibility. Contract period extensions are typically disclosed so that investors can track changes in expected project timelines.",
+  "company_short": "Woowon Development"
+ }
+}

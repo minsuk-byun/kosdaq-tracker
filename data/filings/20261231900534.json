@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900534",
+ "rcept_dt": "20261231",
+ "corp_code": "01211232",
+ "corp_name": "코윈로보틱스",
+ "corp_name_eng": "COWIN ROBOTICS Co., Ltd",
+ "stock_code": "282880",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900534",
+ "summary": {
+  "headline": "COWIN ROBOTICS amends KRW 32.7bn battery-line automation supply contract, extends term to Feb 28, 2027",
+  "what_happened": "COWIN ROBOTICS filed a corrected disclosure on Dec 31, 2026 for its supply contract for a secondary battery process automation system (Phase 2). The correction extends the contract period end date from Dec 31, 2026 to Feb 28, 2027, citing a change in the contract period. The contract, signed Dec 24, 2023 with a global large enterprise, is a confirmed (non-conditional) contract worth KRW 32.7bn, equal to 16.26% of the company's recent revenue.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract value",
+    "value": "KRW 32.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "16.26%"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 201.2bn"
+   },
+   {
+    "label": "Contract period end (corrected)",
+    "value": "Feb 28, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract value in foreign currency",
+    "value": "USD 25,089,038"
+   }
+  ],
+  "why_it_matters": "Corrections that extend a supply contract's period are typically administrative or schedule-related and usually indicate a change in project timing rather than in the contract's value. For shareholders in Korea, such filings are generally read as updates to the timing of expected revenue recognition.",
+  "company_short": "COWIN Robotics"
+ }
+}

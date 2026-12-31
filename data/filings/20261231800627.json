@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800627",
+ "rcept_dt": "20261231",
+ "corp_code": "00152880",
+ "corp_name": "코오롱글로벌",
+ "corp_name_eng": "KolonGlobalCorporation CO.,LTD",
+ "stock_code": "003070",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800627",
+ "summary": {
+  "headline": "KolonGlobal amends KRW 125.6bn road construction contract; contract period revised",
+  "what_happened": "KolonGlobal Corporation filed a corrected disclosure on Dec 31, 2026 for its single supply contract (construction, Gangjin–Gwangju section of Expressway No. 255, Section 4), amending the contract period. The filing states construction started on Aug 30, 2017, with a construction period of about 2,100 days from the actual start date, and that the company is still negotiating the construction period with the client, Korea Expressway Corporation, and will re-disclose once it is confirmed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT, company share)",
+    "value": "KRW 125.6bn"
+   },
+   {
+    "label": "Recent revenue (end-2016, consolidated)",
+    "value": "KRW 3,185.1bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "3.94%"
+   },
+   {
+    "label": "Construction start date",
+    "value": "Aug 30, 2017"
+   },
+   {
+    "label": "Construction period",
+    "value": "About 2,100 days from actual start"
+   }
+  ],
+  "why_it_matters": "For Korean-listed construction firms, a contract amendment of this kind typically signals changes to the timing of revenue recognition and that the client and contractor are still aligning on schedule terms, which can affect expected project cash flows. Amounts and periods in such filings are often subject to change as construction progresses.",
+  "company_short": "KolonGlobal"
+ }
+}

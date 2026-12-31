@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800345",
+ "rcept_dt": "20261231",
+ "corp_code": "00115977",
+ "corp_name": "아이에스동서",
+ "corp_name_eng": "IS DONGSEO CO., LTD.",
+ "stock_code": "010780",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800345",
+ "summary": {
+  "headline": "IS Dongseo amends Yongin Cluster construction contract worth KRW 31.3bn, period extended to Feb 2027",
+  "what_happened": "IS Dongseo filed a corrected disclosure for a construction contract (Yongin Cluster Phase 1 IBL FAB_PC construction-2) with SK Ecoplant Co., Ltd., located in Yongin, Gyeonggi-do. The correction reflects an extension of the contract period, with the end date changed from Dec 31, 2026 to Feb 28, 2027, and the company states that the change agreement had not yet been finally executed at the time of filing due to pending internal approval and e-contract procedures on the counterparty's side.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 31.35bn"
+   },
+   {
+    "label": "Contract period start",
+    "value": "Feb 10, 2025"
+   },
+   {
+    "label": "Contract period end (revised, expected)",
+    "value": "Feb 28, 2027"
+   },
+   {
+    "label": "Recent revenue (FY2025 consolidated)",
+    "value": "KRW 1.23tn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "2.54%"
+   }
+  ],
+  "why_it_matters": "Supply or construction contracts disclosed by Korean listed companies are typically reported when they exceed a materiality threshold relative to recent revenue, and corrections to contract terms such as period extensions are usually filed so shareholders can track changes to expected project timing and value. Such filings generally give investors information on the scale and timing of a company's order backlog rather than an assessment of its share price.",
+  "company_short": "IS Dongseo"
+ }
+}

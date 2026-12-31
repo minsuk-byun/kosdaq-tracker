@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900141",
+ "rcept_dt": "20261231",
+ "corp_code": "01344831",
+ "corp_name": "딥노이드",
+ "corp_name_eng": "DEEPNOID Inc.",
+ "stock_code": "315640",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900141",
+ "summary": {
+  "headline": "DEEPNOID amends supply contract with Woosin Systems; contract value cut to KRW 3bn",
+  "what_happened": "DEEPNOID Inc. filed a corrected disclosure for its single supply contract for 2차전지 VISION SYSTEM program development and supply, signed with Woosin Systems on May 23, 2025. The amendment reflects a change in the scope of services, which reduced the confirmed contract amount from KRW 4bn to KRW 3bn. The contract period runs from May 23, 2025 to Dec 31, 2026, with delivery in Korea and the United States.",
+  "key_numbers": [
+   {
+    "label": "Corrected confirmed contract amount",
+    "value": "KRW 3bn (previously KRW 4bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "27.66% (previously 36.88%)"
+   },
+   {
+    "label": "Counterparty's recent revenue",
+    "value": "KRW 563.6bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "May 23, 2025 to Dec 31, 2026"
+   },
+   {
+    "label": "Recent revenue used as denominator",
+    "value": "KRW 10.85bn"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to major supply contracts typically reflect changes in scope, pricing, or timing that alter the value previously disclosed to investors, so they are used to update the expected revenue from the contract. Such amendments are generally read as a revision to previously announced figures rather than a new order.",
+  "company_short": "DEEPNOID"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900023",
+ "rcept_dt": "20261231",
+ "corp_code": "01293485",
+ "corp_name": "제닉스로보틱스",
+ "corp_name_eng": "ZENIX ROBOTICS CO.,LTD",
+ "stock_code": "381620",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900023",
+ "summary": {
+  "headline": "Zenix Robotics signs KRW 3.01bn AMR supply contract for Vietnam ESS transport robots",
+  "what_happened": "Zenix Robotics signed a single supply contract on Apr 29, 2026 to deliver and install high-load AMRs for ESS transport, with the counterparty Cowin Robotics Co., Ltd. The contract covers sales in Vietnam, runs from Apr 28, 2026 to Dec 31, 2026, and is a fixed-amount contract (excluding VAT) to be produced via outsourced manufacturing. This correction discloses the counterparty and sales region, which had previously been withheld under a disclosure deferral.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 3.01bn"
+   },
+   {
+    "label": "Ratio to recent revenue",
+    "value": "13.28% of KRW 22.67bn (2025 consolidated revenue)"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 154.7bn (2025 consolidated)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 28, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 40% first interim, 20% second interim, 10% balance"
+   }
+  ],
+  "why_it_matters": "In Korea, single supply contracts are disclosed when they exceed a materiality threshold relative to revenue, and corrections like this one reveal previously withheld details such as counterparty and region. Such filings generally give shareholders information on the scale and terms of a company's order pipeline, though the impact on future results depends on execution and other factors not covered here.",
+  "company_short": "Zenix Robotics"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800558",
+ "rcept_dt": "20261231",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+ "summary": {
+  "headline": "Dongbu Corporation signs KRW 193.4bn construction contract for Toegyewon 4th-district redevelopment",
+  "what_happened": "Dongbu Corporation signed a construction contract (공사도급계약) on Dec 30, 2026 for the Toegyewon 4th-district redevelopment project in Namyangju, Gyeonggi-do, with Daeshin Asset Trust Co., Ltd., the project implementer under a trust-based redevelopment scheme. The company had been selected as the construction contractor in September 2026, and the contract covers 100% of the project.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 193.37bn"
+   },
+   {
+    "label": "Share of latest revenue (FY2025 consolidated)",
+    "value": "11.00%"
+   },
+   {
+    "label": "Latest revenue (FY2025 consolidated)",
+    "value": "KRW 1.76tn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 30, 2026 start; 42 months from actual construction start"
+   },
+   {
+    "label": "Payment terms",
+    "value": "Up to 90% of contract amount paid on progress; balance paid from sales proceeds"
+   }
+  ],
+  "why_it_matters": "Large construction contract disclosures in Korea typically show the size of a company's new order backlog relative to its revenue, and they can indicate future construction revenue if the project proceeds as planned. The filing notes that the contract amount and period may change depending on project progress or conditions in the construction contract.",
+  "company_short": "Dongbu Corporation"
+ }
+}

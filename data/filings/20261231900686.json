@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900686",
+ "rcept_dt": "20261231",
+ "corp_code": "01179866",
+ "corp_name": "에스지헬스케어",
+ "corp_name_eng": "SGHEALTHCARE CO.,LTD.",
+ "stock_code": "398120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900686",
+ "summary": {
+  "headline": "SGHealthcare signs KRW 12.56bn medical equipment supply deal for Uzbekistan",
+  "what_happened": "SGHealthcare Co., Ltd. disclosed a single supply contract for medical equipment with a domestic Korean medical device company as counterparty, with supply to Uzbekistan. The contract was signed on Jun 18, 2025 and runs until Dec 31, 2026, with the end date subject to change by agreement between the parties. This filing is a correction, made to add evidence of contractual performance and to update the disclosure-deferral details at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 12.56bn"
+   },
+   {
+    "label": "Recent revenue (FY2024, consolidated)",
+    "value": "KRW 16.10bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "78%"
+   },
+   {
+    "label": "Contract signed",
+    "value": "Jun 18, 2025"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the size of a company's large orders relative to its recent revenue, which helps shareholders gauge the scale of new business. Corrections and deferrals of counterparty details are common when confidentiality is requested, and the end date may change.",
+  "company_short": "SGHealthcare"
+ }
+}

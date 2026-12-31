@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900632",
+ "rcept_dt": "20261231",
+ "corp_code": "00366942",
+ "corp_name": "미코",
+ "corp_name_eng": "MiCo Ltd.",
+ "stock_code": "059090",
+ "corp_cls": "K",
+ "report_nm": "타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900632",
+ "summary": {
+  "headline": "MiCo to acquire 122,400 shares of Hyundai Power Systems for KRW 45.3bn in cash",
+  "what_happened": "MiCo Ltd. decided on Dec 31, 2026 to acquire 122,400 shares of Hyundai Heavy Industries Power Systems Co., Ltd., a consolidated subsidiary, for KRW 45.3bn in cash, with the acquisition scheduled for Dec 31, 2026. After the acquisition, MiCo will hold 666,709 shares, a 66.67% stake. The filing states the acquisition was completed through payment of the purchase price and account transfer, and that MiCo holds a call option until Dec 31, 2027 to buy some or all of the remaining shares held by the seller.",
+  "key_numbers": [
+   {
+    "label": "Shares acquired",
+    "value": "122,400"
+   },
+   {
+    "label": "Acquisition amount",
+    "value": "KRW 45.3bn"
+   },
+   {
+    "label": "Stake after acquisition",
+    "value": "66.67% (666,709 shares)"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "6.17%"
+   },
+   {
+    "label": "Acquisition as % of total assets",
+    "value": "2.00%"
+   }
+  ],
+  "why_it_matters": "Filings of this type, where a listed company acquires additional shares in a subsidiary or other company, generally indicate a change in its ownership stake and can affect the consolidated financial position and control of the investee. Shareholders typically review such filings for the size of the investment relative to the company's equity and assets.",
+  "company_short": "MiCo"
+ }
+}

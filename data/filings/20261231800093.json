@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800093",
+ "rcept_dt": "20261231",
+ "corp_code": "00178754",
+ "corp_name": "동아지질",
+ "corp_name_eng": "Dong-Ah Geological Engineering Company LTD.",
+ "stock_code": "028100",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800093",
+ "summary": {
+  "headline": "Dong-Ah Geological Engineering: KRW 105.3bn Busan–Masan rail tunnel contract amendment filed",
+  "what_happened": "Dong-Ah Geological Engineering filed a corrected disclosure for a supply contract (civil works) for Phase 2 (Shield TBM tunnel works) of the Busan–Masan double-track railway private investment project, with counterparty SK Ecoplant Co., Ltd., located in Daejeo-dong, Gangseo-gu, Busan. The filing corrects the contract period, and the company states that the contract amount and period are under negotiation with the counterparty and may change as construction progresses, with a re-disclosure planned once agreement is reached. The contract was signed on May 11, 2015, with the contract amount stated as KRW 105.3bn (VAT included), equal to 34.5% of the most recent revenue of KRW 305.7bn.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT incl.)",
+    "value": "KRW 105.3bn"
+   },
+   {
+    "label": "Most recent revenue (2014 consolidated)",
+    "value": "KRW 305.7bn"
+   },
+   {
+    "label": "Contract amount as % of revenue",
+    "value": "34.5%"
+   },
+   {
+    "label": "Contract signing / start date",
+    "value": "May 11, 2015"
+   },
+   {
+    "label": "Filing correction date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "A correction to a major supply contract filing typically signals that the contract amount or period has changed or is being renegotiated, which can affect the expected revenue and timing reflected in the company's disclosures. Shareholders generally look to such filings to update their understanding of a company's order backlog and the status of its project pipeline.",
+  "company_short": "Dong-Ah Geological Engineering"
+ }
+}

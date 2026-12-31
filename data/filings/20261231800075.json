@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800075",
+ "rcept_dt": "20261231",
+ "corp_code": "00107066",
+ "corp_name": "남광토건",
+ "corp_name_eng": "NAMKWANG ENGINEERING & CONSTRUCTION CO.,LTD",
+ "stock_code": "001260",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800075",
+ "summary": {
+  "headline": "Namkwang E&C corrects 2021 KRW 31.4bn public housing contract; completion deadline reached Dec 31, 2026",
+  "what_happened": "Namkwang Engineering & Construction filed a corrected disclosure for its supply contract signed Dec 30, 2021 for the Chungbuk Innovation B-5BL and Goyang Jangdo A-6BL combined private-participation public housing project with Korea Land & Housing Corporation. The correction was made because the contract's completion deadline (Dec 31, 2026) has arrived, and the company says it is negotiating a construction deadline extension with the client and will file a further correction if a change contract is signed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (company share, incl. VAT)",
+    "value": "KRW 31,377,960,000 (KRW 31.4bn)"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 261,483,000,000 (KRW 261.5bn)"
+   },
+   {
+    "label": "Company share of contract",
+    "value": "12%"
+   },
+   {
+    "label": "Share of latest revenue (based on 2020 year-end consolidated statements)",
+    "value": "13.19%"
+   },
+   {
+    "label": "Contract end date stated in correction",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea typically indicate a change to previously disclosed contract terms, such as a schedule or completion date, which can affect the timing of revenue recognition for construction firms. Investors generally look to such corrections and any follow-up change contracts for updates on project timing and amounts.",
+  "company_short": "Namkwang E&C"
+ }
+}

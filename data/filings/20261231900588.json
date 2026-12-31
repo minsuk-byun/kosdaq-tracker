@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900588",
+ "rcept_dt": "20261231",
+ "corp_code": "01360875",
+ "corp_name": "탑머티리얼",
+ "corp_name_eng": "TOP MATERIAL Co., Ltd",
+ "stock_code": "360070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900588",
+ "summary": {
+  "headline": "TOP MATERIAL amends supply contract: closed at 36% fulfilment, KRW 24.9bn collected of KRW 69.3bn",
+  "what_happened": "TOP MATERIAL Co., Ltd filed a corrected disclosure on Dec 31, 2026 for its single supply contract with Grohmann Automation Trading EOOD for battery system engineering, which ended with a 36.00% fulfilment rate. The company restated the contract amount to the sum actually received upon expiry of the contract period, and states that it is pursuing legal action, including lawsuits, to recover outstanding receivables.",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 69.26bn"
+   },
+   {
+    "label": "Amount actually received (restated)",
+    "value": "KRW 24.93bn"
+   },
+   {
+    "label": "Fulfilment rate at contract end",
+    "value": "36.00%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 7, 2023 to Dec 31, 2026"
+   },
+   {
+    "label": "Reported sales ratio (vs. 2021 revenue)",
+    "value": "78.15%"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings generally signal that the amount previously disclosed differs from the amount ultimately realised, which can affect how investors assess the expected revenue from a contract. Where a company reports legal action to recover unpaid receivables, shareholders may look to such disclosures for information on collection risk and possible impacts on future financial results.",
+  "company_short": "TOP MATERIAL"
+ }
+}

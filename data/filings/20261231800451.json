@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800451",
+ "rcept_dt": "20261231",
+ "corp_code": "00130091",
+ "corp_name": "샘표",
+ "corp_name_eng": "SEMPIO COMPANY",
+ "stock_code": "007540",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800451",
+ "summary": {
+  "headline": "Sempio Food to absorb parent Sempio Co. in merger; share exchange ratio 1 : 2.0881235",
+  "what_happened": "Sempio Food Co., Ltd. (surviving company) will absorb Sempio Co., Ltd. (dissolving company) through a merger approved by the board on Oct 30, 2026, with a share exchange ratio of 1 : 2.0881235. The merger is scheduled to take effect on Mar 1, 2027, subject to shareholder approval at a meeting planned for Jan 22, 2027, and the surviving company plans to cancel the treasury shares it receives from the merger.",
+  "key_numbers": [
+   {
+    "label": "Share exchange ratio (Sempio Food : Sempio Co.)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "Planned new shares to be issued to dissolving company shareholders",
+    "value": "4,208,546 shares"
+   },
+   {
+    "label": "Expected largest shareholder stake after merger (after cancellation)",
+    "value": "31.51%"
+   },
+   {
+    "label": "Expected appraisal (share purchase claim) price per share",
+    "value": "KRW 29,797"
+   },
+   {
+    "label": "Threshold for merger termination due to appraisal claims",
+    "value": "KRW 60bn"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger filing like this typically sets out the terms under which shareholders of the merging companies receive shares in the surviving company, along with timelines for shareholder votes and any share purchase claim rights for dissenting shareholders. Such mergers can change ownership structure and share counts, and are subject to shareholder approval and creditor objection periods.",
+  "company_short": "Sempio"
+ }
+}

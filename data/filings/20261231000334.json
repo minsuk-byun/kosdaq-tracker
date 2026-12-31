@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231000334",
+ "rcept_dt": "20261231",
+ "corp_code": "01167056",
+ "corp_name": "샘표식품",
+ "corp_name_eng": "SEMPIO FOODS COMPANY",
+ "stock_code": "248170",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000334",
+ "summary": {
+  "headline": "Sempio Foods to absorb Sempio Company in merger; exchange ratio 1 : 2.0881235",
+  "what_happened": "Sempio Foods Co. (surviving company) will absorb Sempio Co. (dissolving company), with the merger agreement dated Oct 30, 2026 and the planned merger date Mar 1, 2027. Sempio Co. shareholders will receive new Sempio Foods common shares at a ratio of 1 : 2.0881235 (Sempio Foods : Sempio Co.), with approximately 4,208,546 new shares planned to be issued, and the filing lists a dissenting-shareholder share purchase price of KRW 29,797.",
+  "key_numbers": [
+   {
+    "label": "Exchange ratio (Sempio Foods : Sempio Co.)",
+    "value": "1 : 2.0881235"
+   },
+   {
+    "label": "New shares to be issued (planned)",
+    "value": "4,208,546 common shares"
+   },
+   {
+    "label": "Expected post-merger stake of largest shareholder Park Jin-sun",
+    "value": "31.51%"
+   },
+   {
+    "label": "Share purchase price for dissenting shareholders",
+    "value": "KRW 29,797"
+   },
+   {
+    "label": "Combined appraisal-based valuation: surviving company / dissolving company",
+    "value": "KRW 96.13bn / KRW 88.59bn"
+   }
+  ],
+  "why_it_matters": "In Korea, merger filings of this type typically set out the exchange ratio, share issuance, and shareholder rights such as the right to demand share purchase from dissenting shareholders, which affect how holdings are converted and whether cash is paid out. Shareholders usually need to watch the shareholder vote, deadlines for dissent notices and purchase claims, and any conditions under which the merger agreement could be terminated.",
+  "company_short": "Sempio Foods"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900030",
+ "rcept_dt": "20261231",
+ "corp_code": "00362122",
+ "corp_name": "나래나노텍",
+ "corp_name_eng": "NARAE NANOTECH CORPORATION",
+ "stock_code": "137080",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900030",
+ "summary": {
+  "headline": "Narae Nanotech signs KRW 12.1bn battery-line equipment supply contract with SK Inc.",
+  "what_happened": "Narae Nanotech Corporation disclosed a single supply contract to supply equipment for secondary battery production lines to SK Inc., with a fixed contract amount of KRW 12.1bn. The contract period runs from Feb 20, 2024 to Dec 31, 2026, and the end date may change by agreement between the parties because it reflects the equipment delivery date in the contract. This filing is a correction made because the disclosure deferral period expired, which lifted the deferral on the counterparty's name.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 12.1bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "13.7%"
+   },
+   {
+    "label": "Recent revenue (2022, consolidated)",
+    "value": "KRW 88.04bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Feb 20, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance payment, 60% interim payment, 10% balance"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed in Korea show the size of a company's order backlog and the share of revenue they represent, which can help shareholders gauge future sales. Contract terms such as advance payments and delivery schedules, and any changes to them, are typically watched for their effect on cash flow and revenue timing.",
+  "company_short": "Narae Nanotech"
+ }
+}

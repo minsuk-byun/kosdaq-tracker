@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900414",
+ "rcept_dt": "20261231",
+ "corp_code": "00347716",
+ "corp_name": "중앙첨단소재",
+ "corp_name_eng": "JOONGANG ADVANCED MATERIALS Co., Ltd",
+ "stock_code": "051980",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900414",
+ "summary": {
+  "headline": "JOONGANG ADVANCED MATERIALS signs KRW 8.9bn supply contract for GTX-C train PA systems",
+  "what_happened": "JOONGANG ADVANCED MATERIALS Co., Ltd filed a corrected disclosure of a single supply contract to manufacture integrated broadcasting systems for 168 electric railcars on the GTX-C line, with a contract date of Dec 31, 2026. The contract is with MAINTRANS Co., Ltd, a domestic counterparty, and runs from Dec 31, 2026 to Jul 30, 2032. The correction was made to remove an erroneous reference to a GTX-B line entry, which the filing describes as a clerical error.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 8.9bn (8,897,659,000 won)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "44.92%"
+   },
+   {
+    "label": "Latest revenue (2025, IFRS, consolidated)",
+    "value": "KRW 19.8bn (19,809,151,653 won)"
+   },
+   {
+    "label": "Counterparty latest revenue (2025)",
+    "value": "KRW 87.0bn (87,021,160,008 won)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2026 to Jul 30, 2032"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed under Korean exchange rules show the size of a company's order relative to its recent revenue, and corrected filings are typically issued to fix errors in previously published details. Contract amounts and terms may change as projects progress, according to the filing.",
+  "company_short": "JOONGANG Advanced Materials"
+ }
+}

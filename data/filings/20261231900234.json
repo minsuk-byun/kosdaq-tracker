@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900234",
+ "rcept_dt": "20261231",
+ "corp_code": "00867098",
+ "corp_name": "티로보틱스",
+ "corp_name_eng": "T-Robotics co., Ltd.",
+ "stock_code": "117730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900234",
+ "summary": {
+  "headline": "T-Robotics signs KRW 16.65bn supply contract for battery production logistics automation",
+  "what_happened": "T-Robotics Co., Ltd. disclosed a single supply contract for a logistics automation system for secondary battery production lines, with a fixed contract amount of KRW 16.65bn (USD 12,452,115). The contract period runs from Apr 28, 2023 to Dec 31, 2026, and the contract date (electronic signing completed) is Apr 27, 2023. The company is continuing to withhold detailed counterparty information at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 16.65bn (USD 12,452,115)"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "29.35% (of KRW 56.73bn, 2022 year-end consolidated revenue)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 28, 2023 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Apr 27, 2023"
+   },
+   {
+    "label": "Payment terms",
+    "value": "30% advance, 60% interim, 10% balance"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea typically inform shareholders of a material order relative to the company's recent revenue, which can indicate the scale of its business backlog. Disclosures of this kind are generally required when a contract exceeds a set share of revenue, and continued confidentiality on counterparty details is a common practice where the counterparty requests it.",
+  "company_short": "T-Robotics"
+ }
+}

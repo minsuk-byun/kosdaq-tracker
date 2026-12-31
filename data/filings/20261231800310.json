@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231800310",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800310",
+ "summary": {
+  "headline": "Samho Development amends Yongin Cluster 1 construction contract; end date moved to Mar 31, 2027; KRW 30.4bn value",
+  "what_happened": "Samho Development filed a corrected disclosure for its Yongin Cluster 1 construction supply contract, with SK Ecoplant Co., Ltd. as the counterparty, located in Yongin-si, Gyeonggi-do. The correction changes the contract end date from Dec 31, 2026 to Mar 31, 2027, due to a design change, and the company notes that contract amount and construction period may change during construction.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 30.4bn"
+   },
+   {
+    "label": "Contract end date (revised)",
+    "value": "Mar 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 27, 2025"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "7.58% (latest revenue KRW 401.8bn, FY2024 consolidated)"
+   }
+  ],
+  "why_it_matters": "In Korea, supply or construction contract disclosures of this kind typically inform shareholders about the size of a company's order backlog relative to its recent revenue, and corrections to contract terms such as schedules can signal changes in project timing. Amounts and periods are often subject to change as work progresses.",
+  "company_short": "Samho Development"
+ }
+}

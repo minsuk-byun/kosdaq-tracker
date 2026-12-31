@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900598",
+ "rcept_dt": "20261231",
+ "corp_code": "01360875",
+ "corp_name": "탑머티리얼",
+ "corp_name_eng": "TOP MATERIAL Co., Ltd",
+ "stock_code": "360070",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900598",
+ "summary": {
+  "headline": "TOP MATERIAL ends KRW 69.6bn overseas battery plant contract at 62.8% completion",
+  "what_happened": "TOP MATERIAL Co., Ltd filed a corrected disclosure stating that its single supply contract for battery plant construction services with Prime Batteries Technology S.R.L. has ended, with a 62.80% completion rate. The original contract amount was KRW 69.56bn (EUR 50m), and the confirmed amount completed through the contract end date (Dec 31, 2026) is KRW 43.68bn (EUR 31.4m).",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 69.56bn (EUR 50m)"
+   },
+   {
+    "label": "Confirmed amount completed",
+    "value": "KRW 43.68bn (EUR 31.4m)"
+   },
+   {
+    "label": "Completion rate",
+    "value": "62.80%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 8, 2023 to Dec 31, 2026"
+   },
+   {
+    "label": "Reference exchange rate",
+    "value": "KRW 1,391.21 per EUR (Jun 8 base rate)"
+   }
+  ],
+  "why_it_matters": "In Korea, corrected filings on major supply contracts typically report changes to contract value or completion status, which can indicate revisions to expected revenue from a given project. Shareholders usually review these to understand how much of a disclosed contract was actually delivered and whether the company's revenue expectations were revised.",
+  "company_short": "TOP MATERIAL"
+ }
+}

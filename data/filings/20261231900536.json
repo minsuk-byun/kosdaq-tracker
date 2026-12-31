@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900536",
+ "rcept_dt": "20261231",
+ "corp_code": "00378363",
+ "corp_name": "3S",
+ "corp_name_eng": "3S KOREA CO., LTD",
+ "stock_code": "060310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900536",
+ "summary": {
+  "headline": "3S Korea corrects supply contract value to KRW 1.28bn for auto and battery logistics equipment",
+  "what_happened": "3S Korea Co., Ltd. filed a corrected disclosure on Dec 31, 2026 for a single supply contract for automotive and secondary battery logistics equipment, with the confirmed contract amount revised from KRW 2.34bn to KRW 1.28bn. The company said the change reflects the amount actually received, because part of the original amount was cancelled after a higher-level client defaulted and another part remains in a criminal complaint and civil lawsuit against the former counterparty, Crotec Co., Ltd., with the outcome and collection uncertain; the contract was transferred to Woosin EMC Co., Ltd. on Dec 3, 2024.",
+  "key_numbers": [
+   {
+    "label": "Corrected confirmed contract amount",
+    "value": "KRW 1.28bn (previously KRW 2.34bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 23, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.1%"
+   },
+   {
+    "label": "Amount cancelled after higher-level client default",
+    "value": "KRW 852m"
+   },
+   {
+    "label": "Amount in disputed collection with former counterparty",
+    "value": "KRW 1.065bn"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts in Korean filings typically indicate that expected contract revenue has changed, which can affect a company's disclosed order backlog and revenue expectations for shareholders. Disputes or defaults over contract receivables are generally disclosed so investors can gauge the potential for write-downs or collection risk.",
+  "company_short": "3S Korea"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231000184",
+ "rcept_dt": "20261231",
+ "corp_code": "00176835",
+ "corp_name": "NH농우바이오",
+ "corp_name_eng": "NH NONGWOOBIO CO., LTD.",
+ "stock_code": "054050",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(영업양수결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000184",
+ "summary": {
+  "headline": "NH Nongwoobio to acquire NH Nonghyup Seed Center business from NH Nonghyup Economic Holdings for KRW 37.17bn",
+  "what_happened": "NH Nongwoobio's board approved on Sep 29, 2026 the acquisition of the Nonghyup Seed Center business from NH Nonghyup Economic Holdings, which is the company's largest shareholder, with an amended total consideration of KRW 37.17bn. The transaction is subject to a shareholder special resolution at an extraordinary meeting scheduled for Nov 6, 2026, and the filing notes that dissenting shareholders may request share purchases at an expected price of KRW 7,332.",
+  "key_numbers": [
+   {
+    "label": "Total acquisition consideration (amended)",
+    "value": "KRW 37.17bn"
+   },
+   {
+    "label": "Consideration paid at closing (Dec 1, 2026)",
+    "value": "KRW 36.74bn"
+   },
+   {
+    "label": "Settlement adjustment (Dec 31, 2026)",
+    "value": "KRW 422m"
+   },
+   {
+    "label": "Expected share purchase price for dissenting shareholders",
+    "value": "KRW 7,332 per share"
+   },
+   {
+    "label": "Extraordinary shareholder meeting date",
+    "value": "Nov 6, 2026"
+   }
+  ],
+  "why_it_matters": "Business transfer filings like this generally indicate that a company is acquiring an existing operating unit, which can change its revenue base and require shareholder approval. Shareholders in Korea typically have appraisal rights in such deals, allowing dissenting holders to request a buyback at a price set under statutory formulas, with the transaction failing if the special resolution is not obtained.",
+  "company_short": "NH Nongwoobio"
+ }
+}

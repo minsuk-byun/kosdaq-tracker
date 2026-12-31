@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231800361",
+ "rcept_dt": "20261231",
+ "corp_code": "00102618",
+ "corp_name": "계양전기",
+ "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+ "stock_code": "012200",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800361",
+ "summary": {
+  "headline": "Keyang Electric: subsidiary rights offering with KRW 3bn purpose; payment date extended to Dec 31, 2027",
+  "what_happened": "Keyang Electric Machinery's subsidiary, Keyang Electric (Suzhou) Co., Ltd., made a corrected disclosure on a rights offering decision, changing the payment date from Dec 31, 2026 to Dec 31, 2027 due to a change in the schedule for an in-kind contribution (machinery equipment) by the parent company. The filing states the board decision was made on Dec 16, 2025, and the funding purpose includes KRW 3bn in other funds.",
+  "key_numbers": [
+   {
+    "label": "Payment date (corrected)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Funding purpose: other funds",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Subsidiary total assets",
+    "value": "KRW 18.92bn (as of end-2024)"
+   },
+   {
+    "label": "Subsidiary assets vs. consolidated assets",
+    "value": "9.82% of parent's consolidated assets (KRW 192.75bn)"
+   }
+  ],
+  "why_it_matters": "In Korea, rights offerings and related filings at a subsidiary level generally signal capital being injected to fund the subsidiary's operations or investments, and changes to payment dates can shift when that funding is expected to take effect. Shareholders typically look at these filings to understand the timing and purpose of capital flows within a corporate group.",
+  "company_short": "Keyang Electric"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231900282",
+ "rcept_dt": "20261231",
+ "corp_code": "01358463",
+ "corp_name": "현대무벡스",
+ "corp_name_eng": "HYUNDAI MOVEX Co., Ltd.",
+ "stock_code": "319400",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900282",
+ "summary": {
+  "headline": "HYUNDAI MOVEX corrects supply contract disclosure; KRW 77.7bn battery-pack automation deal completed",
+  "what_happened": "HYUNDAI MOVEX filed a correction to its earlier supply contract disclosure, which it made after the contract was completed and the disclosure hold was lifted. The contract covers logistics automation equipment for an ESS module pack manufacturing process, with a total contract value of KRW 77.7bn (excluding VAT), and the counterparties are two subsidiaries of the same parent company, Peopleworks America, Inc. (Arizona) and Peopleworks IL, LLC (Illinois). The filing states that construction is complete and that about 90% of the total contract amount has been received, with the remaining balance billed.",
+  "key_numbers": [
+   {
+    "label": "Total contract value (excl. VAT)",
+    "value": "KRW 77.7bn"
+   },
+   {
+    "label": "Arizona portion (Peopleworks America, Inc.)",
+    "value": "KRW 19.0bn"
+   },
+   {
+    "label": "Illinois portion (Peopleworks IL, LLC)",
+    "value": "KRW 58.7bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "29.00%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Oct 16, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment received",
+    "value": "About 90% of total contract amount"
+   }
+  ],
+  "why_it_matters": "Supply contract filings in Korea report the size of a contract relative to a company's recent revenue and any changes to its terms, which helps shareholders gauge how significant a single order is to the business. Corrections like this one usually update counterparty details, contract scope, or status after a disclosure hold has ended.",
+  "company_short": "HYUNDAI MOVEX"
+ }
+}

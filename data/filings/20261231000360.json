@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231000360",
+ "rcept_dt": "20261231",
+ "corp_code": "00125974",
+ "corp_name": "삼부토건",
+ "corp_name_eng": "SAMBU CONSTRUCTION CO.,LTD",
+ "stock_code": "001470",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000360",
+ "summary": {
+  "headline": "Sambu Construction to issue KRW 5bn convertible bonds to Golden Key Investment Fund (Dec 23, 2026)",
+  "what_happened": "On Dec 23, 2026, Sambu Construction's board resolved to issue its 74th private convertible bonds with a total face value of KRW 5bn, placed with Golden Key Investment Fund, with the stated purpose of operating funds for post-restructuring cost and operating expenses. The bonds carry a 3.0% coupon, mature on Jan 22, 2030, and are convertible into common shares at KRW 1,000 per share, with the payment date amended in this correction to Jan 22, 2027 from Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Total face value of bonds",
+    "value": "KRW 5bn"
+   },
+   {
+    "label": "Coupon / maturity redemption yield",
+    "value": "3.0% coupon; 4.0% maturity yield"
+   },
+   {
+    "label": "Initial conversion price",
+    "value": "KRW 1,000 per share"
+   },
+   {
+    "label": "Shares issuable on conversion",
+    "value": "5,000,000 shares (12.77% of total shares)"
+   },
+   {
+    "label": "Payment date (as amended)",
+    "value": "Jan 22, 2027"
+   },
+   {
+    "label": "Maturity date",
+    "value": "Jan 22, 2030"
+   }
+  ],
+  "why_it_matters": "Convertible bond issuances of this type can dilute existing shareholders if bondholders convert into new shares, and their terms, such as conversion price adjustments and early redemption rights, determine how much dilution may occur. Shareholders typically review these terms and the stated use of proceeds when assessing the potential effect on their holdings.",
+  "company_short": "Sambu Construction"
+ }
+}

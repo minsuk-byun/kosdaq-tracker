@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900289",
+ "rcept_dt": "20261231",
+ "corp_code": "00688358",
+ "corp_name": "하이즈항공",
+ "corp_name_eng": "HIZEAERO Co.,Ltd.",
+ "stock_code": "221840",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900289",
+ "summary": {
+  "headline": "HIZEAERO revises SAMC & AVIC B737 parts supply deal to KRW 38.1bn after contract expiry",
+  "what_happened": "HIZEAERO Co.,Ltd. filed a corrected disclosure on Dec 31, 2026 revising the contract amount of its B737-MAX/B737-NG horizontal stabilizer parts supply agreement with SAMC & AVIC from KRW 51.6bn to KRW 38.1bn. The filing states the revision reflects the contract amount actually fulfilled by the contract's expiry on Dec 31, 2026, with the original amount in USD being USD 39,076,543.48 and the revised amount USD 28,841,956.71 at the Dec 1, 2022 exchange rate of KRW 1,320.10/USD. The company attributed the change to the prolonged COVID-19 downturn, B737 MAX operational suspension and delayed aircraft deliveries, and supply chain instability, which led the counterparty's orders to fall short of initial expectations.",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 51.58bn"
+   },
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 38.07bn"
+   },
+   {
+    "label": "Revised amount in USD",
+    "value": "USD 28,841,956.71"
+   },
+   {
+    "label": "Revised amount as % of 2021 consolidated revenue",
+    "value": "60.8%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 1, 2022 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Corrected supply-contract filings in Korea generally inform shareholders of changes to the value of previously disclosed major contracts, which can affect expectations about a company's order backlog and revenue visibility. Such revisions are typically made when contracts expire or counterparty order volumes differ from original estimates.",
+  "company_short": "HIZEAERO"
+ }
+}

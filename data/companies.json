@@ -7998,5 +7998,125 @@
   "est_dt": "19790515",
   "hm_url": "www.hanex.co.kr",
   "induty_code": "49301"
+ },
+ "01307335": {
+  "corp_name": "(주)나인앤컴퍼니",
+  "corp_name_eng": "Nine & Company Inc.",
+  "stock_code": "366030",
+  "corp_cls": "K",
+  "ceo_nm": "이기운",
+  "est_dt": "20061102",
+  "hm_url": "www.09women.net",
+  "induty_code": "144"
+ },
+ "01179866": {
+  "corp_name": "(주)에스지헬스케어",
+  "corp_name_eng": "SGHEALTHCARE CO.,LTD.",
+  "stock_code": "398120",
+  "corp_cls": "K",
+  "ceo_nm": "김정수",
+  "est_dt": "20090717",
+  "hm_url": "sghealthcare.com/",
+  "induty_code": "27111"
+ },
+ "00896753": {
+  "corp_name": "(주)에코글로우",
+  "corp_name_eng": "EcoGlow Co., Ltd.",
+  "stock_code": "159910",
+  "corp_cls": "K",
+  "ceo_nm": "송호길",
+  "est_dt": "20060619",
+  "hm_url": "www.skinnskin.co.kr",
+  "induty_code": "204"
+ },
+ "00378363": {
+  "corp_name": "(주)삼에스코리아",
+  "corp_name_eng": "3S KOREA CO., LTD",
+  "stock_code": "060310",
+  "corp_cls": "K",
+  "ceo_nm": "정완영",
+  "est_dt": "19910128",
+  "hm_url": "www.3sref.com",
+  "induty_code": "272"
+ },
+ "01358463": {
+  "corp_name": "현대무벡스(주)",
+  "corp_name_eng": "HYUNDAI MOVEX Co., Ltd.",
+  "stock_code": "319400",
+  "corp_cls": "K",
+  "ceo_nm": "도익한",
+  "est_dt": "20190218",
+  "hm_url": "www.hyundaimovex.com/",
+  "induty_code": "291"
+ },
+ "00688358": {
+  "corp_name": "하이즈항공(주)",
+  "corp_name_eng": "HIZEAERO Co.,Ltd.",
+  "stock_code": "221840",
+  "corp_cls": "K",
+  "ceo_nm": "하상헌",
+  "est_dt": "20011116",
+  "hm_url": "www.hizeaero.com",
+  "induty_code": "313"
+ },
+ "01873272": {
+  "corp_name": "키움제11호기업인수목적 주식회사",
+  "corp_name_eng": "Kiwoom No.11 Special Purpose Acquisition Company",
+  "stock_code": "489480",
+  "corp_cls": "K",
+  "ceo_nm": "조선희",
+  "est_dt": "20240722",
+  "hm_url": "",
+  "induty_code": "66199"
+ },
+ "01344831": {
+  "corp_name": "주식회사 딥노이드",
+  "corp_name_eng": "DEEPNOID Inc.",
+  "stock_code": "315640",
+  "corp_cls": "K",
+  "ceo_nm": "최우식",
+  "est_dt": "20080204",
+  "hm_url": "www.deepnoid.com",
+  "induty_code": "582"
+ },
+ "01144569": {
+  "corp_name": "(주)피엔티 엠에스",
+  "corp_name_eng": "People & Technology Ms, Inc.",
+  "stock_code": "257370",
+  "corp_cls": "K",
+  "ceo_nm": "이규호, 오영현 (각자 대표)",
+  "est_dt": "20011015",
+  "hm_url": "www.ms-mc.co.kr",
+  "induty_code": "292"
+ },
+ "01236897": {
+  "corp_name": "제일약품(주)",
+  "corp_name_eng": "JEIL PHARMACEUTICAL CO.,LTD",
+  "stock_code": "271980",
+  "corp_cls": "Y",
+  "ceo_nm": "성석제, 한상철 (공동대표)",
+  "est_dt": "20170601",
+  "hm_url": "www.jeilpharm.co.kr",
+  "induty_code": "212"
+ },
+ "00119007": {
+  "corp_name": "무림피앤피(주)",
+  "corp_name_eng": "Moorim P&P CO.,LTD",
+  "stock_code": "009580",
+  "corp_cls": "Y",
+  "ceo_nm": "이도균",
+  "est_dt": "19740116",
+  "hm_url": "www.moorimpnp.co.kr",
+  "induty_code": "171"
+ },
+ "00115977": {
+  "corp_name": "아이에스동서(주)",
+  "corp_name_eng": "IS DONGSEO CO., LTD.",
+  "stock_code": "010780",
+  "corp_cls": "Y",
+  "ceo_nm": "배기문, 남병옥",
+  "est_dt": "19750901",
+  "hm_url": "www.isdongseo.co.kr",
+  "induty_code": "2332"
  }
 }

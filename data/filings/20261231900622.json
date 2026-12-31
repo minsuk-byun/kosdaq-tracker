@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900622",
+ "rcept_dt": "20261231",
+ "corp_code": "00360577",
+ "corp_name": "엑사이엔씨",
+ "corp_name_eng": "EXA E&C, Inc",
+ "stock_code": "054940",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900622",
+ "summary": {
+  "headline": "EXA E&C cuts Gapyeong resort contract to KRW 575m from KRW 25.9bn after partner permit issues",
+  "what_happened": "EXA E&C, Inc filed a corrected disclosure reducing the total contract amount for its Gapyeong Begonia new garden tourism and resort conversion project from KRW 25.9bn to KRW 575m. The company said the counterparty failed to obtain project permits and had internal issues, so the main construction work did not proceed, and the preliminary work is currently being settled, with additional settlement talks ongoing.",
+  "key_numbers": [
+   {
+    "label": "Original contract amount",
+    "value": "KRW 25.9bn"
+   },
+   {
+    "label": "Corrected contract amount",
+    "value": "KRW 575m (KRW 575,080,000)"
+   },
+   {
+    "label": "Corrected amount as % of revenue",
+    "value": "0.31%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 16, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Counterparty",
+    "value": "Agricultural corporation Hyojeonghwajowon branch (농업법인 유한회사 효정화조원 지점)"
+   }
+  ],
+  "why_it_matters": "Corrections that reduce major supply contract amounts generally signal that expected revenue from the contract will be lower than previously disclosed, which can affect shareholders' expectations about a company's future earnings. Such filings also often indicate that the counterparty's project delays or financial issues may affect contract execution.",
+  "company_short": "EXA E&C"
+ }
+}

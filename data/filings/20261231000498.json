@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231000498",
+ "rcept_dt": "20261231",
+ "corp_code": "00766106",
+ "corp_name": "엣지파운드리",
+ "corp_name_eng": "Edge Foundry Co.,Ltd",
+ "stock_code": "105550",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000498",
+ "summary": {
+  "headline": "Edge Foundry extends maturity of KRW 7.5bn convertible bonds to Jan 31, 2027",
+  "what_happened": "On Dec 31, 2026, Edge Foundry Co.,Ltd (filed in Korean under 트루윈 / Truwin) corrected its material-event report on the 15th unsecured private convertible bond issued Aug 29, 2023. After a KRW 2bn early repurchase in Aug 2026 and a KRW 500m redemption on Dec 31, 2026, the remaining balance of KRW 7.5bn had its maturity extended from Dec 31, 2026 to Jan 31, 2027, with 5% interest on that balance payable at maturity; the conversion right was not extended and has expired.",
+  "key_numbers": [
+   {
+    "label": "Original bond issue amount",
+    "value": "KRW 10bn"
+   },
+   {
+    "label": "Remaining balance before maturity after Dec 31, 2026 redemption",
+    "value": "KRW 7.5bn"
+   },
+   {
+    "label": "Redemption paid on Dec 31, 2026",
+    "value": "KRW 500m"
+   },
+   {
+    "label": "New maturity date",
+    "value": "Jan 31, 2027"
+   },
+   {
+    "label": "Interest rate applied after extension",
+    "value": "5% per year"
+   }
+  ],
+  "why_it_matters": "For convertible bonds in Korea, a maturity extension generally means the bond holder agreed to delay repayment, which can defer a cash outflow for the issuer while changing the timing of interest payments. When a conversion right is not extended and lapses, the potential for new shares to be issued from that bond falls away, which can matter to shareholders concerned about dilution.",
+  "company_short": "Edge Foundry"
+ }
+}

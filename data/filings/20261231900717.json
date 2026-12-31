@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900717",
+ "rcept_dt": "20261231",
+ "corp_code": "01310773",
+ "corp_name": "엔시스",
+ "corp_name_eng": "Nsys Co., Ltd.",
+ "stock_code": "333620",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900717",
+ "summary": {
+  "headline": "Nsys signs KRW 4.52bn contract to supply 2nd-battery plant equipment to (주)갑진",
+  "what_happened": "Nsys Co., Ltd. filed a corrected disclosure of a single supply contract for the manufacture and supply of equipment for a secondary battery Hwaseong process line (ONE 2.7GWh equipment). The contract was signed on Dec 5, 2023 with (주)갑진, a Korean secondary battery equipment company, with a contract period running from Dec 5, 2023 to Dec 31, 2026. The correction was filed because the period for withholding the counterparty's identity under a confidentiality request has ended.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount (excl. VAT)",
+    "value": "KRW 4.52bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "10.77% (revenue KRW 41.96bn, 2022 consolidated basis)"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 5, 2023"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2026"
+   },
+   {
+    "label": "Down payment (contract deposit)",
+    "value": "40% (paid via tax invoice issued Dec 13, 2023)"
+   }
+  ],
+  "why_it_matters": "Disclosures of single supply contracts in Korea show a company's order size relative to its recent revenue, along with payment terms and timing, so investors can gauge the scale of a specific order. The contract amount is shown as a percentage of recent sales, which helps indicate how material the order is to the company.",
+  "company_short": "Nsys"
+ }
+}

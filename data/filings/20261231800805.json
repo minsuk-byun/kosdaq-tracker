@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800805",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800805",
+ "summary": {
+  "headline": "Samho Development amends Pyeongtaek–Osong rail contract value to KRW 18.96bn",
+  "what_happened": "Samho Development filed a corrected notice for its supply contract for the Pyeongtaek–Osong 2nd double-track rail project (Section 3) with the National Railway Authority (Korea). The correction, filed Dec 31, 2026, updates the company's share of the contract amount from KRW 18.59bn to KRW 18.96bn due to a design change, and the share of revenue from 5.13% to 5.24%.",
+  "key_numbers": [
+   {
+    "label": "Corrected contract amount (company share)",
+    "value": "KRW 18.96bn (previously KRW 18.59bn)"
+   },
+   {
+    "label": "Total contract amount",
+    "value": "KRW 387.49bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "5.24% (previously 5.13%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 5, 2023 to Jun 4, 2028"
+   },
+   {
+    "label": "Contract date",
+    "value": "Oct 28, 2024"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts in Korean filings usually reflect changes in scope or design during construction, and they can alter the value of work a contractor expects to recognize over the contract period. Investors typically look at such updates to understand revenue visibility, though actual outcomes depend on project progress.",
+  "company_short": "Samho Development"
+ }
+}

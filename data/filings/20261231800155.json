@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231800155",
+ "rcept_dt": "20261231",
+ "corp_code": "00126089",
+ "corp_name": "DH오토넥스",
+ "corp_name_eng": "DHAUTONEX CO.,LTD",
+ "stock_code": "000300",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800155",
+ "summary": {
+  "headline": "DHAUTONEX wins KRW 2.2bn solar plant construction contract with Gwangmyeong Ranch",
+  "what_happened": "DHAUTONEX CO.,LTD disclosed a corrected filing for a single supply contract for the construction of the Gwangmyeong solar power plant, with Gwangmyeong Ranch as the counterparty, located in Yeoju, Gyeonggi-do. The correction changed the contract end date from Dec 31, 2026 to Feb 19, 2027, and the contract was signed on Sep 18, 2026. The company states it has completed the pre-use inspection application and is coordinating the inspection schedule with the Korea Electrical Safety Corporation.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 2.2bn"
+   },
+   {
+    "label": "Recent revenue (end-2025 consolidated)",
+    "value": "KRW 40.17bn"
+   },
+   {
+    "label": "Contract revenue as % of recent revenue",
+    "value": "5.48%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Sep 18, 2026 to Feb 19, 2027"
+   }
+  ],
+  "why_it_matters": "Supply and construction contract disclosures generally inform shareholders of the size and timing of a company's project orders relative to its revenue base. Corrections to contract terms such as end dates are typically disclosed so investors can track the revised project schedule.",
+  "company_short": "DHAUTONEX"
+ }
+}

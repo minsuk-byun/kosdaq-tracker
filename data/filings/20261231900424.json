@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900424",
+ "rcept_dt": "20261231",
+ "corp_code": "00528515",
+ "corp_name": "한라IMS",
+ "corp_name_eng": "HANLA IMS Co., LTD",
+ "stock_code": "092460",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900424",
+ "summary": {
+  "headline": "HANLA IMS signs KRW 10bn dock gate supply contract with Haeljeon Industry",
+  "what_happened": "HANLA IMS Co., LTD disclosed a corrected filing on Dec 31, 2026 for a single supply contract for dock gate manufacturing and delivery, with a contract amount of KRW 10bn (excluding VAT) and a contract date of Dec 19, 2025. The counterparty is Haeljeon Industry Co., Ltd., and the contract period was revised, with the end date changed from Dec 31, 2026 to May 31, 2027, due to a change in the delivery schedule.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 10bn (excluding VAT)"
+   },
+   {
+    "label": "Recent revenue (2024, consolidated) referenced in filing",
+    "value": "KRW 104.2bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "9.59%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 19, 2025 to May 31, 2027 (end date revised from Dec 31, 2026)"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Dec 19, 2025"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea are typically made to inform shareholders of a company's order intake relative to its revenue scale, and corrections to contract periods usually reflect changes in delivery or performance schedules. Investors often review the contract size against recent revenue and the revised timeline to understand the timing of expected revenue recognition.",
+  "company_short": "HANLA IMS"
+ }
+}

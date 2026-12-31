@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231000146",
+ "rcept_dt": "20261231",
+ "corp_code": "01873272",
+ "corp_name": "키움제11호스팩",
+ "corp_name_eng": "Kiwoom No.11 Special Purpose Acquisition Company",
+ "stock_code": "489480",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000146",
+ "summary": {
+  "headline": "Kiwoom No.11 SPAC to merge into ActivON; merger ratio 1:0.3267974, KRW 15bn deemed value of SPAC",
+  "what_happened": "Kiwoom No.11 Special Purpose Acquisition Company (KOSDAQ-listed) will be absorbed by unlisted ActivON Co., Ltd. in a merger in which the SPAC is dissolved and ActivON survives and is expected to list on KOSDAQ. The filing, a corrected version dated Dec 31, 2026, revised the merger schedule and the ActivON company details, and the merger agreement was dated Sep 10, 2026. The merger ratio is 1 : 0.3267974, with 2,156,861 new common shares to be issued and a scheduled merger date of Mar 23, 2027.",
+  "key_numbers": [
+   {
+    "label": "Merger ratio (ActivON : SPAC)",
+    "value": "1 : 0.3267974"
+   },
+   {
+    "label": "New common shares to be issued",
+    "value": "2,156,861"
+   },
+   {
+    "label": "Scheduled merger date",
+    "value": "Mar 23, 2027"
+   },
+   {
+    "label": "Scheduled listing date of new shares",
+    "value": "Apr 9, 2027"
+   },
+   {
+    "label": "Per-share value of ActivON (merger value)",
+    "value": "KRW 6,120"
+   },
+   {
+    "label": "Per-share merger value of SPAC",
+    "value": "KRW 2,000"
+   }
+  ],
+  "why_it_matters": "In Korea, a merger filing of this type sets out the exchange ratio, timetable and share valuation that determine how existing shareholders of the merging companies will be converted into shares of the surviving company. Shareholders who object to the merger may be able to demand a buyout of their shares within a set period, subject to statutory conditions.",
+  "company_short": "Kiwoom No.11 SPAC"
+ }
+}

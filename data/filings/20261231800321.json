@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800321",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800321",
+ "summary": {
+  "headline": "Samho Development signs KRW 49.8bn construction contract for Sejong–Anseong highway project",
+  "what_happened": "Samho Development disclosed a major supply contract for construction work on the Sejong–Anseong section of Expressway No. 29 (Section 5, Part 2), with counterparty KCC Engineering & Construction Co., Ltd. The contract was signed on Jun 30, 2022, and the filing states that the contract amount includes VAT and may change as disclosure proceeds. This filing is a correction (amendment) to an earlier disclosure filed on Dec 1, 2026, which the company says was made because a change agreement is under negotiation and will be disclosed once concluded.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 49.79bn"
+   },
+   {
+    "label": "Recent revenue (2021, K-IFRS consolidated)",
+    "value": "KRW 317.26bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "15.69%"
+   },
+   {
+    "label": "Contract signing date",
+    "value": "Jun 30, 2022"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, large supply or construction contract disclosures typically inform shareholders of a major order relative to the company's revenue, and corrections or amendments usually signal that terms such as amount or schedule may still change. Investors generally look at these filings alongside any follow-up change-agreement disclosures.",
+  "company_short": "Samho Development"
+ }
+}

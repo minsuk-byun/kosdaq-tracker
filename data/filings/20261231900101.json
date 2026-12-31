@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900101",
+ "rcept_dt": "20261231",
+ "corp_code": "01293953",
+ "corp_name": "싸이버원",
+ "corp_name_eng": "CyberOne Co., Ltd.",
+ "stock_code": "356890",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900101",
+ "summary": {
+  "headline": "CyberOne signs KRW 3.9bn supply contract with EBS for ISMS-P certification support",
+  "what_happened": "CyberOne Co., Ltd. signed a single supply contract on Dec 30, 2026 with Korea Educational Broadcasting System (EBS) for an ISMS-P certification support and information security governance improvement project. The contract runs from Jan 1, 2027 to Dec 31, 2029, is a long-term continuing contract, and is not conditional.",
+  "key_numbers": [
+   {
+    "label": "Total contract amount (excl. VAT)",
+    "value": "KRW 3.91bn"
+   },
+   {
+    "label": "Recent annual revenue of CyberOne (end-2025)",
+    "value": "KRW 33.73bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "11.58%"
+   },
+   {
+    "label": "Annual payment installments",
+    "value": "KRW 1.30bn each in 2027, 2028 and 2029"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2027 to Dec 31, 2029"
+   }
+  ],
+  "why_it_matters": "Single supply contract disclosures in Korea inform shareholders of a company's significant new business and its scale relative to recent revenue. Multi-year contracts with public institutions typically provide staged payments over the contract period, and their revenue contribution is recognized as the work is delivered.",
+  "company_short": "CyberOne"
+ }
+}

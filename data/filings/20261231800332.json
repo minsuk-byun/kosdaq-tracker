@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800332",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800332",
+ "summary": {
+  "headline": "SAMHO DEVELOPMENT: KRW 36bn highway construction contract (Section 2) amended filing",
+  "what_happened": "SAMHO DEVELOPMENT CO filed a corrected disclosure for a construction contract to win the Asan–Cheongju Expressway (Injoo–Yeomchi section, Section 2) work, with a contract amount of KRW 35,976,600,000 (including VAT) and a counterparty of Hanshin Engineering & Construction Co., Ltd. The correction states that a change agreement is under negotiation and that a disclosure will be made once it is concluded; the contract end date was given as Dec 31, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (incl. VAT)",
+    "value": "KRW 36bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "9.90%"
+   },
+   {
+    "label": "Recent revenue (2020, K-IFRS consolidated)",
+    "value": "KRW 363.4bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Feb 24, 2022"
+   },
+   {
+    "label": "Contract end date (as stated in correction)",
+    "value": "Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, large single supply or construction contract disclosures are generally required when a contract is significant relative to a company's revenue, and corrections or pending change agreements can signal changes to expected contract value or timing that shareholders may want to track in subsequent filings.",
+  "company_short": "Samho Development"
+ }
+}

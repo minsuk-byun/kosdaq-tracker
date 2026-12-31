@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900383",
+ "rcept_dt": "20261231",
+ "corp_code": "00347716",
+ "corp_name": "중앙첨단소재",
+ "corp_name_eng": "JOONGANG ADVANCED MATERIALS Co., Ltd",
+ "stock_code": "051980",
+ "corp_cls": "K",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900383",
+ "summary": {
+  "headline": "JOONGANG ADVANCED MATERIALS signs KRW 8.9bn supply contract for GTX-B train broadcasting units",
+  "what_happened": "JOONGANG ADVANCED MATERIALS Co., Ltd disclosed a single supply contract, dated Dec 31, 2026, to produce integrated broadcasting devices for 168 electric railcars on the GTX-B line, with counterparty MAINTRANS Co., Ltd. The contract is domestic, runs from Dec 31, 2026 to Jul 30, 2032, and is a firm contract with no conditional terms, with a contract deposit or advance payment included.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 8.9bn (excluding VAT)"
+   },
+   {
+    "label": "Recent revenue (company, 2025 consolidated)",
+    "value": "KRW 19.8bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "44.92%"
+   },
+   {
+    "label": "Counterparty recent revenue (2025)",
+    "value": "KRW 87.0bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2026 to Jul 30, 2032"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed under Korean rules are typically reported when they exceed a set share of a company's recent revenue, and they indicate the scale of a company's order backlog. Such contracts can affect future revenue visibility for shareholders, though contract terms may change during performance.",
+  "company_short": "JOONGANG ADVANCED MATERIALS"
+ }
+}

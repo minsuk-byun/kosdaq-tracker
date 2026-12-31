@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800294",
+ "rcept_dt": "20261231",
+ "corp_code": "00102618",
+ "corp_name": "계양전기",
+ "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+ "stock_code": "012200",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800294",
+ "summary": {
+  "headline": "Keyang Electric signs robotics module supply deal with Hyundai Transys; contract value undisclosed",
+  "what_happened": "Keyang Electric Machinery disclosed a corrected filing for a single supply contract for robotics modules with Hyundai Transys, a Korean counterparty, with supply in Korea running from Dec 17, 2025 to Dec 31, 2030. The contract value is not disclosed because of a request for confidentiality from the counterparty, and the company says it will re-disclose after the confidentiality reason ends. The correction extends the disclosure deferral deadline from Dec 31, 2026 to Dec 31, 2030, which the company says is because the confidentiality reason continues.",
+  "key_numbers": [
+   {
+    "label": "Recent revenue (consolidated, 2024), as basis for comparison",
+    "value": "KRW 369,125,242,685"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Dec 17, 2025"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Dec 31, 2030"
+   },
+   {
+    "label": "Disclosure deferral deadline (revised from Dec 31, 2026)",
+    "value": "Dec 31, 2030"
+   },
+   {
+    "label": "Contract value",
+    "value": "Not disclosed"
+   }
+  ],
+  "why_it_matters": "In Korea, a major supply contract filing is a regulatory disclosure that gives investors information about a company's contracted business, and when the contract value is withheld for confidentiality, investors typically rely on the stated terms, timing and any later re-disclosure. Filings that extend a confidentiality deferral mean the full financial details will not be public until the deferral ends.",
+  "company_short": "Keyang Electric"
+ }
+}

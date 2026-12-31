@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231900284",
+ "rcept_dt": "20261231",
+ "corp_code": "00688358",
+ "corp_name": "하이즈항공",
+ "corp_name_eng": "HIZEAERO Co.,Ltd.",
+ "stock_code": "221840",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900284",
+ "summary": {
+  "headline": "HIZEAERO revises Boeing parts supply contract to KRW 23.1bn after term ends",
+  "what_happened": "HIZEAERO Co.,Ltd. filed a corrected disclosure for its single supply contract to supply Boeing aircraft parts to ACM (Aerospace Composites Malaysia Sdn. Bhd.), a Malaysian aircraft parts maker. The contract amount was revised from KRW 44.6bn to KRW 23.1bn because the contract period ended on Dec 31, 2026, and the filing states that the buyer's order volume fell short of initial expectations amid COVID-19, B737 MAX grounding, and Boeing production and supply chain changes.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 23.1bn (previously KRW 44.6bn)"
+   },
+   {
+    "label": "Share of 2019 consolidated revenue",
+    "value": "31.4% (previously 60.5%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 1, 2020 to Dec 31, 2026"
+   },
+   {
+    "label": "Revised amount in USD",
+    "value": "USD 18,849,104.35 (initial USD 36,325,329.46)"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts typically indicate that the value actually delivered differed from the originally disclosed estimate, which can affect how shareholders assess the size and reliability of a company's contracted revenue. Filings of this kind are generally used by investors to update their view of expected sales from specific customers.",
+  "company_short": "HIZEAERO"
+ }
+}

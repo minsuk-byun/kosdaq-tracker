@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900704",
+ "rcept_dt": "20261231",
+ "corp_code": "01179866",
+ "corp_name": "에스지헬스케어",
+ "corp_name_eng": "SGHEALTHCARE CO.,LTD.",
+ "stock_code": "398120",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900704",
+ "summary": {
+  "headline": "SGHealthcare signs KRW 1.71bn medical equipment supply deal for Uzbekistan, 10.6% of sales",
+  "what_happened": "SGHealthcare filed a corrected disclosure on a single supply contract for medical equipment, with a fixed contract value of KRW 1.71bn, equal to 10.6% of its recent revenue. The supply area is Uzbekistan, the contract period runs from Aug 29, 2025 to Dec 31, 2026, and the contract date is Aug 29, 2025. The correction adds the counterparty description (a domestic medical equipment company) and updates the disclosure-deferral details at the counterparty's request.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 1.71bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "10.6%"
+   },
+   {
+    "label": "Recent revenue (FY2024, consolidated)",
+    "value": "KRW 16.10bn"
+   },
+   {
+    "label": "Contract period",
+    "value": "Aug 29, 2025 to Dec 31, 2026"
+   },
+   {
+    "label": "Payment terms",
+    "value": "90% interim payment, 10% balance; no advance payment"
+   }
+  ],
+  "why_it_matters": "Supply contracts of this kind show the company's order flow and can indicate the scale of its business relative to recent revenue. The end date may change through later consultation between the parties, and the counterparty's identity remains undisclosed at its request.",
+  "company_short": "SGHealthcare"
+ }
+}

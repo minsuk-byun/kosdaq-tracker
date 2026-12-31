@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900363",
+ "rcept_dt": "20261231",
+ "corp_code": "00867098",
+ "corp_name": "티로보틱스",
+ "corp_name_eng": "T-Robotics co., Ltd.",
+ "stock_code": "117730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900363",
+ "summary": {
+  "headline": "T-Robotics signs KRW 16.65bn supply contract for battery production logistics automation",
+  "what_happened": "T-Robotics Co., Ltd. filed a corrected disclosure for a single supply contract for a logistics automation system for secondary battery production lines. The correction, made on Dec 31, 2026, concerns a clerical error in the counterparty description, which is now listed as a domestic logistics automation system builder. The contract period runs from Apr 28, 2023 to Dec 31, 2026, with the contract signed on Apr 27, 2023.",
+  "key_numbers": [
+   {
+    "label": "Confirmed contract amount",
+    "value": "KRW 16.65bn"
+   },
+   {
+    "label": "Contract amount in USD",
+    "value": "USD 12,452,115"
+   },
+   {
+    "label": "Recent revenue (FY2022 consolidated) and ratio",
+    "value": "KRW 56.73bn; 29.35% of revenue"
+   },
+   {
+    "label": "Advance payment",
+    "value": "30% payable within 15 days of contract signing"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 28, 2023 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Disclosures of large supply contracts in Korea let shareholders see the size of a company's order backlog relative to its revenue. The disclosed contract value and its share of recent sales help investors gauge how much a single customer relationship may affect the company's business.",
+  "company_short": "T-Robotics"
+ }
+}

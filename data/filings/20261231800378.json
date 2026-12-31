@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231800378",
+ "rcept_dt": "20261231",
+ "corp_code": "00102618",
+ "corp_name": "계양전기",
+ "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+ "stock_code": "012200",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800378",
+ "summary": {
+  "headline": "Keyang Electric: Major supply contract for robotics modules with Hyundai Transys, contract amount undisclosed",
+  "what_happened": "Keyang Electric Machinery disclosed a corrected filing on Dec 31, 2026 for a single supply contract for robotics modules with Hyundai Transys, a counterparty in Korea, with the contract running from Dec 17, 2025 to Dec 31, 2030. The contract amount has not been disclosed at the counterparty's request, and the company extended the disclosure deferral period to Dec 31, 2030 for confidentiality reasons.",
+  "key_numbers": [
+   {
+    "label": "Contract period",
+    "value": "Dec 17, 2025 to Dec 31, 2030"
+   },
+   {
+    "label": "Recent revenue (2024 consolidated, as stated)",
+    "value": "KRW 369.1bn"
+   },
+   {
+    "label": "Contract amount",
+    "value": "Not disclosed"
+   },
+   {
+    "label": "Disclosure deferral deadline (extended from Dec 31, 2026)",
+    "value": "Dec 31, 2030"
+   }
+  ],
+  "why_it_matters": "Major supply contract filings in Korea inform shareholders of significant new business relationships that may affect a company's future revenue, though amounts and timing can change as projects progress. When a contract amount is withheld for confidentiality, investors typically have less information to assess its scale until the company later re-discloses it.",
+  "company_short": "Keyang Electric"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900288",
+ "rcept_dt": "20261231",
+ "corp_code": "00688358",
+ "corp_name": "하이즈항공",
+ "corp_name_eng": "HIZEAERO Co.,Ltd.",
+ "stock_code": "221840",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900288",
+ "summary": {
+  "headline": "HIZEAERO amends B737 wing-parts supply contract with Boeing Australia to KRW 3.45bn after term ends",
+  "what_happened": "HIZEAERO Co., Ltd. filed a corrected disclosure of its single supply contract for machining and delivery of aircraft wing parts for Boeing B737 and related models, with Boeing Aerostructures Australia (BAA) as counterparty. The contract amount was revised from KRW 4.34bn to KRW 3.45bn because the contract period ended and the amount was adjusted to the actual performed value, reflecting lower-than-expected orders due to the COVID-19 aviation downturn, B737 MAX grounding and delivery delays, and changes in Boeing's production plans and supply chains. The contract ran from Dec 31, 2022 to Dec 31, 2026, with delivery on EXW terms and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Revised contract amount",
+    "value": "KRW 3,448,668,727 (approx. KRW 3.45bn)"
+   },
+   {
+    "label": "Original contract amount",
+    "value": "KRW 4,336,015,030 (approx. KRW 4.34bn)"
+   },
+   {
+    "label": "Revised amount vs. recent revenue",
+    "value": "5.5% (previously 6.9%)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Dec 31, 2022 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Apr 12, 2022"
+   }
+  ],
+  "why_it_matters": "Corrections to supply contract amounts usually mean the actual delivered value differed from the originally disclosed estimate, which can affect how investors read the expected revenue from a given contract. Shareholders typically look at such filings to gauge the reliability of previously announced order values.",
+  "company_short": "HIZEAERO"
+ }
+}

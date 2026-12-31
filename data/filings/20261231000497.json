@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231000497",
+ "rcept_dt": "20261231",
+ "corp_code": "00106119",
+ "corp_name": "금양",
+ "corp_name_eng": "KUMYANG CO.,LTD",
+ "stock_code": "001570",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+ "event": "capital",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000497",
+ "summary": {
+  "headline": "Kumyang to issue KRW 405bn rights offering via third-party allotment, priced at KRW 15,000 per share",
+  "what_happened": "KUMYANG CO.,LTD's board approved a third-party allotment rights offering on Jun 3, 2025, issuing 13,000,000 common shares and 14,000,000 redeemable preferred shares (RPS) at KRW 15,000 each, with proceeds designated as facility funds. The company's December 31, 2026 amended filing removed the payment date, dividend start date and listing date, stating that investor evidence is still pending and that it expects to re-disclose payment details after board resolution by January 29, 2027.",
+  "key_numbers": [
+   {
+    "label": "Facility funds to be raised",
+    "value": "KRW 405bn"
+   },
+   {
+    "label": "Common shares to be issued",
+    "value": "13,000,000"
+   },
+   {
+    "label": "RPS to be issued",
+    "value": "14,000,000"
+   },
+   {
+    "label": "Issue price per share",
+    "value": "KRW 15,000"
+   },
+   {
+    "label": "Reference share price",
+    "value": "KRW 9,900"
+   },
+   {
+    "label": "Premium to reference price",
+    "value": "51.5%"
+   }
+  ],
+  "why_it_matters": "Third-party allotment rights offerings in Korea typically add new shares issued to selected investors rather than existing shareholders, which can dilute existing holdings and, when preferred shares with redemption rights are involved, may create future cash obligations for the company. Amendments changing payment or listing dates often signal timing uncertainty in the financing process.",
+  "company_short": "Kumyang"
+ }
+}

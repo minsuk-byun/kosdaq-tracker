@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900802",
+ "rcept_dt": "20261231",
+ "corp_code": "00569646",
+ "corp_name": "영우디에스피",
+ "corp_name_eng": "YoungWoo DSP Co.,Ltd.",
+ "stock_code": "143540",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900802",
+ "summary": {
+  "headline": "YoungWoo DSP amends KRW 4.05bn battery logistics automation supply contract with Hanguk Unban",
+  "what_happened": "YoungWoo DSP filed a correction to its earlier disclosure of a KRW 4.05bn supply contract for a battery logistics automation system, with counterparty Hanguk Unban Gigye Industrial Co. (Hanguk Unban Gigye). The company said work was halted due to circumstances on the end-client's side, and it is negotiating with the counterparty to change or terminate the contract, with a re-disclosure to follow once the terms are settled. The filing also notes the original counterparty, SKYF Automation, was replaced after its bankruptcy.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (fixed)",
+    "value": "KRW 4.05bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 6, 2024"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "8.47%"
+   },
+   {
+    "label": "Counterparty recent revenue",
+    "value": "KRW 27.15bn"
+   },
+   {
+    "label": "Contract end date",
+    "value": "Not yet determined (to be disclosed after amendment)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures of this type typically tell shareholders about the size of a company's order relative to its revenue and any changes to the contract's value or timing. Corrections and pending amendments are generally flagged so investors know the originally disclosed terms may change.",
+  "company_short": "YoungWoo DSP"
+ }
+}

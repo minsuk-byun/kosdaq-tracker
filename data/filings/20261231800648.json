@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800648",
+ "rcept_dt": "20261231",
+ "corp_code": "00152862",
+ "corp_name": "코오롱",
+ "corp_name_eng": "KOLON CORPORATION",
+ "stock_code": "002020",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800648",
+ "summary": {
+  "headline": "Kolon: Subsidiary Kolon Global wins KRW 125.62bn road construction contract with Korea Expressway Corp",
+  "what_happened": "Kolon Corporation disclosed that its subsidiary Kolon Global Corporation entered into a construction contract for the Gangjin–Gwangju section (Lot 4) of Expressway No. 255, with Korea Expressway Corporation as the counterparty. The contract is a construction order, with a start date of Aug 30, 2017, and the filing states that the construction period is approximately 2,100 days from the actual construction start date, which is still under discussion with the client. This disclosure is a correction, made because the contract period was amended.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included, Kolon Global's share)",
+    "value": "KRW 125.62bn"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "3.94%"
+   },
+   {
+    "label": "Recent revenue (end-2016, consolidated) ",
+    "value": "KRW 3.19tn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 30, 2017"
+   },
+   {
+    "label": "Approximate construction period",
+    "value": "approximately 2,100 days from actual construction start"
+   }
+  ],
+  "why_it_matters": "Large supply or construction contract disclosures typically inform shareholders about a subsidiary's order backlog and its scale relative to recent revenue, and the filing's amendments to contract periods can signal that schedules may still change. Such filings are generally made to meet exchange disclosure requirements rather than to indicate a specific investment outcome.",
+  "company_short": "Kolon"
+ }
+}

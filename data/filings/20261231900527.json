@@ -1,0 +1,37 @@
+{
+ "rcept_no": "20261231900527",
+ "rcept_dt": "20261231",
+ "corp_code": "00105466",
+ "corp_name": "KCC건설",
+ "corp_name_eng": "KCC ENGINEERING & CONSTRUCTION CO., LTD.",
+ "stock_code": "021320",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900527",
+ "summary": {
+  "headline": "KCC E&C amends KRW 339bn railway construction contract for Line B (Yongsan-Sangbong) Section 4",
+  "what_happened": "KCC ENGINEERING & CONSTRUCTION CO., LTD. filed a corrected disclosure of a single supply contract for construction of Section 4 of the Metropolitan Express Railway Line B (Yongsan-Sangbong), with the Korea Rail Network Authority as counterparty. The correction updates the contract amount from KRW 321,156,769,600 to KRW 339,458,740,000 following a change agreement, with the contract period running from Apr 1, 2024 to Dec 30, 2029.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (corrected)",
+    "value": "KRW 339bn"
+   },
+   {
+    "label": "Contract amount (previously reported)",
+    "value": "KRW 321bn"
+   },
+   {
+    "label": "Ratio to recent revenue (corrected)",
+    "value": "17.78%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Apr 1, 2024 to Dec 30, 2029"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to major supply contract disclosures usually reflect changes to contract terms agreed after the original filing, which can alter the size of a company's expected order backlog. Such filings are typically used by shareholders to track changes in a company's contracted future revenue, and contract amounts and schedules may still change under the terms of the construction agreement.",
+  "company_short": "KCC E&C"
+ }
+}

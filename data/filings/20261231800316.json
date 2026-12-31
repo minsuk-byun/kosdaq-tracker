@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800316",
+ "rcept_dt": "20261231",
+ "corp_code": "00128980",
+ "corp_name": "삼호개발",
+ "corp_name_eng": "SAMHO DEVELOPMENT CO",
+ "stock_code": "010960",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800316",
+ "summary": {
+  "headline": "SAMHO DEVELOPMENT: Corrected filing on KRW 54.8bn road construction supply contract with KCC Engineering",
+  "what_happened": "SAMHO DEVELOPMENT filed a corrected disclosure for a major construction contract (work package 1 of section 5 of the Sejong–Anseong expressway construction, covering earthwork and reinforced concrete work) with KCC Engineering as counterparty, signed on Feb 22, 2021. The correction states that a change agreement is under negotiation and that a disclosure will be made once it is signed.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (VAT included)",
+    "value": "KRW 54.8bn"
+   },
+   {
+    "label": "Recent revenue (2019 consolidated, K-IFRS)",
+    "value": "KRW 364.6bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "15.03%"
+   },
+   {
+    "label": "Contract / order date",
+    "value": "Feb 22, 2021"
+   },
+   {
+    "label": "Original filing date for this correction",
+    "value": "Dec 1, 2026"
+   }
+  ],
+  "why_it_matters": "In Korea, major supply contract disclosures and corrections typically inform shareholders of the size of a company's order backlog relative to revenue, and corrections or pending change agreements indicate that contract terms such as amount or schedule may still change during construction. Shareholders generally refer to the amendment disclosures for updated terms.",
+  "company_short": "Samho Development"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900509",
+ "rcept_dt": "20261231",
+ "corp_code": "01011368",
+ "corp_name": "에이치브이엠",
+ "corp_name_eng": "HVM CO.,LTD.",
+ "stock_code": "295310",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900509",
+ "summary": {
+  "headline": "HVM Co., Ltd. signs KRW 18.56bn Super Alloy supply contract, 41.11% of recent sales",
+  "what_happened": "HVM Co., Ltd. disclosed a single supply contract for Super Alloy with an aerospace metals distributor, with the contract period running from Jan 8, 2026 to Dec 31, 2026. The contract is for overseas supply, is not conditional, and involves no advance payment, with payment due at the end of the month following delivery. The filing is a corrected disclosure amending the deadline for a continuing disclosure deferral, and the counterparty's identity and related details were withheld at its request.",
+  "key_numbers": [
+   {
+    "label": "Contract amount",
+    "value": "KRW 18.56bn (USD 12,813,840)"
+   },
+   {
+    "label": "Share of recent sales",
+    "value": "41.11% (recent sales KRW 45.14bn, FY2024 separate financial statements)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 8, 2026 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract (order) date",
+    "value": "Jan 8, 2026"
+   },
+   {
+    "label": "Exchange rate applied",
+    "value": "KRW 1,448.30 per USD (Seoul Money Brokerage reference rate, Jan 8, 2026)"
+   }
+  ],
+  "why_it_matters": "Major supply contract disclosures in Korea report the value of a contract relative to a company's recent sales, which helps shareholders gauge the scale of new business. The company has noted that the contract terms may change through negotiation with the counterparty and that the end date may be revised by a corrective filing.",
+  "company_short": "HVM Co., Ltd."
+ }
+}

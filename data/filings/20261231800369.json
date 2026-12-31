@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800369",
+ "rcept_dt": "20261231",
+ "corp_code": "00102618",
+ "corp_name": "계양전기",
+ "corp_name_eng": "KEYANG ELECTRIC MACHINERY CO.,LTD",
+ "stock_code": "012200",
+ "corp_cls": "Y",
+ "report_nm": "[기재정정]타법인주식및출자증권취득결정",
+ "event": "mna",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800369",
+ "summary": {
+  "headline": "Keyang Electric to contribute production equipment to China unit; completion pushed to Dec 31, 2027 (KRW 3bn)",
+  "what_happened": "Keyang Electric Machinery's board approved, on Dec 10, 2025, an in-kind contribution (current-asset transfer of machinery and production equipment from its Ansan plant) to its wholly owned subsidiary Keyang Electric (Suzhou) Co., Ltd., valued at KRW 3bn. The company has amended the filing to extend the expected acquisition date from Dec 31, 2026 to Dec 31, 2027, citing a change in the schedule of the in-kind contribution.",
+  "key_numbers": [
+   {
+    "label": "Acquisition amount (in-kind contribution)",
+    "value": "KRW 3bn"
+   },
+   {
+    "label": "Subsidiary paid-in capital",
+    "value": "KRW 15,612,123,416 (about KRW 15.6bn)"
+   },
+   {
+    "label": "Expected acquisition date (revised)",
+    "value": "Dec 31, 2027 (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Ownership after acquisition",
+    "value": "100%"
+   },
+   {
+    "label": "Acquisition as % of equity",
+    "value": "5.40%"
+   }
+  ],
+  "why_it_matters": "Filings of this type generally describe a company moving assets or investing in its subsidiaries, which can affect the group's asset allocation and the capital structure of overseas units. Schedule extensions in such filings are commonly tied to administrative or approval timelines, and shareholders typically track them as updates to the originally announced plan.",
+  "company_short": "Keyang Electric"
+ }
+}

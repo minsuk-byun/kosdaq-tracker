@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900263",
+ "rcept_dt": "20261231",
+ "corp_code": "00137915",
+ "corp_name": "엠엑스로보틱스",
+ "corp_name_eng": "MX Robotics Inc.",
+ "stock_code": "007820",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900263",
+ "summary": {
+  "headline": "MX Robotics signs KRW 44.5bn supply contract for electrode assembly process automation",
+  "what_happened": "MX Robotics Inc. filed a corrected disclosure of a single supply contract for automation of its electrode assembly process, with a counterparty described as a domestic automation system builder. The contract was signed on Mar 8, 2024 and runs from Mar 9, 2024 to Dec 31, 2026, with payment on a progress-billing basis and an advance payment. The correction was made at the counterparty's request to keep certain information confidential.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (total)",
+    "value": "KRW 44,535,693,916 (about KRW 44.5bn)"
+   },
+   {
+    "label": "Contract amount in USD (per contract)",
+    "value": "USD 33,495,558"
+   },
+   {
+    "label": "Recent revenue (2022 consolidated)",
+    "value": "KRW 115,015,460,133 (about KRW 115.0bn)"
+   },
+   {
+    "label": "Contract amount as % of recent revenue",
+    "value": "38.72%"
+   },
+   {
+    "label": "Contract period",
+    "value": "Mar 9, 2024 to Dec 31, 2026"
+   }
+  ],
+  "why_it_matters": "Large single supply contracts disclosed in Korea are typically reported because they can be significant relative to a company's revenue, which may affect expectations about future sales and order backlog. Shareholders often look at the contract size, duration, and any conditions or confidentiality limits on the disclosed details.",
+  "company_short": "MX Robotics"
+ }
+}

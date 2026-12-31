@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900397",
+ "rcept_dt": "20261231",
+ "corp_code": "00867098",
+ "corp_name": "티로보틱스",
+ "corp_name_eng": "T-Robotics co., Ltd.",
+ "stock_code": "117730",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900397",
+ "summary": {
+  "headline": "T-Robotics signs KRW 12.26bn supply contract for battery production logistics automation",
+  "what_happened": "T-Robotics Co., Ltd. filed a corrected disclosure on a single supply contract for a logistics automation system for its secondary battery production process. The contract, with a domestic logistics automation system builder, has a fixed amount of KRW 12,264,548,650 and runs from Jun 25, 2024 to Dec 31, 2026; the counterparty's request to protect trade secrets led the company to continue limiting disclosure of counterparty details.",
+  "key_numbers": [
+   {
+    "label": "Fixed contract amount",
+    "value": "KRW 12.26bn"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "18.38% (based on FY2023 consolidated revenue of KRW 66.72bn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jun 25, 2024 to Dec 31, 2026"
+   },
+   {
+    "label": "Contract date",
+    "value": "Jun 24, 2024"
+   },
+   {
+    "label": "Contract value in USD",
+    "value": "USD 8,829,133 (converted at KRW 1,389.10 per USD)"
+   }
+  ],
+  "why_it_matters": "Single supply contracts disclosed by Korean listed companies typically indicate the size of a specific order relative to recent revenue, which helps shareholders gauge the scale of business activity. Corrections to such filings are usually made to update wording or disclosure scope rather than to change the underlying contract terms.",
+  "company_short": "T-Robotics"
+ }
+}

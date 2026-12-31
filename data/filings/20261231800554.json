@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231800554",
+ "rcept_dt": "20261231",
+ "corp_code": "00115612",
+ "corp_name": "동부건설",
+ "corp_name_eng": "Dongbu Corporation",
+ "stock_code": "005960",
+ "corp_cls": "Y",
+ "report_nm": "단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": false,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800554",
+ "summary": {
+  "headline": "Dongbu Corporation wins KRW 157bn Nodeul Island park construction contract from PPS",
+  "what_happened": "Dongbu Corporation signed a construction contract on Dec 31, 2026 for the Nodeul Island Sky Art Garden construction project in Seoul's Yongsan-gu, ordered by the Public Procurement Service with the Seoul Metropolitan Government's Urban Infrastructure Headquarters as the end-user agency. The contract amount is KRW 156,916,536,903 (equal to the company's 70% share including VAT), against a total construction cost of about KRW 224.1bn, and the contract period runs from Jan 11, 2027 to May 12, 2030 with payment on a progress-payment basis and no advance payment.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (Dongbu share, incl. VAT)",
+    "value": "KRW 156.9bn"
+   },
+   {
+    "label": "Total construction cost",
+    "value": "About KRW 224.1bn"
+   },
+   {
+    "label": "Share of recent revenue",
+    "value": "8.92% (vs. revenue of KRW 1.76tn)"
+   },
+   {
+    "label": "Contract period",
+    "value": "Jan 11, 2027 to May 12, 2030"
+   },
+   {
+    "label": "Scheduled construction duration",
+    "value": "1,218 days from start of work"
+   }
+  ],
+  "why_it_matters": "Large construction supply contracts disclosed in Korea show the order backlog a builder has secured, which can affect future revenue visibility, and the filing also notes that contract amounts and periods may change depending on project progress or contract terms.",
+  "company_short": "Dongbu Corporation"
+ }
+}

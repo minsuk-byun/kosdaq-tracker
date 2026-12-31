@@ -1,0 +1,41 @@
+{
+ "rcept_no": "20261231900633",
+ "rcept_dt": "20261231",
+ "corp_code": "01764099",
+ "corp_name": "링크솔루션",
+ "corp_name_eng": "LINCSOLUTION CO., LTD.",
+ "stock_code": "474650",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900633",
+ "summary": {
+  "headline": "LINCSOLUTION signs KRW 655.6m additive manufacturing parts supply contract with Hanwha Aerospace",
+  "what_happened": "LINCSOLUTION CO., LTD. filed a corrected disclosure of a single supply contract for additive manufacturing (lamination) parts development with Hanwha Aerospace Co., Ltd., a domestic counterparty, with a contract amount of KRW 655.6m excluding VAT. The contract period starts Aug 10, 2026, and the end date was changed from Dec 31, 2026 to 'to be determined' because the company is negotiating a contract period extension following adjustments to the detailed terms with the counterparty; the contract was signed on Aug 24, 2026.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 655.6m"
+   },
+   {
+    "label": "Share of latest revenue",
+    "value": "5.00%"
+   },
+   {
+    "label": "Latest revenue (2025 audited)",
+    "value": "KRW 13.12bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Aug 10, 2026"
+   },
+   {
+    "label": "Contract end date",
+    "value": "To be determined (previously Dec 31, 2026)"
+   }
+  ],
+  "why_it_matters": "Supply contract disclosures show a company's order backlog and revenue pipeline; a change to an end date usually reflects renegotiated delivery schedules, which shareholders may track as a sign of timing shifts in expected revenue rather than a change in the contract's overall size.",
+  "company_short": "LINCSOLUTION"
+ }
+}

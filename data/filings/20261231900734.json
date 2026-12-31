@@ -1,0 +1,45 @@
+{
+ "rcept_no": "20261231900734",
+ "rcept_dt": "20261231",
+ "corp_code": "00145668",
+ "corp_name": "이화공영",
+ "corp_name_eng": "EehwaConstruction",
+ "stock_code": "001840",
+ "corp_cls": "K",
+ "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
+ "event": "contract",
+ "amended": true,
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900734",
+ "summary": {
+  "headline": "EehwaConstruction amends KRW 22.9bn Yeonsung University construction contract filing; end date set to TBD",
+  "what_happened": "EehwaConstruction filed a corrected disclosure for its single supply contract for the Yeonsung University new construction project in Anyang, Gyeonggi-do. The company changed the contract period end date from Dec 31, 2026 to 'TBD' because no extension of the construction period has been confirmed, and noted that construction was suspended after local civil complaints and that the client filed a lawsuit against the company on Mar 9, 2026 seeking return of advance payments, which is ongoing.",
+  "key_numbers": [
+   {
+    "label": "Contract amount (excl. VAT)",
+    "value": "KRW 22.9bn"
+   },
+   {
+    "label": "Contract start date",
+    "value": "Mar 1, 2025"
+   },
+   {
+    "label": "Contract end date (corrected)",
+    "value": "TBD (previously Dec 31, 2026)"
+   },
+   {
+    "label": "Contract date",
+    "value": "Feb 4, 2025"
+   },
+   {
+    "label": "Recent revenue referenced in filing (2023)",
+    "value": "KRW 151.2bn"
+   },
+   {
+    "label": "Contract as % of recent revenue",
+    "value": "15.15%"
+   }
+  ],
+  "why_it_matters": "In Korea, corrections to major supply contract filings typically signal changes in contract terms, timing or status that may affect expected revenue recognition and the company's project pipeline. Lawsuits and suspended work disclosed alongside such filings are generally relevant to shareholders as potential financial and operational risks.",
+  "company_short": "EehwaConstruction"
+ }
+}
